@@ -1,0 +1,15 @@
+--- a/e_db_power.dat	2026-11-29 19:02:30.042243151 +0000
++++ b/e_db_power.dat	2026-11-29 19:02:30.043864894 +0000
+@@ -7,9 +7,9 @@
+ 	master = kino
+ 	master@orsc1 = kino
+ 	master@orsc2 = kino
+-	money = 30000
+-	money@orsc1 = 30000
+-	money@orsc2 = 88000
++	money = 200000
++	money@orsc1 = 200000
++	money@orsc2 = 200000
+ 
+ 	staff = kinoko, bourbon, kino_infight, kino_gunfight, kino_art, cav_kinoko_base, cav_kinoko, pike_infight, pike_infight_base, magic_heal, magic_heal_base, kooni_gunfight, kooni_gunfight_base, sk_gunfight, sk_gunfight_base, magic_fire, magic_fire_base, magic_summon, magic_summon_base, cav_heal, cav_heal_base
+ 
