@@ -1,0 +1,321 @@
+# e_ev_n.dat units 1203..2405 - main story events. Translated from the Japanese source (see docs/TRANSLATION.md).
+e_ev_n.dat:7568:0	dcffe423	I was told the Orange Pekoe earlier was too weak.$So I added about 75% more tea leaves.
+e_ev_n.dat:7571:0	9be0256a	That's obviously way too strong...$Cut it back by fifty-five percent.
+e_ev_n.dat:7572:0	f74117fa	You're capable at almost everything,$but your sense of taste is truly hopeless...
+e_ev_n.dat:7575:0	a262b0dc	Ufufu, you flatter me.
+e_ev_n.dat:7578:0	d30ae28a	That wasn't a compliment!
+e_ev_n.dat:7583:0	0bfc8fbc	Pardon the intrusion, my lady.
+e_ev_n.dat:7586:0	ba0a455b	Oh, there's more...?$I told you I rejected that deal earlier.
+e_ev_n.dat:7587:0	ffb9286c	It's hard enough exporting arms to our neighbors as it is,$and at a price that low there's nothing to negotiate...
+e_ev_n.dat:7590:0	67a52f7b	No...$It is not about that matter.
+e_ev_n.dat:7591:0	7048cdec	This is breaking news...$One of the survey team's frigates, belonging to EO Corp.,$has been heavily damaged and sunk...
+e_ev_n.dat:7594:0	1b1817c4	...!?$An attack? By whom? Surely not the Empire?
+e_ev_n.dat:7595:0	22f61f9c	We may even need to plan a retaliatory strike...$But would that tyrant really attack without declaring war...?
+e_ev_n.dat:7596:0	5ab7b965	Ugh, what a headache.
+e_ev_n.dat:7599:0	b205f01a	The thing is...$It does not appear to have been an attack by a neighboring navy.
+e_ev_n.dat:7600:0	fb129115	We are questioning the sailors of the escort ships,$but all they say is that "monsters attacked" - we can make no sense of it.
+e_ev_n.dat:7603:0	2bb44dc0	Don't tell me...$this has something to do with that third-rate gossip rag...
+e_ev_n.dat:7604:0	8d2c1303	Come to think of it, a geological survey ship$set out for Traum Island the day before yesterday.
+e_ev_n.dat:7607:0	e8d734d3	Lately there have apparently been$lots of sightings of unidentified creatures around those waters.
+e_ev_n.dat:7608:0	5b7acc3d	There was a special feature on it in this week's magazine, you know?
+e_ev_n.dat:7609:0	d1ff6486	Apparently it's covered in hair from head to toe,$with big red eyes, huge fangs,$and something like spikes on its back.
+e_ev_n.dat:7610:0	950ed8d4	If we catch one, I'd simply love to add it$to my lady's collection of pets!
+e_ev_n.dat:7613:0	feac6f7b	That magazine is "Monthly Moo", isn't it...
+e_ev_n.dat:7614:0	26a1b5a8	Skyfish, SCP-173, whatever it is,$I don't really care...
+e_ev_n.dat:7615:0	c029d5f0	They can run dubious stories a hundred times over, but...
+e_ev_n.dat:7616:0	1e3d64ba	Well, it's the old "three men make a tiger" thing.$Hear something often enough and you start to think it might be true.
+e_ev_n.dat:7617:0	065574e9	But if creatures that weird really existed,$wouldn't we have heard about them ages ago?
+e_ev_n.dat:7620:0	8912484f	The thing is...$The sailors we questioned gave testimony very close to that.
+e_ev_n.dat:7623:0	3409e329	Whaaat!?$Were the crew attacked by a time-stopping vampire or something!?
+e_ev_n.dat:7629:0	29cf3604	No...
+e_ev_n.dat:7630:0	728c009c	They were too far away$to make out exactly what it looked like.
+e_ev_n.dat:7631:0	8efcac4f	However...
+e_ev_n.dat:7632:0	b4056295	Countless black creatures the size of dogs crawled out of the sea,$clung all over the frigate's hull and tore it apart.
+e_ev_n.dat:7633:0	5d351723	Between the flooding and the weight of the creatures,$the ship went down.
+e_ev_n.dat:7636:0	2df40de5	Wow, that's scary.
+e_ev_n.dat:7637:0	adf3f3b7	Sounds like the kind of story where the gossip rags rush in first$and pester the locals with their pushy interviews...
+e_ev_n.dat:7640:0	7356b08b	Many of the sunken ship's sailors were apparently$dragged into the sea by the creatures and vanished...
+e_ev_n.dat:7641:0	f67b897c	Some of the survivors have even lost their minds$from the sheer horror of the shrill cry$the creatures are said to have made: "Ha-ha!"
+e_ev_n.dat:7642:0	68600ce2	The escort ships that rushed to the rescue could not get close$for fear of being attacked by the creatures themselves,$and could only manage to save a handful of men.
+e_ev_n.dat:7643:0	a0c0b9bb	Dear me...
+e_ev_n.dat:7646:0	168be465	What a creepy story...
+e_ev_n.dat:7647:0	ee4a6b46	I'd like to stamp out uncertainties wherever I can,$but what should I do about this...
+e_ev_n.dat:7650:0	3fae1c10	If we catch one and put it on display,$collectors might pay us a fortune, you know?
+e_ev_n.dat:7653:0	cb76639d	If there are countless of them, they won't stay rare for long.$Not much market value there.
+e_ev_n.dat:7654:0	ebe683d7	Well, old man Nobel or some backwater out in the northeast$might marvel at it as an incarnation of a god, I suppose.
+e_ev_n.dat:7655:0	a2fb6738	Not the Empire, though.$That tyrant might turn it into a weapon.
+e_ev_n.dat:7656:0	8a55e5e7	Either way, I don't smell much money in this.
+e_ev_n.dat:7659:0	9de17b68	Damage may well spread through the surrounding waters.$That would be a nuisance for merchant shipping.
+e_ev_n.dat:7660:0	6cfe2394	I propose we conduct research whal-... ahem,$a forced investigation.
+e_ev_n.dat:7663:0	8fb69512	In that case, the sooner we act the better.
+e_ev_n.dat:7664:0	8bc5a0b5	Fett. Have a suitable unit patrol the area.$Exterminate the creatures on sight. Capture one if you can.
+e_ev_n.dat:7665:0	d6abe6ea	Firearms are authorized, ship-mounted rifled cannon included.
+e_ev_n.dat:7666:0	8d958eba	And if you take one alive,$examine it thoroughly, dissection included.
+e_ev_n.dat:7669:0	063f29a0	I want to be dissected by my lady too!$Waffle waffle!
+e_ev_n.dat:7672:0	a17ada28	Good grief...
+e_ev_n.dat:7695:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
+e_ev_n.dat:7696:0	bbc84469	Residents and merchant ships in the area appear to have suffered heavy damage!
+e_ev_n.dat:7799:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
+e_ev_n.dat:7800:0	bbc84469	Residents and merchant ships in the area appear to have suffered heavy damage!
+e_ev_n.dat:7893:0	9982d7ed	Event: Trend Is Surrendered
+e_ev_n.dat:7899:0	af4233af	View the event?
+e_ev_n.dat:7928:0	9cbf8976	Tulip derivatives are HOT right now!!
+e_ev_n.dat:7929:0	a650cabb	Safe derivative investing for the ultra-mega-boom era!$Totally secure! The never-lose hyper asset strategy!
+e_ev_n.dat:7930:0	f89b18aa	List price: 250 Yenten, tax included! Get it at a bookstore near you!
+e_ev_n.dat:7941:0	dedb8f37	――8 AM, Alfort Family, Executive Office
+e_ev_n.dat:7944:0	6e21fd27	Good morning, my lady.
+e_ev_n.dat:7945:0	c65f0657	Here are yesterday's market tables$and a summary of overnight trading.
+e_ev_n.dat:7948:0	ca198241	Good morning. Trading opens soon again today.
+e_ev_n.dat:7949:0	a4d43ab6	Ah... it's gone up again...
+e_ev_n.dat:7952:0	772e9e26	The bulbs?$They closed about 5% up on the day yesterday.
+e_ev_n.dat:7953:0	038dffe2	They've been rising like this every single day lately.
+e_ev_n.dat:7963:0	6b93ced6	Within the Alliance, which had succeeded in stabilizing$the southern islands, the merchant class had grown far richer.
+e_ev_n.dat:7964:0	c71a0fb8	Safe sea lanes meant booming trade, and merchants$who threw themselves into triangular trade along the central$and eastern coasts grew rich before everyone's eyes.
+e_ev_n.dat:7965:0	7ebbb3a9	A sailor who had scraped together enough for a beat-up old hulk$might show up at the market months later in a coach with a driver$- hardly a rare sight.
+e_ev_n.dat:7968:0	17babc73	On the other hand, prices too had climbed above other regions.
+e_ev_n.dat:7969:0	58495f9b	Food was not so much of a problem, but the prices of housing,$mainly furniture and building materials, rose with demand$to levels that were very hard on "hired hands".
+e_ev_n.dat:7970:0	fef46b37	Meanwhile, among the common folk - housewives in particular -$one thing had become a huge craze$as "a way to earn extra income on the side of housework".
+e_ev_n.dat:7971:0	fa07712c	Namely: futures.
+e_ev_n.dat:7980:0	e440da05	――Aruake, in the city
+e_ev_n.dat:7983:0	a17cf5d1	Captaaain, captaaain!$Listen to thiiis!
+e_ev_n.dat:7986:0	5879bdfb	What? Out of nowhere.
+e_ev_n.dat:7989:0	dd077244	Eheheh. Look!$This! The tulip price table!!
+e_ev_n.dat:7990:0	0182250d	When I bought in it was at 121!$Now it's 487!!!!
+e_ev_n.dat:7991:0	31a07929	I invested half a year's salary,$so by simple math that's two years' worth of pay!! Ufufu!!
+e_ev_n.dat:7994:0	14efea5f	Ah, I hear that's all the rage.$Even the boss stares at the price tables every morning these days.
+e_ev_n.dat:7995:0	2f4ff254	Still, it's rare to see someone like you, who'd never gamble,$getting this worked up over something.
+e_ev_n.dat:7998:0	a0850384	It's not gambling! It's an investment in the future!$Get that right! I won't stand for insults!
+e_ev_n.dat:7999:0	d0926907	Well, I'm in a good mood today, so I'll let it slide.$Oh, and lunch can be my treat, you know?
+e_ev_n.dat:8002:0	52778ee2	Huh? Don't patronize me. I'm not hurting for money.$I can pay for my own lunch.
+e_ev_n.dat:8005:0	f3993bb7	Oh, stop acting tough!$You're not in on tulips, are you, Captain!
+e_ev_n.dat:8006:0	1e41c733	It's amazing right now!$Housewives earning pocket money and enjoying fancy lunches♪$That kind of thing is all the rage, you know?
+e_ev_n.dat:8007:0	fee2ff53	You've gotta ride it, right? This big wave!
+e_ev_n.dat:8010:0	2baa429f	I'm not really into futures...$I can't make heads or tails of the new rules and derivatives.
+e_ev_n.dat:8011:0	603d3d50	Leverage, options and all that derivative stuff...$it's not like stocks or real estate, it's too complicated to follow.
+e_ev_n.dat:8014:0	f41d24c5	Huh? Huh...?$Deriva-tives...? Op-tions...? Huh...?
+e_ev_n.dat:8017:0	5d65440b	You're doing this without even studying up...?
+e_ev_n.dat:8020:0	795e77f1	...But Chairwoman Roanne said...
+e_ev_n.dat:8021:0	21ec9ee1	"Buy now and you're sure to profit!$　But please make the decision yourself★"$That's what she said...
+e_ev_n.dat:8025:0	dff2c109	Well, I guess it's fine? You are making money.
+e_ev_n.dat:8026:0	0044ae35	Just make sure you think hard about when to sell.
+e_ev_n.dat:8027:0	f14a36c3	I'm a real-estate guy,$so I'm happy just slowly growing my rental income.
+e_ev_n.dat:8030:0	38d5851b	Huh... Captain, you're that loaded...?$Whoa... is my salary... way too low...?
+e_ev_n.dat:8031:0	68588676	H-hmph! But it's fine!!$Tulips are gonna keep on rising!
+e_ev_n.dat:8032:0	a9692485	Don't come crying to me later, Captain,$when you regret not buying any!!
+e_ev_n.dat:8065:0	81c96260	The tulip market at this point had become somewhat insane.
+e_ev_n.dat:8066:0	04015be9	Some say the price surge began when bulbs bred for beautiful$patterns sold for high prices among enthusiasts...
+e_ev_n.dat:8067:0	c31ec2ea	...others that speculators who spotted the craze cornered$the market expecting a rise - nobody knows for sure...
+e_ev_n.dat:8068:0	2c503385	Either way, it is a fact that a rumor spread among the common folk$that tulip trading could make you a fortune overnight...
+e_ev_n.dat:8069:0	bc801ad7	...and it is said there is no doubt that this created a huge demand$for tulip bulbs, sending prices through the roof.
+e_ev_n.dat:8072:0	08f7895c	Moreover, these deals were mostly done not with real goods, but with notes.
+e_ev_n.dat:8073:0	5c1c360c	Pay next year, have a dealer hand over the bulbs for you,$trade the right to buy bulbs at 400 apiece three months from now...
+e_ev_n.dat:8074:0	1bac69f4	Even the payments were secured on furniture or land,$or on the right to collect debts from so-and-so...
+e_ev_n.dat:8075:0	8f05c36b	As these paper notes passed through hand after hand,$nobody could tell anymore who was creditor and who was debtor,$or how anything would actually be paid.
+e_ev_n.dat:8078:0	f7b51514	As prices skyrocketed this way, the enthusiasts$who simply wanted tulip flowers grew sick of the absurd prices$and stopped buying bulbs.
+e_ev_n.dat:8079:0	0e4edbb8	The real demand had vanished where the common folk could not see.
+e_ev_n.dat:8080:0	4e9d0a18	At the same time, the Alliance leadership, taking the situation seriously,$finally stepped into the market to bring prices down and cool things off.
+e_ev_n.dat:8089:0	8f0607fd	Now that it's come this far, we really have to rein it in...
+e_ev_n.dat:8092:0	e7d4a91e	Our head office has already sold off nearly all of its holdings.
+e_ev_n.dat:8093:0	717b77f5	Not that the margins from tulips were ever$more than pocket change next to our core business profits.
+e_ev_n.dat:8096:0	69ea504c	Oh, really?$Then let's bring it to an end.
+e_ev_n.dat:8097:0	f15e92f9	But some economic turmoil seems unavoidable...$I'd like to settle this as gently as possible. What a pain.
+e_ev_n.dat:8100:0	3a1bdf91	Then let's make a huge bulk purchase at 200,$calling it a public works project to beautify and green the city.
+e_ev_n.dat:8101:0	13c76ea5	It's less than half the going rate,$but those lucky enough to realize it's their$last chance to sell out will be very happy indeed.
+e_ev_n.dat:8102:0	69a30251	After that, demand will collapse on its own,$and prices will follow and settle at a normal rate.
+e_ev_n.dat:8103:0	198937f5	Just in case, I'll suspend trading for a while after the crash.
+e_ev_n.dat:8106:0	6adac66b	We'll need to prepare relief insurance for debtors too...
+e_ev_n.dat:8107:0	3527cd0e	The invisible hand of God is a mixed blessing.$Judging by market forces, God has a nasty streak.
+e_ev_n.dat:8108:0	2925c419	Honestly...$Markets are fun, but this is exactly why I hate them.
+e_ev_n.dat:8117:0	8698a00e	What happened next hardly needs telling.
+e_ev_n.dat:8118:0	79f5638d	When a bulk purchase at 200 was announced as a public works project,$most common folk sneered: who would sell at that price?
+e_ev_n.dat:8119:0	1f028ee8	The tulip price was about to hit 519 at the time,$so selling at less than half wasn't even worth calling a stop-loss.
+e_ev_n.dat:8122:0	f11914ac	But those who coolly reacted and grabbed this spider's thread$were, of all people, the cunning speculators who had stirred up the public in the first place.
+e_ev_n.dat:8123:0	9c00bc04	Once the speculators had nearly filled the purchase, the price crashed.$Or rather, no buyers could be found at all.
+e_ev_n.dat:8124:0	c540f507	Notes and bonds became worthless paper, and those$with debts they could not pay vanished or went bankrupt.
+e_ev_n.dat:8125:0	66af3aa5	Housewives who had invested behind their husbands' backs got divorced,$or ended up working in shops for eccentric tastes to pay off their debts.
+e_ev_n.dat:8128:0	973eb652	What made matters even more complicated$was the recently introduced "telegraph".
+e_ev_n.dat:8129:0	4fdde0c1	Installed at the exchanges within the Alliance, this device$could send text to distant places hundreds of times faster than a carrier pigeon...
+e_ev_n.dat:8130:0	2e30d936	...and had made trade within the Alliance far faster and larger than before.
+e_ev_n.dat:8131:0	71437a2d	Hence the victims of the tulip bubble were not confined$to a single city, but spread across the entire Alliance.
+e_ev_n.dat:8134:0	53c1a63b	With the economy in chaos, the Alliance suspended tulip trading$to calm things down until its investigation of the debts was complete.
+e_ev_n.dat:8135:0	c90faffe	At the same time, it warned creditors not to collect more than necessary,$and urged debtors to repay through long-term loans provided by the Alliance.
+e_ev_n.dat:8136:0	c96423b4	Thanks to these measures, despite the economic turmoil,$the situation just barely moved toward a resolution.
+e_ev_n.dat:8172:0	e440da05	――Aruake, in the city
+e_ev_n.dat:8175:0	c31dd6e2	*sob* *sob* *sob*...$My salary...
+e_ev_n.dat:8178:0	d595e255	Didn't I tell you?$Futures aren't for amateurs.
+e_ev_n.dat:8179:0	bcb19389	Even the boss, normally big and greasy,$had wasted away into a withered old tree.
+e_ev_n.dat:8180:0	f2992237	Well, good thing you weren't leveraged.
+e_ev_n.dat:8181:0	b3338b73	Only losing half a year's salary$is a blessing in disguise, I'd say.
+e_ev_n.dat:8184:0	5fd0bca4	*sniffle*...$How am I supposed to get by until next payday...
+e_ev_n.dat:8187:0	ac89d56d	Surely you can manage for a month or so.
+e_ev_n.dat:8190:0	1783f98b	Waaaaah!$Captain, please marry meee!!
+e_ev_n.dat:8193:0	d139d7cc	Knock it off, you idiot!!
+e_ev_n.dat:8194:0	6dfd78f4	Fine... I'll buy you lunch, so hurry up!
+e_ev_n.dat:8195:0	023c9af2	Jeez, investing is way too scary. I surrender, I surrender!
+e_ev_n.dat:8217:0	05d7bd94	Prices have crashed after the tulip speculation boom,$throwing the Alliance's economy into chaos!
+e_ev_n.dat:8218:0	2a04a65a	The Economy of provinces within the Alliance has dropped by 400
+e_ev_n.dat:8244:0	fbf0e93e	The tulip speculation boom and soaring prices$seem to have thrown the Alliance's economy into chaos!
+e_ev_n.dat:8274:0	e10a7530	Event: Return of the Crown Prince
+e_ev_n.dat:8280:0	af4233af	View the event?
+e_ev_n.dat:8305:0	af270a00	With the return of Crown Prince Rumand,$a Royal Thanksgiving Festival is being held in Licht Hugel.
+e_ev_n.dat:8321:0	bb612f9d	――Licht Hugel, Royal Palace
+e_ev_n.dat:8324:0	650128a5	Oh, Your Highness!$Thank heavens you are safe!!
+e_ev_n.dat:8325:0	33c9afaf	When I heard His Majesty had passed away,$I thought all was lost...!
+e_ev_n.dat:8328:0	be7ff44d	Indeed. I am sorry to have worried you.
+e_ev_n.dat:8329:0	356cf4de	Evading the rebels' pursuit$delayed my return to the capital...
+e_ev_n.dat:8330:0	31718660	In any case, I am glad above all to see you well.
+e_ev_n.dat:8331:0	cdf2d4f4	I hope you will continue to serve the dynasty with all your strength.
+e_ev_n.dat:8334:0	ed89c84f	Yes, sire!$I am honored beyond words!
+e_ev_n.dat:8337:0	528eda67	*whisper*$(I had personally pegged the great nobles$ of Licht Hugel as likely turncoats...)
+e_ev_n.dat:8338:0	2fe83d3c	(But lo and behold, loyal to a man.)
+e_ev_n.dat:8341:0	63452144	So even your predictions can miss.
+e_ev_n.dat:8342:0	492ae490	Still, isn't that rather rude to them?
+e_ev_n.dat:8345:0	1a0c3540	Well, that's what the great Machiavelli Taro meant by$"A ruler must be cunning", you see.
+e_ev_n.dat:8346:0	1c187ad2	Crack open any history book and you'll see -$folk like Duke Merimar are the minority.
+e_ev_n.dat:8347:0	38f4d4b3	Old hereditary nobles of a kingdom$usually don't think one jot of the royal family.$Better safe than sorry.
+e_ev_n.dat:8348:0	3a852b49	Though this time my worry was for naught~
+e_ev_n.dat:8351:0	bae21a50	Hmm... is that how it is?
+e_ev_n.dat:8354:0	313e75d1	Your Highness, the few royal guards and the townsfolk$worked together to protect the palace treasury.
+e_ev_n.dat:8355:0	b876d091	It was firmly sealed, and the state coffers are entirely safe.
+e_ev_n.dat:8358:0	ecde6405	I can never thank the people of this city enough...
+e_ev_n.dat:8361:0	5fbb9632	You've been blessed with good retainers and good people.
+e_ev_n.dat:8362:0	94d1e904	At this rate the rebuilding will go faster than planned.
+e_ev_n.dat:8365:0	dd1506f6	Indeed.$But there is something to do before that.
+e_ev_n.dat:8366:0	0efc7775	To reward their loyalty, I want a thanksgiving festival held.$Arrange it so that anyone may take part.
+e_ev_n.dat:8369:0	5a5bcdcb	As you wish.
+e_ev_n.dat:8392:0	bd599fd6	His Highness the Crown Prince$has safely returned to Licht Hugel!
+e_ev_n.dat:8393:0	62d4e5cd	The townsfolk resisted the rebel nobles and protected the palace treasury!
+e_ev_n.dat:8394:0	dcaf728a	Funds +50000 from the treasury!
+e_ev_n.dat:8419:0	40195ca4	Event: The White Lance
+e_ev_n.dat:8425:0	af4233af	View the event?
+e_ev_n.dat:8446:0	23142b52	The Crown Prince's army has disarmed the Bishopric's forces.
+e_ev_n.dat:8447:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8448:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8450:0	dd68a25c	We have also concluded a neutrality treaty with the Hawnmer Parliament.
+e_ev_n.dat:8453:0	23ba5fb3	The Kingdom of Bourbon has accepted a neutrality treaty with us.$That buys us some time. Let's build up our strength meanwhile.
+e_ev_n.dat:8507:0	6c7fd834	Persuaded by the Crown Prince, the Bishopric's forces have disarmed.
+e_ev_n.dat:8508:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8509:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8511:0	dd68a25c	We have also concluded a neutrality treaty with the Hawnmer Parliament.
+e_ev_n.dat:8514:0	23ba5fb3	The Kingdom of Bourbon has accepted a neutrality treaty with us.$That buys us some time. Let's build up our strength meanwhile.
+e_ev_n.dat:8571:0	d5c3cc53	Despite a slightly unfortunate misunderstanding,$the Crown Prince's army successfully entered Plank Bridge.
+e_ev_n.dat:8572:0	519638e8	Cardinal Vichy of Nobel, his weaknesses now in their grip,$apologized for his insolence and pledged full support to the Crown Prince.
+e_ev_n.dat:8573:0	c2d9cf79	Now firmly backed in his claim to the throne,$the Crown Prince resolved to ascend as the 62nd King...
+e_ev_n.dat:8574:0	7529d074	...and, following ancient custom, held his coronation at Plank Bridge...
+e_ev_n.dat:8583:0	61100044	...By the sacred glory and virtue thou hast shown this world,$all creation shall permit thee to receive the crown...
+e_ev_n.dat:8584:0	6542539b	Thou art defender of happiness and faith, one who swears the oath,$one who saves the many lost and innocent from the shadow of death...
+e_ev_n.dat:8585:0	a24a0ea9	And so we, children of men entrusted with the world by the gods,$entrust unto thee our will, our souls, and our reason...
+e_ev_n.dat:8586:0	0bf24bfa	By the grace of the eight million gods,$receive from the hands of the innocent the crown to be set upon thy head...
+e_ev_n.dat:8592:0	c3b2d88d	Ugoaaaoh...! Uguaooh...!!
+e_ev_n.dat:8595:0	99c669fd	Mmh...
+e_ev_n.dat:8598:0	047de696	I have now received the most exalted crown, which since the reign$of our divine ancestor Rumand I has symbolized heaven's work$of making the grace of the gods manifest in this world.
+e_ev_n.dat:8599:0	4a35065a	This crown holds not only the blessing of the gods,$but the protection of the many noble spirits$who have appeared in our nation's eleven hundred years of history.
+e_ev_n.dat:8600:0	3a60d5e9	Taking to heart their wishes for the people's peace and the nation's prosperity,$I hereby swear ever to uphold the happiness and order of the people.
+e_ev_n.dat:8601:0	b18b9a84	And I pray that through the wisdom and tireless effort of my people,$our nation will flourish further and its honor be preserved.
+e_ev_n.dat:8602:0	5060dcf3	Glory to our Millennial Kingdom!
+e_ev_n.dat:8617:0	0240cbab	Ahem, my heartfelt congratulations on your coronation.
+e_ev_n.dat:8618:0	1731ac59	We of the Hawnmer Parliament$sincerely celebrate Your Majesty's accession$and the dawn of a new reign.
+e_ev_n.dat:8621:0	b3ea75a1	Indeed. It has been a long time, General.$I am grateful you came all this way to attend.
+e_ev_n.dat:8622:0	a39407d2	Things are rather hectic at the moment, you see.
+e_ev_n.dat:8623:0	80a676c7	We may not be able to offer much hospitality,$but please, make yourself at home.
+e_ev_n.dat:8626:0	2057fb96	Hahaha! Think nothing of it.
+e_ev_n.dat:8627:0	db142d4e	It has been a long while since I visited your kingdom.$I am looking forward to seeing old friends again.
+e_ev_n.dat:8630:0	0a423898	I see. Good, then.
+e_ev_n.dat:8631:0	6a4670d2	That said, I can't believe the General came$all this way just for the coronation.
+e_ev_n.dat:8632:0	fb5aebe1	What is Parliament's real business here?$That, I cannot work out.
+e_ev_n.dat:8635:0	835da4e9	...You have grown wise, Your Majesty.$Then I shall speak plainly and honestly.
+e_ev_n.dat:8636:0	0df33809	The Hawnmer Parliament desires$friendship with your nation, the Kingdom of Bourbon.
+e_ev_n.dat:8637:0	53ac9b50	Here is a letter from our new leader, Corum.
+e_ev_n.dat:8640:0	8f6b71e8	Oh?$So Parliament has a new leader as well.
+e_ev_n.dat:8641:0	e0bb53c9	Given the circumstances, I was unable$even to send my congratulations. Forgive me.
+e_ev_n.dat:8642:0	b282670d	In any case, I will discuss this letter with my ministers$and send you a formal reply.
+e_ev_n.dat:8645:0	9174496c	We would be most grateful.
+e_ev_n.dat:8654:0	d0593c98	With this coronation, a new king was born on the continent.
+e_ev_n.dat:8655:0	29a3e83d	His name was Rumand VII,$62nd King of the Bourbon Dynasty.
+e_ev_n.dat:8656:0	4408508a	By his coronation he was formally recognized as wielder of royal authority,$and earned the title of rightful ruler of this continent.
+e_ev_n.dat:8659:0	ce2c9df4	In reality, however, the kingdom was still only a minor power in the northwest,$and many hardships remained to be overcome before it could$win true hegemony over the continent and build an orderly society.
+e_ev_n.dat:8660:0	6cb3988d	Chief among them was crushing the rebel nobles...
+e_ev_n.dat:8669:0	c72ebaaf	Well, congrats on the coronation.
+e_ev_n.dat:8670:0	7f717a3f	That's the first hurdle safely cleared.
+e_ev_n.dat:8673:0	eac83bb5	Yes, thanks to you.$I can never thank you enough.
+e_ev_n.dat:8676:0	fad92c12	Mind you, there's still a long road ahead.
+e_ev_n.dat:8677:0	b660bc56	The rebel nobles around the old capital are still alive and kicking.
+e_ev_n.dat:8680:0	022a8632	About that...$Why don't we halt the army for a while to regroup?
+e_ev_n.dat:8681:0	281c145e	The officers and men have served well since we raised our banner.$They must be getting exhausted by now.
+e_ev_n.dat:8684:0	ebbefd52	I'm against it.
+e_ev_n.dat:8685:0	0150937b	I won't say vassals are only worth what you get out of 'em$like carthorses... but in war, momentum is everything.
+e_ev_n.dat:8686:0	1f038cee	With your coronation, the rebel nobles have lost$what little just cause they had to begin with.
+e_ev_n.dat:8687:0	dae95a1a	The small fry who ran wild because there was no king$aren't the type to defy a king to his face.
+e_ev_n.dat:8688:0	ff30573d	Cowardice is contagious.$Especially among small fry like that.
+e_ev_n.dat:8689:0	03680f0a	I've also had my "grass" spies spread a few rumors.$Never underestimate the damage of a bad reputation...
+e_ev_n.dat:8690:0	8025cace	Right now, if you threaten 'em even a little,$they'll be cowering and shaking in the corner.
+e_ev_n.dat:8691:0	a02517fc	That's exactly why we should strike in one go.
+e_ev_n.dat:8694:0	088a8bad	...I see, you have a point.
+e_ev_n.dat:8697:0	4b8ebcd3	But it's also true that reassuring our lands and army is urgent.
+e_ev_n.dat:8698:0	17af1c59	Personally, I'd like to reward their loyalty...
+e_ev_n.dat:8722:0	c0e52a58	Your High-... no, Your Majesty!
+e_ev_n.dat:8723:0	81c6cbab	This is an emergency!!
+e_ev_n.dat:8726:0	af39782a	What is it!?
+e_ev_n.dat:8731:0	5ef94107	A messenger has arrived...!
+e_ev_n.dat:8732:0	15a5ec99	This way...
+e_ev_n.dat:8735:0	abdcef36	Your Majesty! Thank heavens you're safe...!!
+e_ev_n.dat:8736:0	63188fa8	Congratulations... on your coronation...!!
+e_ev_n.dat:8739:0	6b472543	Envoy, never mind the formalities.$What on earth happened?
+e_ev_n.dat:8740:0	680bf900	Wait... that insignia...$You served under my father!?
+e_ev_n.dat:8744:0	4d2a6709	Major General Gatoz's force is now besieged$by rebels led by Count Decious and others,$and fighting in the old capital, Sin Kujun...!
+e_ev_n.dat:8745:0	ff4469cd	We fight with all our might, but we are few and outmatched!
+e_ev_n.dat:8746:0	55a9ebdf	I beg you to send relief at once!!
+e_ev_n.dat:8747:0	0e715cd5	Guhh!
+e_ev_n.dat:8750:0	ab783e03	Quickly, tend to this man's wounds!
+e_ev_n.dat:8751:0	9e8d3570	I'm afraid there's no time left to hesitate!
+e_ev_n.dat:8754:0	5f7a4498	That settles it.$You don't intend to abandon them, do you?
+e_ev_n.dat:8757:0	507d84b3	Of course not!$Assemble the key ministers at once!!
+e_ev_n.dat:8758:0	78d77f4f	We will free the old capital from the rebels!!
+e_ev_n.dat:8786:0	f8033ec3	Besides, I hear the rebels have seized the old capital$and are running riot in the surrounding cities.
+e_ev_n.dat:8787:0	3251f1bc	There's no reason to leave them be, eh?
+e_ev_n.dat:8790:0	655833b9	Indeed. My strategist speaks true.
+e_ev_n.dat:8791:0	b3f9b0ff	Then assemble the key ministers at once.
+e_ev_n.dat:8792:0	d5853306	We will free the old capital from the rebels!
+e_ev_n.dat:8816:0	23142b52	The Crown Prince's army has disarmed the Bishopric's forces.
+e_ev_n.dat:8817:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8818:0	1f9a7548	The Bishopric of Nobel is now within our sphere of influence!
+e_ev_n.dat:8819:0	33e06837	Received a donation from the State Church.$Funds +150000!
+e_ev_n.dat:8820:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8821:0	f84b54ce	The letter from Parliament was a proposal for a neutrality treaty.
+e_ev_n.dat:8822:0	511d3b28	Fighting on multiple fronts against them now would be difficult.$For now it's wiser to tolerate them and avoid wasting our strength.
+e_ev_n.dat:8824:0	566fd0f7	Sign a 7-turn neutrality treaty with Parliament?
+e_ev_n.dat:8826:0	d9408a42	Concluded a neutrality treaty (alliance) with Parliament!
+e_ev_n.dat:8929:0	454fdc87	Event: Distant Licht Hugel
+e_ev_n.dat:8935:0	af4233af	View the event?
+e_ev_n.dat:8959:0	be382eb1	The Kingdom of Bourbon has joined up with the royalists$holding out in the old capital.
+e_ev_n.dat:9000:0	26c709b3	The royal army led by Rumand VII broke the rebel coalition's$siege of the old capital,$and at last succeeded in liberating it.
+e_ev_n.dat:9001:0	4581f782	The old retainers holding out in the old capital, members of the Gatoz Fleet,$were roused by news that "the royal army approaches"$and struck the besiegers hard from within.
+e_ev_n.dat:9002:0	f2d75aab	Caught between front and rear,$the rebel coalition collapsed without any semblance of order.
+e_ev_n.dat:9005:0	f91f9f1d	Rather than pursue the fleeing enemy, the royal army$prioritized joining up with the loyalists in the old capital.
+e_ev_n.dat:9006:0	76b216ac	When a rider who broke through the siege reported where Gatoz was,$Rumand VII rode ahead with only a handful of men$to greet his loyal retainers.
+e_ev_n.dat:9015:0	9f13c881	I'm so glad you're safe, Gatoz!
+e_ev_n.dat:9016:0	9037fd68	You did well to retake the old capital$and hold it in such difficult circumstances!
+e_ev_n.dat:9017:0	4d88d59d	Let me thank you on behalf of everyone.
+e_ev_n.dat:9020:0	a416d17d	Sire...!
+e_ev_n.dat:9021:0	4e87836b	But, to my shame...$I failed to protect His Majesty Roal VI...
+e_ev_n.dat:9022:0	c079f973	By rights I should have taken my own life in apology,$yet I have shamelessly lived on in disgrace...!
+e_ev_n.dat:9025:0	30879db2	It's all right... It was not your fault.
+e_ev_n.dat:9026:0	c15e8bb4	As for my father, it may simply have been fate...
+e_ev_n.dat:9027:0	23e6e0c5	Besides, some aims can only be fulfilled by living.$For now, rest your weary body.
+e_ev_n.dat:9030:0	5ea301f0	You are too kind!$But I am quite fit to serve!
+e_ev_n.dat:9031:0	278f6761	Before I take my rest,$let me exterminate the vermin within our own ranks!
+e_ev_n.dat:9034:0	20f8d835	Reassuring. I'll be counting on you.$Continue to be a pillar of the royal army.
+e_ev_n.dat:9035:0	9d90a9de	In any case, let us regroup first.$You may be fine, but your men need rest.
+e_ev_n.dat:9036:0	452f9592	Looking after the men who fought so hard is also a commander's duty.
+e_ev_n.dat:9039:0	e2302d85	Yes, sire!
+e_ev_n.dat:9040:0	d70ee99f	But you have grown rather more dashing, sire!
+e_ev_n.dat:9043:0	1dd32ffa	Hahaha!$We have much to catch up on - let's talk at the banquet.
+e_ev_n.dat:9044:0	8bf4ec0b	Strategist, I'll leave the arrangements to you.
+e_ev_n.dat:9047:0	b5a0a7db	Aye, leave it to me~
+e_ev_n.dat:9050:0	8c035e8f	Good. I'm counting on you.
+e_ev_n.dat:9053:0	10bc71eb	Your Majesty...? And who is this?
+e_ev_n.dat:9056:0	6fce004a	The one who saved my life.$And the savior of our nation as well.
+e_ev_n.dat:9057:0	387bff60	Without her help,$our kingdom would never have been restored.
+e_ev_n.dat:9060:0	1bea811a	What...! Is that so...!!
+e_ev_n.dat:9061:0	1acb6a35	You have my thanks for protecting His Majesty!
+e_ev_n.dat:9064:0	3aaf68e5	Oh, think nothing of it.

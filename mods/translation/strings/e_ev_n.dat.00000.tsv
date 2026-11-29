@@ -1,0 +1,401 @@
+# e_ev_n.dat units 0..1202 - main-story events. Translated from the Japanese source (see docs/TRANSLATION.md).
+e_ev_n.dat:60:0	326515b6	Start without belonging to a Neutral Province?$（Units that never belonged to one will wander automatically.）
+e_ev_n.dat:829:0	80477424	The Kingdom of Bourbon has warned us$to keep our hands off the former capital, Sin Kujun.
+e_ev_n.dat:834:0	4f32b916	It seems there is no reasoning with them.$I suppose I was still too naive after all.
+e_ev_n.dat:835:0	8c8dc201	The Kingdom of Bourbon has declared war on us!$We are now at war with the Kingdom!
+e_ev_n.dat:845:0	80477424	The Kingdom of Bourbon has warned us$to keep our hands off the former capital, Sin Kujun.
+e_ev_n.dat:850:0	80477424	The Kingdom of Bourbon has warned us$to keep our hands off the former capital, Sin Kujun.
+e_ev_n.dat:855:0	4f32b916	It seems there is no reasoning with them.$I suppose I was still too naive after all.
+e_ev_n.dat:856:0	8c8dc201	The Kingdom of Bourbon has declared war on us!$We are now at war with the Kingdom!
+e_ev_n.dat:873:0	5e911d1a	Our invasion of Both Land has drawn a statement of condemnation$from the Empire. It has cut off its support and announced sanctions!
+e_ev_n.dat:874:0	e23f4d48	With the Empire no longer backing us, nothing holds$Parliament and the Dourill Front in check anymore...
+e_ev_n.dat:875:0	137c998c	From now on, we must take on three great powers at once!!
+e_ev_n.dat:908:0	d34ce9a9	The conservative forces in the Empire's northeast have been disarmed.
+e_ev_n.dat:909:0	347f8511	Former members of the Kanro-Shu are offering to submit to us!
+e_ev_n.dat:947:0	d6391a9f	The nationalist forces in the Empire's northeast have been disarmed.$Their former members appear to have been absorbed into the Imperial Army.
+e_ev_n.dat:1004:0	3c0e3aba	The wicked armed group U.H.A, tormentor of the people, has been destroyed.$Some of its members, moved to tears by the Living God's might,$are asking to join the faith!
+e_ev_n.dat:1005:0	7fc8d781	Some of the U.H.A's people have been converted!
+e_ev_n.dat:1040:0	ce0e28da	The armed group U.H.A has been destroyed.$Some of its members appear to have been absorbed$by the Happiness Association.
+e_ev_n.dat:1086:0	6677b75f	Rejoice!$The Cathedral of Az Gooza belongs to the Living God!
+e_ev_n.dat:1087:0	215d6c95	With the Pope taken captive, the Church has ceased resisting!
+e_ev_n.dat:1088:0	121c3a37	This is the victory of our god, the Living God!!$Ambassador!! Ambassador!!
+e_ev_n.dat:1089:0	f3fa17df	We have defeated the Calbenism Church!
+e_ev_n.dat:1109:0	6ce005b2	The holy city of Az Gooza has fallen to the Association.
+e_ev_n.dat:1110:0	17275bbe	The Pope appears to have been taken captive!!$The situation in the northeast cannot be taken lightly!!
+e_ev_n.dat:1144:0	3ce37c66	Thanks to the blessed conversion of some of the villagers,$Oraga Island has prostrated itself before the Living God!
+e_ev_n.dat:1145:0	620ddb08	Secured Oraga Island's mineral resources$Funds +100000
+e_ev_n.dat:1184:0	70f858b6	The Green Family has been destroyed by the Association's schemes.
+e_ev_n.dat:1234:0	7b5c4b72	A band of anarchists from the south$is seeking asylum with Parliament.
+e_ev_n.dat:1235:0	234e0db1	Their leader, Tacos, is a famous pirate in the south.$Hired as a mercenary officer, he'd be a fine asset.
+e_ev_n.dat:1236:0	2c144f37	A band of pirates has been hired as mercenaries
+e_ev_n.dat:1256:0	614f296d	The southern pirates have been subdued.$Some of the survivors appear to have fled to the Hawnmer Parliament.
+e_ev_n.dat:1287:0	da106c5d	Lord Nodo!$By your divine power, the foolish materialists have been crushed!
+e_ev_n.dat:1288:0	c7cbb0b1	Nothing surpasses tradition and love of one's homeland!
+e_ev_n.dat:1289:0	a2d7061e	We have overthrown the Empire of Toheart!
+e_ev_n.dat:1290:0	d05a4df0	The Imperial family and some close aides$have fled overseas
+e_ev_n.dat:1310:0	262bdbc0	Ohh! Truly, the power of the gods and tradition is mighty!!!
+e_ev_n.dat:1311:0	e2f376cf	I offer this body to the mountains and rivers of my homeland!!!
+e_ev_n.dat:1312:0	05c99395	Kuiropa has joined the Kanro-Shu uprising
+e_ev_n.dat:1335:0	f1d8bdf6	Prime Minister! Good news!$Domestic industry has stabilized, and the refugee$unemployment problem has been solved!!
+e_ev_n.dat:1336:0	94baabea	From now on, the refugees will work honest jobs$instead of serving as militia.
+e_ev_n.dat:1337:0	a0c32667	Domestic stability has brought an emergency budget of +50000
+e_ev_n.dat:1338:0	1e9122bc	Volunteers are pouring in, too
+e_ev_n.dat:1349:0	ef600d90	Word is that industry in the Republic of Rizca has stabilized$and its refugee unemployment problem has been solved.
+e_ev_n.dat:1350:0	001d4873	Thanks to domestic stability, the Republic of Rizca's$budget appears to have grown.
+e_ev_n.dat:1370:0	3398e162	Refugees have flooded into our territory
+e_ev_n.dat:1388:0	74a72852	Me getting bored of this place. Me leaving.
+e_ev_n.dat:1389:0	54131066	Vie Cremant has run off!
+e_ev_n.dat:1713:0	72458026	Homeward, homeward I go.
+e_ev_n.dat:1714:0	a8a01045	Kashin Koji has disappeared
+e_ev_n.dat:1896:0	936d2ec6	Thanks to Tanya's poorhouse work,$all units in &@turnaspot&$gain +5 Def and Res!
+e_ev_n.dat:1934:0	7d197b40	Thanks to Muscat's free advanced medical care,$all units in &@muscatspot&$gain +80 HP and +2 HP rec!
+e_ev_n.dat:1971:0	48de8a39	After being force-fed Mickenkahn's medicinal cooking,$all units in &@kinkanspot&$gain +5 Str and Mag!
+e_ev_n.dat:1986:0	e9bcd6f0	Offer a regular unit as a sacrifice for Frunora's bath?
+e_ev_n.dat:2025:0	e9bcd6f0	Offer a regular unit as a sacrifice for Frunora's bath?
+e_ev_n.dat:2061:0	05323fa5	Frunora has learned the skills$"Blizzard Caress" and "Icicle Disaster"
+e_ev_n.dat:2125:0	05323fa5	Frunora has learned the skills$"Blizzard Caress" and "Icicle Disaster"
+e_ev_n.dat:2216:0	1cbc54f6	Thanks to Gitecone's fortification skills,$the Wall value of &@giantspot& rises by +10
+e_ev_n.dat:2252:0	1d2c76a8	Thanks to Doubleberry's fortification skills,$the Wall value of &@dbrispot& rises by +10
+e_ev_n.dat:2288:0	540685fb	Thanks to Mobi's fortification skills,$the Wall value of &@mobi2spot& rises by +10
+e_ev_n.dat:2325:0	6663bbe6	Thanks to Sugarbutters' generous investment,$the Econ. value of &@sugarkingspot& rises by +30
+e_ev_n.dat:2361:0	67d1a675	Thanks to Bouchee's generous investment,$the Econ. value of &@boucheespot& rises by +25
+e_ev_n.dat:2436:0	2ae78b53	Thanks to Rasad's tough-love pep talks,$new recruits are hired at +2 LV
+e_ev_n.dat:2486:0	03d69c9e	Thanks to Souffleur's promotion of the arts,$Card EXP +2
+e_ev_n.dat:2535:0	6b46a0df	Migam picked up some strange radio waves$Card EXP +1
+e_ev_n.dat:2600:0	946508a7	Green Shepherd protests have set$the factories of &@kirikospot& ablaze$Econ. value -50!
+e_ev_n.dat:2603:0	0113b141	A Green Shepherd "awareness campaign" has destroyed$an important cultural asset in &@kirikospot&$Econ. value -50!
+e_ev_n.dat:2606:0	58254076	Green Shepherd sabotage has disrupted$the meat supply in &@kirikospot&$Econ. value -50!
+e_ev_n.dat:2609:0	2fb31b99	A Green Shepherd "outreach program" has seen$a business executive in &@kirikospot& sniped$Econ. value -50!
+e_ev_n.dat:2645:0	86b4000d	Thanks to Sakurism's scheming,$Amity between &@kuni_1& and &@kuni_2&$drops by 15
+e_ev_n.dat:2677:0	86b4000d	Thanks to Sakurism's scheming,$Amity between &@kuni_1& and &@kuni_2&$drops by 15
+e_ev_n.dat:2703:0	16b9a82e	Event: Magic Formula
+e_ev_n.dat:2709:0	af4233af	View the event?
+e_ev_n.dat:2735:0	d0ee1d06	Following Parliament's invasion, the lands of$the Folk of Sin-Ei have been annexed by Parliament.
+e_ev_n.dat:2736:0	05983dc1	After talks between both sides' representatives, the Folk$of Sin-Ei appear to have promised to provide troops.
+e_ev_n.dat:2762:0	547cce8c	――Northwestern continent, territory of the Folk of Sin-Ei,$near Akubanee
+e_ev_n.dat:2768:0	b079a598	First and Second Alpini Regiments are in position.
+e_ev_n.dat:2769:0	641bba68	They can move whenever you like.
+e_ev_n.dat:2772:0	7616ea75	Thanks for your hard work.
+e_ev_n.dat:2773:0	cc43ab56	But this time, we're only here to talk.$Keep them still as much as possible.
+e_ev_n.dat:2776:0	1b5f2628	Understood.
+e_ev_n.dat:2777:0	e23e802c	...Honestly, you come up with the most reckless ideas.
+e_ev_n.dat:2780:0	4f72857f	We need to show them$just how serious we are.
+e_ev_n.dat:2781:0	986344ff	That means taking on some risk...
+e_ev_n.dat:2784:0	87fe3406	...Well, I doubt they'll do anything as reckless as you.
+e_ev_n.dat:2787:0	56a34a70	Heh, I suppose not.
+e_ev_n.dat:2788:0	effe3079	Well then, shall we go?
+e_ev_n.dat:2797:0	922a2166	After war broke out, Parliament brought the surrounding neutral$cities under its banner, expanded its domain,$and came into contact with the territory of the Folk of Sin-Ei.
+e_ev_n.dat:2798:0	69dd64a6	Near the point of contact, Parliament deployed forces$on a scale that could easily be taken as intimidation.
+e_ev_n.dat:2799:0	1053fe8a	The Folk of Sin-Ei were not a warlike people, but even they$grew wary of this, and through a formal diplomatic channel,$a rare thing for them, they asked Parliament to explain.
+e_ev_n.dat:2800:0	0a7d52f2	In response, Parliament dispatched an unarmed envoy.
+e_ev_n.dat:2809:0	b153d45e	...It is an honor to meet you.
+e_ev_n.dat:2810:0	59555c8e	I am Kino Po Corum, Representative of Parliament.$I hope we will become well acquainted.
+e_ev_n.dat:2816:0	fe4c931c	What the Folk of Sin-Ei had not expected, however,$was that this envoy would be the young Representative$of Parliament herself.
+e_ev_n.dat:2825:0	2e4cda48	...Judging by the state of the world today,$war will eventually break out not between nations,$but on a global scale.
+e_ev_n.dat:2826:0	d544e9c4	When that happens, the survival of weak nations$and ethnic minorities will be in jeopardy...
+e_ev_n.dat:2827:0	4a5a78e9	Before that becomes reality, the small nations$must unite and prevent conflict before it starts.
+e_ev_n.dat:2830:0	0567bb3d	...On what grounds?
+e_ev_n.dat:2833:0	f9f6eece	As you know, the Empire of Toheart's establishment of$the Sugi-noukos' Territories is nothing but a pretext.
+e_ev_n.dat:2834:0	7c3cf3c2	By cutting the west off from the east and concentrating$their forces, they aim to become a vast military power.
+e_ev_n.dat:2835:0	0c245671	Also, according to our intelligence, the Dourill Front$has struck a secret pact with the Empire and will likewise$begin invading the southern plains.
+e_ev_n.dat:2836:0	4a635ec6	They are presumably seeking to build up their$national and military strength.
+e_ev_n.dat:2837:0	aa03de5d	The birth of these two hegemonic powers will drastically$alter the current balance of power between nations.
+e_ev_n.dat:2838:0	f6af1166	The City League, the Principality of Guric, the State Church...$It's hard to imagine any of them simply standing by.
+e_ev_n.dat:2839:0	805882de	In all likelihood they will interfere... or perhaps$attempt alliances or armed intervention to restore the balance.
+e_ev_n.dat:2840:0	85ba9838	We also hear that the Crown Prince of Bourbon is alive and well...$Every power is being forced to choose whether to submit or not.
+e_ev_n.dat:2841:0	8e8f5051	In a situation like this, we cannot remain uninvolved either.
+e_ev_n.dat:2844:0	a2295115	I am persuaded. As far as your insight goes, at least...
+e_ev_n.dat:2845:0	59b600f5	But does this not simply serve your own interests?
+e_ev_n.dat:2848:0	e567c0a9	（...With someone you can reason with,$it's best to show your true intentions.）
+e_ev_n.dat:2849:0	f807db27	You are quite right.
+e_ev_n.dat:2850:0	317facc2	This is, so to speak, a strategy for survival.
+e_ev_n.dat:2851:0	8c90ad82	In the long view, it is no exaggeration to say$we stand on the eve of our destruction.
+e_ev_n.dat:2852:0	c671db4d	Surely the same is true for you.$No, as a leader, you must know it better than anyone.
+e_ev_n.dat:2853:0	29ec308d	Do we not share the same responsibility?
+e_ev_n.dat:2856:0	ca5fa811	...I see. You strike a sore spot.
+e_ev_n.dat:2857:0	ae086c0f	But then, are you truly any different from them?
+e_ev_n.dat:2858:0	48547008	Many of us are afraid.$Afraid of breaking our laws and being dragged$into the pointless strife of the world...
+e_ev_n.dat:2861:0	ea1435c6	We are not forcing assimilation on anyone.
+e_ev_n.dat:2862:0	232a82e2	I am simply saying that "in these difficult times,$we should build a cooperative relationship."
+e_ev_n.dat:2863:0	a929bb24	Unlike us, the Front and the Empire are not so gentle.
+e_ev_n.dat:2864:0	731e2400	Even if you hold to neutrality, should you refuse to cooperate,$the lands of the Folk of Sin-Ei will sink into a sea of fire.
+e_ev_n.dat:2865:0	ee056f8d	Regrets after the fact will come too late.
+e_ev_n.dat:2866:0	1d9af43c	So, will you keep your honorable isolation and perish――$or will you join with us to face the ruin ahead――
+e_ev_n.dat:2867:0	5d89731e	I ask only that you choose which is better.
+e_ev_n.dat:2870:0	cf6df6ac	...Impressive.
+e_ev_n.dat:2871:0	cc284dfd	I have no objection to the outline.$We shall settle the details as we go.
+e_ev_n.dat:2874:0	ae3b3a88	Thank you for your understanding.
+e_ev_n.dat:2877:0	39774513	Then we will each appoint advisory members to confer later$and draw up the text of the agreement.
+e_ev_n.dat:2880:0	fd3d072a	Mm...
+e_ev_n.dat:2881:0	69a32ba4	By the way, Lady Corum, there is one thing I would ask...
+e_ev_n.dat:2882:0	aaaa4ae1	What is it you hope for, beyond all this...?
+e_ev_n.dat:2885:0	a764000d	The creation of a political system that transcends$the boundaries of nations and peoples.
+e_ev_n.dat:2894:0	2c7a0ac9	Under this agreement, the lands of the Folk of Sin-Ei$were annexed by Parliament.
+e_ev_n.dat:2895:0	b2c7ee5e	In return for various political benefits, the Sin-Ei agreed$to provide an independent corps of sorcerers.
+e_ev_n.dat:2896:0	0a9026ef	Parliament's capacity to defend its territory improved dramatically.
+e_ev_n.dat:2897:0	d36e7cbc	At the same time, this was the first step toward what would$later become reality: a federal government centered on Parliament.
+e_ev_n.dat:2930:0	576ef4dd	...There's still some grumbling among the mentors,$but it's mostly sorted out.
+e_ev_n.dat:2931:0	04cbe280	I mean, it beats killing each other here, y'know?$Everyone gets that, in their heads at least.
+e_ev_n.dat:2932:0	e4fefc6d	Still, this makes our thousand-year-old law$a dead letter, huh.
+e_ev_n.dat:2935:0	ba2fe844	Good work.
+e_ev_n.dat:2936:0	be2be1be	And there is one more thing I need of you.$Since you are already toiling anyway.
+e_ev_n.dat:2939:0	5f3a1089	What is it?
+e_ev_n.dat:2942:0	aa7397b1	You will join Parliament's corps of bureaucrats, Otto.
+e_ev_n.dat:2943:0	fdcf2a61	And there, find out what they truly intend...
+e_ev_n.dat:2946:0	0eab68d9	...Got it.
+e_ev_n.dat:2949:0	9315a3dd	（The tide of the times is turning... is it...）
+e_ev_n.dat:2950:0	34b32f41	（A thousand years... Given that long, even the notion$　of what is right is bound to change.）
+e_ev_n.dat:2951:0	a089e170	（May my choice bring happiness to my people.$　Ancestors, watch over us...）
+e_ev_n.dat:2996:0	c1b2f540	Following a summit meeting, the lands of$the Folk of Sin-Ei have been annexed by Parliament.
+e_ev_n.dat:2997:0	5fd087ab	Under this mutual agreement, the Folk of Sin-Ei$have promised to provide troops.
+e_ev_n.dat:2998:0	e7a0c7fe	Druid-type units can now be hired and made leaders!
+e_ev_n.dat:3033:0	0e6ca188	Event: An Answer to Violence
+e_ev_n.dat:3039:0	af4233af	View the event?
+e_ev_n.dat:3065:0	33fcc5c3	Through Parliament's diplomacy,$the Republic of Rizca has been annexed.
+e_ev_n.dat:3066:0	37563825	From this point on, Parliament has declared a transition$to a federation of multiple peoples and states.
+e_ev_n.dat:3088:0	6cca16b6	Parliament, which began expanding into the surrounding regions$the moment war broke out, had established control$over the entire Davoi Oak Mountains.
+e_ev_n.dat:3089:0	d5e9c8c0	Its expansion was breathtakingly fast, and in no time$its borders touched those of the Republic of Rizca.
+e_ev_n.dat:3090:0	c232ff43	Parliament's leadership then proposed talks to the Republic of Rizca.$At first, these talks were merely a proposal to fix the border.
+e_ev_n.dat:3091:0	6be164ed	But the many circumstances surrounding these talks$would come to decide the fate of the Republic of Rizca...
+e_ev_n.dat:3100:0	64d4ffcb	――Republic capital New Paddy,$Prime Minister's Residence, Office
+e_ev_n.dat:3103:0	862ce0a5	...Parliament has requested talks.
+e_ev_n.dat:3104:0	bfea854e	Officially, it's an overture about fixing the border$and various matters of border control...
+e_ev_n.dat:3105:0	882148fc	Their envoy is apparently already on the way.
+e_ev_n.dat:3108:0	f20a41ab	That's troublesome...$They clearly have some other purpose.
+e_ev_n.dat:3111:0	8c1e0141	Their main aim is probably to check whether we've decided$on an answer to their annexation proposal...
+e_ev_n.dat:3112:0	db2aa7c3	We've kept their earlier annexation proposal on the shelf.$There's no more room for a moratorium.
+e_ev_n.dat:3113:0	0e0e07a8	World politics is trending toward great powers absorbing$small nations to expand their strength and military might.
+e_ev_n.dat:3114:0	0367a557	Our country is rich in "human resources".$That must be what they have their eye on.
+e_ev_n.dat:3117:0	49878c54	...And what do you think, Prime Minister?
+e_ev_n.dat:3120:0	0fbbe4b4	I intend to extract the best possible terms$for solving our fiscal and unemployment problems.
+e_ev_n.dat:3121:0	eebe66a7	Parliament's military has grown stronger with its recent$expansion, and the gap between us is now insurmountable.
+e_ev_n.dat:3122:0	3b32befe	Fighting to the bitter end for independence would only shed$blood in vain, with almost no chance of benefiting our nation.
+e_ev_n.dat:3123:0	f3e50f05	Please give the Republican Army strict orders$not to do anything rash.
+e_ev_n.dat:3126:0	5a5bcdcb	Understood.
+e_ev_n.dat:3162:0	85e64e09	...Oink oink. How foolish~
+e_ev_n.dat:3163:0	0a3ce984	We should just finish off Parliament right here~$Surrender is out of the question~
+e_ev_n.dat:3164:0	499955e4	Gufufufu!$Shall we make an example of this so-called envoy!
+e_ev_n.dat:3165:0	c2d92946	You lot, the traps are all in place, yes?
+e_ev_n.dat:3168:0	f71647ee	Sir!
+e_ev_n.dat:3171:0	0ec4ce10	Good, now kill them!!
+e_ev_n.dat:3183:0	6d8984c0	Enemy attack!!!
+e_ev_n.dat:3184:0	374a242b	Looks like the Republican Army!!
+e_ev_n.dat:3187:0	af5458aa	All regiments, disperse as trained!$Don't let them surround you!!
+e_ev_n.dat:3188:0	7a0e172d	...Just as you predicted, Bel.
+e_ev_n.dat:3191:0	0cd5ff6b	Unlike the Folk of Sin-Ei, the Republican Army is a motley crew.
+e_ev_n.dat:3192:0	d4dc5ed6	It was entirely possible the moderates couldn't keep$the hardliners under control.
+e_ev_n.dat:3193:0	1c1b2567	Good thing we hid the mountain artillery regiment, just in case.
+e_ev_n.dat:3196:0	07cf1d9b	Well, let's officially say we were attacked by guerrillas.
+e_ev_n.dat:3197:0	1e90c1fe	I doubt Prime Minister Potazudski wanted this...$An ambassador attacked by a rogue army is unheard of.
+e_ev_n.dat:3200:0	dfff472f	You seem awfully relaxed, don't you?
+e_ev_n.dat:3203:0	6961845b	Well, we're used to these "picnics", after all...
+e_ev_n.dat:3204:0	f12f56f6	If anything, I feel a little sorry for anyone$who picks a mountain fight with us.
+e_ev_n.dat:3207:0	6cfcab95	That's enough wisecracks, girls.$The most dangerous time is when you're half used to war.
+e_ev_n.dat:3208:0	18e5ffc1	Our friends――the guerrillas――have trenches dug along our path.
+e_ev_n.dat:3209:0	93a5a3a3	But oddly, there are hardly any emplaced machine guns.$It's as if they're begging us to break through.
+e_ev_n.dat:3212:0	1bfe4bc9	...A trap... then?
+e_ev_n.dat:3215:0	0adab2e4	Probably.$So we'd best not send the troops charging in.
+e_ev_n.dat:3216:0	8b133d26	Luckily, guerrillas won't have air superiority,$so we can just shell them until things go quiet.
+e_ev_n.dat:3217:0	95df4794	No need to risk lives for nothing.
+e_ev_n.dat:3226:0	1053138f	Oinkoinkhihihi...$Now then, they've taken the bait.
+e_ev_n.dat:3227:0	26a97195	Thank you all for your cooperation~
+e_ev_n.dat:3228:0	120786ef	We'll put up a token fight, then pull the line back bit by bit.$Lure them in and set off all the traps at once~
+e_ev_n.dat:3229:0	d360fee0	Time to show those dim, honest regulars$how guerrillas fight...
+e_ev_n.dat:3251:0	b9ce6aad	...Hm?
+e_ev_n.dat:3254:0	35416e67	C-Captain!! Run...!!!
+e_ev_n.dat:3262:0	bfd72567	Hidebu!!
+e_ev_n.dat:3277:0	b8f89c3b	The "anti-government guerrillas" who attacked Parliament's envoy$were blown to smithereens, trenches and all, by a Parliament$elite regiment that "happened" to be training nearby.
+e_ev_n.dat:3278:0	b8a441a8	On arriving in New Paddy, the Republic's capital,$the ambassador's party declared the attack an act of$terrorism against the Republic's government.
+e_ev_n.dat:3279:0	bd1b7c65	They offered the Republic their "sympathies"$while issuing a statement of condemnation.
+e_ev_n.dat:3280:0	0c069277	This incident sent a cold sweat down the backs of even$the Republic's hardline soldiers and politicians...
+e_ev_n.dat:3281:0	31ee37ab	At this point the Prime Minister signaled he would accept$Parliament's annexation proposal, and the Republic's assembly$quietly approved it.
+e_ev_n.dat:3293:0	28e98d53	...Thank you for your consent.
+e_ev_n.dat:3294:0	98c056e0	Upon joining the Federation, as we discussed earlier,$we will promote job placement without ethnic barriers.
+e_ev_n.dat:3295:0	eb995782	In agriculture especially, we will provide our farming techniques$and actively encourage greater efficiency.
+e_ev_n.dat:3298:0	5f4a8a48	Thank you for your generous proposal.
+e_ev_n.dat:3299:0	83a731c8	With this, the Republic's economy should get$on track for growth...
+e_ev_n.dat:3300:0	e2538532	But are you sure you want to keep the Republic itself,$annexing it into the Federation instead of dissolving it...?
+e_ev_n.dat:3303:0	d90f627b	In fact, that is better for us as well.
+e_ev_n.dat:3304:0	7e04d456	It is preferable that a cooperative federation be born$from ethnic harmony, not from conquest by force.
+e_ev_n.dat:3305:0	eeb40b97	I believe an organization like Parliament$need not represent the Hawnmers alone.
+e_ev_n.dat:3306:0	7271e8cf	We want to create a political system free of ethnic barriers.
+e_ev_n.dat:3310:0	aa159db8	Forgive my rudeness, but your ideal is$far too childish and far-fetched...
+e_ev_n.dat:3311:0	14b07713	Given the state of the world, such a development is a pipe dream,$and you are forcing your government and people$to die alongside your ideals.
+e_ev_n.dat:3314:0	47c680d5	...You are right.$I know I am being selfish.
+e_ev_n.dat:3315:0	48682cc0	But unless someone does it,$the world will never change.
+e_ev_n.dat:3316:0	7e63a355	To bring about a world where all live together in peace...$I believe that is my destiny.
+e_ev_n.dat:3319:0	79d51abc	...I see.$You are that determined...
+e_ev_n.dat:3320:0	befdebae	Then again, more often than not, those who brought$paradigm shifts to the world were heroes like you,$unbound by existing values.
+e_ev_n.dat:3321:0	2eac83ad	And you have good allies who can build$a realistic process to make your ideals come true.
+e_ev_n.dat:3322:0	ced5c9f4	I am a politician... but before that, I am only human.
+e_ev_n.dat:3323:0	33424fef	Surely dreaming a little within an ideal$won't anger the gods.
+e_ev_n.dat:3326:0	61c0d8b7	Of course, I hope you will be our ally too, Prime Minister.
+e_ev_n.dat:3327:0	3d242ca3	Sadly, even within Parliament,$not everyone seeks ethnic harmony.
+e_ev_n.dat:3328:0	65fb7d8a	Some there are still narrow-minded.$We need your strength to remove them.
+e_ev_n.dat:3331:0	36518126	Naturally.$To tell the truth, our goals are remarkably close.
+e_ev_n.dat:3332:0	55540bbc	Let us join forces to realize both our ideals.
+e_ev_n.dat:3341:0	8dfdd920	...Therefore, within the new Federation, freedom of$residence and occupation will be guaranteed,$regardless of ethnicity or origin.
+e_ev_n.dat:3342:0	bde824eb	I am convinced this will be enough to end$the economic hardship of all our citizens.
+e_ev_n.dat:3343:0	d14775fc	Our only honor lies in our people surviving in happiness.$Preserving the state does not come into it.
+e_ev_n.dat:3344:0	bb643274	Will we stay bound by land and blood...$or rise above them and move toward the future...?
+e_ev_n.dat:3345:0	009aa780	I trust that you, my fellow citizens,$already know the answer.
+e_ev_n.dat:3346:0	801b4039	We must cast off old ties and widen the circle$of mutual benefit between good neighbors.
+e_ev_n.dat:3347:0	69ac43c8	I believe that achieving harmony among all independent$peoples is the duty of all of us who live in this age.
+e_ev_n.dat:3357:0	f84d3a1f	Public opinion in the Republic was at first in uproar over$the annexation, but it was calmed by a speech from Potazudski,$the Republic's founding father.
+e_ev_n.dat:3358:0	56b8cb30	Concrete measures were laid out for the deadlocked economy$and social security, and most citizens supported them.
+e_ev_n.dat:3359:0	acdf7b7d	It helped that most of the Republic's citizens were refugees$to begin with, and had little attachment to the land.
+e_ev_n.dat:3360:0	851e0f77	Meanwhile, the Emigrant Brotherhood, which had pushed hard for$social security, shrank after its leader Heartop went "missing".
+e_ev_n.dat:3361:0	bc756529	Now able to work in places like Teas Water and the trading cities$along the Kandas River, which the Republic alone could never offer,$the former refugees spread out across the land in search of jobs.
+e_ev_n.dat:3364:0	bb2bc55c	And so the Republic of Rizca joined the Federation largely$in peace, becoming one of its most important member states...
+e_ev_n.dat:3407:0	6468c201	The Republic of Rizca has been annexed by Parliament.
+e_ev_n.dat:3408:0	37563825	From this point on, Parliament has declared a transition$to a federation of multiple peoples and states.
+e_ev_n.dat:3441:0	0bfb4d86	Event: Hypotheses Non Fingo
+e_ev_n.dat:3447:0	af4233af	View the event?
+e_ev_n.dat:3474:0	60edf2f0	Having moved to its new regime, the Hawnmer Parliament$faced one problem.
+e_ev_n.dat:3475:0	7de531dc	――A shortage of talent.
+e_ev_n.dat:3478:0	3d2a46f9	The reformists' move to grant the young new Representative sweeping$reform powers had also toppled the veteran bureaucrats$who held sway until just recently.
+e_ev_n.dat:3479:0	9abb9b8a	Effective as it was for "social reform", this move also meant$losing the very people who had been running the government.
+e_ev_n.dat:3480:0	b365a3ae	To realize her ideals, the new Representative, Kino,$needed "capable" collaborators to replace them.
+e_ev_n.dat:3489:0	ddae0187	Securing talent is urgent.
+e_ev_n.dat:3490:0	142428fe	Weakening the old members' influence was good, but it also$means we've cut loose the people who'd been$running the government until now.
+e_ev_n.dat:3491:0	150238c5	To shore up our position, we need as many$people who share our views as we can get.
+e_ev_n.dat:3494:0	8b1bf430	Easy for you to say...
+e_ev_n.dat:3495:0	1bbc7e49	Auntie and the others have long since$won over the reformists, haven't they?
+e_ev_n.dat:3496:0	72626db2	If that's still not enough...$we'll just have to recruit from the private sector, right?
+e_ev_n.dat:3499:0	484f4941	Easier said than done...$If only we had someone in mind...
+e_ev_n.dat:3500:0	5866e0b0	For now, let's at least ask around.
+e_ev_n.dat:3509:0	9801fc04	...So~$it's come around to me too~ huh~
+e_ev_n.dat:3512:0	28d00ceb	That's right.
+e_ev_n.dat:3513:0	d8254706	If anyone comes to mind, please tell me.
+e_ev_n.dat:3516:0	88b19250	Hmm~...$There is someone, I suppose~...
+e_ev_n.dat:3519:0	9770fe2d	Oh?$What sort of person?
+e_ev_n.dat:3522:0	f223d3c8	She's a super brilliant scientist girl.$She graduated top of her class at Enouh University, went into research,$and she's famous for physics, math, and even digging up ruins~
+e_ev_n.dat:3523:0	b82d7d9e	But...$her personality is... a little~ you know.
+e_ev_n.dat:3526:0	f23a5224	You never know the truth until you meet someone.
+e_ev_n.dat:3527:0	b4f59855	It would be a waste to leave someone$with such a fine record buried in obscurity.
+e_ev_n.dat:3530:0	574a92a9	...I really don't recommend it, though~
+e_ev_n.dat:3539:0	0113a4ef	――Outskirts of Enouh
+e_ev_n.dat:3542:0	a12bbbe4	...So you came to me.
+e_ev_n.dat:3545:0	0b32bafe	Yes.
+e_ev_n.dat:3548:0	4ef68543	Ain't got no sense of danger, does she?$This new Representative of Parliament.
+e_ev_n.dat:3549:0	ebb20be4	What if I meant you harm and had$land mines planted in the yard? Huh? Huh?
+e_ev_n.dat:3552:0	bc32fada	（So this is what she meant...）
+e_ev_n.dat:3555:0	3784e725	Hey!$You can't talk like that to important people from the government!!
+e_ev_n.dat:3556:0	59be0a42	Sorry~$She's usually a good girl, she just seems nervous~
+e_ev_n.dat:3559:0	86f6250f	Don't make stuff up, you damn four-eyes!
+e_ev_n.dat:3560:0	eeb3d301	Like I'd ever take a deal like that!$I'm busy!!
+e_ev_n.dat:3563:0	2065bf19	I know this is rude of us, but to end this war,$we would truly like to borrow your wisdom.
+e_ev_n.dat:3564:0	29f3c429	Of course, not for free.$The funds and facilities your research requires...
+e_ev_n.dat:3565:0	edad92e2	And we will be sure to prepare a post$befitting your academic achievements.
+e_ev_n.dat:3568:0	bf9fda11	You think a boilerplate pitch like that'll move me?$I'm insulted.
+e_ev_n.dat:3569:0	9237e764	Once your knowledge and experience reach a certain level,$you're forced to see all too clearly how little you know$and how far you are from the truth.
+e_ev_n.dat:3570:0	67362877	If you want to decipher the truth, you first have to$grasp the entire collective knowledge of those before you...
+e_ev_n.dat:3571:0	26b269c2	But the information I... no, any human can perceive is finite.$Even a whole lifetime isn't enough to cover it all.
+e_ev_n.dat:3572:0	68f8ee11	Most people skip that step, cut off their research$at some convenient point, pick out only what they need,$form a hypothesis, and look at things through it.
+e_ev_n.dat:3573:0	e0cf3c85	But what if something that seriously affects the truth$was among the elements and data they threw away?
+e_ev_n.dat:3574:0	25762004	Besides, truth is a tapestry woven of every last element.$Lose even one component and it might fall apart.
+e_ev_n.dat:3575:0	f59d7a01	Until you can rule out those doubts, all a human$can ever reach is an "approximation of the truth".
+e_ev_n.dat:3576:0	eb08f7cb	Maybe that's fine for everyone else,$but not for me.
+e_ev_n.dat:3577:0	33e79c8c	You can't fully prove "2+2=4" just by deduction$from the definition "X+2=（X+1）+1".
+e_ev_n.dat:3578:0	75443ab3	So I ain't got time to waste on worldly affairs$and put "improving precision" on hold.
+e_ev_n.dat:3579:0	dc68ca4f	And a post? Who needs that junk?$You don't get it at all.
+e_ev_n.dat:3580:0	3fa5e08c	The idiots of this world slap cheap labels on scientists,$saying we're in it for the glory,$or that we just want prizes...
+e_ev_n.dat:3581:0	4606d111	You know who invented the wheel or the calendar way back when?$Course you don't. That's how it is.
+e_ev_n.dat:3582:0	cdafd697	People like us are driven by plain personal curiosity$and a petty bit of pride about not wanting$our rivals to beat us to it.
+e_ev_n.dat:3583:0	bc319d84	Your way of thinking is pure chimp-brain normie stuff!$＼Ook! Eek!／　＼Ook! Eek!／
+e_ev_n.dat:3586:0	bedd9dba	（This woman is a real pain...）
+e_ev_n.dat:3589:0	041be40e	（Aha~n）
+e_ev_n.dat:3590:0	38a9bf45	Well, if that's how it is, it can't be helped~$Kino-chan, looks like it's a no this time~
+e_ev_n.dat:3591:0	b3bf4442	Oh, by the way,$are you keeping in touch with Leibrezel-chan?
+e_ev_n.dat:3594:0	4b084381	...No I ain't, so don't bring her up.$You'll ruin my appetite.
+e_ev_n.dat:3597:0	ac0c9710	Now, now~
+e_ev_n.dat:3598:0	16617d1f	Seems she was recently picked for a top post in the Front~$Papi-chan told me in a letter~
+e_ev_n.dat:3604:0	207ddebf	She's climbed the ladder fastest out of everyone in your year~
+e_ev_n.dat:3607:0	258e340d	Hey, new Representative.
+e_ev_n.dat:3610:0	8ea40a59	What is it?
+e_ev_n.dat:3613:0	61b23035	You're gonna be trading shots with the Front, right?
+e_ev_n.dat:3616:0	9b9ba5ad	...Personally, I'd like to avoid it through diplomacy,$but we'll very likely clash within a few years.
+e_ev_n.dat:3620:0	9d28cc63	Tell me the second she shows up on the battlefield.
+e_ev_n.dat:3621:0	9e2c327b	If I get to bump her off, I'll work with you.
+e_ev_n.dat:3627:0	9d00d898	Really?$It's a scary reason, but I'm glad you're being positive~
+e_ev_n.dat:3630:0	f5da54d8	（"Positive" is hardly the word for it...）
+e_ev_n.dat:3633:0	d2acc48e	W-Well, in any case, thank you.
+e_ev_n.dat:3634:0	bdb66ea4	Then we'll discuss the details in due course.
+e_ev_n.dat:3637:0	67e39e7f	Oh, and one more thing.$Since I'm taking the job, I'll tell you lot something.
+e_ev_n.dat:3661:0	decb1dca	I haven't got solid proof yet,$so I'd rather have kept it quiet...
+e_ev_n.dat:3662:0	55b97744	If your scrap with the Front happens in Arakihaba,$and you're planning to take down Kyoba Sion someday,$there's something you need to know.
+e_ev_n.dat:3665:0	65e226d4	...What is it?
+e_ev_n.dat:3677:0	fde8f02a	That place is bad news...
+e_ev_n.dat:3678:0	11de2b8d	There are all sorts of ancient ruins on the continent,$but that one's in a league of its own.
+e_ev_n.dat:3679:0	61a4bccc	The stuff dug out of other ruins at most$advances technology in some specific field...
+e_ev_n.dat:3680:0	66ccce27	But this medium I've got here,$which expresses language through combinations of formulas...
+e_ev_n.dat:3681:0	0205683c	From what I've managed to analyze, what's in there$could change how the world works from the ground up.
+e_ev_n.dat:3682:0	e1f6ba80	Put bluntly... it might be something like a "god".
+e_ev_n.dat:3683:0	6e48a1fc	If you're gonna do it, bury it before it's too late$and seal it away where nobody can lay a hand on it.
+e_ev_n.dat:3686:0	98f62617	...That's quite an outlandish story.
+e_ev_n.dat:3689:0	255b342a	Can't blame you for not believing it, but I warned you.
+e_ev_n.dat:3690:0	004e8c9e	I told you earlier: what humans can perceive is finite,$and the truth might be in the things we overlook.
+e_ev_n.dat:3691:0	ba7687eb	Well, I'll leave the rest up to my new boss.
+e_ev_n.dat:3694:0	2507b98b	Understood. I'll keep it in mind.
+e_ev_n.dat:3736:0	bf108564	On Muscat's recommendation, Oisaac has entered the service of Parliament.
+e_ev_n.dat:3739:0	cb252665	Oisaac has entered the service of Parliament
+e_ev_n.dat:3780:0	487c8a7d	Event: A Profound Geometric Friendship
+e_ev_n.dat:3786:0	af4233af	View the event?
+e_ev_n.dat:3820:0	487c8a7d	Event: A Profound Geometric Friendship
+e_ev_n.dat:3826:0	af4233af	View the event?
+e_ev_n.dat:3852:0	b59ce775	――Doton Polis, Embassy of the Dourill Front
+e_ev_n.dat:3861:0	bc858cc4	The Front's recent attack on the southern plains violates$our sovereign territory in breach of international law.
+e_ev_n.dat:3862:0	677307b6	That region may currently be illegally occupied$by the Margrave of Rottergum and his like...
+e_ev_n.dat:3863:0	bfb16738	...but according to the official records of treaty and$international law, sovereignty has belonged to the$Principality of Guric for five hundred years.
+e_ev_n.dat:3864:0	0aec6a2d	Our nation expresses its deep regret over this, and is$considering sanctions such as restrictions on trade.
+e_ev_n.dat:3867:0	dc89dabd	I understand the Principality's position.
+e_ev_n.dat:3868:0	0df481aa	However, the expansion of the Dourills' living space is merely$the exercise of the "right to pursue happiness", a human right$universally guaranteed under international law.
+e_ev_n.dat:3869:0	06fcb24d	Therefore, the Principality's condemnation is most regrettable,$and amounts to interference in our internal affairs.
+e_ev_n.dat:3875:0	5033bccc	The same goes for the sanctions.
+e_ev_n.dat:3876:0	27b6adfd	Should sanctions be imposed, we will reluctantly$have no choice but to respond decisively.
+e_ev_n.dat:3879:0	c11c3519	May I take that to mean "including the use of force"?
+e_ev_n.dat:3882:0	74fbb5f6	You may interpret it as you like.
+e_ev_n.dat:3886:0	733c9959	Understood.$I will report the Ambassador's statement to the Principality's assembly.
+e_ev_n.dat:3887:0	b77b54a0	The assembly will contact you formally in due course.
+e_ev_n.dat:3890:0	8c5325e2	Heh. I look forward to it.
+e_ev_n.dat:3893:0	a045451d	...Shall I take my leave, then?
+e_ev_n.dat:3896:0	65bc3d16	Oh my. Why not stay for a little tea?
+e_ev_n.dat:3897:0	296af55e	There are still things I'd like to talk about, personally.
+e_ev_n.dat:3901:0	5ae948c4	Very well.
+e_ev_n.dat:3902:0	cdb449c3	Puddin, you alone come with me.$The rest of you undersecretaries go back first. I'll return in two hours or so.
+e_ev_n.dat:3905:0	b589889e	Then shall we move to another room?$This way, please.
+e_ev_n.dat:3935:0	1f738ad9	――Embassy of the Dourill Front, Reception Room
+e_ev_n.dat:3942:0	edbd47b2	Pfft
+e_ev_n.dat:3943:0	7c6fd468	"You may interpret it as you like." *smolder*
+e_ev_n.dat:3946:0	d3abff64	It's a pose.$In diplomacy, you can't let them look down on you.
+e_ev_n.dat:3949:0	a689b0bc	You're still as good at poker faces as you were in college~
+e_ev_n.dat:3952:0	b168ea80	Oh no, not really.
+e_ev_n.dat:3953:0	5ef15ad5	Still, it's a little sad that the first time we've spoken$in so long had to be like this.
+e_ev_n.dat:3962:0	14a0e72c	When you hear "diplomacy between nations",$what kind of image comes to mind?
+e_ev_n.dat:3965:0	d77aae46	A world where, behind masks of plastered-on smiles, people$shake hands with their right and point guns with their left?
+e_ev_n.dat:3966:0	c4e003b2	Or a den of demons, full of intrigue and lies,$where stern-faced politicians come and go?
+e_ev_n.dat:3967:0	7d42032f	Seeing all that, you may also know the maxim, beloved$by loners everywhere, that "nations have no friends".
+e_ev_n.dat:3970:0	1ab73dbd	But what's surprisingly little known is that to shape$the public side of diplomacy that makes the news...
+e_ev_n.dat:3971:0	1635c7a7	...the personal relationships between the diplomats$and ambassadors working behind the scenes are often essential.
+e_ev_n.dat:3974:0	1ee1d468	Diplomatic matters aren't all handled impartially$and by the book once a formal request is made...
+e_ev_n.dat:3975:0	0d6f9000	Their priority, and whether negotiations succeed,$depend greatly on the relationships between those involved.$（Though national power comes first, of course.）
+e_ev_n.dat:3976:0	1fc90640	In short, it's fair to say that "well, if it's for them..."$sways decisions as a matter of routine.
+e_ev_n.dat:3977:0	f88d6640	That's why ambassadors and diplomats don't just$sit around lording it over the embassy...
+e_ev_n.dat:3978:0	708ffadc	Dinners with local politicians, lectures for students...$even playing sports with the other country's bureaucrats...
+e_ev_n.dat:3979:0	10e4ae13	It's only natural for them to pound the pavement for chances$to meet important people and work at building good relationships.$Tough luck for the socially awkward.
+e_ev_n.dat:3982:0	0f03d077	In that sense, diplomacy often rests on personal friendships$like theirs that transcend national borders.
+e_ev_n.dat:3991:0	25a3b7e4	Oh, did you hear?$Oisaac's become Director of the Mint.
+e_ev_n.dat:3994:0	855d3cc6	No, that's news to me.$For Parliament, I take it?
+e_ev_n.dat:3995:0	002910b4	Will she be all right...?$She never talked properly with anyone but cats.
+e_ev_n.dat:3998:0	77c9278b	Well, it's been three years since graduation.$Maybe she's grown up?
+e_ev_n.dat:4001:0	bcc0fa34	She'd better have grown up!$That girl never had anything but insults for anyone she met...
+e_ev_n.dat:4002:0	b28c8d57	I wish she'd share a little of the love and interest$she has for cats with other people.
+e_ev_n.dat:4005:0	dac81a4d	Huh.$So Ms. Oisaac's a big cat lover.
+e_ev_n.dat:4008:0	6e150208	Oh, very much so.
+e_ev_n.dat:4009:0	2144281b	That girl always wears a sour face$and gives off a "stay away from me" aura, but...
+e_ev_n.dat:4010:0	399b5a18	one time, I happened to see her talking baby talk$to a cat that lived on the university grounds...
+e_ev_n.dat:4011:0	2eeed66d	Ever since then, whenever she sees my face,$she turns bright red and unleashes a storm of insults.
+e_ev_n.dat:4014:0	1e3595df	Unbelievable.
+e_ev_n.dat:4015:0	97de1891	So that's why she always trashed you.
+e_ev_n.dat:4016:0	a915b8bc	Still, I never pegged her for a cat lover.
+e_ev_n.dat:4019:0	49089c60	Oh, it was pretty obvious, wasn't it?$Like the little cat charm on her fountain pen.
