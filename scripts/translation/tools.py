@@ -7,7 +7,7 @@
   tools.py batch FILE [START [COUNT]]  print aligned units of one script file for translating:
                                        id, hash, kind/speaker, JP, current EN
   tools.py todo [FILE]                 per-file count of units without a translation yet
-  tools.py check                       validate mods/translation/strings/*.tsv
+  tools.py check [GLOB]                validate mods/translation/strings/*.tsv (or GLOB)
   tools.py terms TEXT                  look up glossary entries occurring in a Japanese text
 """
 import collections
@@ -53,6 +53,13 @@ def glossary():
                 continue
             if jp and en and jp != en and not KANA_KANJI.search(en) and len(jp) < 40:
                 g[jp][en] += 1
+    # the game's own UI translation table: "<Japanese>\n=\n<English>"
+    for lf in sorted((ROOT / "decompiled" / "script_utf8").glob("language*.txt")):
+        t = lf.read_text(encoding="utf-8").split("\n")
+        for i in range(1, len(t) - 1):
+            if t[i].strip() == "=" and KANA_KANJI.search(t[i - 1]) and t[i + 1].strip() \
+                    and not KANA_KANJI.search(t[i + 1]) and 2 <= len(t[i - 1].strip()) < 20:
+                g[t[i - 1].strip()][t[i + 1].strip()] += 5
     extra = MOD / "glossary_extra.tsv"
     if extra.exists():
         for line in extra.read_text(encoding="utf-8").split("\n"):
@@ -106,10 +113,10 @@ def todo(file=None):
     print(f"TOTAL {sum(n.values())-sum(c.values())}/{sum(n.values())}")
 
 
-def check():
+def check(pattern="*.tsv"):
     by_id = {u["id"]: u for u in units()}
     errs = 0
-    for f in sorted((MOD / "strings").glob("*.tsv")):
+    for f in sorted((MOD / "strings").glob(pattern)):
         seen = set()
         for n, line in enumerate(f.read_text(encoding="utf-8").split("\n"), 1):
             if not line or line.startswith("#"):
@@ -159,7 +166,7 @@ if __name__ == "__main__":
     elif cmd == "todo":
         todo(a[1] if len(a) > 1 else None)
     elif cmd == "check":
-        sys.exit(check())
+        sys.exit(check(a[1] if len(a) > 1 else "*.tsv"))
     elif cmd == "terms":
         print("\n".join(terms(" ".join(a[1:]))))
     else:

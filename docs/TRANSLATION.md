@@ -67,6 +67,17 @@ Style rules:
 * Natural, in-character English. The game is a parody full of memes and puns, so keep the
   jokes and render them for an English reader rather than literally.
 
-Engine UI strings (for example the `の人材` in "Neutral Provinceの人材") are not in the
-scripts. See the notes on `language*.txt` and the exe in the "UI strings" section below
-once that work lands.
+## UI strings from the engine
+
+Interface text built into `Vahren.exe` is translated through `script/language*.txt`.
+The engine loads that file pattern with a wildcard, and each entry is
+`Japanese` / `=` / `English`, matched exactly. `$$$ ### %%% &&&` are filled in by the
+engine. The original translators missed 309 strings, such as `$$$の人材`, which shows up as
+"Neutral Provinceの人材". `mods/translation/script/language_fix.txt` adds them. It is copied
+into the game's script folder at build time (`script/` overlay in `build_mod.sh`).
+
+They were found by scanning the exe's `.rdata`/`.data` sections for Shift-JIS strings that
+no language file covers. Some engine messages are looked up as whole multi-line strings
+joined with `\n` (see the existing entries), so an entry for a single fragment only takes
+effect where the engine uses that fragment on its own. Confirmed in game: the wandering-talent
+window now reads "Talents of Neutral Province".

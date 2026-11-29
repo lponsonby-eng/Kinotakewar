@@ -4,6 +4,7 @@
 # Each mod directory may contain:
 #   *.patch    unified diffs against decompiled/script_utf8 (paths like a/e_db_power.dat)
 #   assets/    files copied over the game's kinotake/ folder (e.g. assets/face/foo.png)
+#   script/    extra script files in UTF-8 (encoded to UTF-16 like the rest)
 #   strings/   translation strings (see scripts/translation/apply.py); `normalize` marker
 #              file turns on the punctuation pass
 # Requires scripts/fetch_game.sh and scripts/decompile.sh (SKIP_GHIDRA=1 is fine) to have run.
@@ -24,6 +25,8 @@ for mod in "$@"; do
     [ -e "$p" ] || continue
     patch -p1 -d "$WORK" --forward --no-backup-if-mismatch < "$p"
   done
+  # script/: extra UTF-8 script files (e.g. language_fix.txt), added to the game's script folder
+  [ -d "$mod/script" ] && cp -r "$mod/script/." "$WORK/"
   if [ -d "$mod/strings" ] || [ -f "$mod/normalize" ]; then
     python3 -I "$ROOT/scripts/translation/apply.py" "$WORK" "$mod"
   fi
