@@ -91,12 +91,39 @@ scripts/build_mod.sh mods/my_mod            # -> game/modded/ with re-encoded UT
 ```
 
 Then run `game/modded/Vahren.exe` on Windows (Japanese locale or Locale Emulator) or under
-Wine (`LANG=ja_JP.UTF-8 wine Vahren.exe`). **Start a new game.** Values from a save file
-override the script values. Several mods can be stacked:
-`scripts/build_mod.sh mods/a mods/b`.
+Wine (see §3a). **Start a new game.** Values from a save file override the script values.
+Several mods can be stacked: `scripts/build_mod.sh mods/a mods/b`.
 
 If you edit files directly in the game folder instead, keep them **UTF-16LE with BOM and
 CRLF**. `scripts/vahren_text.py encode` does this conversion.
+
+## 3a. Running and testing under Wine (Linux)
+
+```bash
+scripts/install_wine.sh                 # WineHQ wine-stable + Xvfb/xdotool/ImageMagick + ja_JP locale (root/sudo)
+scripts/run_wine.sh                     # play game/modded (or the original if no mod is built)
+scripts/run_wine.sh original            # play the unmodded game
+HEADLESS=1 scripts/run_wine.sh          # start on a virtual display :99, for scripted tests
+DISPLAY=:99 import -window root shot.png
+scripts/run_wine.sh stop
+```
+
+What we found:
+
+* **Use WineHQ's packages, not the distro's.** Ubuntu 24.04's own Wine 9.0 segfaults on startup
+  in a cloud container: its 32-bit side ships without the `wine-preloader`. WineHQ
+  `winehq-stable` 11.0 runs the game.
+* First-run setup asks to install Wine Mono/Gecko. On a headless display that dialog blocks
+  forever. The game is native C++, so `run_wine.sh` disables both
+  (`WINEDLLOVERRIDES=mscoree,mshtml=`).
+* The Wine prefix lives in `game/wineprefix/`, which is gitignored.
+* Tested so far: the title screen, the scenario list, the S1 world map, and
+  the nation hover panel. With `mods/rich_start` the Hawnmer Parliament showed
+  "Capital 200000". Sound is untested; the container has no audio device.
+* xdotool clicks need an explicit press and release with a short gap
+  (`mousedown 1; sleep 0.2; mouseup 1`). A plain `click` is sometimes ignored by the game.
+  Hovering over a nation in the right-hand list shows its treasury, income and unit count
+  in the bottom-left panel, which is a quick way to check power/money mods.
 
 ## 4. `.map` battle-map format
 

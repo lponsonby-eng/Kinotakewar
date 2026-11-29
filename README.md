@@ -25,6 +25,7 @@ scripts/fetch_game.sh       # download + verify + extract  -> game/extracted/e_k
 scripts/install_tools.sh    # CFR (+ Ghidra, ~450 MB; SKIP_GHIDRA=1 to skip) -> tools/
 scripts/decompile.sh        # everything below -> decompiled/   (SKIP_GHIDRA=1 for the fast path)
 scripts/build_mod.sh mods/rich_start   # build a modded copy of the game -> game/modded/
+scripts/install_wine.sh && scripts/run_wine.sh   # Linux: play/test it under WineHQ Wine
 ```
 
 Requirements: bash, curl, unzip, python3, patch, Java 21+ (for CFR and Ghidra), binutils `strings`.
@@ -52,6 +53,8 @@ scripts/
   install_tools.sh       fetch CFR and Ghidra into tools/
   decompile.sh           produce decompiled/ (see table above)
   build_mod.sh           apply mods/* to a fresh copy of the game -> game/modded/
+  install_wine.sh        install WineHQ Wine + headless helpers (Debian/Ubuntu)
+  run_wine.sh            run the (modded) game under Wine; HEADLESS=1 for a virtual display
   vahren_text.py         decode/encode scripts  UTF-16LE+BOM+CRLF <-> UTF-8 (byte-exact round trip)
   vahren_map.py          .map <-> JSON (byte-exact round trip on all 178 maps)
   vahren_index.py        build the definition index
