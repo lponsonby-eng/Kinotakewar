@@ -1,0 +1,72 @@
+# Translation cleanup
+
+The English release (v1.0) is a raw machine translation: Japanese punctuation (`、。！？`),
+garbled grammar, and inconsistent names ("Hummer"/"Hamma"/"Hawnmer"). About 2,200 lines
+were never translated at all, mostly in Battle Scenario mode, character bios and bosses.
+`mods/translation/` fixes this by retranslating from the **Japanese source text**.
+
+## Where the Japanese comes from
+
+The English release ships only English scripts. Japanese copies of almost every script
+file survive inside community mods for the Japanese game, mirrored on archive.org as
+[`kinotakeif`](https://archive.org/details/kinotakeif) ("きのたけifアップローダー").
+`オリシナMOD.zip` contains a near-complete Japanese script set, and `最新版バグ修正MOD.zip`
+holds the latest official story and character files. Because these are mods, a few blocks
+differ from vanilla. Alignment works block by block, so changed content simply doesn't
+pair up.
+
+```bash
+scripts/translation/fetch_jp_sources.sh      # -> game/jp_sources/ex/  (gitignored)
+python3 -I scripts/translation/align.py decompiled/script_utf8 game/jp_sources/ex decompiled/translation
+python3 -I scripts/translation/tools.py glossary
+```
+
+`align.py` writes `decompiled/translation/<file>.jsonl`. Each record is one player-visible
+text slot (`talk`, `msg`, `dialog`, `select`, `choice`, `name`, `help`, …) with its
+English and aligned Japanese. Coverage: 24,309 strings, 97.5% with Japanese aligned.
+
+## The mod
+
+```
+mods/translation/
+  normalize            marker: punctuation pass on every display string not yet retranslated
+  glossary_extra.tsv   hand-picked term renderings (peoples, institutions, full names)
+  strings/<file>.tsv   retranslated strings:  <unit id> TAB <hash> TAB <new English>
+```
+
+* **Unit id** = `<script file>:<line in the English UTF-8 script>:<slot>`, for example
+  `e_ev_op.dat:44:0`. The **hash** is the first 8 hex digits of the SHA-1 of the original
+  English, so a string is skipped with a warning if the base text ever differs.
+* `scripts/build_mod.sh mods/translation` runs `scripts/translation/apply.py`. It replaces
+  the listed strings, then runs the punctuation pass over everything else.
+* The punctuation pass (`vtext.normalize`) converts `、。！？：～「」…`, fixes spacing, and
+  lowercases MT-capitalised words after commas. It leaves untranslated Japanese alone, and
+  never adds or removes engine-significant characters (`; ( ) { } = @ & $ #`). That's checked
+  across all 24k strings. One lesson learned: an ASCII `;` ends a multi-line value, so `；`
+  becomes `,`.
+
+## Workflow for translating a file
+
+```bash
+python3 -I scripts/translation/tools.py todo                       # progress per file
+python3 -I scripts/translation/tools.py batch e_ev_op.dat 0 50      # id, hash, speaker, JP, EN, glossary hits
+#   ... write lines into mods/translation/strings/e_ev_op.tsv ...
+python3 -I scripts/translation/tools.py check                       # ids, hashes, placeholders, forbidden chars
+scripts/build_mod.sh mods/translation && HEADLESS=1 scripts/run_wine.sh   # load test
+```
+
+Style rules:
+* Translate from the Japanese and use the English as a hint. Names must follow the glossary,
+  which is built from the game's own database names (`Hawnmer Parliament`, `Dourill Front`,
+  `Kino`, …) plus `glossary_extra.tsv`.
+* Keep `$` line breaks in roughly the same places. The message window wraps poorly, so aim
+  for 3 lines or fewer and about 60 characters per line.
+* Keep `&var&` placeholders and `――` dashes. Use `...` for `……`.
+* Never add `;` (it ends multi-line values) or unbalanced parentheses. Never add commas inside
+  `choice(...)` or `exit(...)`, where commas separate arguments.
+* Natural, in-character English. The game is a parody full of memes and puns, so keep the
+  jokes and render them for an English reader rather than literally.
+
+Engine UI strings (for example the `の人材` in "Neutral Provinceの人材") are not in the
+scripts. See the notes on `language*.txt` and the exe in the "UI strings" section below
+once that work lands.

@@ -59,10 +59,13 @@ scripts/
   vahren_map.py          .map <-> JSON (byte-exact round trip on all 178 maps)
   vahren_index.py        build the definition index
   ghidra/ExportDecompiled.java   Ghidra headless script: decompile all functions to one .c file
+  translation/           Japanese source fetch, JP/EN aligner, apply step, workbench tools
 mods/
   rich_start/            example mod (a .patch against decompiled/script_utf8)
+  translation/           English translation cleanup, retranslated from Japanese (docs/TRANSLATION.md)
 docs/
   MODDING.md             script language notes and where moddable things live
+  TRANSLATION.md         how the translation cleanup works
 ```
 
 ## Game folder structure (after extraction)
