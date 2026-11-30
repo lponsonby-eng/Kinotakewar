@@ -1,0 +1,309 @@
+# scenario_bt/db_bt.dat - Battle Scenario mode. Translated from the Japanese source (see docs/TRANSLATION.md).
+scenario_bt/db_bt.dat:5:0	1218afc8	Southern Blitzkrieg
+scenario_bt/db_bt.dat:19:0	7787e144	Where Salvation Lies
+scenario_bt/db_bt.dat:33:0	c885d288	Operation Mameluke
+scenario_bt/db_bt.dat:47:0	51eb3545	Breaking the Eleven Lines
+scenario_bt/db_bt.dat:61:0	c79270b4	The Green Desert
+scenario_bt/db_bt.dat:75:0	03b30439	The Moving Forest
+scenario_bt/db_bt.dat:89:0	907f77a5	The Meat Grinder
+scenario_bt/db_bt.dat:103:0	05447a84	The Undying Blade
+scenario_bt/db_bt.dat:117:0	20d60666	Deus Vult
+scenario_bt/db_bt.dat:131:0	a7d0028d	The Grand Performance
+scenario_bt/db_bt.dat:145:0	9640dbfd	Breakthrough
+scenario_bt/db_bt.dat:159:0	f4e6654a	Battalion
+scenario_bt/db_bt.dat:173:0	52a6d7f9	Horses Race Across the Line of Fire
+scenario_bt/db_bt.dat:201:0	5d1f7be4	Cherry Blossoms of Death
+scenario_bt/db_bt.dat:215:0	541173d7	Grand Mind
+scenario_bt/db_bt.dat:230:0	1218afc8	Southern Blitzkrieg
+scenario_bt/db_bt.dat:233:0	8f493c04	Rocket Army Commander
+scenario_bt/db_bt.dat:235:0	eeeed5b9	Northern Army Commander
+scenario_bt/db_bt.dat:237:0	d49f3b82	Dourill Front
+scenario_bt/db_bt.dat:243:0	e62ead78	After the creation of the Sugi-noukos' Territories, the Front's leadership, expecting a long war,$
+scenario_bt/db_bt.dat:244:0	8600a1d3	publicly condemned the Territories while secretly striking a pact with the Empire and its backer, the City Alliance, and planned a push south to secure the resources for a drawn-out war. The main army moved swiftly across the country by rail, tore up the non-aggression treaty without warning, and invaded the neutral Furstentum Rottergum.$
+scenario_bt/db_bt.dat:245:0	09b43f6f	Lulled by the neutrality treaty, the Margrave's main army had marched south to crush a rebellion in his domain, and the troops left behind were a candle in the wind before the Front's peerless Southern Army Group, armed with a new weapon: the "rocket".
+scenario_bt/db_bt.dat:253:0	7787e144	Where Salvation Lies
+scenario_bt/db_bt.dat:256:0	dacfa58d	Founder
+scenario_bt/db_bt.dat:258:0	4ccc34b1	First Elder of the Mission
+scenario_bt/db_bt.dat:262:0	51cdd18e	Happiness Association
+scenario_bt/db_bt.dat:264:0	662df9c8	The continent's northeast, a power vacuum ignored by both the old dynasty and the Church. In that backwater the Happiness Association suddenly rose up, and with its own religious doctrine it was steadily building the foundations of a powerful theocracy.$
+scenario_bt/db_bt.dat:265:0	ee003a58	When the Calbenist See belatedly noticed what was happening, it declared the movement a dangerous, rampant heresy and dispatched its elite Templar Knights.$
+scenario_bt/db_bt.dat:266:0	743ee0e6	Marching north in separate columns and harried by guerrilla attacks from the Association's faithful, the Knights regrouped in the farmland near Mewmercy. Seeing this, the Association gathered its main force as well.
+scenario_bt/db_bt.dat:275:0	c885d288	Operation Mameluke
+scenario_bt/db_bt.dat:278:0	c8a69b8b	Leader of the Alliance
+scenario_bt/db_bt.dat:280:0	0ad00840	Boss
+scenario_bt/db_bt.dat:284:0	69c0ab93	The Alfort Alliance
+scenario_bt/db_bt.dat:286:0	557723e7	The war between the City Alliance and the pirates at first went overwhelmingly in the pirates' favor. But as the Alliance navy got itself in order, the pirates were gradually driven back to their stronghold, Timber Island. The Alliance launched a landing on the enemy base, led by its newly built battleships. Against this, the pirate boss Tacos was hatching a plan to turn the tables...
+scenario_bt/db_bt.dat:294:0	51eb3545	Breaking the Eleven Lines
+scenario_bt/db_bt.dat:297:0	f25e758b	Eastern Army Staff Officer
+scenario_bt/db_bt.dat:299:0	231afc80	Fortress Commander
+scenario_bt/db_bt.dat:303:0	a28ebe09	Principality of Guric
+scenario_bt/db_bt.dat:305:0	1cd30104	Amid the continent's wars, the Principality of Guric was close to completing its long-cherished Reconquista. Under the wise ruler Beith it swallowed the surrounding lords one after another and fully recovered the Meyglon region. All that remained of its old lands were the southern plains ruled by the pretender, the Margrave of Rottergum. Seeing his domain crippled by the Dourill Front's Southern Blitzkrieg, the Principality's parliament at last unleashed its great army to the east.
+scenario_bt/db_bt.dat:313:0	c79270b4	The Green Desert
+scenario_bt/db_bt.dat:316:0	a99435bc	Admiral of the Southern Squadron
+scenario_bt/db_bt.dat:318:0	60b4f76a	Admiral of the Home Fleet
+scenario_bt/db_bt.dat:322:0	8eacc207	Empire of Toheart
+scenario_bt/db_bt.dat:324:0	cd49ea72	Since its founding, the Empire of Toheart had enjoyed a honeymoon with its hidden backer, the Alfort Alliance. But this ambitious, fast-growing upstart dictatorship had been waiting for a chance to throw off the Alliance's "yoke". Ready for war after conquering the east, the tyrant Ha-Banero declared war under the pretext of guaranteeing the independence of the Timber Island government, and landed troops on Traum Island.
+scenario_bt/db_bt.dat:332:0	03b30439	The Moving Forest
+scenario_bt/db_bt.dat:335:0	ba9035bb	Crown Prince
+scenario_bt/db_bt.dat:337:0	ad20899d	Cardinal
+scenario_bt/db_bt.dat:341:0	82e5c39a	Kingdom of Bourbon
+scenario_bt/db_bt.dat:343:0	7f73cccd	The Crown Prince lives. After the King's death, most of the nobles had turned their fiefs into petty states in the northwest to survive, and the news stunned them. Some gave up and surrendered, others went all in and became rebels. As the northwest became a kaleidoscope of loyalties, Cardinal Nobel, leader of the Church's forces, still could not decide where he stood. To secure his rear before facing the main rebel army, the Crown Prince called for a campaign against the Cardinal.
+scenario_bt/db_bt.dat:351:0	907f77a5	The Meat Grinder
+scenario_bt/db_bt.dat:354:0	f975e10f	Representative
+scenario_bt/db_bt.dat:356:0	4d9880fa	Home Army Commander
+scenario_bt/db_bt.dat:358:0	0d458106	Fuhrer
+scenario_bt/db_bt.dat:362:0	db74a58e	Hawnmer Parliament
+scenario_bt/db_bt.dat:364:0	140f2e92	The conflict between the Hawnmers and the Dourills had fallen into a de facto truce after the Empire of Toheart's scheming turned the desert on their border into a demilitarized zone. Mountains towered along the rest of the border, and the one narrow pass through them could not take a large army. But once the Front's army had finished conquering the south and west of the continent, it massed a huge force at the capital. With the roar of the 800mm gun, the curtain was about to rise on the final battle between the two peoples.
+scenario_bt/db_bt.dat:372:0	05447a84	The Undying Blade
+scenario_bt/db_bt.dat:375:0	fbd834e5	Commander-in-Chief
+scenario_bt/db_bt.dat:377:0	e48e14ae	Countess
+scenario_bt/db_bt.dat:381:0	b65ad47e	Gatoz Fleet
+scenario_bt/db_bt.dat:383:0	f70b61b6	Since time immemorial, the Royal Guard has been led by a general of special talent and loyalty. Gatoz, commander of the Guard Cavalry Corps and entrusted with a wing of Roal VI's expeditionary army, was a man of peerless loyalty and courage who held the King's absolute trust. After the main army collapsed, he led the remnants that still held together and shut himself up in the old royal capital, a fortress. As the lords who learned of the King's death joined the rebellion one after another, the fate of the last royal troops drew near...
+scenario_bt/db_bt.dat:394:0	20d60666	Deus Vult
+scenario_bt/db_bt.dat:397:0	1d9e0052	Founder?
+scenario_bt/db_bt.dat:399:0	e1ae4659	Leader
+scenario_bt/db_bt.dat:403:0	47b4ab54	Republic of Mekada
+scenario_bt/db_bt.dat:405:0	7b4f29e0	By the time it seized Arza Guza, the Association was no longer the fringe sect or antisocial cult the Church claimed, but already had all the trappings of an independent state. With order restored for the first time in centuries and firmly governed, the northeast saw rising productivity, growing trade and better medicine and schooling, and its social vitality exploded to rival the heartland$But at the same time, the corruption inside the rapidly swollen Association was worthy of Sodom...
+scenario_bt/db_bt.dat:413:0	a7d0028d	The Grand Performance
+scenario_bt/db_bt.dat:416:0	c7ecb57e	President
+scenario_bt/db_bt.dat:418:0	2688c376	King
+scenario_bt/db_bt.dat:420:0	d1526724	La Pucelle
+scenario_bt/db_bt.dat:424:0	82e5c39a	Kingdom of Bourbon
+scenario_bt/db_bt.dat:425:0	eef6affc	Months after the battle of Shin Kujun, the royal army surrounded Geeokubo. The royalists' hair stood on end with rage at the revolutionary government that had killed the late King and insulted the kingdom again and again, and its members were ready to die. Bound tightly together by fear of approaching death and filled with the ideology of revolutionary spirit, the rank and file were no longer a rabble. Holed up in the natural fortress as defenders of the revolution, they prepared to fight to the death...
+scenario_bt/db_bt.dat:434:0	9640dbfd	Breakthrough
+scenario_bt/db_bt.dat:437:0	a5cd389e	Imperial Instruction Unit Lieutenant
+scenario_bt/db_bt.dat:439:0	bc2d5560	Kanro-in Temple Keeper
+scenario_bt/db_bt.dat:441:0	e33f598a	Imperial Army Technical Colonel
+scenario_bt/db_bt.dat:445:0	8eacc207	Empire of Toheart
+scenario_bt/db_bt.dat:446:0	a20bbb7d	Early in the war, the Empire nipped any direct interference from the other powers in the bud by creating the Sugi-noukos' Territories, and its urgent task became wiping out the old local clans at home$But this mopping-up campaign had another face. Under the banner of――$"gathering data to build new tactical doctrine for the modernized Imperial Army"――$it was also a grand trade fair where experimental weapons were handed out like candy.
+scenario_bt/db_bt.dat:455:0	f4e6654a	Battalion
+scenario_bt/db_bt.dat:458:0	ba926f9d	Mercenary Captain
+scenario_bt/db_bt.dat:460:0	30969e0d	Mad Doctor
+scenario_bt/db_bt.dat:464:0	349b15db	Muramasa Mercenaries
+scenario_bt/db_bt.dat:465:0	3191c134	The succession squabble in the south of the continent ended in a dull, run-of-the-mill way. What upended the Margrave's expectations was what his neighbors did. Invaded at several points at once, the Margrave's thin army was forced to fight on many fronts. As defeats piled up on every front, to add insult to injury, word reached the Margrave that whole villages in the southern desert had vanished. At a loss, he sent a battalion of locally hired mercenaries to investigate...
+scenario_bt/db_bt.dat:473:0	52a6d7f9	Horses Race Across the Line of Fire
+scenario_bt/db_bt.dat:476:0	910e8ff0	Guric Hired Tactician
+scenario_bt/db_bt.dat:478:0	910e8ff0	Guric Hired Tactician
+scenario_bt/db_bt.dat:480:0	79185254	Dourill Front Western Army
+scenario_bt/db_bt.dat:484:0	a28ebe09	Principality of Guric
+scenario_bt/db_bt.dat:486:0	f3bfa514	The middle and late years of the war. Their relations soured badly over who would hold the southern plains, the Principality of Guric and the Dourill Front had built a long front line at Osung Hill and fought back and forth. But as the Front built up its air power, the scales began to tip rapidly in its favor. At this rate they would slowly bleed out. In a panic, the General Staff of the Reconquest Army searched for a move that could turn the tables.
+scenario_bt/db_bt.dat:497:0	776de4be	Commander of the Licht Hugel Military District
+scenario_bt/db_bt.dat:499:0	f5d1158a	Grande Armee Colonel
+scenario_bt/db_bt.dat:503:0	82e5c39a	Kingdom of Bourbon
+scenario_bt/db_bt.dat:505:0	d533be14	Three years after the end of the war. The coming of peace was already breeding new corruption$The Kingdom of Bourbon's new appointment system was producing results, but it clashed with those of the old order, and relations between nobles and bureaucrats had hit rock bottom$As the whole nation's morale sank under these growing pains of a transition, an unexpected visitor descended on a northern coastal city.
+scenario_bt/db_bt.dat:513:0	5d1f7be4	Cherry Blossoms of Death
+scenario_bt/db_bt.dat:516:0	d1526724	La Pucelle
+scenario_bt/db_bt.dat:518:0	95fef25f	62nd King of Bourbon
+scenario_bt/db_bt.dat:520:0	62a7bb3e	Archduke of Meyglon, Head of the Principality of Guric
+scenario_bt/db_bt.dat:524:0	82e5c39a	Kingdom of Bourbon
+scenario_bt/db_bt.dat:526:0	55227222	There are corpses buried under the cherry trees. You can believe that――$
+scenario_bt/db_bt.dat:527:0	326e2fcb	In early April of Continental Year 1110, a great battle broke out. Of the clash between the two superpowers holding the northwest and the southwest of the continent, the histories record only that, like petals scattered by a storm at full bloom,$it claimed one of the highest death tolls in the continent's history...
+scenario_bt/db_bt.dat:535:0	541173d7	Grand Mind
+scenario_bt/db_bt.dat:538:0	55dfb977	Crown Prince
+scenario_bt/db_bt.dat:540:0	049f3a37	Imperial Household Adviser
+scenario_bt/db_bt.dat:544:0	8eacc207	Empire of Toheart
+scenario_bt/db_bt.dat:545:0	7a2da8f6	Having taken the whole east of the continent, the Empire of Toheart aimed to expand further$while actively educating the new subjects in its lands in scholarship and thought.$This thoroughly rationalist "enlightenment" was raising the nation's intellectual level,$but it was also kindling new conflict, accused of "destroying traditional values".
+scenario_bt/db_bt.dat:613:0	3ef734bd	Front 6th Army
+scenario_bt/db_bt.dat:624:0	e2d83600	Front 17th Army
+scenario_bt/db_bt.dat:635:0	586388d8	Garrison
+scenario_bt/db_bt.dat:644:0	df21ec9f	Rottergum Garrison
+scenario_bt/db_bt.dat:655:0	df21ec9f	Rottergum Garrison
+scenario_bt/db_bt.dat:666:0	df21ec9f	Rottergum Garrison
+scenario_bt/db_bt.dat:686:0	586388d8	Garrison
+scenario_bt/db_bt.dat:734:0	17c277e4	Association Fifth Column
+scenario_bt/db_bt.dat:771:0	5e06bd93	Calbenist Templar
+scenario_bt/db_bt.dat:781:0	5e06bd93	Calbenist Templar
+scenario_bt/db_bt.dat:791:0	5e06bd93	Calbenist Templar
+scenario_bt/db_bt.dat:801:0	5e06bd93	Calbenist Templar
+scenario_bt/db_bt.dat:814:0	469ae0cd	Transport Ship
+scenario_bt/db_bt.dat:835:0	f39117ce	Marine Headquarters
+scenario_bt/db_bt.dat:898:0	df116dc5	Pirate Sloop
+scenario_bt/db_bt.dat:912:0	6d6b975c	Short-Range Carronade
+scenario_bt/db_bt.dat:1191:0	3e216a04	White Army Guard Dragoon Officer
+scenario_bt/db_bt.dat:1205:0	f036b590	White Army Guard Cuirassier Officer
+scenario_bt/db_bt.dat:1220:0	b56c71b1	White Army Guard Chasseur Officer
+scenario_bt/db_bt.dat:1237:0	4b48f7f5	18th Division HQ
+scenario_bt/db_bt.dat:1247:0	b0c1f345	35th Infantry Brigade
+scenario_bt/db_bt.dat:1262:0	c5042256	124th Infantry Regiment
+scenario_bt/db_bt.dat:1277:0	d5d846d8	24th Field Artillery Regiment
+scenario_bt/db_bt.dat:1292:0	3ba8ddb2	23rd Infantry Brigade
+scenario_bt/db_bt.dat:1307:0	f57914e1	24th Infantry Brigade
+scenario_bt/db_bt.dat:1322:0	291be347	Summon Imperial Infantry
+scenario_bt/db_bt.dat:1335:0	291be347	Summon Imperial Infantry
+scenario_bt/db_bt.dat:1348:0	291be347	Summon Imperial Infantry
+scenario_bt/db_bt.dat:1361:0	d8ef3e9d	Summon Imperial Artillery
+scenario_bt/db_bt.dat:1375:0	d341836b	Summon Imperial Mages
+scenario_bt/db_bt.dat:1399:0	2c1cb450	Naval Infantry Officer
+scenario_bt/db_bt.dat:1408:0	2c1cb450	Naval Infantry Officer
+scenario_bt/db_bt.dat:1417:0	85fdd2f3	Detonate
+scenario_bt/db_bt.dat:1419:0	efa65510	$Blows up an unmanned ship$#―――――――――――――――――――――$Power: (Str + Dex) x 500%  Attribute: Special$Range: on contact$"Self-destruct: the unit dies after use"$"150% speed on use" "Large AoE" "Medium knockback"
+scenario_bt/db_bt.dat:1423:0	ee98d75e	Demolition Ship
+scenario_bt/db_bt.dat:1483:0	f39117ce	Marine Headquarters
+scenario_bt/db_bt.dat:1493:0	5e5af795	Alliance Infantry Regiment
+scenario_bt/db_bt.dat:1509:0	5e5af795	Alliance Infantry Regiment
+scenario_bt/db_bt.dat:1525:0	5e5af795	Alliance Infantry Regiment
+scenario_bt/db_bt.dat:1541:0	5e5af795	Alliance Infantry Regiment
+scenario_bt/db_bt.dat:1557:0	d9392ee5	Alliance Mage Regiment
+scenario_bt/db_bt.dat:1573:0	39975192	Summon Alliance Infantry
+scenario_bt/db_bt.dat:1586:0	39975192	Summon Alliance Infantry
+scenario_bt/db_bt.dat:1599:0	39975192	Summon Alliance Infantry
+scenario_bt/db_bt.dat:1612:0	39975192	Summon Alliance Infantry
+scenario_bt/db_bt.dat:1625:0	a0e89445	Summon Alliance Mages
+scenario_bt/db_bt.dat:1638:0	9f930efd	Fragarach
+scenario_bt/db_bt.dat:1648:0	dd98f0e5	Megabase
+scenario_bt/db_bt.dat:1656:0	a6d0f457	Mud Crab
+scenario_bt/db_bt.dat:1664:0	de269037	Huge Wall
+scenario_bt/db_bt.dat:1672:0	d36fab83	Eclipse
+scenario_bt/db_bt.dat:1774:0	c8727e80	Garde du Roi Officer
+scenario_bt/db_bt.dat:2191:0	68ddc39b	Army Group Center
+scenario_bt/db_bt.dat:2199:0	f23d4c70	Army Group West
+scenario_bt/db_bt.dat:2207:0	4ae2c9c7	4th Air Fleet
+scenario_bt/db_bt.dat:2215:0	a6fd79e3	1st Air Fleet
+scenario_bt/db_bt.dat:2223:0	0924f8dd	Armed Guard Army
+scenario_bt/db_bt.dat:2235:0	545dc0a4	Mjolnir
+scenario_bt/db_bt.dat:2246:0	8aee54a4	Jormungandr
+scenario_bt/db_bt.dat:2257:0	02f3554c	Sleipnir
+scenario_bt/db_bt.dat:2268:0	7078fec1	Jotunheim
+scenario_bt/db_bt.dat:2279:0	82e56b98	Thor
+scenario_bt/db_bt.dat:2290:0	b94961b9	Odin
+scenario_bt/db_bt.dat:2299:0	b42b6e1d	Panzer Army
+scenario_bt/db_bt.dat:2309:0	91fc43e2	Panzergrenadier Army
+scenario_bt/db_bt.dat:2319:0	d7166fec	Assault Gun Army
+scenario_bt/db_bt.dat:2329:0	8ef763bc	Guard Army
+scenario_bt/db_bt.dat:2379:0	f410d45c	Panzer Army Officer
+scenario_bt/db_bt.dat:2388:0	37760f96	Panzergrenadier Army Officer
+scenario_bt/db_bt.dat:2397:0	07058273	Assault Gun Army Officer
+scenario_bt/db_bt.dat:2406:0	e5cbe66b	Guard Army Officer
+scenario_bt/db_bt.dat:2555:0	4b470719	MD Corp. Flight Instruction Unit
+scenario_bt/db_bt.dat:2580:0	a3f1a131	Airborne Assault Division
+scenario_bt/db_bt.dat:2585:0	b8a07f83	Fallschirmjager Instruction Division
+scenario_bt/db_bt.dat:2623:0	2688c376	King
+scenario_bt/db_bt.dat:2937:0	b15fefab	Parliament Defense System
+scenario_bt/db_bt.dat:2959:0	2265f1ab	Hawnmer Regular Airborne Drop
+scenario_bt/db_bt.dat:3163:0	28cd464c	Kakino Faction
+scenario_bt/db_bt.dat:3172:0	28cd464c	Kakino Faction
+scenario_bt/db_bt.dat:3181:0	0ea4f4b8	Former U.H.A Member
+scenario_bt/db_bt.dat:3190:0	ca48e440	Mercenary
+scenario_bt/db_bt.dat:3369:0	debc51e3	Revolutionary Militia Officer
+scenario_bt/db_bt.dat:3379:0	debc51e3	Revolutionary Militia Officer
+scenario_bt/db_bt.dat:3389:0	d30bdcf1	Revolutionary Volunteer Officer
+scenario_bt/db_bt.dat:3399:0	8d0963e5	Rottergum Expeditionary Cavalry Officer
+scenario_bt/db_bt.dat:3425:0	6e5eff6a	Reinforced Trebuchet
+scenario_bt/db_bt.dat:3438:0	dbefc9b8	Reinforced Pillbox
+scenario_bt/db_bt.dat:3468:0	a5cd389e	Imperial Instruction Unit Lieutenant
+scenario_bt/db_bt.dat:3477:0	477ea3c3	Armored HQ "Senpachi"
+scenario_bt/db_bt.dat:3495:0	88f5b446	Dr. Toriaez
+scenario_bt/db_bt.dat:3497:0	00c277df	Chief Engineer, Oshima Artillery Arsenal
+scenario_bt/db_bt.dat:3501:0	e33f598a	Imperial Army Technical Colonel
+scenario_bt/db_bt.dat:3526:0	ed7c6dd7	Lt. Col. Isshy
+scenario_bt/db_bt.dat:3527:0	5b6ce8c0	Chief, Section 3, Dept. 1, Trials and Epidemic Control HQ
+scenario_bt/db_bt.dat:3659:0	dbefc9b8	Reinforced Pillbox
+scenario_bt/db_bt.dat:3669:0	8056f09e	Captain of the Mumasara Mercenaries
+scenario_bt/db_bt.dat:3682:0	8056f09e	Captain of the Mumasara Mercenaries
+scenario_bt/db_bt.dat:3721:0	53f76022	Inspector General of the Southern Army
+scenario_bt/db_bt.dat:3722:0	02e591f0	[Retreat] Haven't Had Breakfast [Unavoidable]
+scenario_bt/db_bt.dat:3730:0	55aa9ff0	Kamdah Garrison Regiment Officer
+scenario_bt/db_bt.dat:3739:0	55aa9ff0	Kamdah Garrison Regiment Officer
+scenario_bt/db_bt.dat:3748:0	55aa9ff0	Kamdah Garrison Regiment Officer
+scenario_bt/db_bt.dat:3757:0	55aa9ff0	Kamdah Garrison Regiment Officer
+scenario_bt/db_bt.dat:3767:0	ce77dfa6	Garrison Forward Post
+scenario_bt/db_bt.dat:3778:0	d92f2f63	Alpha Strike
+scenario_bt/db_bt.dat:3780:0	02f95f83	$In other words, fire everything$#―――――――――――――――――――――$Power: Str + Dex x 30% （machine guns） -> Str + Dex x 20% （missiles）$Attribute: Shooting + Bombardment$Range: 700  Shoot Range: 700$"No consecutive use" "Stops on use"$"Large AoE" "Panic: 20%"
+scenario_bt/db_bt.dat:3787:0	37ec3c46	High Boost
+scenario_bt/db_bt.dat:3789:0	c293f5d0	$Fires the rear boost unit for a burst of high-speed movement$#―――――――――――――――――――――$Attribute: Support: move x 400%  Shoot Range: 9999  Duration: about 3 sec$"No consecutive use"
+scenario_bt/db_bt.dat:3827:0	3eb645f0	Mysterious Aura
+scenario_bt/db_bt.dat:3879:0	0eaee18e	Sutegamari
+scenario_bt/db_bt.dat:3881:0	691f6028	$Fights to the death so the chief can escape$Even if we die, there are others to take our place$#―――――――――――――――――――――$Summon: Rearguard x1$"No consecutive use"
+scenario_bt/db_bt.dat:4080:0	3b69695e	Tachanka
+scenario_bt/db_bt.dat:4108:0	e0294221	Katyusha
+scenario_bt/db_bt.dat:4134:0	ff5d39c5	MMT1910 Heavy Machine Gun
+scenario_bt/db_bt.dat:4136:0	2d921d19	$An autonomous machine gun converted from a Mametti$Since it fires automatically while towed by a Mametti,$it excels at rapid, suppressive fire without losing mobility$#―――――――――――――――――――――$Power: (Str + Dex) x 110%  Attribute: Shooting$Range: 150 - 760  "12 shots"$Falloff distance: 550 or more$"Cannot be used at close range" "10% slowdown on use"
+scenario_bt/db_bt.dat:4154:0	4bd7b0f8	Multiple Rocket Launcher "M-8"
+scenario_bt/db_bt.dat:4156:0	b79ea2b3	$#―――――――――――――――――――――$Power: (Str + Dex) x 175%  Attribute: Bombardment$Range: 500 - 1100  "8 shots" Shoot Range: 1400  Straight trajectory$"No consecutive use" "Stops on use" "Penetration"$"Small AoE" "Large knockback" "Silence: 90%"
+scenario_bt/db_bt.dat:4239:0	0482a1fa	Crutz AG Engineering Dept.
+scenario_bt/db_bt.dat:4249:0	0482a1fa	Crutz AG Engineering Dept.
+scenario_bt/db_bt.dat:4256:0	65262fa1	Chief of Staff, Eastern Army, Reconquest Army
+scenario_bt/db_bt.dat:4324:0	16616c91	Reconquest Army Officer
+scenario_bt/db_bt.dat:4349:0	16616c91	Reconquest Army Officer
+scenario_bt/db_bt.dat:4521:0	717d8472	11th Army Infantry Officer
+scenario_bt/db_bt.dat:4535:0	717d8472	11th Army Infantry Officer
+scenario_bt/db_bt.dat:4547:0	c1632907	11th Army Artillery Officer
+scenario_bt/db_bt.dat:4561:0	c1632907	11th Army Artillery Officer
+scenario_bt/db_bt.dat:4573:0	a65e6f8b	Front 11th Army （Trench Unit）
+scenario_bt/db_bt.dat:4584:0	a65e6f8b	Front 11th Army （Trench Unit）
+scenario_bt/db_bt.dat:4597:0	776de4be	Commander of the Licht Hugel Military District
+scenario_bt/db_bt.dat:4612:0	b397c82d	Colonel Millefeuille
+scenario_bt/db_bt.dat:4613:0	c85012fc	Commander, Grande Armee Artillery Regiment
+scenario_bt/db_bt.dat:4628:0	0052af85	Grande Armee "Auerstaedt" Corps
+scenario_bt/db_bt.dat:4639:0	325bbe68	Grande Armee "Castiglione" Corps
+scenario_bt/db_bt.dat:4651:0	a57ba8de	Grande Armee "Berg" Corps
+scenario_bt/db_bt.dat:4662:0	21151a49	Grande Armee "Elchingen" Corps
+scenario_bt/db_bt.dat:4673:0	8bfeb48a	Grande Armee "Istria" Corps
+scenario_bt/db_bt.dat:4684:0	798b314a	Grande Armee "Ragusa" Corps
+scenario_bt/db_bt.dat:4695:0	4ac63db4	Grande Armee "Madrid" Corps
+scenario_bt/db_bt.dat:4706:0	90f5bdbf	Grande Armee "Neuchatel" Corps
+scenario_bt/db_bt.dat:4719:0	2722dd83	Grande Armee "Albufera" Corps
+scenario_bt/db_bt.dat:4733:0	6a13ad19	Grande Armee Soldier
+scenario_bt/db_bt.dat:4739:0	4ce571c9	Hakka Zulu
+scenario_bt/db_bt.dat:4785:0	87a443ca	Marlin Horn
+scenario_bt/db_bt.dat:4802:0	87a443ca	Marlin Horn
+scenario_bt/db_bt.dat:4818:0	e190f0d8	Marlin Dorsal Fin
+scenario_bt/db_bt.dat:4834:0	e190f0d8	Marlin Dorsal Fin
+scenario_bt/db_bt.dat:4850:0	aaf97bf2	Marlin Tail Fin
+scenario_bt/db_bt.dat:4866:0	aaf97bf2	Marlin Tail Fin
+scenario_bt/db_bt.dat:4883:0	0860cc3e	Grande Armee Sentry
+scenario_bt/db_bt.dat:4895:0	1dc94ea8	The Little Corporal
+scenario_bt/db_bt.dat:4898:0	5153b8bd	$Though a commander, he sometimes fights on the very front like a veteran NCO,$and so the rank and file call him this, with affection and trust$#―――――――――――――――――――――$Stats: Str, Agil, Dex, Move +30%$Movement type changed to: Flying
+scenario_bt/db_bt.dat:4910:0	247cc4b9	Woooh!
+scenario_bt/db_bt.dat:4915:0	5aac4dfb	Hakka Warrior
+scenario_bt/db_bt.dat:4947:0	dccd246b	Hakka Warrior （Slinger）
+scenario_bt/db_bt.dat:4993:0	87a443ca	Marlin Horn
+scenario_bt/db_bt.dat:5033:0	e190f0d8	Marlin Dorsal Fin
+scenario_bt/db_bt.dat:5038:0	aaf97bf2	Marlin Tail Fin
+scenario_bt/db_bt.dat:5045:0	aaf97bf2	Marlin Tail Fin
+scenario_bt/db_bt.dat:5054:0	16ce1c5e	Impi Long Spear
+scenario_bt/db_bt.dat:5072:0	08e596cd	Impi Short Spear （Arcing）
+scenario_bt/db_bt.dat:5087:0	78e1f86a	Impi Short Spear （Direct）
+scenario_bt/db_bt.dat:5103:0	299b27c5	Stone Throw
+scenario_bt/db_bt.dat:5164:0	4a6b460b	Haka
+scenario_bt/db_bt.dat:5166:0	f88492ef	$Intimidates the enemy with dancing and chanting$#―――――――――――――――――――――$Power: Str x 1%  $Attribute: Lightning$Range: 400 （targeted ellipse）$"Medium AoE" "Confusion, Panic, Silence: 50%"
+scenario_bt/db_bt.dat:5207:0	4a6b460b	Haka
+scenario_bt/db_bt.dat:5210:0	c39d8acd	$Intimidates the enemy with dancing and chanting$#―――――――――――――――――――――$Power: Str x 1%  $Attribute: Lightning$Range: 400 （targeted ellipse）$"3 shots" "Large AoE" "Confusion, Panic, Silence: 50%" "No consecutive use"
+scenario_bt/db_bt.dat:5219:0	97a71cc0	Iklwa
+scenario_bt/db_bt.dat:5222:0	47bc8ad6	$#―――――――――――――――――――――$Stats: HP, Str, Def, Res, Agil, HP Regen, Move +25%$Resistance: Bombardment +1
+scenario_bt/db_bt.dat:5235:0	abe00d50	Mysterious Power
+scenario_bt/db_bt.dat:5419:0	aca2cecf	Adjutant
+scenario_bt/db_bt.dat:5584:0	65262fa1	Chief of Staff, Eastern Army, Reconquest Army
+scenario_bt/db_bt.dat:5798:0	86229e64	War of Attrition
+scenario_bt/db_bt.dat:5801:0	088d1677	$Even a bottomless swamp$will fill up if you pile enough corpses in it$#―――――――――――――――――――――$Stats: HP +12000, Def and Res +300
+scenario_bt/db_bt.dat:5814:0	94938cee	Fighting Like a Lion
+scenario_bt/db_bt.dat:5816:0	1564e1ee	$$#―――――――――――――――――――――$Power: (Str + Dex) x 75%  Attribute: Infantry Melee$Range: 350$"200 hits" "No consecutive use" "Large AoE"
+scenario_bt/db_bt.dat:5823:0	7f9cc414	Your Majesty...!!!
+scenario_bt/db_bt.dat:5824:0	7f9cc414	Your Majesty...!!!
+scenario_bt/db_bt.dat:5825:0	0c51fea2	Out of the way! Move! Get outta my way!!
+scenario_bt/db_bt.dat:5826:0	0c51fea2	Out of the way! Move! Get outta my way!!
+scenario_bt/db_bt.dat:5827:0	5e8990bd	For His Majesty!!!
+scenario_bt/db_bt.dat:5828:0	5e8990bd	For His Majesty!!!
+scenario_bt/db_bt.dat:5829:0	ed8ea0e1	Shaaaah!!!!!
+scenario_bt/db_bt.dat:5830:0	ed8ea0e1	Shaaaah!!!!!
+scenario_bt/db_bt.dat:5831:0	92ffd647	O gods! Bless my sword!!
+scenario_bt/db_bt.dat:5832:0	92ffd647	O gods! Bless my sword!!
+scenario_bt/db_bt.dat:5833:0	869d5dd7	Behold the power of a true chief!!
+scenario_bt/db_bt.dat:5834:0	869d5dd7	Behold the power of a true chief!!
+scenario_bt/db_bt.dat:5990:0	19053722	Search & Destroy
+scenario_bt/db_bt.dat:5991:0	db2b773c	$$#―――――――――――――――――――――$Summon: Mametti x96$"Targeted" "Stops on use"
+scenario_bt/db_bt.dat:6044:0	37ec3c46	High Boost
+scenario_bt/db_bt.dat:6057:0	fc0920cb	You Ain't Getting Away This Time
+scenario_bt/db_bt.dat:6122:0	049f3a37	Imperial Household Adviser
+scenario_bt/db_bt.dat:6180:0	bbbc2ac5	Forward Base
+scenario_bt/db_bt.dat:6189:0	bbbc2ac5	Forward Base
+scenario_bt/db_bt.dat:6198:0	bbbc2ac5	Forward Base
+scenario_bt/db_bt.dat:6236:0	5eab5c58	Paladin of Sylvegetables
+scenario_bt/db_bt.dat:6246:0	5eab5c58	Paladin of Sylvegetables
+scenario_bt/db_bt.dat:6256:0	5eab5c58	Paladin of Sylvegetables
+scenario_bt/db_bt.dat:6266:0	9f5181df	Bishop of Evangelization
+scenario_bt/db_bt.dat:6276:0	9f5181df	Bishop of Evangelization
+scenario_bt/db_bt.dat:6286:0	9f5181df	Bishop of Evangelization
+scenario_bt/db_bt.dat:6304:0	d39a42ae	Anti-Imperial Guerrilla
+scenario_bt/db_bt.dat:6447:0	4f43ab85	Imperial Officer
+scenario_bt/db_bt.dat:6453:0	5eab5c58	Paladin of Sylvegetables
