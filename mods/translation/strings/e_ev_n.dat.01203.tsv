@@ -54,9 +54,7 @@ e_ev_n.dat:7666:0	8d958eba	And if you take one alive,$examine it thoroughly, dis
 e_ev_n.dat:7669:0	063f29a0	I want to be dissected by my lady too!$Waffle waffle!
 e_ev_n.dat:7672:0	a17ada28	Good grief...
 e_ev_n.dat:7695:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
-e_ev_n.dat:7696:0	bbc84469	Residents and merchant ships in the area appear to have suffered heavy damage!
 e_ev_n.dat:7799:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
-e_ev_n.dat:7800:0	bbc84469	Residents and merchant ships in the area appear to have suffered heavy damage!
 e_ev_n.dat:7893:0	9982d7ed	Event: Trend Is Surrendered
 e_ev_n.dat:7899:0	af4233af	View the event?
 e_ev_n.dat:7928:0	9cbf8976	Tulip derivatives are HOT right now!!
@@ -107,11 +105,9 @@ e_ev_n.dat:8066:0	04015be9	Some say the price surge began when bulbs bred for be
 e_ev_n.dat:8067:0	c31ec2ea	...others that speculators who spotted the craze cornered$the market expecting a rise - nobody knows for sure...
 e_ev_n.dat:8068:0	2c503385	Either way, it is a fact that a rumor spread among the common folk$that tulip trading could make you a fortune overnight...
 e_ev_n.dat:8069:0	bc801ad7	...and it is said there is no doubt that this created a huge demand$for tulip bulbs, sending prices through the roof.
-e_ev_n.dat:8072:0	08f7895c	Moreover, these deals were mostly done not with real goods, but with notes.
 e_ev_n.dat:8073:0	5c1c360c	Pay next year, have a dealer hand over the bulbs for you,$trade the right to buy bulbs at 400 apiece three months from now...
 e_ev_n.dat:8074:0	1bac69f4	Even the payments were secured on furniture or land,$or on the right to collect debts from so-and-so...
 e_ev_n.dat:8075:0	8f05c36b	As these paper notes passed through hand after hand,$nobody could tell anymore who was creditor and who was debtor,$or how anything would actually be paid.
-e_ev_n.dat:8078:0	f7b51514	As prices skyrocketed this way, the enthusiasts$who simply wanted tulip flowers grew sick of the absurd prices$and stopped buying bulbs.
 e_ev_n.dat:8079:0	0e4edbb8	The real demand had vanished where the common folk could not see.
 e_ev_n.dat:8080:0	4e9d0a18	At the same time, the Alliance leadership, taking the situation seriously,$finally stepped into the market to bring prices down and cool things off.
 e_ev_n.dat:8089:0	8f0607fd	Now that it's come this far, we really have to rein it in...
@@ -522,11 +518,8 @@ e_ev_n.dat:9916:0	f4adaa04	O great god Kukatachi...$forgive this man his sins...
 e_ev_n.dat:9919:0	cc8b64ab	Heeelp meee!!!
 e_ev_n.dat:9921:0	0e14b29b	Waah! Waaaah! Uwaraba!!!!
 e_ev_n.dat:9936:0	c560449b	From this day on, a large-scale purge of bureaucrats began within the Empire.
-e_ev_n.dat:9937:0	aa294035	Its targets were mainly veteran officers and bureaucrats$from the old landlord families predating the Empire's expansion...
 e_ev_n.dat:9938:0	41776248	...particularly those who blatantly mixed public and private affairs$and abused their power most corruptly.
-e_ev_n.dat:9941:0	066b7ce0	They numbered one hundred and fifty-six,$and the inclusion of the sitting Minister of Welfare$stunned almost every imperial subject...
 e_ev_n.dat:9942:0	93acce1f	...and, as a demonstration of the Emperor's convictions,$terrified serving officers and bureaucrats and tightened discipline greatly.
-e_ev_n.dat:9943:0	1c7263c5	At the same time, the people's anger at corruption was soothed,$and their faith in the Emperor's ability to govern grew further.
 e_ev_n.dat:9944:0	3e2927e8	After this incident, not a single notable case$of corruption among senior officials or officers in the Empire$was recorded for decades...
 e_ev_n.dat:9947:0	ab615133	――Sadly, nobody felt sorry for the poor Minister of Welfare.
 e_ev_n.dat:9948:0	4c0d2852	It cannot be helped...
@@ -637,7 +630,6 @@ e_ev_n.dat:10326:0	16be8561	The Unionists pursued a policy of keeping the masses
 e_ev_n.dat:10329:0	fe3a2596	At the center of this problem was the very medicine that had led$the Living Goddess, back when she was a doctor, to found the poorhouse.
 e_ev_n.dat:10330:0	43e0b39c	The Association's greatest Achilles' heel: Happinetare.
 e_ev_n.dat:10331:0	c76f3129	It had dramatically lowered mortality in the northeast, infant mortality above all,$but the euphoria it brought made it extremely addictive,$and an overdose could be fatal.
-e_ev_n.dat:10332:0	b0ee582f	The rural poor who made up over ninety percent of the Association$had joined out of discontent with poverty and political chaos,$and depended on the Association, their savior, body and soul...
 e_ev_n.dat:10333:0	12bc1f9a	...and their weakness, their longing to be happy, was easily exploited.
 e_ev_n.dat:10334:0	601d32a5	Through the schemes of the Unionists, who monopolized the rights to make Happinetare,$the number of drug addicts under the Association's rule kept growing.
 e_ev_n.dat:10337:0	713739ae	――Archiepiscopal See of Az Gooza, Guest of Honor's Room
@@ -719,10 +711,8 @@ e_ev_n.dat:10698:0	6eacfb0a	The Empire has announced it is cutting off support f
 e_ev_n.dat:10699:0	7360f8f9	The alliance between the Empire and the Unionists has been dissolved
 e_ev_n.dat:10700:0	d6802913	The Empire and the Republic of Mekada have formed a 10-turn alliance
 e_ev_n.dat:10718:0	e6c6cfe5	The Unionists have been destroyed, and the northeast is stable once more!
-e_ev_n.dat:10719:0	ac22730e	As a republic, the northeast will grow, slowly but surely,$into a nation-state.
 e_ev_n.dat:10720:0	142685bc	The Association's Unionists have been abolished
 e_ev_n.dat:10730:0	c3abf533	The civil war in the northeast has ended with the destruction of the Unionists.
-e_ev_n.dat:10731:0	ac22730e	As a republic, the northeast will grow, slowly but surely,$into a nation-state.
 e_ev_n.dat:10732:0	d9625b68	The Association's Unionists have been destroyed
 e_ev_n.dat:10784:0	ed2702e0	Event: [Breaking] Mr. Fuerem Announces Run for Senate
 e_ev_n.dat:10790:0	af4233af	View the event?
@@ -949,7 +939,6 @@ e_ev_n.dat:11862:0	3ab47491	Ever since they invaded this continent - going so fa
 e_ev_n.dat:11863:0	d7b0bc04	The same went for warfare. Even in this age, when the guns they had brought$had developed in their own way on this continent$and come to outweigh cavalry militarily...
 e_ev_n.dat:11864:0	da050f24	...the Furstentum Rottergum still built its army$mainly around mounted shooting.
 e_ev_n.dat:11867:0	0921a849	Even setting that aside,$the Werther's love of horses was extraordinary...
-e_ev_n.dat:11868:0	cc4b1055	...and even in these gloomy times since the war began,$what soothed people's hearts was, once again, a horse pastime――
 e_ev_n.dat:11869:0	9d19eb35	Namely, horse racing.
 e_ev_n.dat:11878:0	881b2018	Hm...?
 e_ev_n.dat:11881:0	8a613d46	Oh, General Zeus, you're here too?
@@ -965,7 +954,6 @@ e_ev_n.dat:11900:0	55188c53	It was this legal competition that resolved them.
 e_ev_n.dat:11903:0	b49259f0	The previous Margrave of Rottergum exploited the Werther's love of horses,$making the quality of the warhorses they bred a matter of tribal honor...
 e_ev_n.dat:11904:0	c01119a3	...and then had them compete in public.
 e_ev_n.dat:11905:0	76dd15a8	Armed clashes between the tribes dropped dramatically.
-e_ev_n.dat:11906:0	46e3a380	The races were also used to select good warhorses,$so the Margrave's officers took great interest and attended often...
 e_ev_n.dat:11907:0	80e57459	...which encouraged contact between soldiers and tribesmen who had disliked the army.
 e_ev_n.dat:11908:0	050b826c	On top of that, as always with gambling, the house always won,$so it had become an indispensable institution for the Furstentum.
 e_ev_n.dat:11917:0	1b43a8c2	Well, the entries are all in.$Splendid, splendid.

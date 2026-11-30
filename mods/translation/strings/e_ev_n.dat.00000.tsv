@@ -84,7 +84,6 @@ e_ev_n.dat:2781:0	986344ff	That means taking on some risk...
 e_ev_n.dat:2784:0	87fe3406	...Well, I doubt they'll do anything as reckless as you.
 e_ev_n.dat:2787:0	56a34a70	Heh, I suppose not.
 e_ev_n.dat:2788:0	effe3079	Well then, shall we go?
-e_ev_n.dat:2797:0	922a2166	After war broke out, Parliament brought the surrounding neutral$cities under its banner, expanded its domain,$and came into contact with the territory of the Folk of Sin-Ei.
 e_ev_n.dat:2798:0	69dd64a6	Near the point of contact, Parliament deployed forces$on a scale that could easily be taken as intimidation.
 e_ev_n.dat:2799:0	1053fe8a	The Folk of Sin-Ei were not a warlike people, but even they$grew wary of this, and through a formal diplomatic channel,$a rare thing for them, they asked Parliament to explain.
 e_ev_n.dat:2800:0	0a7d52f2	In response, Parliament dispatched an unarmed envoy.
@@ -153,7 +152,6 @@ e_ev_n.dat:3033:0	0e6ca188	Event: An Answer to Violence
 e_ev_n.dat:3039:0	af4233af	View the event?
 e_ev_n.dat:3065:0	33fcc5c3	Through Parliament's diplomacy,$the Republic of Rizca has been annexed.
 e_ev_n.dat:3066:0	37563825	From this point on, Parliament has declared a transition$to a federation of multiple peoples and states.
-e_ev_n.dat:3088:0	6cca16b6	Parliament, which began expanding into the surrounding regions$the moment war broke out, had established control$over the entire Davoi Oak Mountains.
 e_ev_n.dat:3089:0	d5e9c8c0	Its expansion was breathtakingly fast, and in no time$its borders touched those of the Republic of Rizca.
 e_ev_n.dat:3090:0	c232ff43	Parliament's leadership then proposed talks to the Republic of Rizca.$At first, these talks were merely a proposal to fix the border.
 e_ev_n.dat:3091:0	6be164ed	But the many circumstances surrounding these talks$would come to decide the fate of the Republic of Rizca...
@@ -243,7 +241,6 @@ e_ev_n.dat:3346:0	801b4039	We must cast off old ties and widen the circle$of mut
 e_ev_n.dat:3347:0	69ac43c8	I believe that achieving harmony among all independent$peoples is the duty of all of us who live in this age.
 e_ev_n.dat:3357:0	f84d3a1f	Public opinion in the Republic was at first in uproar over$the annexation, but it was calmed by a speech from Potazudski,$the Republic's founding father.
 e_ev_n.dat:3358:0	56b8cb30	Concrete measures were laid out for the deadlocked economy$and social security, and most citizens supported them.
-e_ev_n.dat:3359:0	acdf7b7d	It helped that most of the Republic's citizens were refugees$to begin with, and had little attachment to the land.
 e_ev_n.dat:3360:0	851e0f77	Meanwhile, the Emigrant Brotherhood, which had pushed hard for$social security, shrank after its leader Heartop went "missing".
 e_ev_n.dat:3361:0	bc756529	Now able to work in places like Teas Water and the trading cities$along the Kandas River, which the Republic alone could never offer,$the former refugees spread out across the land in search of jobs.
 e_ev_n.dat:3364:0	bb2bc55c	And so the Republic of Rizca joined the Federation largely$in peace, becoming one of its most important member states...
@@ -251,7 +248,6 @@ e_ev_n.dat:3407:0	6468c201	The Republic of Rizca has been annexed by Parliament.
 e_ev_n.dat:3408:0	37563825	From this point on, Parliament has declared a transition$to a federation of multiple peoples and states.
 e_ev_n.dat:3441:0	0bfb4d86	Event: Hypotheses Non Fingo
 e_ev_n.dat:3447:0	af4233af	View the event?
-e_ev_n.dat:3474:0	60edf2f0	Having moved to its new regime, the Hawnmer Parliament$faced one problem.
 e_ev_n.dat:3475:0	7de531dc	――A shortage of talent.
 e_ev_n.dat:3478:0	3d2a46f9	The reformists' move to grant the young new Representative sweeping$reform powers had also toppled the veteran bureaucrats$who held sway until just recently.
 e_ev_n.dat:3479:0	9abb9b8a	Effective as it was for "social reform", this move also meant$losing the very people who had been running the government.
@@ -483,7 +479,6 @@ e_ev_n.dat:4229:0	590b4d6b	For a time, the treaty put relations with Bourbon,$th
 e_ev_n.dat:4230:0	69112ca1	...but thanks to tenacious diplomacy by Potazudski and others,$relations between the two nations were kept from souring.
 e_ev_n.dat:4233:0	354b8552	Just as the Director of the Mint predicted, Parliament$reaped great economic and diplomatic benefits.
 e_ev_n.dat:4234:0	e305ef03	The idea of shipping the Sycho Sea's crab resources$to the southern regions was truly pioneering...
-e_ev_n.dat:4235:0	101b37bf	...and Bourbon, as the transit point, welcomed it too,$expecting new opportunities in intermediary trade.
 e_ev_n.dat:4238:0	b36a47d5	This achievement earned Oisaac talk of a bonus and promotion, but...
 e_ev_n.dat:4239:0	40f2db9f	as if her eloquence the other day had been a lie,$she went right back to being a cranky hermit.
 e_ev_n.dat:4248:0	493ed30d	Hmm hmm hmm hmmm♪
@@ -645,11 +640,9 @@ e_ev_n.dat:4947:0	9fbfb168	Event: Crystal Dusk
 e_ev_n.dat:4953:0	af4233af	View the event?
 e_ev_n.dat:4986:0	9fbfb168	Event: Crystal Dusk
 e_ev_n.dat:4992:0	af4233af	View the event?
-e_ev_n.dat:5017:0	2154c089	Ozakki, a great city that prospered as the breadbasket$of the southern plains, was reduced to scorched earth$by the merciless Dourill rocket artillery.
 e_ev_n.dat:5018:0	d09e1050	Under the occupation policy of the military-industrial complex$behind the Front, the industrial and farming areas along$the rivers and coast were seized intact, but...
 e_ev_n.dat:5019:0	98d28c12	...the residential districts within the walls of the capital, Ozakki,$were thoroughly destroyed, partly as a warning to others.
 e_ev_n.dat:5020:0	c971b07d	Some criticized the Rocket Army HQ for going too far,$but they were only ever a minority...
-e_ev_n.dat:5021:0	2a64aa00	The Front's leaders were busy getting worked up over$calculating how to redistribute the people, goods and money.
 e_ev_n.dat:5024:0	9fb1852b	The early fear of a counterattack by the Margrave's army to retake$the capital also proved groundless, since that army had promptly$abandoned its people and withdrawn.
 e_ev_n.dat:5025:0	8c12d66f	The leadership judged this a result of turning Ozakki into scorched earth.
 e_ev_n.dat:5026:0	25308829	For if the Margrave of Rottergum was as calculating a man$as rumored, he would hardly risk enormous losses$just to win back a pile of rubble.
@@ -730,7 +723,6 @@ e_ev_n.dat:5219:0	c4290a27	Silence. This is nothing but a whim.
 e_ev_n.dat:5220:0	8b2cd630	Understand?$Don't you get any funny ideas.
 e_ev_n.dat:5223:0	468f19f2	I know, I know.
 e_ev_n.dat:5282:0	b10ef851	It was a tidy little room.
-e_ev_n.dat:5283:0	0c81ef9f	The faded, reused tea leaves spoke of a hard life,$but the room, poor as it was, was neat and orderly,$and the handmade locket on the shelf even had a touch of class.
 e_ev_n.dat:5284:0	9ecf2f41	She couldn't help comparing it to her own room,$buried in paperwork and trash.
 e_ev_n.dat:5289:0	765f1030	What's...?
 e_ev_n.dat:5293:0	fc00129b	...Ah...
@@ -771,7 +763,6 @@ e_ev_n.dat:5476:0	653dc6f6	The business leaders in charge of infrastructure proj
 e_ev_n.dat:5477:0	ba976762	Occupation policies had always been utterly brutal,$and the Werthers in the occupied lands naturally braced for the worst.
 e_ev_n.dat:5478:0	b5083310	But in fact, though scorched-earth tactics were used in the fighting,$the areas packed with key industries had been seized almost intact...
 e_ev_n.dat:5479:0	3d61d48c	...and anyone who moved to those industrial zones$was guaranteed a livelihood.
-e_ev_n.dat:5480:0	0e2852a4	The jobs there offered no freedom of choice,$but on average they paid better than ever before...
 e_ev_n.dat:5481:0	2fab64c8	And above all, the "winning over" and "re-education" were thorough.
 e_ev_n.dat:5490:0	302850e4	Weee buiiild?
 e_ev_n.dat:5493:0	c7c9e7be	Yes, we build! Hurry up!
@@ -779,7 +770,6 @@ e_ev_n.dat:5494:0	86e828ea	Whoever finishes their assigned work fastest and most
 e_ev_n.dat:5495:0	c18fb456	But whoever makes the least progress$writes a hundred-page essay on their dreams!
 e_ev_n.dat:5496:0	9906212b	Come on! Keep at it, keep at it!
 e_ev_n.dat:5505:0	c33dea47	...After this sort of education went on for a while,$the quality of the work ethic shot up.
-e_ev_n.dat:5506:0	ad9e686e	Idleness and not working became vices, and losing your job for$your own reasons, even briefly, came to be seen as a betrayal$of your comrades and your country.
 e_ev_n.dat:5507:0	a6b3a5e0	Productivity in the occupied areas soared,$and the Front's industrial groups got very fat wallets.
 e_ev_n.dat:5516:0	ee6ab6d5	Ihihihihi! Cha-ching, cha-ching!!
 e_ev_n.dat:5517:0	81ec40d1	Wads of cash smell so good~ *sniff sniff*
@@ -840,10 +830,8 @@ e_ev_n.dat:5849:0	9c79bd57	Same every year, but Sis sure is childish...
 e_ev_n.dat:5850:0	d7464f95	Oh, that guy moves well.$Put him on the recruiting list for the select infantry!
 e_ev_n.dat:5851:0	23607362	Pretty good harvest this year!
 e_ev_n.dat:5852:0	d6184aab	Gonna be worth putting these rookies through the wringer!$Hah-hah!!
-e_ev_n.dat:5861:0	36b4a327	Admittedly, many intellectuals and cultural figures abroad$frown on this festival as "barbaric"...
 e_ev_n.dat:5862:0	6962b599	...but there are two major grounds for its usefulness.
 e_ev_n.dat:5863:0	f8fee6bc	One is crime statistics.$Murders driven by grudges are astonishingly rare in Front territory,$the lowest figure of any nation.
-e_ev_n.dat:5864:0	28b6dd09	The other is the selection of elite soldiers.$High combat ability is the very makings of a fine soldier.
 e_ev_n.dat:5865:0	ea185633	In fact, the Dourill foreign legion often recruited$those who distinguished themselves at this festival.
 e_ev_n.dat:5866:0	d66cf8c1	These proofs were enough to silence the critics.
 e_ev_n.dat:5875:0	9c3dd942	............（Ugh~ so boring）

@@ -204,8 +204,6 @@ e_ev_n.dat:13408:0	b00b16ba	I shall have to assign you all additional training..
 e_ev_n.dat:13411:0	08d42bbc	Yes, siiir!!!
 e_ev_n.dat:13421:0	d045581e	Thus began the construction of the Cathedral of Az Gooza.
 e_ev_n.dat:13422:0	6ebbfb99	For its foundation, they reused a temple$that had been abandoned mid-construction for lack of funds.
-e_ev_n.dat:13423:0	d33a92e3	Most remarkable was its height: at some 160m it was a towering structure,$unprecedented in size for a religious building, and the tallest$in the world at the time, other buildings included.
-e_ev_n.dat:13424:0	b2dfaaa7	About a year and a half after work began, with the exterior$nearly finished save the interior, a grand consecration Mass$was held, showing that the National Church was alive and well.
 e_ev_n.dat:13425:0	4f8188be	The interior was renovated again and again in later years,$evolving into a building hailed as the pinnacle of church art.
 e_ev_n.dat:13426:0	36052d28	This cathedral would long symbolize the rising authority of the Church,$and greatly enhanced the legitimacy of the Calbenists――
 e_ev_n.dat:13450:0	19691f25	Construction of the cathedral has begun!$The main structure is scheduled for completion in 4 turns!
@@ -233,7 +231,6 @@ e_ev_n.dat:13615:0	9ececfae	Behind the sect's rapid rise$lay practical reasons s
 e_ev_n.dat:13624:0	b3c71c23	...Incidentally, Calbenist doctrine is reviewed$at councils of missionary elders held several times a year.
 e_ev_n.dat:13625:0	32559d82	Doctrine may be changed, but leaving interpretation to individuals$would let the gods be used as a mere convenience for humans.$(In the past, the old guard had in fact staged heresy trials to purge rivals)
 e_ev_n.dat:13626:0	d2ab2c80	So interpretations of doctrine are reviewed$through group debate among those in the sect$most outstanding in faith and preaching.
-e_ev_n.dat:13627:0	59f892fa	Regardless of rank or wealth, they are chosen$by the nomination and trust of all the faithful.
 e_ev_n.dat:13628:0	e17c47ae	This also guarantees the sect's ability to police itself.
 e_ev_n.dat:13637:0	de22a124	――Now then...
 e_ev_n.dat:13639:0	62b06558	This term, too, the missionary elders held their regular review,$and a heated debate over revising doctrine was under way...
@@ -324,7 +321,6 @@ e_ev_n.dat:14012:0	ba4c6bae	Birkul has changed class to Archnight!
 e_ev_n.dat:14013:0	e54f1efd	Birkul has learned$the skill "Seitengraaat"!
 e_ev_n.dat:14040:0	78fc721f	Event: Shrines and Temples, Built and Built
 e_ev_n.dat:14046:0	af4233af	View this event?
-e_ev_n.dat:14094:0	8a420005	While showing an inhuman face to all but its own faithful,$the Church's old guard steadily grew in influence on the continent.
 e_ev_n.dat:14095:0	54be561c	And when it came to hold vast territories under direct Church rule,$centered on the northwest...
 e_ev_n.dat:14096:0	6e8976c5	...Cardinal Vichy handed down a certain holy decision.
 e_ev_n.dat:14105:0	b5e83143	――Cardinal's territory, Plank Bridge Cathedral
@@ -424,13 +420,11 @@ e_ev_n.dat:14488:0	98f56cb8	Naturally, the Church side refused such an unreasona
 e_ev_n.dat:14489:0	58f12335	Enraged by the Church's response, the military police$slaughtered every believer present.
 e_ev_n.dat:14498:0	12c99a93	Some background knowledge is needed to understand this incident.
 e_ev_n.dat:14499:0	01ff9d6c	Shortly after the war broke out, the revolutionary government$held an event called the "Worship of Reason."
-e_ev_n.dat:14500:0	3afd32c5	They declared that the only way to save the people was to cast off$old superstitions and baseless authority, and to establish a fair regime$under a rational, open assembly founded on liberty, equality and fraternity.
 e_ev_n.dat:14501:0	9b5c4573	Therefore, under revolutionary rule, all superstition and religious$authority would be rejected as enemies that lead minds astray.
 e_ev_n.dat:14502:0	48763825	Following the Empire of Toheart, it set out the principle of separating$church and state――a historically valuable political statement, but...
 e_ev_n.dat:14503:0	2a32f08f	...in essence, it was mere political theater$to keep the National Church in check.
 e_ev_n.dat:14512:0	7054f738	But when some uneducated yet fervent revolutionaries took it at face value,$events drifted far from what the government's leaders intended.
 e_ev_n.dat:14513:0	5868fa5e	They raided temples within revolutionary territory,$threatening or burning them under the banner of "Reason."
-e_ev_n.dat:14514:0	b0afb204	The "Holy Day Massacre" was likewise$a rampage by one such radical sect.
 e_ev_n.dat:14515:0	00eb1a0e	They believed that for the sake of "realizing the revolution"$all their actions were justified, and the masses were bound to support them.
 e_ev_n.dat:14524:0	9f52d9bc	But even many of the masses swept up in revolutionary fervor$frowned upon this incident.
 e_ev_n.dat:14525:0	0f3171b3	They certainly hated the authority that symbolized the old order,$but at this point they did not hate all authority unconditionally.
@@ -474,10 +468,8 @@ e_ev_n.dat:14602:0	6cf15846	(Maybe things are getting a little interesting?)
 e_ev_n.dat:14612:0	01b3fe49	On hearing of the incident, the revolutionary leadership acted at once.
 e_ev_n.dat:14613:0	fc7894d0	The unit that attacked the temple was purged in the name of "self-criticism."$The leadership stressed it was a rogue act, not the government's orders.
 e_ev_n.dat:14614:0	e6a03859	To calm public opinion, the revolutionary government$abandoned its ideals and pandered to the masses.
-e_ev_n.dat:14615:0	6e323a3b	In the end, this political judgment would weaken the revolutionary government's leadership.
 e_ev_n.dat:14618:0	da396afe	Thus saddled with a great Achilles' heel――$"the mood of the masses"――the revolutionary government$rapidly lost its political stability.
 e_ev_n.dat:14619:0	8f95de2c	It was already only a matter of time before this rift$surfaced as an even greater political problem...
-e_ev_n.dat:14628:0	4de695dc	...In the end, this incident became a major turning point of the revolution.
 e_ev_n.dat:14629:0	f9117822	For justifying atrocities with revolutionary ideology radicalized the revolution$and pushed the masses toward violence.
 e_ev_n.dat:14630:0	76a7cebb	Having found an outlet for their frustration in violence against$counter-revolutionaries, the masses escalated their attacks on anyone they disliked...
 e_ev_n.dat:14652:0	43dbcca5	The soldiers involved in the "Holy Day Massacre" have been punished.
@@ -530,8 +522,6 @@ e_ev_n.dat:14839:0	590a3281	The food that people need is as sacred as life itsel
 e_ev_n.dat:14840:0	ddbacae3	However!!
 e_ev_n.dat:14841:0	e05050fd	At present, to protect the revolution from counter-revolutionaries at home and abroad,$strengthening and maintaining the People's Assembly Army is clearly the top priority!
 e_ev_n.dat:14842:0	f6166b91	For now, that is the best choice for preserving life!!
-e_ev_n.dat:14847:0	8ef2496c	The wishy-washy Pakila put troops and war funds first, and in exchange$for allowing land division he expanded conscription and reinstated the land tax,$an extremely half-baked answer.
-e_ev_n.dat:14848:0	17dc7777	This statement split even people of the same class$cleanly into supporters and opponents.
 e_ev_n.dat:14849:0	57123fdf	Those who called it a realistic judgment and those disillusioned$with the government argued from their positions, and the rift deepened.
 e_ev_n.dat:14858:0	cdfdf433	Within a few months, the conflict exploded$into a rebellion by opponents of the revolutionary government.
 e_ev_n.dat:14859:0	0ccb901a	At first it was little more than the poor, stirred up$by the "Red Priests," chanting slogans...
@@ -540,7 +530,6 @@ e_ev_n.dat:14861:0	515e4d7a	With "Take back the revolution!" as their rallying c
 e_ev_n.dat:14862:0	1127cf26	Striking while the main forces were posted on the border for the war$with the Royalists, the rebels took the area around Geeokubo as well.
 e_ev_n.dat:14863:0	1ea4a5bc	And so the rift between the revolution's ideals and reality$was gradually coming to the surface...
 e_ev_n.dat:14883:0	b8c782e2	The rebels have seized the area around Geeokubo!$To protect the revolution, we must purge them as soon as possible!
-e_ev_n.dat:14884:0	3ace3583	Also, some groups have turned against us over this statement,$and we can no longer hire [Horseman] or [Pai Thrower] units!
 e_ev_n.dat:14885:0	28d6e6aa	But the morale of the People's Assembly Army that backs us is rising!$No problem at all!! Long live the revolution!
 e_ev_n.dat:14888:0	1f487713	The area around Geeokubo has fallen to the rebels
 e_ev_n.dat:14889:0	f5ed677a	[Horseman] and [Pai Thrower] can no longer become leaders$(existing leaders can still replenish them)
@@ -630,7 +619,6 @@ e_ev_n.dat:15358:0	26d11fdf	While the Brigade was small,$looting merchant ships 
 e_ev_n.dat:15359:0	59315a88	Rather than go to the trouble of making things,$it was quicker to just rob passersby.
 e_ev_n.dat:15362:0	1152bfcc	But as the Brigade grew,$that alone could no longer keep the organization running.
 e_ev_n.dat:15363:0	a65f209d	At this point the Brigade was no longer just a band of pirates.$It had to take on the role of a government$to bring Timber Island closer to self-sufficiency.
-e_ev_n.dat:15364:0	77f91b21	And so the boss and the pirate leadership$finally had to carry out an industrial revolution on the island.
 e_ev_n.dat:15373:0	351891b0	――Timber Island, Destiny Mayharm, the docks
 e_ev_n.dat:15376:0	f33ac00b	This household's gotten pretty fat around the middle lately.
 e_ev_n.dat:15377:0	a54f6469	About time we found the island a way to put food on the table...
@@ -773,7 +761,6 @@ e_ev_n.dat:15790:0	0a89818a	It's a play on the distilling method and the soaring
 e_ev_n.dat:15793:0	7c68ab93	Very well. I expect great things.
 e_ev_n.dat:15794:0	21f8fc03	Now then, once more――a toast to the Family's future!
 e_ev_n.dat:15803:0	48d66299	"Jet Stream Spiced Rum"――JSSR for short――$became explosively popular on the black market for its taste and quality.$(The catchy name was partly why, too)
-e_ev_n.dat:15804:0	988ee484	Rum was rare on the continent to begin with, and being stronger than beer,$it got you drunk easily...
 e_ev_n.dat:15805:0	56100b40	Together with the island's cigars, it won high praise among outlaws,$and gradually spread as a luxury among soldiers of every nation.
 e_ev_n.dat:15806:0	2be6c2a3	As it spread, nations lifted their restrictions to sell it officially,$and signed formal contracts with the trading company that fronted for the Brigade.
 e_ev_n.dat:15807:0	162cb420	And so the industrialization of Timber Island was achieved.
@@ -922,7 +909,6 @@ e_ev_n.dat:16346:0	ff0c2b2a	Shall we kill 'em?
 e_ev_n.dat:16349:0	2b54a5e7	Let's kill 'em, let's kill 'em! Hey heeey!!
 e_ev_n.dat:16358:0	174b22d4	A few weeks later, an unknown, bizarre disease broke out$simultaneously all across the continent.
 e_ev_n.dat:16359:0	add59735	The infected went delirious and attacked those around them,$who were then infected too... the worst pandemic imaginable.
-e_ev_n.dat:16360:0	8f461876	The leaders of every nation held emergency talks$and launched a joint international response team.
 e_ev_n.dat:16361:0	7e22970f	They agreed to work together on containment,$but even the worst case――extinction of the continent's people――was considered...
 e_ev_n.dat:16370:0	56ca2724	But the crisis ended surprisingly quickly.
 e_ev_n.dat:16371:0	070da8bc	About two months after the outbreak...
@@ -944,7 +930,6 @@ e_ev_n.dat:16435:0	25cfdbb2	Useless!
 e_ev_n.dat:16436:0	2e2b0951	Figures, weapons where you don't get your own hands dirty are no good!
 e_ev_n.dat:16437:0	eb0cad03	Stuff that goes boom is the best!
 e_ev_n.dat:16459:0	9c2aed62	Our bioterrorism has succeeded$in drastically reducing the forces of every nation on the continent!
-e_ev_n.dat:16460:0	ec0f94f2	Don't feel down just because the boss scolded you$for being tasteless, Comrade Emma!
 e_ev_n.dat:16461:0	ba9ea31a	The continent-wide pandemic$has caused heavy casualties
 e_ev_n.dat:16510:0	83d92e00	Event: Life by the Frozen Sea
 e_ev_n.dat:16516:0	af4233af	View this event?
@@ -1036,11 +1021,9 @@ e_ev_n.dat:16794:0	fa5db7ae	Aibocs has entered the service of the Republic of Ri
 e_ev_n.dat:16795:0	16eb07ef	She was, of course, made to follow the dress code upon joining
 e_ev_n.dat:16834:0	332ea8e8	Event: Pure White Powder
 e_ev_n.dat:16840:0	af4233af	View this event?
-e_ev_n.dat:16866:0	878c2bcd	Having repelled its neighbors' invasions and greatly expanded its territory,$the Republic of Rizca devoted its abundant manpower to agriculture$and grew into one of the continent's leading farming nations.
 e_ev_n.dat:16867:0	f9b0ae04	Above all, its know-how in terracing mountain slopes into farmland,$making effective use of the surrounding highlands, was a huge asset...
 e_ev_n.dat:16868:0	e7a7593a	It completely solved the feared problems of jobs and welfare for the influx$of refugees... and above all, the problem of food shortages.
 e_ev_n.dat:16869:0	13c46433	Potazudski's skill at domestic affairs drew attention from every nation,$and some even sought to import his agricultural know-how.
-e_ev_n.dat:16872:0	83a52311	But meanwhile, a new problem had arisen...
 e_ev_n.dat:16881:0	a166b686	――Republic, Meyer's residence, dining room
 e_ev_n.dat:16884:0	cd7cbc5e	Potato potato potato corn potato potato corn!$Potato corn potato potato potato potato corn!!!
 e_ev_n.dat:16886:0	e53d4e2c	Grrrr!! I want rice! I want a big lump of sugar!$I want unhealthy, greasy, dripping meat!!!
@@ -1098,7 +1081,6 @@ e_ev_n.dat:17004:0	9e794890	Alongside that, please also encourage$planting a wid
 e_ev_n.dat:17005:0	89893e63	Let us look forward to the results.
 e_ev_n.dat:17014:0	9f8de90c	The "starch" developed as a by-product of this space program$would later be used in all kinds of processed food, transforming the food situation.
 e_ev_n.dat:17015:0	063dfc1f	It could also be put to industrial uses such as materials development,$and greatly influenced the Republic's scientific progress.
-e_ev_n.dat:17016:0	5d643400	At this point, though, it was mainly used for preserved food and feed.$By raising the productivity of beef cattle and chickens, it brought$meat, cheese and egg dishes to tables across the nation.
 e_ev_n.dat:17017:0	5bd78a62	Thus the Republic of Rizca solved its food and happiness problems,$freeing itself of worries at home on its way to becoming a great power.
 e_ev_n.dat:17018:0	24b4eecb	Truly, "an army marches on its stomach."
 e_ev_n.dat:17023:0	94e5eb82	And now it's nothing but boiled eggs!!!!
@@ -1122,7 +1104,6 @@ e_ev_n.dat:17154:0	38250364	Ahh, I miss the old days when every major city$had a
 e_ev_n.dat:17157:0	fdc2fc1a	Huh?
 e_ev_n.dat:17160:0	dfd2f880	Don't you mind it.
 e_ev_n.dat:17161:0	4d9aa95f	Well then, shall we get ready to arrive?
-e_ev_n.dat:17170:0	2b4d1a17	Having seized Plank Bridge with a last-ditch gambit and taken the throne,$Rumand VII began suppressing the disgruntled gentry.
 e_ev_n.dat:17171:0	c661c273	To secure his rear, the Kingdom of Bourbon$sought better relations with its geopolitically important neighbors.
 e_ev_n.dat:17172:0	7a124ace	Above all, whether the Republic of Rizca on its border$became a future enemy was of vital strategic importance.
 e_ev_n.dat:17173:0	8eea0d71	So Rumand VII sent his trusted right hand, White Lolita,$to probe the Republic's internal affairs and the caliber of its leader.

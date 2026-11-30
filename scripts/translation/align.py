@@ -36,8 +36,15 @@ def parse(lines):
 def is_display(kind, en, jp):
     """Keep only player-visible text: anything whose Japanese source has Japanese in it,
     plus unaligned text in known display slots."""
+    # continuation lines of identifier lists (skill/unit ids), not text
+    if kind == "bare" and re.fullmatch(r"[\w@*.]+(\s*[,*]\s*[\w@*.]+)*\s*,?\s*", en) and re.search(r"[_\d]", en):
+        return False
     if jp is not None:
-        return bool(JP.search(jp)) or (kind.startswith("key:") and kind[4:] in DISPLAY_KEYS and jp != en)
+        if JP.search(jp) or (kind.startswith("key:") and kind[4:] in DISPLAY_KEYS and jp != en):
+            return True
+        # paired with a non-Japanese line (e.g. a mod's restructured block): keep English prose
+        return not kind.startswith("key:") and bool(
+            re.search(r"[A-Za-z]{2,}[ ,.'-]+[A-Za-z]{2,}", en) or re.search(r"[A-Za-z]{3,}[.!?]+\$?$", en))
     if kind.startswith("key:"):
         return kind[4:] in DISPLAY_KEYS or kind[4:].endswith("_text")
     return True
@@ -80,6 +87,8 @@ def align_file(en_lines, jp_cands):
                 jp, src = result.get((li, slot), (None, None))
                 if not is_display(kind, text, jp):
                     continue
+                if jp is not None and not JP.search(jp) and not kind.startswith("key:"):
+                    jp, src = None, None        # bogus pairing: no Japanese source for this line
                 units.append(dict(line=li + 1, slot=slot, kind=kind, speaker=spk, block=b,
                                   en=text, jp=jp, jp_src=src))
     return units

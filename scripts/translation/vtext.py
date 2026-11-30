@@ -26,7 +26,11 @@ DISPLAY_KEYS = {"name", "name2", "help", "msg", "dead", "join", "power_name", "h
                 "head3", "text", "retreat", "offset", "begin_text", "camp", "race_label",
                 "title_name", "diff", "lawsuit", "p_order", "p_orderk"}
 
-HEAD = re.compile(r"^\s*([A-Za-z_]+)\s+([^\s{:]+)\s*(?::\s*[^\s{]+)?\s*\{?\s*$")
+# block header "kind id [: parent] [{]" - only for real block kinds, so that a two-word
+# continuation line of a description ("large flatland.$") is not mistaken for one
+BLOCK_KINDS = ("skill|unit|event|class|story|field|spot|object|power|skillset|movetype|race|"
+               "scenario|world|fight|context|sound|detail|attribute|dungeon|voice|workspace")
+HEAD = re.compile(r"^\s*(" + BLOCK_KINDS + r")\s+([^\s{:]+)\s*(?::\s*[^\s{]+)?\s*\{?\s*$")
 KEY = re.compile(r"^(\s*)([A-Za-z_][A-Za-z0-9_]*)((?:@\w+)?)(\s*=\s*)(.*?)(\s*)$")
 CALL = re.compile(r"^(\s*)([A-Za-z_][A-Za-z0-9_]*)\s*\((.*)\)(\s*)$")
 
@@ -82,6 +86,8 @@ def units_of_line(line):
         inner = line[:a1]
         if name in ("talk", "select", "addv", "setv", "chat"):
             spans = _arg_spans(inner, a0, 1)        # (first arg, rest-is-text)
+        elif name in ("msg", "dialog", "choiceTitle"):
+            spans = _arg_spans(inner, a0, 0)        # one text argument, commas included
         else:
             spans = _arg_spans(inner, a0, 64)
         slots = TEXT_CALLS[name] or list(range(len(spans)))
@@ -98,8 +104,8 @@ def units_of_line(line):
         if key in NON_TEXT_KEYS:
             return (re.sub(r"\s+", "", code), [])
         return (f"{key}{m.group(3)}=", [(f"key:{key}", "", m.group(5), (m.start(5), m.end(5)))])
-    if HEAD.match(code) or code.strip() in ("{", "}") or re.match(r"^\s*[A-Za-z_]+\s*\(", code) \
-            or re.match(r"^\s*(if|else|while)\b", code):
+    if HEAD.match(code) or code.strip() in ("{", "}") or re.match(r"^\s*[A-Za-z_][A-Za-z0-9_]*\s*\(", code) \
+            or re.match(r"^\s*\}?\s*(if|else|while)\b", code) or code.strip().startswith(("}", "{")):
         return (re.sub(r"\s+", "", code), [])
     a, b = _strip_span(line, 0, len(code))
     return ("§", [("bare", "", line[a:b], (a, b))])
