@@ -717,3 +717,21 @@ db_skill/e_skill_ls.dat:6143:0	8e7ad837	$The Marine Corps' proud, time-honored t
 db_skill/e_skill_ls.dat:6154:0	a71571c0	Checkmate by Subterfuge
 db_skill/e_skill_ls.dat:6157:0	dea88d6f	$Cases of "the ends justifying the means"$are universal and not the least bit unusual.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Res, Dex, Move$#【Tolerance】----$(+2) Confusion, Terror
 db_skill/e_skill_ls.dat:6168:0	a71571c0	Checkmate by Subterfuge
+db_skill/e_skill_ls.dat:6171:0	a9b8ec09	$Cases of "the ends justifying the means"$are universal and not the least bit unusual.$#―――――――――――――――――――――$#【Ability】----$(+10%) MP, Dex$#【Tolerance】----$(+2) Confusion, Terror
+db_skill/e_skill_ls.dat:6182:0	e0e9aeaf	Foreign Destabilization Ops
+db_skill/e_skill_ls.dat:6185:0	4f8d21b7	$Why not just be honest and say what you really think?$"We want every nation but ours to be weak and unstable."$#―――――――――――――――――――――$At the start of each turn, relations between$two random other nations drop by 15.
+db_skill/e_skill_ls.dat:6197:0	44e67050	$A tomorrow that never comes$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, MP, Mag, Res, Dex$(+4) Summon Num$#【Tolerance】----$(Immune) Poison, Death
+db_skill/e_skill_ls.dat:6214:0	c1b83fe4	$The supreme mandate of management is the pursuit of profit,$and that demands thorough rationalization and cost-cutting.$$And the biggest cost of all is, of course, labor.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(Immune) Blind, Confusion, Terror
+db_skill/e_skill_ls.dat:6230:0	3350e326	$The purpose of living things is to progress.$At the end of progress, we may even reach the moon -$a great feat no other creature can achieve.$$Hence humanity is the supreme existence, and those who hinder$its progress are no longer human, but enemies of humanity -$nay, of the world - to be wiped out, dahling~$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, Str, Def, Res,  (+25%) Move$#【Tolerance】----$(Immune) Poison, Confusion, Terror
+db_skill/e_skill_ls.dat:6243:0	fb894e02	Backlash Rush
+db_skill/e_skill_ls.dat:6246:0	17ba83f2	$Men and women? Gender?$Hah! What drivel!!$$The capable are strong, and those who aren't, aren't!$Anyone who explains that with sex differences simply isn't capable!!$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(Immune) Blind, Terror
+db_skill/e_skill_ls.dat:6260:0	00b07a7f	Butcher of the Public Security Army
+db_skill/e_skill_ls.dat:6263:0	4684818e	$The basics of mopping up: avoid fighting strong enemies$and relentlessly target weak troops like supply units.$Against cowards, this is only what they deserve.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Def, Dex, HP rec$#【Tolerance】----$(Immune) Poison, Paralyze
+db_skill/e_skill_ls.dat:6276:0	4452db38	Kaleidoscope Eyes
+db_skill/e_skill_ls.dat:6279:0	4b6b0ff3	$Repeated drug doses and bio-enhancement experiments made his brain$secrete a special substance, granting him astonishing combat ability.$$His eyes can no longer focus, though.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, HP rec, Move$#【Tolerance】----$(Immune) Paralyze, Blind, Confusion, Terror
+db_skill/e_skill_ls.dat:6293:0	6459408a	Cruel and Cunning
+db_skill/e_skill_ls.dat:6296:0	4d06ee58	$A man of fine taste who, during operations, sniped unarmed civilians$and colleagues he disliked, as if it were a game.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(Immune) Silence, Terror
+db_skill/e_skill_ls.dat:6308:0	ee932acd	Person-Killing Contraption
+db_skill/e_skill_ls.dat:6311:0	cdeada52	$A man of fine taste who tried to rig an election with his parents' pull,$lost everything when it came to light, and in his despair started$laying land mines at random, heedless of friendly casualties.$#―――――――――――――――――――――$#【Ability】----$(+30%) Def, Dex, HP rec, Move$#【Tolerance】----$(Immune) Confusion, Terror
+db_skill/e_skill_ls.dat:6324:0	47c8b294	I Can't Take It Anymore
+db_skill/e_skill_ls.dat:6327:0	a890d03e	$A man of fine taste who has repeatedly assaulted allies and civilians alike,$and on top of that, beat a superior he disliked to death.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, HP rec$#【Tolerance】----$(Immune) Paralyze, Terror

@@ -429,3 +429,233 @@ e_ev_n.dat:23715:0	c0367a6a	I will take only the replaceable nanoskin material.
 e_ev_n.dat:23720:0	70c1778a	Approved.
 e_ev_n.dat:23721:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
 e_ev_n.dat:23722:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23728:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:23729:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:23741:0	fa3fcf9a	――Northwest continent, Runardie
+e_ev_n.dat:23772:0	634e17db	Scan mode activated.
+e_ev_n.dat:23774:0	e13057a8	Ruins confirmed at the bottom of the lake.$Found an artificial structure in the surrounding jungle$that appears to be an entrance.
+e_ev_n.dat:23775:0	ee6fdfbb	So there was one here as well.
+e_ev_n.dat:23778:0	468a8de3	This is the spot.
+e_ev_n.dat:23783:0	481a6c23	Entry route secured.$Commencing investigation.
+e_ev_n.dat:23792:0	1c87c639	Ancient ruins are scattered all across this continent.
+e_ev_n.dat:23793:0	873c1955	Most date from the old Bourbon Kingdom era, or from the magic$civilization of the Folk of Sin-Ei before it - parts of Sin Kujun$and Kyoba Sion being the most famous.
+e_ev_n.dat:23796:0	0967fe11	On rare occasions, however, ruins even older than that are found.$The Tower Of Sky in the east of central continent and this$Tower Of Wind are examples.
+e_ev_n.dat:23797:0	478b745d	Even so, in most cases, little more is known$than that they "simply exist".
+e_ev_n.dat:23798:0	c322bfc0	Yet lost technologies are often found in such ruins,$and they bring their discoverers rewards that could$never be obtained with today's level of technology.
+e_ev_n.dat:23799:0	3353d2c3	These come from analyzing only a tiny part of the ruins' functions,$yet in fact the Empire's armored soldiers and Bourbon's$Pegasi were products of this "legacy".
+e_ev_n.dat:23802:0	e9d0d4c4	SAKUMA the android is, in a sense, one of them as well.
+e_ev_n.dat:23803:0	79658f2a	But what set her fundamentally apart from other researchers$was that she understood the ruins' functions at a far deeper$level, and could actually use them.
+e_ev_n.dat:23804:0	664e6124	This is a digression, but had she possessed a measure of free will$and actively used the technology of these ruins...
+e_ev_n.dat:23805:0	13bfa0f3	...history would likely look completely different today.$Whether for better or for worse, that is...
+e_ev_n.dat:23864:0	2035026f	Continuing scan mode.
+e_ev_n.dat:23866:0	101c8b73	So the live heat source is further ahead.
+e_ev_n.dat:23869:0	98707ee3	This terminal, then.$Its power source still appears to be active.
+e_ev_n.dat:23870:0	4745e3da	Launching command prompt.$Entering restart key...
+e_ev_n.dat:23875:0	607b7eb8	Key input complete. Restart confirmed.
+e_ev_n.dat:23881:0	8dff9600	Verifying individual ID number...$...Recognized as SA-0092242.
+e_ev_n.dat:23882:0	ebb55fd3	Resuming operational support system.$Welcome back.
+e_ev_n.dat:23885:0	ef8cd1f3	Requesting use of this facility's maintenance functions.
+e_ev_n.dat:23886:0	7ccf2452	Disclose the stock list of biological components and spare parts.
+e_ev_n.dat:23891:0	70c1778a	Approved.
+e_ev_n.dat:23892:0	4593e4cc	This facility's stockpile is as follows.$Currently, usable supplies are below 15% of maximum capacity.$Resupplying the facility's stockpile is recommended.
+e_ev_n.dat:23895:0	f78e277a	...Flooding has ruined more than the figures suggest.$Resupply will be difficult with this.
+e_ev_n.dat:23896:0	31008d7e	...There seem to be plenty of reusable junk parts, though...
+e_ev_n.dat:23897:0	48786169	Display the sections that are confirmed free of flooding$and corrosion and are functioning normally.
+e_ev_n.dat:23902:0	70c1778a	Approved.
+e_ev_n.dat:23903:0	97a2689c	The sections are as follows.
+e_ev_n.dat:23906:0	c64f7ae6	I see...$For now, let's gather as much as I can.
+e_ev_n.dat:23912:0	c4e3c854	This should do.
+e_ev_n.dat:23913:0	36531509	Can you produce a redesign plan for my armament$using these parts?
+e_ev_n.dat:23918:0	54c91d2c	It is possible.
+e_ev_n.dat:23919:0	cb1a2cf8	The following plan is conceivable.
+e_ev_n.dat:23920:0	8ba01101	However, there are several points of caution.
+e_ev_n.dat:23921:0	b9fcccd1	Mounting these armaments is expected to require considerable modification.
+e_ev_n.dat:23922:0	29722036	This plan would greatly improve suppression and burst firepower,$but on the other hand, weight is expected to be$roughly 3.4 times the current level.
+e_ev_n.dat:23923:0	006389bb	Also, the memory used for fire control will increase greatly.$As a result, most thought routines will become inoperable.
+e_ev_n.dat:23926:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23927:0	9a8cfa4a	Carry out the modification plan?
+e_ev_n.dat:23932:0	2aca9234	No matter. Proceed with the refit.
+e_ev_n.dat:23937:0	70c1778a	Approved.
+e_ev_n.dat:23938:0	618b2e7e	Estimated time to complete refit: approx. 263 minutes.
+e_ev_n.dat:23939:0	a91f4c0d	Note that this facility will enter dormancy once the refit$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23940:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23946:0	b80c43b5	So this is it.
+e_ev_n.dat:23947:0	9021427a	With this armament, I should be able to exterminate the enemy more efficiently.
+e_ev_n.dat:23948:0	7a614c6b	Back to the mission. Returning.
+e_ev_n.dat:23957:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:23958:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:23963:0	70c1778a	Approved.
+e_ev_n.dat:23964:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23965:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23971:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:23972:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:23985:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23986:0	9a8cfa4a	Carry out the modification plan?
+e_ev_n.dat:23991:0	2aca9234	No matter. Proceed with the refit.
+e_ev_n.dat:23996:0	70c1778a	Approved.
+e_ev_n.dat:23997:0	618b2e7e	Estimated time to complete refit: approx. 263 minutes.
+e_ev_n.dat:23998:0	a91f4c0d	Note that this facility will enter dormancy once the refit$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23999:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24005:0	b80c43b5	So this is it.
+e_ev_n.dat:24006:0	9021427a	With this armament, I should be able to exterminate the enemy more efficiently.
+e_ev_n.dat:24007:0	7a614c6b	Back to the mission. Returning.
+e_ev_n.dat:24016:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:24017:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:24022:0	70c1778a	Approved.
+e_ev_n.dat:24023:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24024:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24030:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:24031:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:24048:0	32ea1ccc	SAKUMA has finished her refit.
+e_ev_n.dat:24051:0	ce8602dc	SAKUMA has been refitted into SAKUMA Ⅱ
+e_ev_n.dat:24094:0	c777bea1	SAKUMA has finished resupplying.
+e_ev_n.dat:24097:0	148607fd	SAKUMA's LV +1
+e_ev_n.dat:24131:0	32ea1ccc	SAKUMA has finished her refit.
+e_ev_n.dat:24134:0	b9dc6450	SAKUMA has been refitted into SAKUMA Ⅲ
+e_ev_n.dat:24176:0	c777bea1	SAKUMA has finished resupplying.
+e_ev_n.dat:24179:0	148607fd	SAKUMA's LV +1
+e_ev_n.dat:24214:0	32ea1ccc	SAKUMA has finished her refit.
+e_ev_n.dat:24217:0	3ba76b8e	SAKUMA has been refitted into SAKUMA Ⅳ
+e_ev_n.dat:24259:0	c777bea1	SAKUMA has finished resupplying.
+e_ev_n.dat:24262:0	148607fd	SAKUMA's LV +1
+e_ev_n.dat:24325:0	2821e748	Event: Heartful Mechanic I
+e_ev_n.dat:24332:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24353:0	bb9337e3	Event: Heartful Mechanic II
+e_ev_n.dat:24360:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24381:0	299176b5	Event: Heartful Mechanic III
+e_ev_n.dat:24388:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24413:0	07b127d1	――Endoor Sea, Tower Of Wind
+e_ev_n.dat:24444:0	634e17db	Scan mode activated.
+e_ev_n.dat:24446:0	b70a214d	Reading detected underground.
+e_ev_n.dat:24447:0	ee6fdfbb	So there was one here as well.
+e_ev_n.dat:24450:0	468a8de3	This is the spot.
+e_ev_n.dat:24455:0	481a6c23	Entry route secured.$Commencing investigation.
+e_ev_n.dat:24464:0	1c87c639	Ancient ruins are scattered all across this continent.
+e_ev_n.dat:24465:0	873c1955	Most date from the old Bourbon Kingdom era, or from the magic$civilization of the Folk of Sin-Ei before it - parts of Sin Kujun$and Kyoba Sion being the most famous.
+e_ev_n.dat:24468:0	0967fe11	On rare occasions, however, ruins even older than that are found.$The Tower Of Sky in the east of central continent and this$Tower Of Wind are examples.
+e_ev_n.dat:24469:0	478b745d	Even so, in most cases, little more is known$than that they "simply exist".
+e_ev_n.dat:24470:0	c322bfc0	Yet lost technologies are often found in such ruins,$and they bring their discoverers rewards that could$never be obtained with today's level of technology.
+e_ev_n.dat:24471:0	3353d2c3	These come from analyzing only a tiny part of the ruins' functions,$yet in fact the Empire's armored soldiers and Bourbon's$Pegasi were products of this "legacy".
+e_ev_n.dat:24474:0	e9d0d4c4	SAKUMA the android is, in a sense, one of them as well.
+e_ev_n.dat:24475:0	79658f2a	But what set her fundamentally apart from other researchers$was that she understood the ruins' functions at a far deeper$level, and could actually use them.
+e_ev_n.dat:24476:0	664e6124	This is a digression, but had she possessed a measure of free will$and actively used the technology of these ruins...
+e_ev_n.dat:24477:0	13bfa0f3	...history would likely look completely different today.$Whether for better or for worse, that is...
+e_ev_n.dat:24536:0	2035026f	Continuing scan mode.
+e_ev_n.dat:24538:0	101c8b73	So the live heat source is further ahead.
+e_ev_n.dat:24541:0	98707ee3	This terminal, then.$Its power source still appears to be active.
+e_ev_n.dat:24542:0	4745e3da	Launching command prompt.$Entering restart key...
+e_ev_n.dat:24547:0	607b7eb8	Key input complete. Restart confirmed.
+e_ev_n.dat:24553:0	8dff9600	Verifying individual ID number...$...Recognized as SA-0092242.
+e_ev_n.dat:24554:0	ebb55fd3	Resuming operational support system.$Welcome back.
+e_ev_n.dat:24557:0	ef8cd1f3	Requesting use of this facility's maintenance functions.
+e_ev_n.dat:24558:0	7ccf2452	Disclose the stock list of biological components and spare parts.
+e_ev_n.dat:24563:0	70c1778a	Approved.
+e_ev_n.dat:24564:0	d157291e	This facility's stockpile is as follows.$Currently, usable supplies are below 1% of maximum capacity.$Please resupply the facility to restore stockpile levels.
+e_ev_n.dat:24567:0	74926674	...Stock is lower than expected.$Resupply will be difficult with this.
+e_ev_n.dat:24568:0	35376c76	...?$Emotion-driven processing algorithm...?
+e_ev_n.dat:24569:0	abc309c4	Requesting an explanation of this data.
+e_ev_n.dat:24574:0	70c1778a	Approved.
+e_ev_n.dat:24575:0	0a77b18b	Emotion-driven processing algorithm for SA-type androids.$Last updated: 1004575 days ago. Updated by: Dr. S. Sakuma
+e_ev_n.dat:24576:0	f06eca8c	A type of thought-control program$installed on SA-type androids.
+e_ev_n.dat:24579:0	fb7674a1	The lead developer of our series...
+e_ev_n.dat:24580:0	a5632b3e	Can this file be installed on me?
+e_ev_n.dat:24585:0	54c91d2c	It is possible.
+e_ev_n.dat:24586:0	df923ab1	However, it is not recommended.
+e_ev_n.dat:24589:0	221fe3c3	Requesting an explanation of the reason.
+e_ev_n.dat:24594:0	aba5869b	The file's safety cannot be verified.$This file may be corrupted.
+e_ev_n.dat:24595:0	39b35150	In addition, a restart is required to complete installation.$Some data may be erased upon restart.
+e_ev_n.dat:24598:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:24599:0	56c97581	Install the file?
+e_ev_n.dat:24604:0	b1d0c08c	No matter. Proceed with the installation.
+e_ev_n.dat:24609:0	70c1778a	Approved.
+e_ev_n.dat:24610:0	90f27c2d	Estimated time to complete installation: approx. 390 minutes.
+e_ev_n.dat:24611:0	b1056e07	Note that this facility will enter dormancy once installation$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24612:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24618:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:24620:0	04dea388	...? What is this...?
+e_ev_n.dat:24621:0	798d5363	Is this... a tear...?
+e_ev_n.dat:24622:0	52537985	Heh... How unlike me.$I seem to have become rather human.
+e_ev_n.dat:24628:0	9c64683d	Thank you... Father...
+e_ev_n.dat:24637:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:24638:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:24643:0	70c1778a	Approved.
+e_ev_n.dat:24644:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24645:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24651:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:24652:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:24665:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:24666:0	56c97581	Install the file?
+e_ev_n.dat:24671:0	b1d0c08c	No matter. Proceed with the installation.
+e_ev_n.dat:24676:0	70c1778a	Approved.
+e_ev_n.dat:24677:0	90f27c2d	Estimated time to complete installation: approx. 390 minutes.
+e_ev_n.dat:24678:0	b1056e07	Note that this facility will enter dormancy once installation$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24679:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24685:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:24687:0	04dea388	...? What is this...?
+e_ev_n.dat:24688:0	798d5363	Is this... a tear...?
+e_ev_n.dat:24689:0	52537985	Heh... How unlike me.$I seem to have become rather human.
+e_ev_n.dat:24695:0	9c64683d	Thank you... Father...
+e_ev_n.dat:24704:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:24705:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:24710:0	70c1778a	Approved.
+e_ev_n.dat:24711:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24712:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24718:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:24719:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:24732:0	ad2be189	――East of central continent, Tower Of Sky
+e_ev_n.dat:24763:0	634e17db	Scan mode activated.
+e_ev_n.dat:24765:0	b70a214d	Reading detected underground.
+e_ev_n.dat:24766:0	ee6fdfbb	So there was one here as well.
+e_ev_n.dat:24769:0	468a8de3	This is the spot.
+e_ev_n.dat:24774:0	481a6c23	Entry route secured.$Commencing investigation.
+e_ev_n.dat:24783:0	1c87c639	Ancient ruins are scattered all across this continent.
+e_ev_n.dat:24784:0	873c1955	Most date from the old Bourbon Kingdom era, or from the magic$civilization of the Folk of Sin-Ei before it - parts of Sin Kujun$and Kyoba Sion being the most famous.
+e_ev_n.dat:24787:0	0967fe11	On rare occasions, however, ruins even older than that are found.$The Tower Of Sky in the east of central continent and this$Tower Of Wind are examples.
+e_ev_n.dat:24788:0	478b745d	Even so, in most cases, little more is known$than that they "simply exist".
+e_ev_n.dat:24789:0	c322bfc0	Yet lost technologies are often found in such ruins,$and they bring their discoverers rewards that could$never be obtained with today's level of technology.
+e_ev_n.dat:24790:0	3353d2c3	These come from analyzing only a tiny part of the ruins' functions,$yet in fact the Empire's armored soldiers and Bourbon's$Pegasi were products of this "legacy".
+e_ev_n.dat:24793:0	e9d0d4c4	SAKUMA the android is, in a sense, one of them as well.
+e_ev_n.dat:24794:0	79658f2a	But what set her fundamentally apart from other researchers$was that she understood the ruins' functions at a far deeper$level, and could actually use them.
+e_ev_n.dat:24795:0	664e6124	This is a digression, but had she possessed a measure of free will$and actively used the technology of these ruins...
+e_ev_n.dat:24796:0	13bfa0f3	...history would likely look completely different today.$Whether for better or for worse, that is...
+e_ev_n.dat:24855:0	2035026f	Continuing scan mode.
+e_ev_n.dat:24857:0	101c8b73	So the live heat source is further ahead.
+e_ev_n.dat:24860:0	98707ee3	This terminal, then.$Its power source still appears to be active.
+e_ev_n.dat:24861:0	4745e3da	Launching command prompt.$Entering restart key...
+e_ev_n.dat:24866:0	607b7eb8	Key input complete. Restart confirmed.
+e_ev_n.dat:24872:0	8dff9600	Verifying individual ID number...$...Recognized as SA-0092242.
+e_ev_n.dat:24873:0	ebb55fd3	Resuming operational support system.$Welcome back.
+e_ev_n.dat:24876:0	ef8cd1f3	Requesting use of this facility's maintenance functions.
+e_ev_n.dat:24877:0	7ccf2452	Disclose the stock list of biological components and spare parts.
+e_ev_n.dat:24882:0	70c1778a	Approved.
+e_ev_n.dat:24883:0	d157291e	This facility's stockpile is as follows.$Currently, usable supplies are below 1% of maximum capacity.$Please resupply the facility to restore stockpile levels.
+e_ev_n.dat:24886:0	74926674	...Stock is lower than expected.$Resupply will be difficult with this.
+e_ev_n.dat:24887:0	75177bbf	...?$Portable Internecine Mechanism, "Inter Nest"...?
+e_ev_n.dat:24888:0	212b3a8e	Requesting an explanation of this equipment.
+e_ev_n.dat:24893:0	70c1778a	Approved.
+e_ev_n.dat:24894:0	fd0c2023	A portable, deployable suicide-weapon manufacturing kit.$Once deployed, the Inter Nest acts autonomously$and produces support units.
+e_ev_n.dat:24897:0	92bc2513	I see... That looks usable.
+e_ev_n.dat:24898:0	677a25b1	Can this mechanism be mounted on me?
+e_ev_n.dat:24903:0	54c91d2c	It is possible.
+e_ev_n.dat:24904:0	8ba01101	However, there are several points of caution.
+e_ev_n.dat:24905:0	90c51f18	To use it, the mother unit requires Inter Nest control functions.
+e_ev_n.dat:24906:0	0d400654	An algorithm change is required, so some of your memory$will be erased. Also, as you will be refitted with the$mechanism's auxiliary gear, mobility and armor will decrease.
+e_ev_n.dat:24909:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:24910:0	2576e766	Mount the mechanism?
+e_ev_n.dat:24915:0	2aca9234	No matter. Proceed with the refit.
+e_ev_n.dat:24920:0	70c1778a	Approved.
+e_ev_n.dat:24921:0	8d302fdc	Estimated time to complete refit: approx. 170 minutes.
+e_ev_n.dat:24922:0	a91f4c0d	Note that this facility will enter dormancy once the refit$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24923:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24929:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:24931:0	7a11214c	Ngh...$Functionality has dropped considerably in every part...
+e_ev_n.dat:24932:0	a422dcf2	Mobile combat like before may be difficult...
+e_ev_n.dat:24935:0	3ab1e23c	Still, that consumed a great deal of memory.$Some of my human interface functions are not working.
+e_ev_n.dat:24936:0	fd8b5a69	Well, they are irrelevant to combat, so no problem.
+e_ev_n.dat:24937:0	c4447960	In any case, I must hurry to optimize my combat patterns.
+e_ev_n.dat:24946:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:24947:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:24952:0	70c1778a	Approved.
+e_ev_n.dat:24953:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:24954:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:24960:0	4fdeaa37	Resupply complete.
