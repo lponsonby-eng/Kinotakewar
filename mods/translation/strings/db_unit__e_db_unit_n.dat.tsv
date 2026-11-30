@@ -30,7 +30,7 @@ db_unit/e_db_unit_n.dat:591:0	939bfea8	Damn you, you filthy garbage races!
 db_unit/e_db_unit_n.dat:592:0	989d182a	Allow me to state it firmly: "Even one non-Dourill$in this world is one too many"!
 db_unit/e_db_unit_n.dat:627:0	3ae7758a	Head of the Military-Industrial Committee, Dourill Front
 db_unit/e_db_unit_n.dat:645:0	a473080a	Ugh, seriously! All that work for nothing!
-db_unit/e_db_unit_n.dat:646:0	5a652556	We are civilized people.$We haven't the slightest interest in wars that don't turn a profit.
+db_unit/e_db_unit_n.dat:646:0	5a652556	We are civilized people.$Wars that don't turn a profit not the slightest interest for us.
 db_unit/e_db_unit_n.dat:684:0	71af6551	Captain of the Fuehrer Guards, Dourill Front
 db_unit/e_db_unit_n.dat:702:0	b148d2f5	I wanna go live in the 2D world!
 db_unit/e_db_unit_n.dat:703:0	01d9eb89	Please be my mommy.
@@ -235,7 +235,7 @@ db_unit/e_db_unit_n.dat:4927:0	9de2ee1a	Stop it, stop it!$Hey, heeey!
 db_unit/e_db_unit_n.dat:4928:0	4463ef41	When you're told to kill efficiently, this is what you get.
 db_unit/e_db_unit_n.dat:4967:0	69f99605	Former Director of the Empire's Unit-831
 db_unit/e_db_unit_n.dat:4985:0	781063fd	Aah, the toxins are leaving meee...
-db_unit/e_db_unit_n.dat:4986:0	c9d9ca6b	This world is endangered by scalar waves,$and the help of extraterrestrials is absolutely essential to save it!!!
+db_unit/e_db_unit_n.dat:4986:0	c9d9ca6b	This world is endangered by scalar waves,$and saving it absolutely requires help of extraterrestrials!!!
 db_unit/e_db_unit_n.dat:5022:0	e2ec1814	Prime Minister of the Republic of Rizca
 db_unit/e_db_unit_n.dat:5041:0	6bbc5fc2	This will make us a laughingstock.
 db_unit/e_db_unit_n.dat:5042:0	d6c29e93	Standing with one foot on each of two chairs$can't go on for long, you know...
@@ -387,7 +387,6 @@ db_unit/e_db_unit_n.dat:7933:0	8f532668	New Head of the Mumasala Family
 db_unit/e_db_unit_n.dat:7938:0	6c17f3d7	Don't give up until the end...$If we make it back alive, let's have yakiniku.
 db_unit/e_db_unit_n.dat:7939:0	e9bb09d6	It's all right. Leave it to me.
 db_unit/e_db_unit_n.dat:7955:0	5a95b323	Senior Retainer of the Mumasala Family
-db_unit/e_db_unit_n.dat:7955:0	5a95b323	Senior Retainer of the Mumasala Family
 db_unit/e_db_unit_n.dat:7976:0	0367e8c0	Our swords are broken, our arrows spent.$One day I shall atone to the fallen...
 db_unit/e_db_unit_n.dat:7977:0	80dcb3d0	I'm no good at climbing the ladder.$A mercenary captain suits me better than a general.
 db_unit/e_db_unit_n.dat:8018:0	5a95b323	Senior Retainer of the Mumasala Family
@@ -494,7 +493,7 @@ db_unit/e_db_unit_n.dat:10180:0	fbc0d9fc	Hey!$How was my bagpipe?
 db_unit/e_db_unit_n.dat:10181:0	a16b5702	An officer without a sword is not properly dressed for war.
 db_unit/e_db_unit_n.dat:10215:0	b604e8d0	The True Sage of the East
 db_unit/e_db_unit_n.dat:10245:0	6f35c8f2	Splendid, splendid.
-db_unit/e_db_unit_n.dat:10246:0	789fc9f3	This fleeting world is like a dream, an illusion.$At the hour of death, a whole life will feel like one night's dream.
+db_unit/e_db_unit_n.dat:10246:0	789fc9f3	This fleeting world is like a dream, an illusion.$At death, a whole life will feel a single night's dream.
 db_unit/e_db_unit_n.dat:10282:0	e6ed9db7	The Microbiologist of the Age
 db_unit/e_db_unit_n.dat:10306:0	eea618ae	It reeks! I'm out of here.
 db_unit/e_db_unit_n.dat:10307:0	a4989f05	How rude! I do take baths!!$...Probably around the day before yesterday.
@@ -516,3 +515,249 @@ db_unit/e_db_unit_n.dat:10720:0	d348f700	I took an arrow to the knee!
 db_unit/e_db_unit_n.dat:10749:0	d348f700	I took an arrow to the knee!
 db_unit/e_db_unit_n.dat:10778:0	d348f700	I took an arrow to the knee!
 db_unit/e_db_unit_n.dat:14714:0	2836a322	Wh-what did you saaay!?
+db_unit/e_db_unit_n.dat:15778:0	8c1b7d88	Roal VI
+db_unit/e_db_unit_n.dat:15779:0	5873435a	The 61st King
+db_unit/e_db_unit_n.dat:15785:0	0215a9e6	Duke Merimar
+db_unit/e_db_unit_n.dat:15786:0	e0e446e8	Foremost Noble of the Bourbon Dynasty
+db_unit/e_db_unit_n.dat:15791:0	a9ba8ed4	Honorary Speaker of the Royal Assembly
+db_unit/e_db_unit_n.dat:15796:0	ae854cbb	Marquis Sowers
+db_unit/e_db_unit_n.dat:15797:0	b5c0871d	Archbishop of Licht Hugel
+db_unit/e_db_unit_n.dat:15802:0	04b4fa7f	Cardinal Deacon
+db_unit/e_db_unit_n.dat:15807:0	d5cafd3f	Count Kikedon
+db_unit/e_db_unit_n.dat:15808:0	325fb9e3	New Lord of Myslo
+db_unit/e_db_unit_n.dat:15813:0	4f5afac9	Honorary Mayor of Hasine
+db_unit/e_db_unit_n.dat:15818:0	69a075d3	Messenger
+db_unit/e_db_unit_n.dat:15823:0	c2e332ef	Attendant
+db_unit/e_db_unit_n.dat:15828:0	9af3939a	Royal Official
+db_unit/e_db_unit_n.dat:15833:0	3983bb10	Guard Cavalryman
+db_unit/e_db_unit_n.dat:15838:0	3983bb10	Guard Cavalryman
+db_unit/e_db_unit_n.dat:15843:0	278b1e9a	Graham's Adjutant
+db_unit/e_db_unit_n.dat:15849:0	7a58a1a9	Royal Guard Cavalry Officer
+db_unit/e_db_unit_n.dat:15854:0	5ea8be54	Royalist
+db_unit/e_db_unit_n.dat:15859:0	112b1c5a	Royalist Holdout
+db_unit/e_db_unit_n.dat:15864:0	112b1c5a	Royalist Holdout
+db_unit/e_db_unit_n.dat:15869:0	b1ad817d	Rohr's Private Soldier
+db_unit/e_db_unit_n.dat:15874:0	a60170d2	Major, Salmiakki Combined Mobile Force
+db_unit/e_db_unit_n.dat:15881:0	456e2c29	General Secretary
+db_unit/e_db_unit_n.dat:15886:0	7cb2f504	Socialist
+db_unit/e_db_unit_n.dat:15891:0	7f29a3d8	Representative
+db_unit/e_db_unit_n.dat:15896:0	521ff191	Citizen A
+db_unit/e_db_unit_n.dat:15901:0	a4da01d3	Citizen B
+db_unit/e_db_unit_n.dat:15909:0	61e42736	Garam
+db_unit/e_db_unit_n.dat:15910:0	df107790	Inspector-General of Military Training, Imperial Army
+db_unit/e_db_unit_n.dat:15916:0	0be515f8	Lieutenant General, Imperial Army
+db_unit/e_db_unit_n.dat:15921:0	46f291c1	Major General, Imperial Army
+db_unit/e_db_unit_n.dat:15926:0	7c164908	Kopang
+db_unit/e_db_unit_n.dat:15931:0	b0b40cd0	Captain, Toheart Coast Guard
+db_unit/e_db_unit_n.dat:15936:0	221ecd90	Imperial Shrine Priest
+db_unit/e_db_unit_n.dat:15941:0	d49879e0	Imperial Navy Officer
+db_unit/e_db_unit_n.dat:15946:0	1383d25c	Muramasa Mercenaries Staff Officer
+db_unit/e_db_unit_n.dat:15956:0	d8daad54	Secretary of the Council of Ministers
+db_unit/e_db_unit_n.dat:15961:0	7f29a3d8	Representative
+db_unit/e_db_unit_n.dat:15966:0	374f8449	Veteran Representative
+db_unit/e_db_unit_n.dat:15971:0	7f29a3d8	Representative
+db_unit/e_db_unit_n.dat:15976:0	374f8449	Veteran Representative
+db_unit/e_db_unit_n.dat:15981:0	7f29a3d8	Representative
+db_unit/e_db_unit_n.dat:15986:0	1fd14b30	Reformist Representative
+db_unit/e_db_unit_n.dat:15991:0	1fd14b30	Reformist Representative
+db_unit/e_db_unit_n.dat:15996:0	0870a810	Independent Raiders Adjutant
+db_unit/e_db_unit_n.dat:16001:0	1fd14b30	Reformist Representative
+db_unit/e_db_unit_n.dat:16006:0	d8627427	Mint Official
+db_unit/e_db_unit_n.dat:16012:0	ed5d81f9	Ex-Guerrilla Militiaman
+db_unit/e_db_unit_n.dat:16017:0	c4b2b549	Washed-up Bandit
+db_unit/e_db_unit_n.dat:16023:0	5b6584e5	Papope
+db_unit/e_db_unit_n.dat:16024:0	a8aaa1fd	Ambassador of Guric
+db_unit/e_db_unit_n.dat:16028:0	e0f60342	Little Iosif
+db_unit/e_db_unit_n.dat:16034:0	5dcb4ede	Guide
+db_unit/e_db_unit_n.dat:16042:0	55332561	Audience
+db_unit/e_db_unit_n.dat:16047:0	efe3390f	Announcer
+db_unit/e_db_unit_n.dat:16051:0	55332561	Audience
+db_unit/e_db_unit_n.dat:16056:0	a2fdd0b8	Spectator
+db_unit/e_db_unit_n.dat:16061:0	55332561	Audience
+db_unit/e_db_unit_n.dat:16066:0	f73b9f1b	Young Officer
+db_unit/e_db_unit_n.dat:16070:0	55332561	Audience
+db_unit/e_db_unit_n.dat:16075:0	b19e6538	Veteran
+db_unit/e_db_unit_n.dat:16080:0	5f0cc9e6	Guard
+db_unit/e_db_unit_n.dat:16085:0	e568c82c	Elite Guard
+db_unit/e_db_unit_n.dat:16090:0	87b52fbb	Army Officer
+db_unit/e_db_unit_n.dat:16095:0	a599618d	Front Southern Army Staff Officer
+db_unit/e_db_unit_n.dat:16100:0	be3d3e1f	Drunk Grenadier
+db_unit/e_db_unit_n.dat:16105:0	0740bd3d	Drunk Man
+db_unit/e_db_unit_n.dat:16110:0	e590e9e1	Frontline Grenadier
+db_unit/e_db_unit_n.dat:16115:0	be3d3e1f	Drunk Grenadier
+db_unit/e_db_unit_n.dat:16120:0	0740bd3d	Drunk Man
+db_unit/e_db_unit_n.dat:16125:0	e590e9e1	Frontline Grenadier
+db_unit/e_db_unit_n.dat:16130:0	2646a543	Strawberry's Father
+db_unit/e_db_unit_n.dat:16135:0	f6ef45ae	Officer Cadet
+db_unit/e_db_unit_n.dat:16140:0	a2fdd0b8	Spectator
+db_unit/e_db_unit_n.dat:16145:0	f6ef45ae	Officer Cadet
+db_unit/e_db_unit_n.dat:16150:0	a2fdd0b8	Spectator
+db_unit/e_db_unit_n.dat:16155:0	25b6dea3	Ordnance Bureau Guard Officer
+db_unit/e_db_unit_n.dat:16160:0	6f811e56	Guard Army Staff Officer
+db_unit/e_db_unit_n.dat:16166:0	d0b88e3c	Werther Girl
+db_unit/e_db_unit_n.dat:16171:0	7c2c6ea3	Caretaker
+db_unit/e_db_unit_n.dat:16176:0	b7de678e	Business Leader
+db_unit/e_db_unit_n.dat:16181:0	b7de678e	Business Leader
+db_unit/e_db_unit_n.dat:16186:0	278b62e0	Worker
+db_unit/e_db_unit_n.dat:16191:0	3c357754	Laborer
+db_unit/e_db_unit_n.dat:16196:0	73a682b3	Site Foreman
+db_unit/e_db_unit_n.dat:16201:0	0491488e	Capitalist
+db_unit/e_db_unit_n.dat:16205:0	8e27300c	Bureaucrat
+db_unit/e_db_unit_n.dat:16212:0	f9b6f261	EO Senior Officer
+db_unit/e_db_unit_n.dat:16217:0	f9b6f261	EO Senior Officer
+db_unit/e_db_unit_n.dat:16222:0	6adf9ba6	EO Rookie Officer
+db_unit/e_db_unit_n.dat:16227:0	efbab230	EO Naval Staff Officer
+db_unit/e_db_unit_n.dat:16232:0	5e313240	Alliance Naval Officer
+db_unit/e_db_unit_n.dat:16237:0	f6c34105	EO Marine
+db_unit/e_db_unit_n.dat:16242:0	f6c34105	EO Marine
+db_unit/e_db_unit_n.dat:16247:0	f6c34105	EO Marine
+db_unit/e_db_unit_n.dat:16252:0	f6c34105	EO Marine
+db_unit/e_db_unit_n.dat:16258:0	af9760f5	Major Developer Representative
+db_unit/e_db_unit_n.dat:16263:0	a9cd96da	Oil Major Representative
+db_unit/e_db_unit_n.dat:16268:0	b43ec3bc	Media Representative
+db_unit/e_db_unit_n.dat:16273:0	3d25c6ec	Arms Industry Representative
+db_unit/e_db_unit_n.dat:16278:0	8c499c89	Tourism Industry Representative
+db_unit/e_db_unit_n.dat:16286:0	24d6b162	Potapota
+db_unit/e_db_unit_n.dat:16291:0	8c49a1be	Association Executive
+db_unit/e_db_unit_n.dat:16296:0	77b7b8f4	Supporter
+db_unit/e_db_unit_n.dat:16301:0	8c49a1be	Association Executive
+db_unit/e_db_unit_n.dat:16306:0	1d59ca52	Association Follower
+db_unit/e_db_unit_n.dat:16311:0	5105876a	Constitutional Committee Member
+db_unit/e_db_unit_n.dat:16316:0	8c49a1be	Association Executive
+db_unit/e_db_unit_n.dat:16321:0	1d59ca52	Association Follower
+db_unit/e_db_unit_n.dat:16326:0	5105876a	Constitutional Committee Member
+db_unit/e_db_unit_n.dat:16331:0	21968c35	Unionist Executive
+db_unit/e_db_unit_n.dat:16336:0	48c7d4e8	Man Who Looks Like a Peddler
+db_unit/e_db_unit_n.dat:16341:0	1d59ca52	Association Follower
+db_unit/e_db_unit_n.dat:16346:0	1d59ca52	Association Follower
+db_unit/e_db_unit_n.dat:16351:0	1d59ca52	Association Follower
+db_unit/e_db_unit_n.dat:16356:0	2566d0a7	Radical Scientist
+db_unit/e_db_unit_n.dat:16361:0	e1527467	Aseyah Merchant
+db_unit/e_db_unit_n.dat:16366:0	65cd7eb3	Aseyah Citizen
+db_unit/e_db_unit_n.dat:16375:0	4968df06	Sugina
+db_unit/e_db_unit_n.dat:16381:0	4968df06	Sugina
+db_unit/e_db_unit_n.dat:16388:0	afd029cc	Clerk
+db_unit/e_db_unit_n.dat:16393:0	9f59346d	Girl Leaning Forward
+db_unit/e_db_unit_n.dat:16398:0	afd029cc	Clerk
+db_unit/e_db_unit_n.dat:16403:0	584ed9c9	Secretary
+db_unit/e_db_unit_n.dat:16408:0	8ec432b7	Militia Captain
+db_unit/e_db_unit_n.dat:16413:0	f7a8ea46	Assassin
+db_unit/e_db_unit_n.dat:16419:0	ec16e4b3	Maze
+db_unit/e_db_unit_n.dat:16428:0	a8802313	Head of Reezoo Family
+db_unit/e_db_unit_n.dat:16433:0	bc033b33	Head of Glamat Family
+db_unit/e_db_unit_n.dat:16438:0	2b218583	Furstentum Staff Officer
+db_unit/e_db_unit_n.dat:16443:0	5542d879	White Army Guard Dragoon
+db_unit/e_db_unit_n.dat:16448:0	6b8774ed	White Army Guard Cuirassier
+db_unit/e_db_unit_n.dat:16455:0	d9f0a8af	Druid
+db_unit/e_db_unit_n.dat:16460:0	d9f0a8af	Druid
+db_unit/e_db_unit_n.dat:16465:0	6931a1fb	Sin-Ei Sorcerer
+db_unit/e_db_unit_n.dat:16473:0	7bd8c38c	Farmer
+db_unit/e_db_unit_n.dat:16479:0	e6ff2b38	Master Mason
+db_unit/e_db_unit_n.dat:16484:0	4dc26181	Construction Foreman
+db_unit/e_db_unit_n.dat:16491:0	ea5b6224	The Faithful
+db_unit/e_db_unit_n.dat:16496:0	0a196fea	The Warrior Monks
+db_unit/e_db_unit_n.dat:16501:0	f8bc37fa	Templar Knight
+db_unit/e_db_unit_n.dat:16509:0	ed3aa8ad	Press Secretary
+db_unit/e_db_unit_n.dat:16514:0	efe3390f	Announcer
+db_unit/e_db_unit_n.dat:16519:0	e294e5e2	Social Democrat
+db_unit/e_db_unit_n.dat:16524:0	8f51bc78	Military Policeman
+db_unit/e_db_unit_n.dat:16529:0	7ce06261	Economist
+db_unit/e_db_unit_n.dat:16534:0	948a0a4f	Partisan
+db_unit/e_db_unit_n.dat:16539:0	4a4cdd9b	Liberation Army Officer
+db_unit/e_db_unit_n.dat:16544:0	49c24217	Honor Guard
+db_unit/e_db_unit_n.dat:16549:0	299d00d7	Military Band
+db_unit/e_db_unit_n.dat:16554:0	4c4da087	Citizen
+db_unit/e_db_unit_n.dat:16559:0	a3aeca90	Factory Manager
+db_unit/e_db_unit_n.dat:16564:0	4c4da087	Citizen
+db_unit/e_db_unit_n.dat:16569:0	278b62e0	Worker
+db_unit/e_db_unit_n.dat:16574:0	4c4da087	Citizen
+db_unit/e_db_unit_n.dat:16579:0	3b761994	Dr. Kafka
+db_unit/e_db_unit_n.dat:16580:0	a20f4cbf	Doctor of Science, South Werther
+db_unit/e_db_unit_n.dat:16585:0	cbb59a08	Researcher
+db_unit/e_db_unit_n.dat:16594:0	df28029e	Merchant
+db_unit/e_db_unit_n.dat:16599:0	a3f9ef9d	Merchant Rolled Up in a Mat
+db_unit/e_db_unit_n.dat:16604:0	05d99c23	Apprentice Craftsman
+db_unit/e_db_unit_n.dat:16609:0	165f6987	Shopkeeper
+db_unit/e_db_unit_n.dat:16614:0	4172aae0	Captain
+db_unit/e_db_unit_n.dat:16619:0	937b86cb	Navigator
+db_unit/e_db_unit_n.dat:16625:0	385fbd8d	Pirate
+db_unit/e_db_unit_n.dat:16630:0	96b85cfa	Ex-Pirate
+db_unit/e_db_unit_n.dat:16635:0	6183fb6f	Islander
+db_unit/e_db_unit_n.dat:16640:0	385fbd8d	Pirate
+db_unit/e_db_unit_n.dat:16645:0	96b85cfa	Ex-Pirate
+db_unit/e_db_unit_n.dat:16650:0	6183fb6f	Islander
+db_unit/e_db_unit_n.dat:16655:0	385fbd8d	Pirate
+db_unit/e_db_unit_n.dat:16660:0	96b85cfa	Ex-Pirate
+db_unit/e_db_unit_n.dat:16665:0	6183fb6f	Islander
+db_unit/e_db_unit_n.dat:16670:0	2590f6cf	Timber Island Notable
+db_unit/e_db_unit_n.dat:16675:0	2590f6cf	Timber Island Notable
+db_unit/e_db_unit_n.dat:16680:0	2590f6cf	Timber Island Notable
+db_unit/e_db_unit_n.dat:16686:0	0e146355	Guncore
+db_unit/e_db_unit_n.dat:16688:0	ab654407	Gunsmith
+db_unit/e_db_unit_n.dat:16733:0	f262bf32	Monk
+db_unit/e_db_unit_n.dat:16738:0	f262bf32	Monk
+db_unit/e_db_unit_n.dat:16743:0	f262bf32	Monk
+db_unit/e_db_unit_n.dat:16751:0	7b4528d7	Townsfolk
+db_unit/e_db_unit_n.dat:16756:0	7b4528d7	Townsfolk
+db_unit/e_db_unit_n.dat:16761:0	7b4528d7	Townsfolk
+db_unit/e_db_unit_n.dat:16766:0	f0a1f4c8	Praetor
+db_unit/e_db_unit_n.dat:16771:0	1a749a9d	Senior Official
+db_unit/e_db_unit_n.dat:16776:0	e17b637f	Public Safety Committee Member
+db_unit/e_db_unit_n.dat:16781:0	a667b0af	Convention Deputy
+db_unit/e_db_unit_n.dat:16786:0	fa95d4c2	Representative on Mission
+db_unit/e_db_unit_n.dat:16792:0	a6569e17	Red Priest
+db_unit/e_db_unit_n.dat:16797:0	8ca7f313	Revolutionary Regiment
+db_unit/e_db_unit_n.dat:16805:0	60d6eb63	U.H.A Member
+db_unit/e_db_unit_n.dat:16810:0	e352e637	Hired Terrorist
+db_unit/e_db_unit_n.dat:16815:0	456c59a0	Prisoner
+db_unit/e_db_unit_n.dat:16820:0	6b50cf61	Happy Junkie
+db_unit/e_db_unit_n.dat:16829:0	dc0fcfce	Republic Civil Servant
+db_unit/e_db_unit_n.dat:16834:0	dc0fcfce	Republic Civil Servant
+db_unit/e_db_unit_n.dat:16839:0	646341ed	Farm Lobby Representative
+db_unit/e_db_unit_n.dat:16844:0	3401851d	Economy Lobby Representative
+db_unit/e_db_unit_n.dat:16849:0	8569b0bf	Defense Lobby Representative
+db_unit/e_db_unit_n.dat:16854:0	d1973dc5	Director of the Space Development Agency
+db_unit/e_db_unit_n.dat:16859:0	1da95c53	Operator
+db_unit/e_db_unit_n.dat:16866:0	bc4720a8	Adjutant (Former Villager)
+db_unit/e_db_unit_n.dat:16873:0	d6160573	Doge
+db_unit/e_db_unit_n.dat:16878:0	267d4899	Former Doge
+db_unit/e_db_unit_n.dat:16883:0	5e16417c	Liaison Officer
+db_unit/e_db_unit_n.dat:16888:0	22548040	Explorer
+db_unit/e_db_unit_n.dat:16894:0	886fe9ed	Senator
+db_unit/e_db_unit_n.dat:16899:0	c2e332ef	Attendant
+db_unit/e_db_unit_n.dat:16904:0	886fe9ed	Senator
+db_unit/e_db_unit_n.dat:16909:0	886fe9ed	Senator
+db_unit/e_db_unit_n.dat:16914:0	0759c3fc	Young Woman
+db_unit/e_db_unit_n.dat:16919:0	1d695378	Painter
+db_unit/e_db_unit_n.dat:16924:0	224f69b4	Sculptor
+db_unit/e_db_unit_n.dat:16929:0	6f33a397	Musician
+db_unit/e_db_unit_n.dat:16934:0	4377ae32	Gentleman Artist
+db_unit/e_db_unit_n.dat:16939:0	e9016b40	Fortress Guard
+db_unit/e_db_unit_n.dat:16944:0	e9016b40	Fortress Guard
+db_unit/e_db_unit_n.dat:16949:0	f3a4326e	Executive Officer
+db_unit/e_db_unit_n.dat:16954:0	9db1d70c	Radio Operator
+db_unit/e_db_unit_n.dat:16961:0	8c7334f3	Count's Steward
+db_unit/e_db_unit_n.dat:16966:0	ed5cb931	Count Decious's Envoy
+db_unit/e_db_unit_n.dat:16971:0	3b9c31c2	Decious Army Officer
+db_unit/e_db_unit_n.dat:17015:0	b4e29a69	Butler
+db_unit/e_db_unit_n.dat:17020:0	d0445311	Chamberlain
+db_unit/e_db_unit_n.dat:17025:0	7ad4200c	Viscount's Army Commander
+db_unit/e_db_unit_n.dat:17033:0	007bf456	Human Rights Journalist
+db_unit/e_db_unit_n.dat:17038:0	888fdbfa	Undead
+db_unit/e_db_unit_n.dat:17046:0	b6f7b965	Distant Voice
+db_unit/e_db_unit_n.dat:17051:0	ea5b6224	The Faithful
+db_unit/e_db_unit_n.dat:17056:0	6c2f0976	The Lords
+db_unit/e_db_unit_n.dat:17062:0	497a46f0	Whispers Nearby
+db_unit/e_db_unit_n.dat:17067:0	62bd0951	All Dourill Front Forces
+db_unit/e_db_unit_n.dat:17073:0	a96b26d8	Beast Senpai
+db_unit/e_db_unit_n.dat:17074:0	0b46f5b5	So Unwavering
+db_unit/e_db_unit_n.dat:17078:0	7ee82de2	Distortion of the World
+db_unit/e_db_unit_n.dat:17089:0	f4fe31bf	Filthy Lewd Beast
+db_unit/e_db_unit_n.dat:17090:0	0b46f5b5	So Unwavering
+db_unit/e_db_unit_n.dat:17094:0	7ee82de2	Distortion of the World
+db_unit/e_db_unit_n.dat:17109:0	ad40914e	Viewer-kun
+db_unit/e_db_unit_n.dat:17129:0	65a98e93	INNMU-kun
+db_unit/e_db_unit_n.dat:17130:0	0b46f5b5	So Unwavering
+db_unit/e_db_unit_n.dat:17135:0	7ee82de2	Distortion of the World
+db_unit/e_db_unit_n.dat:17178:0	45dfd091	Hiring Test-kun
+db_unit/e_db_unit_n.dat:17186:0	375f7e05	Aaa

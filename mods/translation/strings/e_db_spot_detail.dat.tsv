@@ -21,8 +21,8 @@ e_db_spot_detail.dat:37:0	1849d6ba	throughout history.$
 e_db_spot_detail.dat:38:0	d8abef9f	During the war of old, rioting citizens dumped$
 e_db_spot_detail.dat:39:0	fd53a2a2	so much tea into the river that the Kandus$
 e_db_spot_detail.dat:40:0	ade3e09d	ran bright red.
-e_db_spot_detail.dat:44:0	38e4c814	A desert in the heart of the continent that links$
-e_db_spot_detail.dat:45:0	76595358	east and west, vital for both trade and strategy.$
+e_db_spot_detail.dat:44:0	38e4c814	Arakihaba Desert lies in the heart of the continent,$
+e_db_spot_detail.dat:45:0	76595358	linking east and west, vital for trade and strategy.$
 e_db_spot_detail.dat:46:0	5124d53a	Roads crisscross the desert, and a small post town$
 e_db_spot_detail.dat:47:0	7d2d7e00	sits at the oasis in its center.$
 e_db_spot_detail.dat:48:0	edfd555a	It is now claimed by the Sugi-noukos' Territories as their$
@@ -53,8 +53,8 @@ e_db_spot_detail.dat:91:0	02acf0bd	it is dotted with museums preserving cultural
 e_db_spot_detail.dat:92:0	1632f1ef	and zoos and botanical gardens full of rare species.$
 e_db_spot_detail.dat:93:0	3d97b7ba	By the river west of town stands the continent's finest$
 e_db_spot_detail.dat:94:0	40940e54	medical school, sending top doctors into the world yearly.
-e_db_spot_detail.dat:98:0	afdebf43	A small village in the north of the continent, on the$
-e_db_spot_detail.dat:99:0	e1618cf0	edge of the forest, with the only proper road to Akubanee.$
+e_db_spot_detail.dat:98:0	afdebf43	Ozy, a small village by the northern forests, has$
+e_db_spot_detail.dat:99:0	e1618cf0	the only maintained road north to Akubanee.$
 e_db_spot_detail.dat:100:0	91abe0b4	Besides raising livestock and farming in small$
 e_db_spot_detail.dat:101:0	60337a60	clearings in the forest, the people profit from$
 e_db_spot_detail.dat:102:0	3148fe14	a monopoly on trade with the Folk of Sin-Ei.$
@@ -71,8 +71,8 @@ e_db_spot_detail.dat:120:0	5cce3880	With a mild climate and easy access, it was 
 e_db_spot_detail.dat:121:0	acff62f8	summer retreat of the nobility in the old$
 e_db_spot_detail.dat:123:0	417b93c5	Many mansions of the wealthy still stand here, drawing$
 e_db_spot_detail.dat:124:0	3104cacf	the one-sided hatred of the poor and the have-nots.
-e_db_spot_detail.dat:128:0	52c949bc	A misshapen great fortress, once the capital of the$
-e_db_spot_detail.dat:129:0	083a318d	Kingdom of Bourbon.$
+e_db_spot_detail.dat:128:0	52c949bc	The Former Sin Kujun: a misshapen great fortress,$
+e_db_spot_detail.dat:129:0	083a318d	once the capital of the Kingdom of Bourbon.$
 e_db_spot_detail.dat:130:0	200e2d6e	Its name means "God's Bed" in an ancient$
 e_db_spot_detail.dat:132:0	d3510512	Since the war of about a century ago, it has been$
 e_db_spot_detail.dat:133:0	1283e1c7	wrecked and repaired every time the Royalists$
@@ -128,3 +128,271 @@ e_db_spot_detail.dat:206:0	04509e5a	the east of the continent.$
 e_db_spot_detail.dat:208:0	747fa53c	River, and serves as a checkpoint and fortress$
 e_db_spot_detail.dat:209:0	893e92a0	guarding the heartland from the eastern nations.$
 e_db_spot_detail.dat:210:0	ae620c12	Hand-to-hand martial arts have long thrived here,$ and a large arena stands in the center of town.
+e_db_spot_detail.dat:214:0	f6331bad	Yome Bridge is a small city in the east of the$
+e_db_spot_detail.dat:215:0	6fef43bb	continent.$
+e_db_spot_detail.dat:217:0	81104893	It was a hub for freight on the Arrah River, but the war$
+e_db_spot_detail.dat:218:0	0d08c416	has unleashed river pirates and bandits, cutting off$
+e_db_spot_detail.dat:219:0	65b0aa9b	the river routes and leaving the town in decline.
+e_db_spot_detail.dat:223:0	03f4221c	A historic holy city whose name means "Gate of$
+e_db_spot_detail.dat:224:0	e0b6d842	Falling Thunder" in an ancient language.$
+e_db_spot_detail.dat:225:0	bd47be6c	Az Gooza was built at the dawn of the Kingdom of$
+e_db_spot_detail.dat:226:0	94eb5d9f	Bourbon's history, and its temples and gravestones$
+e_db_spot_detail.dat:227:0	7680536f	from that era still line its streets. It is the$
+e_db_spot_detail.dat:228:0	039b343a	head temple of the National Church.$
+e_db_spot_detail.dat:229:0	9365fff2	To keep a watchful eye on the religious powers of the$
+e_db_spot_detail.dat:230:0	42d2d650	north and east, its fortifications are rock solid.
+e_db_spot_detail.dat:234:0	a90bf3de	Aruake, home of the Alfort Alliance, is the greatest$
+e_db_spot_detail.dat:235:0	5c0c3027	commercial city on the continent.$
+e_db_spot_detail.dat:236:0	9d7f6710	It is a huge offshore complex that has completely$
+e_db_spot_detail.dat:238:0	7c9f7b0c	fortress, bristling with gun batteries.$
+e_db_spot_detail.dat:239:0	5f25d658	As the hub of maritime trade, it draws rare goods$
+e_db_spot_detail.dat:240:0	391fc4f4	from all over the continent.$
+e_db_spot_detail.dat:241:0	7ce3ae39	A huge trade exhibition hall sits in the south$
+e_db_spot_detail.dat:242:0	ba2fe813	of the city, always bustling with activity.
+e_db_spot_detail.dat:246:0	ce4daa0c	Deever is a sea fortress owned by the Alfort$
+e_db_spot_detail.dat:247:0	24f8ee38	Alliance.$
+e_db_spot_detail.dat:248:0	b4bb5c27	Many small gun forts dot the tiny islands offshore,$
+e_db_spot_detail.dat:249:0	18812956	laid out with careful calculation so they can$
+e_db_spot_detail.dat:250:0	3b0dff25	catch intruders in a deadly crossfire.$
+e_db_spot_detail.dat:251:0	eb389ad9	Any ship that sails through without the Alliance's$
+e_db_spot_detail.dat:252:0	33fed55c	permission is mercilessly shelled.$
+e_db_spot_detail.dat:253:0	0e3739cf	This iron-fisted policy has done a great deal$
+e_db_spot_detail.dat:254:0	0fa4eb45	to expand the reach and influence$
+e_db_spot_detail.dat:255:0	84a3797b	of the Alliance.
+e_db_spot_detail.dat:259:0	e3cefd11	Chemmyah Island is a calm, active volcano in the middle$
+e_db_spot_detail.dat:260:0	02a9954a	of the Endoor Sea.$
+e_db_spot_detail.dat:261:0	85069507	Its port town grew up as a supply port for$
+e_db_spot_detail.dat:263:0	8391ff52	volcano sightseeing.$
+e_db_spot_detail.dat:264:0	45d110cc	Its waters are one of the keystones of the$
+e_db_spot_detail.dat:265:0	24880788	southern sea routes,$
+e_db_spot_detail.dat:266:0	d11b9cde	so the Alfort Alliance keeps a close watch on them$
+e_db_spot_detail.dat:267:0	7e89796e	and is working to fortify the island.
+e_db_spot_detail.dat:271:0	a5a0fc17	Tower Of Wind is an ancient lighthouse towering in the$
+e_db_spot_detail.dat:272:0	bd16dd61	very middle of the Endoor Sea.$
+e_db_spot_detail.dat:273:0	1225376f	It was rebuilt from ruins older than the old$
+e_db_spot_detail.dat:274:0	b1d0b8e6	kingdom era, but its underground levels are largely$
+e_db_spot_detail.dat:275:0	52823683	unexplored, and its workings remain a mystery.$
+e_db_spot_detail.dat:276:0	ba985718	As a guidepost on the southern sea route, it is$
+e_db_spot_detail.dat:277:0	d22da6c5	so important that merchant ships and pirates$
+e_db_spot_detail.dat:278:0	6ec442de	skirmish over it constantly.
+e_db_spot_detail.dat:282:0	ad40802d	Tennos Ire is one of the most famous tourist cities in$
+e_db_spot_detail.dat:283:0	097f8531	the south of the continent: a harbor city built along$
+e_db_spot_detail.dat:284:0	7a8d5233	a jutting peninsula.$
+e_db_spot_detail.dat:286:0	3d6ebca3	of the desert area collided and fused here, and$
+e_db_spot_detail.dat:287:0	7ad1801d	grew into something new.$
+e_db_spot_detail.dat:288:0	2f2a5024	Its unusual architecture, many languages and$
+e_db_spot_detail.dat:289:0	7d2f3080	rare cuisine create an exotic atmosphere$
+e_db_spot_detail.dat:290:0	a3ebbea5	found nowhere else, which captivates all$
+e_db_spot_detail.dat:291:0	6d36e73d	who visit.
+e_db_spot_detail.dat:295:0	9bfd4d02	St. Foot is a small city linking the central continent,$
+e_db_spot_detail.dat:296:0	2a18d401	the south, and the southern seas.$
+e_db_spot_detail.dat:297:0	4eb2e36a	It is known as a traditional stop for the rich on their$
+e_db_spot_detail.dat:299:0	a7cb56de	A legend tells of an angel descending here, which$
+e_db_spot_detail.dat:300:0	9aecd1f1	earned the town the nickname "The Angel's Bed".
+e_db_spot_detail.dat:304:0	4adb6905	New Woods Field is the gateway to the east of the$
+e_db_spot_detail.dat:305:0	1930175c	continent on the southern sea route.$
+e_db_spot_detail.dat:306:0	a2e76bf5	It is less a trading post than a customs house$
+e_db_spot_detail.dat:307:0	7092135f	for the Alfort Alliance: the flow and price of$
+e_db_spot_detail.dat:308:0	85e816c9	goods are closely monitored and recorded here.$
+e_db_spot_detail.dat:309:0	fd03ecc1	By its very nature it is a juicy target for$
+e_db_spot_detail.dat:310:0	13049d7d	pirates and other "rude customers",$
+e_db_spot_detail.dat:311:0	d4f0c331	so it has been fortified, and its terrain$
+e_db_spot_detail.dat:312:0	98594059	makes it hard to attack and$
+e_db_spot_detail.dat:313:0	0fe31828	easy to defend.
+e_db_spot_detail.dat:317:0	d39d0e11	Kawas Island lies at the very center of the southern$
+e_db_spot_detail.dat:318:0	fd45c3ae	islands.$
+e_db_spot_detail.dat:319:0	ecb2bcfd	Strong currents make it hard to land on, so it$
+e_db_spot_detail.dat:320:0	4a18936f	remains largely undeveloped.$
+e_db_spot_detail.dat:321:0	45d800ea	Almost the whole island is forest and$
+e_db_spot_detail.dat:323:0	1ca2921e	Sugar is grown on a trial basis only in the coastal$
+e_db_spot_detail.dat:324:0	ca74c62c	marshes. Its untouched nature often draws geologists.
+e_db_spot_detail.dat:328:0	9d9093a9	This sea area lies in the center of the Endoor Sea,$
+e_db_spot_detail.dat:329:0	d8a7e499	linking the islands, the east and south of the$
+e_db_spot_detail.dat:330:0	4ba17701	continent, and Timber Land.$
+e_db_spot_detail.dat:332:0	42234e77	That is why the Alfort Alliance, the Empire and the$
+e_db_spot_detail.dat:333:0	cfd34d16	pirates are all fighting for control of these waters.
+e_db_spot_detail.dat:337:0	d4b102c7	The western Endoor Sea is relatively peaceful$
+e_db_spot_detail.dat:339:0	f4197502	But to the Alfort Alliance it is the lid on the way to$
+e_db_spot_detail.dat:340:0	d976d707	the open sea, and it is biding its time for a chance$
+e_db_spot_detail.dat:341:0	18ad42a8	to step in and seize control of these waters.
+e_db_spot_detail.dat:345:0	29d2478e	The eastern Endoor Sea is a dangerous area where$
+e_db_spot_detail.dat:346:0	ed05defc	pirates who make their lair on Timber Land$
+e_db_spot_detail.dat:347:0	7a40d6cf	appear frequently.$
+e_db_spot_detail.dat:349:0	dfde496c	the sake of safety, and passing merchant ships hope$
+e_db_spot_detail.dat:350:0	2bf93d91	for peace to return soon.
+e_db_spot_detail.dat:354:0	411f5d4b	Shiohme is the gateway of the sea trade route for$
+e_db_spot_detail.dat:355:0	8f4e499d	the central east of the continent. It was an$
+e_db_spot_detail.dat:357:0	0673bce3	But with the ruin of the eastern region, it is now$
+e_db_spot_detail.dat:358:0	d2d881c4	far more deserted than any other harbor city.
+e_db_spot_detail.dat:362:0	0030d0f8	Keens City is the leading city of the central east of$
+e_db_spot_detail.dat:364:0	ea7cd422	It grew rich through trade with the west before$
+e_db_spot_detail.dat:365:0	46f1f519	the Sugi-noukos' Territories were established.$
+e_db_spot_detail.dat:366:0	72af08aa	Today it is split in two: the wealthy west, home to$
+e_db_spot_detail.dat:367:0	8e68ba4c	the rich and the middle class, and the squalid$
+e_db_spot_detail.dat:368:0	cfe69ad9	eastern slums, crowded with the poor, thugs$
+e_db_spot_detail.dat:369:0	6a09dfd0	and drifters.$
+e_db_spot_detail.dat:370:0	de108023	The economic gap between east and west is$
+e_db_spot_detail.dat:371:0	5455ce4a	more than one to nine.$
+e_db_spot_detail.dat:372:0	5f24c992	In the slums, pent-up resentment$
+e_db_spot_detail.dat:373:0	79d1304a	with nowhere to go$
+e_db_spot_detail.dat:374:0	210ddd6d	seethes and festers.
+e_db_spot_detail.dat:378:0	6232cb97	Tower Of Sky: ancient ruins in the east of the continent.$
+e_db_spot_detail.dat:379:0	4a641742	This giant tower is said to predate the old$
+e_db_spot_detail.dat:380:0	76c6923e	kingdom era, and is so tall that even modern builders$
+e_db_spot_detail.dat:382:0	aa2fe7a9	Its link to the Tower Of Wind, thought to share a$
+e_db_spot_detail.dat:383:0	157ef107	similar structure, is being investigated,$
+e_db_spot_detail.dat:384:0	06847da9	but so far no progress has been made$
+e_db_spot_detail.dat:385:0	b40b996b	in unraveling its secrets.
+e_db_spot_detail.dat:389:0	224e39b9	Tsugawakoma is the key fortress on the western$
+e_db_spot_detail.dat:390:0	2ca16094	defense line of the Empire of Toheart, cleverly built$
+e_db_spot_detail.dat:391:0	ec8f9731	into a mountain pass. Sturdily built, with a checkpoint and$
+e_db_spot_detail.dat:393:0	b4939d86	breakthrough, it will be all but impossible.$
+e_db_spot_detail.dat:394:0	da4a50c9	It is a vital post that watches closely both for$
+e_db_spot_detail.dat:395:0	122f047e	illegal entrants and for citizens trying to flee.
+e_db_spot_detail.dat:400:0	ee831194	Saikah, the capital of the Empire of Toheart, is a$
+e_db_spot_detail.dat:401:0	f0534a20	huge fortress city. Once a mere backwater, it has$
+e_db_spot_detail.dat:402:0	06d5a2c1	grown at an astonishing pace under the reign of$
+e_db_spot_detail.dat:403:0	ba222eda	Emperor Ha-Banero.$
+e_db_spot_detail.dat:404:0	4308af1f	The current emperor is dogged by dark rumors, but$
+e_db_spot_detail.dat:405:0	5f84abeb	economic growth has greatly raised living$
+e_db_spot_detail.dat:406:0	a338940f	standards, and most of the people view their$
+e_db_spot_detail.dat:407:0	0dc6292f	ruler favorably.
+e_db_spot_detail.dat:411:0	51cfca1e	Kalinka is a port city in the south of the Empire of Toheart.$
+e_db_spot_detail.dat:412:0	fd873fed	It has grown rapidly of late along with Saikah's economy.$
+e_db_spot_detail.dat:413:0	6fbc5c72	For a long time it was plagued by raids from$
+e_db_spot_detail.dat:414:0	a70491ad	the pirates of Timber Land.$
+e_db_spot_detail.dat:415:0	33273aa9	But now that the Empire has finally begun working$
+e_db_spot_detail.dat:417:0	d9fc1846	the harbor is being fortified at a rapid pace.
+e_db_spot_detail.dat:421:0	04c9780c	Tin Ikowa: the mountains of the northern Empire of Toheart.$
+e_db_spot_detail.dat:422:0	4fcc2493	They are the route to the poor villages of the north,$
+e_db_spot_detail.dat:423:0	57e2bcd2	yet there is only a token paved road.$
+e_db_spot_detail.dat:424:0	9aab69b2	The influence of small anti-Empire clans lingers,$
+e_db_spot_detail.dat:425:0	2518599f	and rebels and bandits often$
+e_db_spot_detail.dat:427:0	f869e5d6	In short, it is a very dangerous place.
+e_db_spot_detail.dat:431:0	04c9780c	Tin Ikowa: the mountains of the northern Empire of Toheart.$
+e_db_spot_detail.dat:432:0	4fcc2493	They are the route to the poor villages of the north.$
+e_db_spot_detail.dat:433:0	237ba5a2	Since the local clans were wiped out, the Empire has$
+e_db_spot_detail.dat:434:0	e3d9e543	been rapidly laying paved roads.
+e_db_spot_detail.dat:438:0	214fa89f	Kamishik: the forests of the northern Empire of Toheart.$
+e_db_spot_detail.dat:439:0	273062da	They are the route to the poor villages of the north,$
+e_db_spot_detail.dat:440:0	285a889f	with only a token paved road. Now the reactionary$
+e_db_spot_detail.dat:441:0	2dba9ed2	temples led by Kanro-Shu hold a defense line here,$
+e_db_spot_detail.dat:442:0	dbdff977	with watchtowers and fences hidden among the trees.
+e_db_spot_detail.dat:446:0	214fa89f	Kamishik: the forests of the northern Empire of Toheart.$
+e_db_spot_detail.dat:447:0	273062da	They are the route to the poor villages of the north.$
+e_db_spot_detail.dat:448:0	ae249b1e	Since Kanro-Shu was crushed, its towers and fences have$
+e_db_spot_detail.dat:449:0	134c7521	been torn down, and the Empire has been laying new$
+e_db_spot_detail.dat:454:0	a60994d4	Edogan is the head temple of Kanro-Shu.$
+e_db_spot_detail.dat:455:0	f63a3e05	Commoners and warrior monks who distrust the ways of$
+e_db_spot_detail.dat:457:0	0e24148f	It is the base of the reactionary temple forces, whose$
+e_db_spot_detail.dat:458:0	657443f5	members support one another and live self-sufficiently.
+e_db_spot_detail.dat:462:0	f30f2928	Edogan was once the head temple of Kanro-Shu.$
+e_db_spot_detail.dat:463:0	77208039	It was a temple town bustling with worshippers,$
+e_db_spot_detail.dat:464:0	a13c5f30	but when the Empire burned it during its mop-up$
+e_db_spot_detail.dat:465:0	2101ae2f	campaign, most of the temples were lost.$
+e_db_spot_detail.dat:466:0	2eada172	The residents were forcibly evicted,$
+e_db_spot_detail.dat:467:0	cdbfb0c1	and the place now lies empty and desolate.
+e_db_spot_detail.dat:471:0	f1c27dfa	Shikinoza is a small port city at the eastern tip of$
+e_db_spot_detail.dat:472:0	827e86e4	the continent.$
+e_db_spot_detail.dat:473:0	33ec08fe	It was once a small fishing village ringed by tar pits.$
+e_db_spot_detail.dat:475:0	cb62aa43	to build roads to it, so it was long left undeveloped.$
+e_db_spot_detail.dat:476:0	dbe45476	Then the Empire declared it would seize the town as$
+e_db_spot_detail.dat:477:0	b5bd2913	a naval base for expansion into the northeastern seas.$
+e_db_spot_detail.dat:478:0	be240805	In response, Kanro-Shu is leading the local people$
+e_db_spot_detail.dat:479:0	c95797f3	in resistance.
+e_db_spot_detail.dat:483:0	f1c27dfa	Shikinoza is a small port city at the eastern tip of$
+e_db_spot_detail.dat:484:0	827e86e4	the continent.$
+e_db_spot_detail.dat:485:0	33ec08fe	It was once a small fishing village, ringed by tar pits$
+e_db_spot_detail.dat:486:0	09437cc1	that made road-building so difficult that it was$
+e_db_spot_detail.dat:487:0	cb62aa43	long left undeveloped.$
+e_db_spot_detail.dat:488:0	dbe45476	Then the Empire declared it would seize the town as$
+e_db_spot_detail.dat:489:0	b5bd2913	a naval base for expansion into the northeastern seas,$
+e_db_spot_detail.dat:490:0	4e733557	and construction of the naval port is now$
+e_db_spot_detail.dat:491:0	feae5a2e	proceeding rapidly.
+e_db_spot_detail.dat:495:0	86fe0b9d	Ehkoda is the highway to the northwest of the$
+e_db_spot_detail.dat:496:0	6fef43bb	continent.$
+e_db_spot_detail.dat:498:0	72970a77	rebels was fought here again and again.$
+e_db_spot_detail.dat:499:0	db07f1d9	Cursed as an old battlefield soaked in blood,$
+e_db_spot_detail.dat:500:0	51d1d509	it was never used for production,$
+e_db_spot_detail.dat:501:0	96a81bd9	and remains a barren wasteland to this day.
+e_db_spot_detail.dat:505:0	d89a0aa6	Ice River is a city in a basin east of Licht Hugel.$
+e_db_spot_detail.dat:506:0	1b3d012b	A major grain belt with a large population, it is$
+e_db_spot_detail.dat:507:0	f6a2a55e	vital in feeding the whole of the northwest.$
+e_db_spot_detail.dat:508:0	02a8962f	In winter, its irrigation canals freeze over,$
+e_db_spot_detail.dat:509:0	00f1e063	forming beautiful rivers of ice.
+e_db_spot_detail.dat:513:0	d89229e9	Licht Hugel is the largest city in the northwest.$
+e_db_spot_detail.dat:514:0	db30a96e	Since the reign of King Roal VI, it has served as$
+e_db_spot_detail.dat:515:0	0d828163	the temporary capital of the Kingdom of Bourbon,$
+e_db_spot_detail.dat:516:0	083a318d	which lost its royal capital.$
+e_db_spot_detail.dat:518:0	5a7833ad	food is plentiful.$
+e_db_spot_detail.dat:519:0	fb367556	For that reason, many refugees have been pouring in$
+e_db_spot_detail.dat:520:0	977967f9	lately, and rising crime has become a problem.$
+e_db_spot_detail.dat:521:0	b96d0650	Many residents long for the safe return of Crown$
+e_db_spot_detail.dat:522:0	8909430e	Prince Rumand VII, who fled after the late king's$
+e_db_spot_detail.dat:523:0	61e9ce52	death, and for his official coronation.
+e_db_spot_detail.dat:527:0	44a2ed4c	Taisen is a mid-sized port city north of Licht Hugel,$
+e_db_spot_detail.dat:528:0	ee6594db	and a key trade hub with routes to the northern open$
+e_db_spot_detail.dat:529:0	0abbce59	sea and the northeast.$
+e_db_spot_detail.dat:532:0	b7532d9c	So, remote as it is, this port earns a rich trade income.
+e_db_spot_detail.dat:536:0	3b998b91	Hoyah is a lonely fishing village at the northwestern$
+e_db_spot_detail.dat:537:0	6fef43bb	tip of the continent.$
+e_db_spot_detail.dat:538:0	37abb17a	Of the northwest's sea trade routes, only those$
+e_db_spot_detail.dat:539:0	caad09fc	to the northeast are well maintained.$
+e_db_spot_detail.dat:540:0	315e93ae	The western sea routes are hardly$
+e_db_spot_detail.dat:541:0	d5672688	used at all.
+e_db_spot_detail.dat:545:0	dfc3c8ba	Mushisekisa is an old castle south of Hoyah.$
+e_db_spot_detail.dat:546:0	037fee8b	Since the old kingdom era it has served as an outpost$
+e_db_spot_detail.dat:547:0	d6b34b27	for watching and crushing revolts in the northwest and west.$
+e_db_spot_detail.dat:549:0	fc08cadd	so its defenses are weak.
+e_db_spot_detail.dat:553:0	162cedb2	Sarkgee is the highway linking the northwestern plains$
+e_db_spot_detail.dat:554:0	b0ddb11b	and the western mountains.$
+e_db_spot_detail.dat:555:0	8a6eaeb4	Ruins of forts and checkpoints from the old kingdom$
+e_db_spot_detail.dat:556:0	b6c0d667	era dot the surrounding area.$
+e_db_spot_detail.dat:557:0	ac8be3a1	The south is marshland with terrible footing,$
+e_db_spot_detail.dat:558:0	559a6a9b	utterly unsuited to travel.
+e_db_spot_detail.dat:562:0	015a2d72	Plank Bridge is an ancient city that has long been$
+e_db_spot_detail.dat:563:0	8af624b1	part of the Bishopric of Nobel.$
+e_db_spot_detail.dat:564:0	942d5ea3	It is a famous religious city with a long history,$
+e_db_spot_detail.dat:565:0	6ff550f9	the home of the Conservative faction of the National$
+e_db_spot_detail.dat:566:0	9f382793	Church, and a seat of conservative learning in$
+e_db_spot_detail.dat:569:0	654cfcc8	Many also dream of visiting it as the birthplace of$
+e_db_spot_detail.dat:570:0	dd7511d0	[Candy Pikeman] tactics.
+e_db_spot_detail.dat:574:0	7173eb0a	Hasine is a small city in the north of the$ Bishopric of Nobel.$
+e_db_spot_detail.dat:575:0	0784809c	It has no industry to speak of and no geopolitical$
+e_db_spot_detail.dat:576:0	b3d31c8b	importance whatsoever.$
+e_db_spot_detail.dat:577:0	e9404cd8	However, its local root vegetables are an ingredient$
+e_db_spot_detail.dat:578:0	65fe296a	in an old-fashioned herbal medicine,$
+e_db_spot_detail.dat:579:0	d92cdf00	which makes the city indispensable to the Cardinal$
+e_db_spot_detail.dat:580:0	57a2caeb	for keeping up his soldiers' morale.
+e_db_spot_detail.dat:584:0	6f6776fd	Runardie is an untamed forest near Ozy.$
+e_db_spot_detail.dat:585:0	c5252185	Giant trees grow in tangled clusters, and in most$
+e_db_spot_detail.dat:586:0	8295e82e	places visibility is poor.$
+e_db_spot_detail.dat:589:0	3e7a07a4	It is said to be a treasure trove of undiscovered$
+e_db_spot_detail.dat:590:0	e236e90a	plants and animals, and researchers drool over it,$
+e_db_spot_detail.dat:591:0	4b4b3aaa	but it is also an extremely dangerous$
+e_db_spot_detail.dat:592:0	dad6ff80	place to set foot in.
+e_db_spot_detail.dat:596:0	a559758c	Murasi is a fort watching over the great forest$
+e_db_spot_detail.dat:597:0	f898e9e6	east of Plank Bridge.$
+e_db_spot_detail.dat:598:0	d80a4bde	Small watchtowers and forts stand here to stop wild$
+e_db_spot_detail.dat:599:0	678fd34b	beasts and monsters from straying into the plains' villages.
+e_db_spot_detail.dat:603:0	4b254cd5	Eivees is a small city south of Svyang.$
+e_db_spot_detail.dat:604:0	a45fae33	It is famous for its sweeping fields of hops.$
+e_db_spot_detail.dat:607:0	23417551	It produces and sells 70% of all the alcohol$
+e_db_spot_detail.dat:608:0	f39550c1	consumed on the continent.
+e_db_spot_detail.dat:612:0	60e5377d	Chrome is a mountain castle south of Eivees.$
+e_db_spot_detail.dat:613:0	5f68cfe2	It was built to make use of the forest and$
+e_db_spot_detail.dat:615:0	93c2e208	It served as a training ground for the standing army$
+e_db_spot_detail.dat:616:0	69d0cb07	and a hunting ground for royals and nobles in the old$
+e_db_spot_detail.dat:618:0	06d08616	It can be called the junction point of the tangled$
+e_db_spot_detail.dat:619:0	1b7febb8	spheres of influence in the southwest of the$
+e_db_spot_detail.dat:620:0	3a63f160	continent.
+e_db_spot_detail.dat:624:0	be84e7cc	Hyung Monya is a forest area near Chrome.$
+e_db_spot_detail.dat:625:0	3549d8e7	A highway runs through it to the west of the continent$
+e_db_spot_detail.dat:627:0	9083b5ee	But the war has left its villages in ruins, and it$
+e_db_spot_detail.dat:628:0	d0143122	is now a dangerous area plagued by bandits.
+e_db_spot_detail.dat:632:0	20bd2d5c	Yakumoyuka is a small religious city in the south of$
+e_db_spot_detail.dat:634:0	1783145d	Historic temples and shrines from the old kingdom$
+e_db_spot_detail.dat:635:0	2ef62a32	era dot the city, and every devout member of the$
+e_db_spot_detail.dat:636:0	972c7d24	National Church hopes to make a pilgrimage here once.$
+e_db_spot_detail.dat:637:0	4510f93c	Its traditional ritual sword dance is$
+e_db_spot_detail.dat:638:0	7ddcbd4b	also famous.

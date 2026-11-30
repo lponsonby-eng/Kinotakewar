@@ -140,7 +140,8 @@ def check(pattern="*.tsv"):
                 err(f"hash mismatch for {uid}")
             if KANA_KANJI.search(new):
                 err(f"Japanese left in {uid}")
-            if re.findall(r"&\w+&", u["en"]) and sorted(re.findall(r"&\w+&", new)) != sorted(re.findall(r"&\w+&", u["en"])):
+            ph = r"&@?[A-Za-z_]\w*&"
+            if re.findall(ph, u["en"]) and sorted(re.findall(ph, new)) != sorted(re.findall(ph, u["en"])):
                 err(f"&var& placeholders differ in {uid}")
             if u["kind"] in MULTI_ARG_CALLS and "," in new and "," not in u["en"]:
                 err(f"comma added inside {u['kind']}() in {uid}")
