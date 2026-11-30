@@ -77,7 +77,7 @@ db_skill/e_skill_sp.dat:2139:0	adb9b9b4	Everyone, you must not die!
 db_skill/e_skill_sp.dat:2140:0	08b62972	If the Grim Reaper shows up,$I'll smack him around$and send him packing!
 db_skill/e_skill_sp.dat:2141:0	08b62972	If the Grim Reaper shows up,$I'll smack him around$and send him packing!
 db_skill/e_skill_sp.dat:2142:0	53cf309e	Full speed ahead!!
-db_skill/e_skill_sp.dat:2226:0	d2af90c5	$The essential core of military leadership is guidance:$above all, raising the group's morale and directing$its killing effectively.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Restoration HP + Recovery status ailment$+ Support Str, Mag, HP rec, Move buff$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (huge radius)
+db_skill/e_skill_sp.dat:2226:0	d2af90c5	$The essential core of military leadership is guidance:$above all, raising the group's morale and directing$its killing effectively.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100% (heal), * 50% (buffs)$・ Attribute : Restoration HP + Recovery status ailment$+ Support Str, Mag, HP rec, Move buff$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (huge radius)
 db_skill/e_skill_sp.dat:2232:0	a54c6143	In the end, it's just mass murder.$Might as well make it flashy, eh?
 db_skill/e_skill_sp.dat:2233:0	3754d1b9	IN THE END, IT'S JUST MASS MURDER.$MIGHT AS WELL MAKE IT FLASHY...
 db_skill/e_skill_sp.dat:2340:0	3172796d	Roar
@@ -99,3 +99,179 @@ db_skill/e_skill_sp.dat:2891:0	53fd4051	$Charges through the enemy lines,$mowing
 db_skill/e_skill_sp.dat:2893:0	3efc5a8d	None shall bar my path!
 db_skill/e_skill_sp.dat:3199:0	fc02bb73	$While dashing at high speed, lays a wire strung with$small bombs that go off along the path after a delay.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 15%$・ Attribute : Bombardment$・ Range : 1 - 550$・ Combo : According to movement distance$#【Additional effect】----$・ 6 Second skill recharge$・ AoE (large radius)$・ (+600%) Additional move
 db_skill/e_skill_sp.dat:3506:0	c0aa58c3	$Like the Praetorians of old,$an emperor always keeps a trump card close at hand.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : Close_combat$・ Range : 1 - 300 (radiate)$#【Additional effect】----$・ AoE (large radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:3508:0	466a1fb7	System Scov activated...$Deploying diffusion laser field.
+db_skill/e_skill_sp.dat:3678:0	7fc3da21	$Drifts across the field, carving up the enemy lines$with a Flamberge.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 50%$・ Attribute : Close_combat$・ Range : 1 - 300$・ Combo : 100$#【Additional effect】----$・ 3 Second skill recharge$・ AoE (large radius)$・ (30%) chance of Terror$・ (80%) slowdown of user
+db_skill/e_skill_sp.dat:3684:0	820d584a	Behold...$the pinnacle of my secret arts!
+db_skill/e_skill_sp.dat:3701:0	4d48e1da	$A new weapon embodying the superiority of the Dourills:$ultra-long-range bombardment with T2 rockets.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 42$#【Additional effect】----$・ AoE (very large radius)
+db_skill/e_skill_sp.dat:3703:0	b6f14ff0	I feel an incredible sense of despair...$A despair like never before. Rockets...$They're coming. Surely, steadily.
+db_skill/e_skill_sp.dat:3820:0	658bd876	Pilz Acht-Acht
+db_skill/e_skill_sp.dat:3822:0	91905416	$Fires a huge armor-piercing shell at high velocity,$annihilating the enemies straight ahead.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 300%$・ Attribute : Bombardment$・ Range : 100 - 1200$#【Additional effect】----$・ AoE (small radius)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:3848:0	1bc0fae2	$Lays down rapid-response fire on a target point.$A trick only a mobility-focused unit can pull off.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 1 - 2000$・ Combo : 16$#【Additional effect】----$・ AoE (medium radius)
+db_skill/e_skill_sp.dat:3853:0	d018e000	Requesting emergency fire support, desu!
+db_skill/e_skill_sp.dat:3935:0	d2a78dae	$Lays a creeping barrage toward the target point,$starting at our front line and gradually moving forward.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 1 - 1400$#【Additional effect】----$・ AoE (very large radius)
+db_skill/e_skill_sp.dat:3940:0	6ca44d5c	All units, prepare to charge! Fire!
+db_skill/e_skill_sp.dat:3998:0	7364a2ae	$Fires a last-ditch barrage at point-blank range$to hold the final line of defense.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 1 - 200$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sp.dat:4000:0	b0ceb2fe	Ugh... The real fight starts now, desu!
+db_skill/e_skill_sp.dat:4028:0	1d2caee4	$Fires a prototype homing laser as a field test.$Human experiments are essential to science, after all.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 400%$・ Attribute : Bombardment$・ Range : 1 - 800 (fan−shaped)$・ Combo : 5$#【Additional effect】----$・ AoE (very large radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4031:0	110bd51a	No future, duh!
+db_skill/e_skill_sp.dat:4032:0	110bd51a	No future, duh!
+db_skill/e_skill_sp.dat:4033:0	bc7efcc0	Behold the power of the cosmos!
+db_skill/e_skill_sp.dat:4034:0	bc7efcc0	Behold the power of the cosmos!
+db_skill/e_skill_sp.dat:4329:0	b808eaa2	$Summons a swarm of meteorites and slams them into the enemy.$Don't worry - physics says the planet will be fine.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Fire$・ Range : 450 (ellipse)$・ Combo : 32$#【Additional effect】----$・ AoE (huge radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4334:0	15cdd113	Almost there!$Power to the Meteor!
+db_skill/e_skill_sp.dat:4565:0	8d18d2c2	$Everyone, let's become meteors!$Meteors keep falling even in a typhoon, right?$They don't lose to typhoons!$And when the snow comes, they've got the heat$to melt it all away!$Yes, everyone, let's become meteors!$METEOOOOR!$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Fire$・ Range : 450 (ellipse)$・ Combo : 32$#【Additional effect】----$・ AoE (huge radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4568:0	1a6fb12d	Get fired up!!!!!!!
+db_skill/e_skill_sp.dat:4578:0	7a8091da	$Hurls a mass of ice chunks formed from magic.$It's no sword art, so both its power$and its number of hits are excellent.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 50%$・ Attribute : Water$・ Range : 1 - 600 (fan−shaped)$・ Combo : 72$#【Additional effect】----$・ AoE (very large radius)$・ (80%) chance of Silence$・ (20%) chance of Move down$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4587:0	6a0bb76b	Fly, blizzard!
+db_skill/e_skill_sp.dat:4588:0	6a0bb76b	Fly, blizzard!
+db_skill/e_skill_sp.dat:4589:0	6a0bb76b	Fly, blizzard!
+db_skill/e_skill_sp.dat:4590:0	4c99274a	Ufufufu...$Frightened, are we?
+db_skill/e_skill_sp.dat:4591:0	4c99274a	Ufufufu...$Frightened, are we?
+db_skill/e_skill_sp.dat:4714:0	a42e5549	$A mass-destruction CO2 laser spell$born from deciphering an ancient secret art.$There is a slight delay between casting and firing.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 10%$・ Attribute : Light$・ Range : 1 - 9000$#【Additional effect】----$・ AoE (huge radius)$・ Setting type skill$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4719:0	b544b9a6	Every now and then, our old archives$need to earn their keep.
+db_skill/e_skill_sp.dat:4720:0	b544b9a6	Every now and then, our old archives$need to earn their keep.
+db_skill/e_skill_sp.dat:4721:0	b544b9a6	Every now and then, our old archives$need to earn their keep.
+db_skill/e_skill_sp.dat:4835:0	466c7ad4	Haborym Cloud
+db_skill/e_skill_sp.dat:4837:0	6ed34801	$Scatters petrifying gas, immobilizing enemies.$$Long ago, in an age when might was everything,$ruled by the teachings of steel and demons of darkness,$a blind stonemason is said to have mastered this spell$and won great victories.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 5%$・ Attribute : Ground$・ Range : 1 - 560$・ Combo : 30$#【Additional effect】----$・ AoE (large radius)$・ (20%) chance of Petrify$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4842:0	a2514c45	Sword saint of solitude, who craves eternal rest...$Unleash thy pain!
+db_skill/e_skill_sp.dat:4929:0	466c7ad4	Haborym Cloud
+db_skill/e_skill_sp.dat:4931:0	ec93138f	$Scatters petrifying gas, immobilizing enemies.$$Long ago, in an age when might was everything,$ruled by the teachings of steel and demons of darkness,$a blind stonemason is said to have mastered this spell$and won great victories.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 50%$・ Attribute : Ground$・ Range : 1 - 560$#【Additional effect】----$・ AoE (large radius)$・ (20%) chance of Petrify$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:4936:0	a2514c45	Sword saint of solitude, who craves eternal rest...$Unleash thy pain!
+db_skill/e_skill_sp.dat:5001:0	94cc3956	$Summons dark thunderclouds overhead$and rains down a barrage of lightning.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Thunder$・ Range : 1 - 900 (ellipse)$・ Combo : 42$#【Additional effect】----$・ AoE (very large radius)$・ Setting type skill$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:5008:0	3fed2eb0	Enough dithering -$let's get this done quick!
+db_skill/e_skill_sp.dat:5009:0	3fed2eb0	Enough dithering -$let's get this done quick!
+db_skill/e_skill_sp.dat:5010:0	3fed2eb0	Enough dithering -$let's get this done quick!
+db_skill/e_skill_sp.dat:5011:0	e165dc31	If you would defy our God...$then it cannot be helped!
+db_skill/e_skill_sp.dat:5012:0	e165dc31	If you would defy our God...$then it cannot be helped!
+db_skill/e_skill_sp.dat:5176:0	72eee512	$The finest poison is the sweetest wine.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 30%$・ Attribute : Ground$・ Range : 1 - 700$・ Combo : 30$#【Additional effect】----$・ AoE (medium radius)$・ (70%) chance of Poison, Death$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:5181:0	aa7af13e	A poison you know well -$surely you can drink it down?
+db_skill/e_skill_sp.dat:5182:0	2e8885ec	A POISON YOU KNOW WELL -$SURELY YOU CAN DRINK IT DOWN...?
+db_skill/e_skill_sp.dat:5278:0	9ef09b87	$Uses acoustics to cast mass hypnosis,$robbing the enemies in front of rational thought.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 1%$・ Attribute : Water$・ Range : 1 - 650 (ellipse)$・ Combo : 3$#【Additional effect】----$・ AoE (large radius)$・ (90%) chance of Blind, Confusion
+db_skill/e_skill_sp.dat:5285:0	a9ac77f0	Now then... look into my eyes?
+db_skill/e_skill_sp.dat:5286:0	a9ac77f0	Now then... look into my eyes?
+db_skill/e_skill_sp.dat:5287:0	269e84d1	Diamon feeling! Diamon feeling!$YO! YO! YO! YEAH!
+db_skill/e_skill_sp.dat:5288:0	269e84d1	Diamon feeling! Diamon feeling!$YO! YO! YO! YEAH!
+db_skill/e_skill_sp.dat:5360:0	9f967ad4	Roar of the Wild
+db_skill/e_skill_sp.dat:5362:0	6f12ee1e	$Lets out a thunderous bellow that leaves enemies$unable to think, sending the cowardly into a panic.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 1%$・ Attribute : Thunder$・ Range : 1 - 400 (ellipse)$・ Combo : 3$#【Additional effect】----$・ AoE (large radius)$・ (90%) chance of Silence, Confusion, Terror
+db_skill/e_skill_sp.dat:5440:0	13226160	Thunderous Bellow
+db_skill/e_skill_sp.dat:5442:0	f2224bb6	$Lets out a thunderous bellow that leaves enemies$unable to think, sending the cowardly into a panic.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 1%$・ Attribute : Thunder$・ Range : 1 - 400 (ellipse)$・ Combo : 3$#【Additional effect】----$・ AoE (large radius)$・ (50%) chance of Silence, Confusion, Terror
+db_skill/e_skill_sp.dat:5522:0	8b4d006b	Thunderous Bellow
+db_skill/e_skill_sp.dat:5525:0	f2224bb6	$Lets out a thunderous bellow that leaves enemies$unable to think, sending the cowardly into a panic.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 1%$・ Attribute : Thunder$・ Range : 1 - 400 (ellipse)$・ Combo : 3$#【Additional effect】----$・ AoE (large radius)$・ (50%) chance of Silence, Confusion, Terror
+db_skill/e_skill_sp.dat:5535:0	201d1006	Taoist Art "Gathering Dream"
+db_skill/e_skill_sp.dat:5537:0	4a1e15f3	$Uses a Taoist art that manipulates the force field,$pulling every unit near the target point into it.$Affects friend and foe alike, so be careful.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 1200$#【Additional effect】----$・ 3 Second skill recharge$・ AoE (large radius)$・ Indiscriminate skill$・ Setting type skill$・ Dragging (large)
+db_skill/e_skill_sp.dat:5539:0	c39d3b80	Density inversion!$Gather rooound~
+db_skill/e_skill_sp.dat:5593:0	289cf1be	You're not getting away this time
+db_skill/e_skill_sp.dat:5595:0	93008720	$Leave none behind - all properly CAPTURED.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 400 (radiate)$#【Additional effect】----$・ AoE (large radius)$・ (90%) chance of Paralyze$・ Dragging (large)
+db_skill/e_skill_sp.dat:5628:0	b5f8cbdc	$Turns his voice into a wave of pure energy$that strikes down anyone in his way.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 5%$・ Attribute : Anti_walls$・ Range : 650 - 650$#【Additional effect】----$・ 10 Second skill recharge$・ AoE (medium radius)$・ Knock back (very large)
+db_skill/e_skill_sp.dat:5640:0	c00c2939	FUS... RO DAH!
+db_skill/e_skill_sp.dat:5693:0	792908a3	Bribery
+db_skill/e_skill_sp.dat:5695:0	b7d1595d	$Bribery is the iron rule of pre-war maneuvering.$Never underestimate a sack stuffed with gold coins.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 1%$・ Attribute : Shooting$・ Range : 1 - 700 (ellipse)$・ Combo : 16$#【Additional effect】----$・ AoE (large radius)$・ (50%) chance of Paralyze, Blind, Silence, Confusion, Terror
+db_skill/e_skill_sp.dat:5700:0	cb783b07	Come now, let's see you wag your tail.
+db_skill/e_skill_sp.dat:5701:0	cb783b07	Come now, let's see you wag your tail.
+db_skill/e_skill_sp.dat:5702:0	cc111a71	My dear hero, can you keep your cool$even after seeing this?
+db_skill/e_skill_sp.dat:5703:0	cc111a71	My dear hero, can you keep your cool$even after seeing this?
+db_skill/e_skill_sp.dat:5704:0	eb0de53b	Soldiers! It's gold!$All shiny, and it smells so nice!
+db_skill/e_skill_sp.dat:5705:0	eb0de53b	Soldiers! It's gold!$All shiny, and it smells so nice!
+db_skill/e_skill_sp.dat:5706:0	eb0de53b	Soldiers! It's gold!$All shiny, and it smells so nice!
+db_skill/e_skill_sp.dat:5707:0	eb0de53b	Soldiers! It's gold!$All shiny, and it smells so nice!
+db_skill/e_skill_sp.dat:5708:0	0c5a4f5d	When gold coins go clink,$you can hear the footsteps$of strife and scheming, they say.
+db_skill/e_skill_sp.dat:5709:0	0c5a4f5d	When gold coins go clink,$you can hear the footsteps$of strife and scheming, they say.
+db_skill/e_skill_sp.dat:5710:0	064d846f	Here, take this junk!
+db_skill/e_skill_sp.dat:5711:0	064d846f	Here, take this junk!
+db_skill/e_skill_sp.dat:5803:0	68ff8362	$Unleashes a savage vine.$It keeps attacking everything around it$until Mickenkahn is defeated.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 20% - 110%$・ Attribute : Ground$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (very large radius)$・ Setting type skill$・ (90%) chance of Poison, Blind, Petrify$・ Knock back (small)
+db_skill/e_skill_sp.dat:5808:0	cf6cc7f0	That's what they call$the mystery of life.
+db_skill/e_skill_sp.dat:5911:0	45a509a4	Flare Drop (Recon Plane "Affogato")
+db_skill/e_skill_sp.dat:5913:0	10a635d3	$Calls in an aircraft for frontline reconnaissance,$dropping flares on a chosen area of the map$to reveal it temporarily.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Flare]$・ Number of summonses : 6$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:5918:0	7180ee45	Launch the recon plane!
+db_skill/e_skill_sp.dat:6005:0	8cd1dbbf	Strafing (Fighter "Zabaione")
+db_skill/e_skill_sp.dat:6007:0	343017d4	$Calls in aircraft to strafe a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 180$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6012:0	1135f475	Fighter squadron, deploy!$Hit the enemy's weak points!
+db_skill/e_skill_sp.dat:6133:0	ff4ef3ad	Close Air Support (Armored Multirole "Schneeballen")
+db_skill/e_skill_sp.dat:6135:0	a2d2b518	$Calls in close air support from the Dourill Air Force's$pride and joy, a new aircraft that strafes and bombs$a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 220$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6140:0	70206bda	Enemy strongpoint confirmed.$Moving to eliminate it.
+db_skill/e_skill_sp.dat:6165:0	ff4ef3ad	Close Air Support (Armored Multirole "Schneeballen")
+db_skill/e_skill_sp.dat:6167:0	d2ccd84a	$Calls in close air support from the Dourill Air Force's$pride and joy, a new aircraft that strafes and bombs$a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 220$#【Additional effect】----$・ 14 Second skill recharge$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6172:0	456de8c6	No time to rest! Sortie!
+db_skill/e_skill_sp.dat:6319:0	b50f0499	Strafing (Fighter "Blacky Widow")
+db_skill/e_skill_sp.dat:6321:0	8c70094a	$Calls in aircraft to strafe a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 45%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 195$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6325:0	590bef7e	...Die.
+db_skill/e_skill_sp.dat:6447:0	5789ca9e	Close Support Bombing (Bomber "Dolce")
+db_skill/e_skill_sp.dat:6449:0	c5ee6284	$Calls in aircraft to bomb a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Bombardment$・ Range : 1 - 9000 (ellipse)$・ Combo : 32$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6454:0	3fe890f2	Look at it the other way around.$Just think: it's fine to burn$the whole town down with them.
+db_skill/e_skill_sp.dat:6480:0	0daa7fb7	Close Support Bombing (Bomber "Sweetuka")
+db_skill/e_skill_sp.dat:6482:0	f8202db9	$Calls in aircraft to bomb a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Bombardment$・ Range : 1 - 9000 (ellipse)$・ Combo : 32$#【Additional effect】----$・ 14 Second skill recharge$・ AoE (large radius)
+db_skill/e_skill_sp.dat:6487:0	5f742b17	Guess I'll take her up for a test flight.
+db_skill/e_skill_sp.dat:6579:0	d8d87a73	Strategic Bombing (Strategic Bomber "Biscotti Savoiardi")
+db_skill/e_skill_sp.dat:6581:0	ec322881	$Calls in a large-scale air raid by strategic bombers$on a chosen area of the map.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 75%$・ Attribute : Bombardment$・ Range : 1 - 9000 (ellipse)$・ Combo : 200$#【Additional effect】----$・ AoE (very large radius)
+db_skill/e_skill_sp.dat:6586:0	fb8e7d2c	Turn it into a sea of flames!
+db_skill/e_skill_sp.dat:6696:0	485ffb17	Strafing (Heavy Attack Aircraft "Schweineohren")
+db_skill/e_skill_sp.dat:6698:0	d179e2f8	$Calls in a large-scale raid by ground attack aircraft,$raking a chosen area of the map with a rotary cannon.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 96$#【Additional effect】----$・ 16 Second skill recharge$・ AoE (large radius)$・ (40%) chance of Terror
+db_skill/e_skill_sp.dat:6703:0	679367ff	This is a fine machine.$With this, there's no need to rest, eh?$Now! Sortie!
+db_skill/e_skill_sp.dat:6716:0	485ffb17	Strafing (Heavy Attack Aircraft "Schweineohren")
+db_skill/e_skill_sp.dat:6921:0	3aac58a7	Terror CAS "Trumpets of Jericho" (Schneeballen Custom)
+db_skill/e_skill_sp.dat:6923:0	4a34565b	$Following terror doctrine, strafes the enemy$while blaring a deafening siren.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 20%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 180$#【Additional effect】----$・ AoE (large radius)$・ (70%) chance of Confusion, Terror
+db_skill/e_skill_sp.dat:6928:0	eec1bd70	Show the world$what the Dourill Air Force can do!
+db_skill/e_skill_sp.dat:7057:0	16c8f3bc	Terror Carpet Bombing "Black Death" (Savoiardi Custom)
+db_skill/e_skill_sp.dat:7059:0	6f76ba7b	$Launches a saturation attack on enemy cities.$It hinders the massing of enemy troops while slaughtering$innocent civilians to crush the enemy's will to fight.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 10%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 160$#【Additional effect】----$・ AoE (very large radius)$・ (100%) chance of Terror
+db_skill/e_skill_sp.dat:7064:0	e9a24a31	Brother, are you watching...?$This is the power of Bomber Command...$...my power.
+db_skill/e_skill_sp.dat:7245:0	5a3963fa	Special Airborne Drop
+db_skill/e_skill_sp.dat:7247:0	9c3a06ca	$Of all the things a bomber can drop,$the worst are peerless elite paratroopers.$They mow down rear guards like scarecrows$and carry out devastating sabotage.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of Dourill Front$・ Number of summonses : 12$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:7252:0	31d1ee77	No need to meet the enemy head-on.$Have the special forces wreck their supply lines.
+db_skill/e_skill_sp.dat:7375:0	b0f82b13	$Shatters the bedrock with sheer muscle, splitting the earth.$After a short delay, magma erupts from the fissures.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 45% → (Str + Mag) * 25%$・ Attribute : Ground + Fire$・ Range : 1 - 750$#【Additional effect】----$・ AoE (very large radius)
+db_skill/e_skill_sp.dat:7380:0	91892839	Gaia is whispering to me$to smash even more! SOOOI!!
+db_skill/e_skill_sp.dat:7381:0	91892839	Gaia is whispering to me$to smash even more! SOOOI!!
+db_skill/e_skill_sp.dat:7382:0	20794ddf	Behold my fist,$which now reaches for the heavens!!
+db_skill/e_skill_sp.dat:7383:0	20794ddf	Behold my fist,$which now reaches for the heavens!!
+db_skill/e_skill_sp.dat:7554:0	7d31b652	$Her singing sometimes moves the very earth.$(As in, windows shatter and buildings collapse.)$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 30% → (Mag + Dex) * 10%$・ Attribute : Ground$・ Range : 1 - 750 (radiate)$#【Additional effect】----$・ AoE (very large radius)$・ (30%) chance of Petrify
+db_skill/e_skill_sp.dat:7556:0	e5c222ac	BWOOOOOH~!!
+db_skill/e_skill_sp.dat:7765:0	5b567af8	FUJIYAMA Volcanic Viper
+db_skill/e_skill_sp.dat:7767:0	47161aed	$Superheats the air all around him.$It also engulfs allies, so use with care.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 150%$・ Attribute : Fire$・ Range : 1 - 3000 (radiate)$・ Combo : 400$#【Additional effect】----$・ AoE (huge radius)$・ Indiscriminate skill
+db_skill/e_skill_sp.dat:7769:0	9142f0ca	Starting today,$I am FUJIYAMAAAA!!!!
+db_skill/e_skill_sp.dat:8057:0	f7420cfd	Majesty of the Thunder God
+db_skill/e_skill_sp.dat:8059:0	9a51bfee	$Any who stand before him can only gaze in awe$at the violent lightning.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 120%$・ Attribute : Thunder$・ Range : 1 - 400 (radiate)$#【Additional effect】----$・ AoE (very large radius)$・ (90%) chance of Paralyze$・ (+200%) Additional move
+db_skill/e_skill_sp.dat:8250:0	0fb6cd20	Awakening Heroism
+db_skill/e_skill_sp.dat:8253:0	82b3c473	$"Something" within him awakens,$wreaking havoc on everything around.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 30% → Str * 40%$・ Attribute : Thunder$・ Range : 1 - 500 (fan−shaped)$・ Combo : 50$#【Additional effect】----$・ AoE (large radius)$・ (20%) chance of Paralyze
+db_skill/e_skill_sp.dat:8255:0	f7c3b26f	...If you...$get in my way...!$I'll kill you...!
+db_skill/e_skill_sp.dat:8316:0	1bc3ac49	$Also known as "fire everything".$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 30% (machine gun) → (Str + Dex) * 20% (missile)$・ Attribute : Shooting + Bombardment$・ Range : 1 - 700 (fan−shaped)$#【Additional effect】----$・ AoE (large radius)$・ (20%) chance of Terror
+db_skill/e_skill_sp.dat:8816:0	ca1b5934	Dropper Claymore
+db_skill/e_skill_sp.dat:8819:0	f95393f6	$A special weapon that sprays drop shot made from$melted scrap in a fan ahead. A bit old-fashioned,$but there's no escaping a hail of bullets like that.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Anti_cavalry$・ Range : 1 - 400 (fan−shaped)$・ Combo : 360$#【Additional effect】----$・ AoE (medium radius)$・ Knock back (medium)$・ (5%) chance of Death
+db_skill/e_skill_sp.dat:8826:0	30537d8d	Claymores...$Don't think you can get past them.
+db_skill/e_skill_sp.dat:8932:0	6165a420	It's the Center of the Ice
+db_skill/e_skill_sp.dat:8935:0	da10db5b	$Churns up freezing water from the ocean depths,$spreading icy cold all around.$Base station, base station,$please respond. Ha-ha!$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 15%$・ Attribute : Water$・ Range : 1 - 450 (radiate)$#【Additional effect】----$・ AoE (very large radius)$・ (100%) chance of Agil, Move down
+db_skill/e_skill_sp.dat:8937:0	04e1c0c3	Ha-ha!
+db_skill/e_skill_sp.dat:9358:0	4a493ef8	Thousand-League Terror Charge
+db_skill/e_skill_sp.dat:9360:0	12a27f97	$Karl does not fear death. Death fears Karl.$And death, afraid of him,$flees to whoever is standing nearest.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 80%$・ Attribute : Cavalry_charge$・ Range : 1 - 600$#【Additional effect】----$・ AoE (huge radius)$・ Knock back (large)$・ (+1000%) Additional move
+db_skill/e_skill_sp.dat:9362:0	cf60d6fc	Hnnnnnnnngh!!
+db_skill/e_skill_sp.dat:9363:0	3fdf1c84	NONE SHALL BAR$MY PATH...
+db_skill/e_skill_sp.dat:9650:0	699ee18a	$Throws a grenade that releases a cloud of smoke$on impact, blinding the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : 0%$・ Attribute : Bombardment$・ Range : 300 - 600 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ (90%) chance of Blind$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:9746:0	dd73f3b4	1st Airborne Squad Drop
+db_skill/e_skill_sp.dat:9748:0	0bf3f55b	$An assault on enemy territory by the airborne unit$known as the craziest of the elite M&M's.$$True to its nickname, "the 1st Lunatic Brigade",$it fights with unmatched cold-bloodedness.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : M & M's$・ Number of summonses : 20$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:9753:0	ce39449e	Don't worry about$the trip home, alright?
+db_skill/e_skill_sp.dat:9892:0	358b94d7	$Bombing with cluster bombs developed on Pringles' orders.$These devilish bombs reduce land, people and resources$alike to ashes.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 20%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 720$#【Additional effect】----$・ AoE (very large radius)$・ (100%) chance of Terror
+db_skill/e_skill_sp.dat:9897:0	1b7a8300	No need to think about what comes after.
+db_skill/e_skill_sp.dat:9898:0	12c194d4	I'm irritated...$Burn it all, I don't care...
+db_skill/e_skill_sp.dat:10250:0	10ee1dbf	$A vile attack that drops masses of chemicals$on the enemy lines, seriously damaging their health.$#―――――――――――――――――――――$#【Ability】----$・ Power : 0%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 20$#【Additional effect】----$・ AoE (large radius)$・ (100%) chance of Poison, Paralyze, Blind
+db_skill/e_skill_sp.dat:10255:0	cea7d450	Those cowardly savages$need to be taught a lesson.
+db_skill/e_skill_sp.dat:10482:0	413df085	$Deploys high-density lasers all around herself.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : Close_combat$・ Range : 1 - 400 (radiate)$#【Additional effect】----$・ AoE (large radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:10484:0	d5b18048	Particle reflux rate rising.$Deploying laser armor.
+db_skill/e_skill_sp.dat:10629:0	24d3c8bd	Great Roar
+db_skill/e_skill_sp.dat:10631:0	261f02c9	$Lets out a furious roar that terrifies nearby enemies.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 10%$・ Attribute : Close_combat$・ Range : 1 - 400$#【Additional effect】----$・ 10 Second skill recharge$・ AoE (medium radius)$・ (90%) chance of Paralyze$・ Knock back (large)$・ (+300%) Additional move
+db_skill/e_skill_sp.dat:10739:0	c1812dc9	CODE: MIOMO
+db_skill/e_skill_sp.dat:10741:0	4a2148aa	$A mother's love embraces all.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 1%$・ Attribute : Support$・ Range : 1 - 4000 (radiate)$#【Additional effect】----$・ AoE (huge radius)$・ (100%) chance of Blind, Confusion$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:10755:0	68ea668b	CODE: MAGATAMA
+db_skill/e_skill_sp.dat:10757:0	274112a2	$Releases a ring of lingering flames around the user.$Short range, but tremendously powerful.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 30%$・ Attribute : Fire$・ Range : 24 - 600$・ Combo : 480$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (large radius)$・ Offset : Shooting$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:10817:0	3907603b	CODE: MIZUCHI
+db_skill/e_skill_sp.dat:10819:0	6b9db9ad	$Flings water orbs in all directions,$raising columns of water where they land.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 45%$・ Attribute : Bombardment$・ Range : 1 - 900 (arc)$・ Combo : 160$#【Additional effect】----$・ AoE (very large radius)$・ (50%) chance of Poison, Confusion$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:10969:0	f30dffa0	CODE: MIKAGAMI
+db_skill/e_skill_sp.dat:10971:0	bcb14753	$A laser cannon that fires highly compressed$elemental particles.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 25%$・ Attribute : Light$・ Range : 1 - 5000 (fan−shaped)$・ Combo : 10$#【Additional effect】----$・ AoE (huge radius)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:11071:0	e0050720	CODE: MIHASHIRA
+db_skill/e_skill_sp.dat:11073:0	fcdd8741	$Disturbs the earth's ley lines, splitting the ground.$Lava and brimstone then spew from the fissures.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 30% → (Str + Mag) * 15%$・ Attribute : Ground + Fire$・ Range : 1 - 750$・ Combo : 3$#【Additional effect】----$・ AoE (huge radius)
+db_skill/e_skill_sp.dat:11243:0	64249c60	CODE: MIKAZUCHI
+db_skill/e_skill_sp.dat:11245:0	8f3a514b	$Plants an electrode that continuously discharges$electricity into its surroundings.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 80%$・ Attribute : Thunder$・ Range : 500 (radiate)$・ Combo : 480$#【Additional effect】----$・ AoE (huge radius)$・ Setting type skill$・ (20%) chance of Paralyze
+db_skill/e_skill_sp.dat:11338:0	83feaa9d	CODE: MISHIRUSHI
+db_skill/e_skill_sp.dat:11340:0	999858a9	$Cloaked in crimson wings, charges into the enemy lines.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : None$・ Range : 1 - 1500$#【Additional effect】----$・ AoE (huge radius)$・ (+1000%) Additional move
+db_skill/e_skill_sp.dat:11487:0	c8f350bf	CODE: MISOGI
+db_skill/e_skill_sp.dat:11489:0	10274fdb	$Moves at high speed, setting off small explosions$with friction heat. The harmful particles it scatters$cause severe environmental damage.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 15%$・ Attribute : None$・ Range : 1 - 600$#【Additional effect】----$・ AoE (large radius)$・ (50%) chance of Poison$・ (+200%) Additional move
+db_skill/e_skill_sp.dat:11788:0	6908b50e	CODE: MABOROSHI
+db_skill/e_skill_sp.dat:11790:0	8768f094	$Sets off a huge explosion centered on herself,$scattering harmful particles all around.$#―――――――――――――――――――――$#【Ability】----$・ Power : ????$・ Attribute : None$・ Range : 1 - 600 (radiate)$#【Additional effect】----$・ AoE (huge radius)$・ (90%) chance of Poison$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:12156:0	35a63aa4	$An assault rifle for taking strongholds -$rather too crude to be the weapon of a god.$#―――――――――――――――――――――$#【Ability】----$・ Power : ????$・ Attribute : None$・ Range : 1 - 750

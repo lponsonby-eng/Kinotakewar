@@ -1,0 +1,31 @@
+# db_skill/e_skill_sum.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_sum.dat:4:0	9a0eed86	Militia Recruitment
+db_skill/e_skill_sum.dat:6:0	fa83207f	$Calls up volunteers for the Hawnmer Parliament.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : lower grade soldiers of Hawnmer Parliament$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:41:0	7cfabfb1	Militia Recruitment Ⅱ
+db_skill/e_skill_sum.dat:42:0	7eeef96c	$Calls up volunteers for the Hawnmer Parliament.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : Middle grade soldiers of Hawnmer Parliament$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:51:0	42b02f99	Militia Recruitment Ⅲ
+db_skill/e_skill_sum.dat:52:0	fd0e9f99	$Calls up volunteers for the Hawnmer Parliament.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of Hawnmer Parliament$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:61:0	baf1328d	Volunteer Draft
+db_skill/e_skill_sum.dat:63:0	791cdc83	$Calls up volunteers for the Dourill Front.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : lower grade soldiers of Dourill Front$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:98:0	7d087452	Volunteer Draft Ⅱ
+db_skill/e_skill_sum.dat:99:0	f3f9d717	$Calls up volunteers for the Dourill Front.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of Dourill Front$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:108:0	918cae47	Volunteer Draft Ⅲ
+db_skill/e_skill_sum.dat:109:0	0bb9826d	$Calls up volunteers for the Dourill Front.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of Dourill Front$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:118:0	62f86307	Hire Mercenaries
+db_skill/e_skill_sum.dat:120:0	4c249418	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : lower grade soldiers of common class$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:155:0	abb27fce	Hire Mercenaries Ⅱ
+db_skill/e_skill_sum.dat:156:0	af30d930	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of common class$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:165:0	7687c797	Hire Mercenaries Ⅲ
+db_skill/e_skill_sum.dat:166:0	3e2fd570	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of common class$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:175:0	8060af64	Hire Gunners
+db_skill/e_skill_sum.dat:176:0	07f4dcba	$Hires riflemen from all over the continent$and adds them to your lines.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of line infantry, sniper classes$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user$・ Incorporate summoned soldiers
+db_skill/e_skill_sum.dat:201:0	b23574e9	Hire Artillery
+db_skill/e_skill_sum.dat:202:0	b2a129b5	$Hires artillerymen from all over the continent$and adds them to your lines.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of artillery class$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user$・ Incorporate summoned soldiers
+db_skill/e_skill_sum.dat:227:0	52047730	Call Support Nurses
+db_skill/e_skill_sum.dat:229:0	b3c22799	$Has nurses who help treat status ailments$accompany the user.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Support Nurse]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:261:0	c9d407a7	Recruit Bandmen
+db_skill/e_skill_sum.dat:263:0	7ae50275	$Calls in a backing band for a live show on the spot.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Bandmen]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:274:0	9ad62111	Deploy Automaton Mametti
+db_skill/e_skill_sum.dat:276:0	54bdfeb0	$Deploys small autonomous weapons in kill mode.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Automaton Mametti]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:312:0	cd0b3558	Summon Mechanized Imperial Guard Regiment
+db_skill/e_skill_sum.dat:314:0	fc5e75eb	$Has powerful mechanized infantry guard the area.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [AC Type92]$・ Number of summonses : 8
