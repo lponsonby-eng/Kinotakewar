@@ -1,0 +1,431 @@
+# e_ev_n.dat units 4812..6014 - main story events. Translated from the Japanese source (see docs/TRANSLATION.md).
+e_ev_n.dat:21869:0	9e7e7584	Bro-thers, sis-ters, each one u-nique, ya?
+e_ev_n.dat:21870:0	58964d2c	This one, got drill on hand.$This one, body right side girl, left side boy.
+e_ev_n.dat:21873:0	13bd8df2	Indeed...
+e_ev_n.dat:21874:0	a1c7111f	They're far too one-off to sell as a product...
+e_ev_n.dat:21877:0	654ce40e	Don't screw with me!
+e_ev_n.dat:21878:0	c10961be	These guys are... one of a kind!$Each one's the only flower of its kind in the world!
+e_ev_n.dat:21881:0	8d2ef7ca	Aah, yes, yes.
+e_ev_n.dat:21884:0	39ac4e08	Well, let's pick out the pieces that haven't strayed$too far from human form and seem fit for simple labor――
+e_ev_n.dat:21893:0	4b2d16d8	――These ones, I'd say.
+e_ev_n.dat:21894:0	35ee23bf	Next, let's choose which faction to pitch the sale to.
+e_ev_n.dat:21895:0	318e0972	Doctor, which will it be?
+e_ev_n.dat:21896:0	93e02a41	Export destination
+e_ev_n.dat:21897:1	8408fe8c	The capitalists
+e_ev_n.dat:21897:2	24b43016	The socialists
+e_ev_n.dat:21901:0	93c64f0e	When it comes to slaves, it's gotta be the merchants.$Those guys are seasoned pros at exploitation.
+e_ev_n.dat:21902:0	8f53ae87	They love squeezing every drop out of folks who can't$talk back - so much it creeps even ME out!
+e_ev_n.dat:21903:0	d4a50447	One flick of the abacus and they'll get it right away.
+e_ev_n.dat:21910:0	a6e5f2e2	Lately the "Reds" are the interesting bunch.
+e_ev_n.dat:21911:0	c8dfa264	Back in college there were guys giving speeches by their$placards on campus. Their logic was a total trainwreck!
+e_ev_n.dat:21912:0	5d7769ae	If we pitch it as "workers who never get hurt",$they'll see the value with zero regard for ethics.
+e_ev_n.dat:21917:0	5a5bcdcb	Understood.
+e_ev_n.dat:21918:0	75fb4008	Then let's make contact through the back channels at once.
+e_ev_n.dat:21927:0	d6b0f835	Hahaha! That went great!
+e_ev_n.dat:21930:0	7da7b203	They bought them without a second thought.
+e_ev_n.dat:21931:0	2350b217	Well, one year's worth of normal wages,$then free labor forever after - I suppose that looks like a bargain.
+e_ev_n.dat:21932:0	d502f3b4	If this works out, our funding problems should be solved.
+e_ev_n.dat:21935:0	13654f83	Yeah.$In that case, maybe I'll try making some specialized models.
+e_ev_n.dat:21936:0	88fb8ad3	Turn their hands into hammers, into cutters...$Chase function and they'll be way more efficient!
+e_ev_n.dat:21939:0	24fa232d	Fu-ture of un-dead, is BRIGHT!
+e_ev_n.dat:21949:0	e94b9060	――A capitalist sweatshop
+e_ev_n.dat:21953:0	ee0e0524	We must appeal to the world!
+e_ev_n.dat:21954:0	0e9c4153	The capitalists systematically ignore the rights of the undead,$and many of them are suffering and dying of disease and hunger!
+e_ev_n.dat:21955:0	124a51e1	If no fundamental solution is found, there will be riots!!$Bioterrorism!!!
+e_ev_n.dat:21958:0	ce69b362	Un-dead have hu-man rights tooo (monotone
+e_ev_n.dat:21960:0	404ac1b6	We are a-liiive (recording
+e_ev_n.dat:21962:0	5cce8580	Down with black com-pa-nies (ventriloquism
+e_ev_n.dat:21964:0	5c43fb3c	Not bad.
+e_ev_n.dat:21967:0	f8d929f3	LMAOOOOO
+e_ev_n.dat:21976:0	0215b2d8	――A socialist collective farm
+e_ev_n.dat:21980:0	ee0e0524	We must appeal to the world!
+e_ev_n.dat:21981:0	5b6069e5	The government systematically ignores the rights of the undead,$and many of them are suffering and dying of disease and hunger!
+e_ev_n.dat:21982:0	124a51e1	If no fundamental solution is found, there will be riots!!$Bioterrorism!!!
+e_ev_n.dat:21985:0	ce69b362	Un-dead have hu-man rights tooo (monotone
+e_ev_n.dat:21987:0	404ac1b6	We are a-liiive (recording
+e_ev_n.dat:21989:0	4734bea6	Down with forced la-bor called "vo-lun-tary" (ventriloquism
+e_ev_n.dat:21991:0	5c43fb3c	Not bad.
+e_ev_n.dat:21994:0	f8d929f3	LMAOOOOO
+e_ev_n.dat:22016:0	3a63d032	By selling the undead as a labor force,$you succeeded in raising research funds!
+e_ev_n.dat:22017:0	ac8ff551	Apparently riots have broken out at the buyers' end,$but that's nothing to worry about.
+e_ev_n.dat:22018:0	c9b4c6b2	Your faction gained +100000 funds from the sales
+e_ev_n.dat:22020:0	b3ea9663	Relations with the buyer, the Alfort Alliance, have soured
+e_ev_n.dat:22021:0	8220d085	Economy of all Alfort Alliance territories -300
+e_ev_n.dat:22027:0	4e39117f	Relations with the buyer, the Principality of Guric, have soured
+e_ev_n.dat:22028:0	0aa39df6	Economy of all Principality of Guric territories -300
+e_ev_n.dat:22057:0	36e210dd	Event: From the Bottom of the Black Water
+e_ev_n.dat:22063:0	af4233af	View the event?
+e_ev_n.dat:22091:0	09b8b201	Having spread its sphere of influence across the southern desert,$the Ja-Karba Orchestra carried out a gruesome$"material procurement campaign" there.
+e_ev_n.dat:22092:0	8fa66b69	That said, this was only at the start. Once a certain$amount of material was secured, they refrained from needless killing.
+e_ev_n.dat:22093:0	6b6c9d72	Puzzled by this, a local notable who had long been on friendly$terms with Hornet and the others nervously approached him$and asked what was going on――
+e_ev_n.dat:22095:0	d2036b21	――Look, I only need material for my experiments$because I'm trying to achieve immortality.
+e_ev_n.dat:22096:0	a4f9119b	I ain't out to wipe out humanity or anything.
+e_ev_n.dat:22097:0	1b90e8b0	We were short, so we got more.$Now we've got extra, so we don't need any.
+e_ev_n.dat:22098:0	17cc2564	That's all there is to it, damn it.
+e_ev_n.dat:22101:0	f4c46b0f	Upon hearing this, some caravans boldly began$trading with the Ja-Karba Orchestra.$(Not openly, of course...)
+e_ev_n.dat:22102:0	46bf6b28	Human or undead, both kill and die in war.$So was there really much of a difference――
+e_ev_n.dat:22103:0	d874dcf0	At times like these, no one acts$more rationally than a merchant...
+e_ev_n.dat:22105:0	978208ac	And so, little by little, the regional economy began to revive.
+e_ev_n.dat:22106:0	befc6afc	It was at just such a time...
+e_ev_n.dat:22115:0	d008c141	Mas-ter, I'm hooome.
+e_ev_n.dat:22118:0	04b556d5	Yeah... wait, ugh, you stink!
+e_ev_n.dat:22119:0	358e4e39	You reek of oil! You're all sticky!
+e_ev_n.dat:22120:0	0ada28f4	Aaargh! What am I supposed to do with this? It's pitch black.$Gross. Cooties, cooties!
+e_ev_n.dat:22123:0	5d2d158d	Mas-ter, so MEAN...$My feel-ings, get hurt.
+e_ev_n.dat:22126:0	2500fa4b	Now, now, please calm down, Doctor...
+e_ev_n.dat:22127:0	486e849d	What happened?
+e_ev_n.dat:22130:0	b61d5466	Ummm, see.$I was walk-ing a-round o-ver there...
+e_ev_n.dat:22131:0	0e0174d1	There was place where sand, go blub blub.
+e_ev_n.dat:22132:0	03420ca9	So, I poke it.
+e_ev_n.dat:22135:0	e4495a56	Uh-huh. And then?
+e_ev_n.dat:22138:0	98f7adab	Then, oil come SPLOOOSH,$right in my face.
+e_ev_n.dat:22139:0	d414ca62	Whole bo-dy, co-vered in oil!$Aaah~ So gooood~
+e_ev_n.dat:22142:0	95a674b2	Whoa whoa, seriously...?
+e_ev_n.dat:22145:0	6cf94bae	Doctor, could this be...
+e_ev_n.dat:22148:0	70482b52	Even a hardcore humanities guy like me gets it...$This is bad...
+e_ev_n.dat:22151:0	f1ef2a69	This is a grave problem...
+e_ev_n.dat:22152:0	53ada642	If the neighboring countries find out about this,$this area will turn into a little slice of hell...
+e_ev_n.dat:22153:0	0e5224c6	Once the internal combustion engines being developed$in the central region spread, demand for crude oil$and petroleum will only keep rising.
+e_ev_n.dat:22154:0	f1a86fe8	The Dourill Front and others already treat it as a vital$strategic resource - "a drop of oil is a drop of blood"...
+e_ev_n.dat:22157:0	58548586	I sure as hell don't want a three-front war.
+e_ev_n.dat:22160:0	f151f842	Or perhaps it could become an outrageous source of funds,$enough to turn such a situation on its head...
+e_ev_n.dat:22161:0	07b39302	Either way, we must think carefully about how to use it...
+e_ev_n.dat:22170:0	92f2e50f	Doctor, what shall we do about the crude oil?
+e_ev_n.dat:22171:1	38564ba8	Who cares! I'm an oil baron!
+e_ev_n.dat:22171:2	85f171b3	Eh - let's just make some Molotovs
+e_ev_n.dat:22176:0	1dce5a70	Hahaha! I need money to push my research forward anyway!
+e_ev_n.dat:22177:0	5f92c290	Who cares what happens to this place!$I'll just finish my research before it comes to that.
+e_ev_n.dat:22178:0	7d2d1270	We'll make good use of the caravan folks$and hide behind them.
+e_ev_n.dat:22185:0	7572f783	Well, making money was never my goal to begin with.
+e_ev_n.dat:22186:0	49e1b499	We'll just use whatever looks useful in battle.$Wouldn't want this blowing up into a big deal.
+e_ev_n.dat:22191:0	cbe38a01	Understood.$I'll proceed with the arrangements.
+e_ev_n.dat:22192:0	a8e6400f	It's a fairly big job, so I'll borrow$a few of your creations.
+e_ev_n.dat:22195:0	4cd7bfda	Yeah. I'm counting on you.
+e_ev_n.dat:22198:0	cf5377f7	For-get that, just WASH me!
+e_ev_n.dat:22222:0	5764d4f5	Large-scale crude oil extraction, refining and export$has massively revitalized the southern desert economy!
+e_ev_n.dat:22223:0	9c364ab8	The neighboring countries are stirring at the news.$This region will one day become a gruesome war zone...
+e_ev_n.dat:22224:0	f8186729	Economy of the southern desert region +1200
+e_ev_n.dat:22225:0	243440f3	Relations with neighboring countries have become hostile
+e_ev_n.dat:22241:0	a3717687	You exported only the bare minimum of sellable crude$and decided to turn the rest into Molotov cocktails!
+e_ev_n.dat:22242:0	a6fc3ca0	Your faction's funds +30000
+e_ev_n.dat:22243:0	32955d0b	From now on, all units of your faction will receive$the "Doctor's Cocktail" skill every turn
+e_ev_n.dat:22276:0	56426533	Event: The Dancing Maharani
+e_ev_n.dat:22282:0	af4233af	View the event?
+e_ev_n.dat:22307:0	022552bd	――Field fortifications on a certain front
+e_ev_n.dat:22310:0	62702cda	That's a fine trench you've made.
+e_ev_n.dat:22313:0	bc2b9433	Yes, ma'am. As instructed, we made the zigzag$passages nice and wide.
+e_ev_n.dat:22314:0	4f8271bb	Even if the enemy gets into the passages, we can fire$over a wide area and pick them off more easily.
+e_ev_n.dat:22317:0	84f9abbe	That alone isn't enough.$We need barricades to intimidate the enemy too.
+e_ev_n.dat:22318:0	740ec30b	String up barbed wire until it's absolutely everywhere,$and crush their will to charge.
+e_ev_n.dat:22319:0	848bab3a	That's the core of military psychology.$Arge said so too.
+e_ev_n.dat:22322:0	ede47955	Yes, ma'am! I've learned something new again!
+e_ev_n.dat:22325:0	5d1fff01	That's good enough over there!$Hurry up and build the next earthwork!!
+e_ev_n.dat:22328:0	a191ff02	Hm? Whoa!
+e_ev_n.dat:22336:0	123377b8	No, no, no!!$I told you plain earthworks won't do!
+e_ev_n.dat:22337:0	af6c4495	Bunkers have to be sturdy things made of concrete!
+e_ev_n.dat:22338:0	ea6811e3	Now that aircraft have appeared, we need to protect$not just the front but overhead as well!$With this, the soldiers would be buried alive!
+e_ev_n.dat:22341:0	2f57448c	That was careless of us... We'll rebuild it at once!!
+e_ev_n.dat:22344:0	a5519acd	Um... what about lunch after this?
+e_ev_n.dat:22347:0	d9fe9f36	After we've had a look around.$Let's hold out a little longer.
+e_ev_n.dat:22353:0	a1f61900	"Respect the young, for how do we know their future$won't equal our present?" - well said indeed.
+e_ev_n.dat:22354:0	17f5b218	Isn't it about time?
+e_ev_n.dat:22357:0	09e8b24c	Yes. She should be fine now.
+e_ev_n.dat:22360:0	e18ad996	Got a moment, Commander?$There's something we'd like to discuss.
+e_ev_n.dat:22363:0	1f61ab38	What is it, you two?$If it's not urgent, I'd like to look around a bit more first.
+e_ev_n.dat:22365:0	336864cf	My, she's learned to talk back.
+e_ev_n.dat:22368:0	03bcab4d	Lady Mobi, leave this to us.$We'll build a position that meets your expectations!
+e_ev_n.dat:22371:0	9429c101	Eh... but...
+e_ev_n.dat:22374:0	5aff36b6	You shouldn't spurn the foreman's goodwill.$Or do you not trust your subordinates that much?
+e_ev_n.dat:22376:0	5a6bc961	Harsh as ever.
+e_ev_n.dat:22379:0	841bed61	...Well, if you put it that way, I have no choice.$So, what's this about?
+e_ev_n.dat:22382:0	4750a147	Oh, let's just talk somewhere else for a bit.$Follow me, if you would.
+e_ev_n.dat:22415:0	88e1b033	What is it, bringing me to a warehouse like this...
+e_ev_n.dat:22421:0	d6d07ca0	Now, now. Truth is, we have something to give you, Commander.
+e_ev_n.dat:22422:0	a93f24ab	This.
+e_ev_n.dat:22426:0	333fc022	This is... Father's...
+e_ev_n.dat:22429:0	364304a6	We were told to give it to you once you came into your own.
+e_ev_n.dat:22432:0	495b67e2	Shall I explain from the beginning?
+e_ev_n.dat:22433:0	0cacbb41	It was many years ago now.$You were only fifteen or so, before your first battle...
+e_ev_n.dat:22442:0	f3e66993	Sir... your daughter, you say?
+e_ev_n.dat:22445:0	fd3d072a	Indeed...
+e_ev_n.dat:22446:0	362f90c9	"Have her join military training as the next head$of the Mumasala family" - so His Majesty commanded in person.
+e_ev_n.dat:22449:0	006b1767	Is that... all right?
+e_ev_n.dat:22452:0	8015a55f	Hardly...$Naturally, I conveyed that I wished to respectfully decline.
+e_ev_n.dat:22453:0	76cbffb5	"I am ashamed to say my foolish daughter has had no military$or political education, so entrusting her with one of Your$Majesty's armies is far, far too much..." or so I said.
+e_ev_n.dat:22456:0	90107375	His Majesty would hardly be satisfied with that.
+e_ev_n.dat:22459:0	fb8d0f50	Ha ha ha.$Of course, he saw right through to my soft spot for her.
+e_ev_n.dat:22460:0	2af1f8ac	That too is part of the training, it seems. Honestly, a doting$father like me as Inspector General of Education - what an example.
+e_ev_n.dat:22463:0	3408d80f	And how does your daughter feel...?
+e_ev_n.dat:22466:0	93e07590	She is raring to go.$Her spirit alone is full-grown, so she'll likely cause you trouble.
+e_ev_n.dat:22469:0	9eeb60e6	It's not too late even now.$Why not teach her how to conduct herself?
+e_ev_n.dat:22472:0	409f2ff2	Indeed. That is precisely why I called you two here.
+e_ev_n.dat:22473:0	d00be48d	Come to think of it, she had a talent for war from a young age.$She'd point out moves I never saw in my war games, and lead$the local children splendidly in their mock battles.
+e_ev_n.dat:22474:0	66b42adb	That is exactly why I wanted her to live peacefully,$somewhere far from any battlefield, if I could.
+e_ev_n.dat:22475:0	8de6430f	On the battlefield, the weak die.$All the more so given our nation's view of the military...
+e_ev_n.dat:22481:0	cba9f858	This fatherly love of mine will only make her suffer, I fear.$Raising her strictly and letting her shine as a soldier$would have served her far better.
+e_ev_n.dat:22482:0	5b2df7ca	Love for one's child clouds one's judgment...$And yet doing it anyway - perhaps that is what being a parent means.
+e_ev_n.dat:22485:0	5bb8086f	Leave it to us.$Until she becomes worthy of the General's name,$we shall serve faithfully at her side.
+e_ev_n.dat:22488:0	bc105b40	I'm sorry to ask this of you...
+e_ev_n.dat:22489:0	89bbd83f	If she ever becomes able to stand on her own,$I want you to pass my equipment on to her.
+e_ev_n.dat:22492:0	2bff249c	General, that's...!
+e_ev_n.dat:22495:0	a2cf19d8	It's fine.$I haven't told you yet, but I don't have long.
+e_ev_n.dat:22496:0	d2979938	My body has lost its old edge, yes, but more than that,$it seems the particles of that mobile armor got to me.
+e_ev_n.dat:22497:0	93b573eb	Perhaps His Majesty saw through even this.$My, my... what a frightening man...
+e_ev_n.dat:22501:0	192322fc	We'll do it, even at the cost of our lives...
+e_ev_n.dat:22504:0	261125df	I'm counting on you...
+e_ev_n.dat:22513:0	14e97281	...And that's how we came to be carrying it around ever since.
+e_ev_n.dat:22514:0	337e0dd3	Though we kept it hidden so you wouldn't notice, Commander.
+e_ev_n.dat:22517:0	36fecc2f	We've had the parts replaced and maintained each time.$It's ready to use right away.
+e_ev_n.dat:22518:0	bad7461c	Thanks to the General's arrangements, it's tuned to emit almost none$of the harmful particles, so you can use it without worry.
+e_ev_n.dat:22521:0	3aa2371e	Father...
+e_ev_n.dat:22522:0	6131401b	Thank you, both of you. I'll put it to use right away.
+e_ev_n.dat:22523:0	a765b60f	But before that, let's go back and finish building the position.$Duty comes before personal matters.
+e_ev_n.dat:22526:0	786ea61f	Well, there's nothing to worry about anymore.$Maybe it's time for us old-timers to retire?
+e_ev_n.dat:22529:0	16c1812c	What are you talking about?$I'm keeping you both working from here on out, you know?
+e_ev_n.dat:22532:0	f2347c02	Hmph.
+e_ev_n.dat:22534:0	769df9df	They do say a household has only one master.$Well, I don't mind being the retainer.
+e_ev_n.dat:22537:0	84f27c90	All right, before we get back to work,$let's go eat some yakiniku!
+e_ev_n.dat:22558:0	30348958	Mobi equipped her new, upgraded gear!
+e_ev_n.dat:22561:0	fef537e9	Mobi learned the skills$"Alpha Strike" and "Entrenchment"
+e_ev_n.dat:22637:0	56426533	Event: The Dancing Maharani
+e_ev_n.dat:22643:0	af4233af	View the event?
+e_ev_n.dat:22668:0	022552bd	――Field fortifications on a certain front
+e_ev_n.dat:22671:0	62702cda	That's a fine trench you've made.
+e_ev_n.dat:22674:0	bc2b9433	Yes, ma'am. As instructed, we made the zigzag$passages nice and wide.
+e_ev_n.dat:22675:0	4f8271bb	Even if the enemy gets into the passages, we can fire$over a wide area and pick them off more easily.
+e_ev_n.dat:22678:0	84f9abbe	That alone isn't enough.$We need barricades to intimidate the enemy too.
+e_ev_n.dat:22679:0	740ec30b	String up barbed wire until it's absolutely everywhere,$and crush their will to charge.
+e_ev_n.dat:22680:0	848bab3a	That's the core of military psychology.$Arge said so too.
+e_ev_n.dat:22683:0	ede47955	Yes, ma'am! I've learned something new again!
+e_ev_n.dat:22686:0	5d1fff01	That's good enough over there!$Hurry up and build the next earthwork!!
+e_ev_n.dat:22689:0	a191ff02	Hm? Whoa!
+e_ev_n.dat:22697:0	123377b8	No, no, no!!$I told you plain earthworks won't do!
+e_ev_n.dat:22698:0	af6c4495	Bunkers have to be sturdy things made of concrete!
+e_ev_n.dat:22699:0	51453d27	Now that aircraft exist, we must guard not just the front$but overhead too! With this, the soldiers would be buried alive!
+e_ev_n.dat:22702:0	2f57448c	That was careless of us... We'll rebuild it at once!!
+e_ev_n.dat:22705:0	a5519acd	Um... what about lunch after this?
+e_ev_n.dat:22708:0	d9fe9f36	After we've had a look around.$Let's hold out a little longer.
+e_ev_n.dat:22714:0	a1f61900	"Respect the young, for how do we know their future$won't equal our present?" - well said indeed.
+e_ev_n.dat:22715:0	17f5b218	Isn't it about time?
+e_ev_n.dat:22718:0	09e8b24c	Yes. She should be fine now.
+e_ev_n.dat:22721:0	e18ad996	Got a moment, Commander?$There's something we'd like to discuss.
+e_ev_n.dat:22724:0	1f61ab38	What is it, you two?$If it's not urgent, I'd like to look around a bit more first.
+e_ev_n.dat:22727:0	336864cf	My, she's learned to talk back.
+e_ev_n.dat:22730:0	03bcab4d	Lady Mobi, leave this to us.$We'll build a position that meets your expectations!
+e_ev_n.dat:22733:0	9429c101	Eh... but...
+e_ev_n.dat:22736:0	5aff36b6	You shouldn't spurn the foreman's goodwill.$Or do you not trust your subordinates that much?
+e_ev_n.dat:22739:0	5a6bc961	Harsh as ever.
+e_ev_n.dat:22742:0	841bed61	...Well, if you put it that way, I have no choice.$So, what's this about?
+e_ev_n.dat:22745:0	4750a147	Oh, let's just talk somewhere else for a bit.$Follow me, if you would.
+e_ev_n.dat:22778:0	88e1b033	What is it, bringing me to a warehouse like this...
+e_ev_n.dat:22784:0	d6d07ca0	Now, now. Truth is, we have something to give you, Commander.
+e_ev_n.dat:22785:0	a93f24ab	This.
+e_ev_n.dat:22789:0	333fc022	This is... Father's...
+e_ev_n.dat:22792:0	364304a6	We were told to give it to you once you came into your own.
+e_ev_n.dat:22795:0	495b67e2	Shall I explain from the beginning?
+e_ev_n.dat:22796:0	0cacbb41	It was many years ago now.$You were only fifteen or so, before your first battle...
+e_ev_n.dat:22805:0	f3e66993	Sir... your daughter, you say?
+e_ev_n.dat:22808:0	fd3d072a	Indeed...
+e_ev_n.dat:22809:0	362f90c9	"Have her join military training as the next head$of the Mumasala family" - so His Majesty commanded in person.
+e_ev_n.dat:22812:0	006b1767	Is that... all right?
+e_ev_n.dat:22815:0	8015a55f	Hardly...$Naturally, I conveyed that I wished to respectfully decline.
+e_ev_n.dat:22816:0	4f84ffbd	"I am ashamed to say my foolish daughter$has had no military or political education..."
+e_ev_n.dat:22817:0	4751cfd3	"...so entrusting her with one of Your Majesty's$armies is far, far too much..." or so I said.
+e_ev_n.dat:22820:0	90107375	His Majesty would hardly be satisfied with that.
+e_ev_n.dat:22823:0	02fafa45	Ha ha ha.$Of course, he saw right through my soft spot for her.
+e_ev_n.dat:22824:0	f8c5e527	That too is part of the training, it seems.
+e_ev_n.dat:22825:0	26341742	Honestly, a doting father like me as Inspector General$of Military Education - what an example for the people.
+e_ev_n.dat:22828:0	3408d80f	And how does your daughter feel...?
+e_ev_n.dat:22831:0	93e07590	She is raring to go.$Her spirit alone is full-grown, so she'll likely cause you trouble.
+e_ev_n.dat:22834:0	9eeb60e6	It's not too late even now.$Why not teach her how to conduct herself?
+e_ev_n.dat:22837:0	409f2ff2	Indeed. That is precisely why I called you two here.
+e_ev_n.dat:22838:0	b4be6c6a	Come to think of it, she's had a talent for war since she was little.
+e_ev_n.dat:22839:0	b8fd570c	She'd point out moves I never saw in my war games,$and in the mock battles she played with the local$children, she commanded them splendidly.
+e_ev_n.dat:22840:0	66b42adb	That is exactly why I wanted her to live peacefully,$somewhere far from any battlefield, if I could.
+e_ev_n.dat:22841:0	8de6430f	On the battlefield, the weak die.$All the more so given our nation's view of the military...
+e_ev_n.dat:22847:0	e7b016a6	This fatherly love of mine$will only make her suffer, I fear.
+e_ev_n.dat:22848:0	e56bc12f	Raising her strictly and letting her shine as a soldier$would have served her far better.
+e_ev_n.dat:22849:0	fd7efe49	Love for one's child clouds one's judgment...$And yet doing it anyway - perhaps that's what being a parent is.
+e_ev_n.dat:22852:0	5bb8086f	Leave it to us.$Until she becomes worthy of the General's name,$we shall serve faithfully at her side.
+e_ev_n.dat:22855:0	bc105b40	I'm sorry to ask this of you...
+e_ev_n.dat:22856:0	89bbd83f	If she ever becomes able to stand on her own,$I want you to pass my equipment on to her.
+e_ev_n.dat:22859:0	2bff249c	General, that's...!
+e_ev_n.dat:22862:0	4c94a640	It's fine.$I haven't told you two yet, but$I don't have long.
+e_ev_n.dat:22863:0	d2979938	My body has lost its old edge, yes, but more than that,$it seems the particles of that mobile armor got to me.
+e_ev_n.dat:22864:0	5be79b06	Perhaps His Majesty saw through even this.$My, my... what a frightening man...
+e_ev_n.dat:22868:0	192322fc	We'll do it, even at the cost of our lives...
+e_ev_n.dat:22871:0	261125df	I'm counting on you...
+e_ev_n.dat:22880:0	14e97281	...And that's how we came to be carrying it around ever since.
+e_ev_n.dat:22881:0	337e0dd3	Though we kept it hidden so you wouldn't notice, Commander.
+e_ev_n.dat:22884:0	36fecc2f	We've had the parts replaced and maintained each time.$It's ready to use right away.
+e_ev_n.dat:22885:0	deb2cd10	Thanks to the General's arrangements,$it's tuned to emit almost none of the harmful$particles, so you can use it without worry.
+e_ev_n.dat:22888:0	3aa2371e	Father...
+e_ev_n.dat:22889:0	6131401b	Thank you, both of you. I'll put it to use right away.
+e_ev_n.dat:22890:0	072f331b	But first, let's go back and finish building the position.$Duty comes before personal matters.
+e_ev_n.dat:22893:0	786ea61f	Well, there's nothing to worry about anymore.$Maybe it's time for us old-timers to retire?
+e_ev_n.dat:22896:0	16c1812c	What are you talking about?$I'm keeping you both working from here on out, you know?
+e_ev_n.dat:22899:0	f2347c02	Hmph.
+e_ev_n.dat:22902:0	769df9df	They do say a household has only one master.$Well, I don't mind being the retainer.
+e_ev_n.dat:22905:0	84f27c90	All right, before we get back to work,$let's go eat some yakiniku!
+e_ev_n.dat:22927:0	30348958	Mobi equipped her new, upgraded gear!
+e_ev_n.dat:22930:0	fef537e9	Mobi learned the skills$"Alpha Strike" and "Entrenchment"
+e_ev_n.dat:23030:0	2821e748	Event: Heartful Mechanic I
+e_ev_n.dat:23037:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23058:0	bb9337e3	Event: Heartful Mechanic II
+e_ev_n.dat:23065:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23086:0	299176b5	Event: Heartful Mechanic III
+e_ev_n.dat:23093:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23118:0	07b127d1	――Endoor Sea, Tower Of Wind
+e_ev_n.dat:23149:0	634e17db	Scan mode activated.
+e_ev_n.dat:23151:0	b70a214d	Reading detected underground.
+e_ev_n.dat:23152:0	ee6fdfbb	So there was one here as well.
+e_ev_n.dat:23155:0	468a8de3	This is the spot.
+e_ev_n.dat:23160:0	481a6c23	Entry route secured.$Commencing investigation.
+e_ev_n.dat:23169:0	1c87c639	Ancient ruins are scattered all across this continent.
+e_ev_n.dat:23170:0	873c1955	Most date from the old Bourbon Kingdom era, or from the magic$civilization of the Folk of Sin-Ei before it - parts of Sin Kujun$and Kyoba Sion being the most famous.
+e_ev_n.dat:23173:0	0967fe11	On rare occasions, however, ruins even older than that are found.$The Tower Of Sky in the east of central continent and this$Tower Of Wind are examples.
+e_ev_n.dat:23174:0	478b745d	Even so, in most cases, little more is known$than that they "simply exist".
+e_ev_n.dat:23175:0	c322bfc0	Yet lost technologies are often found in such ruins,$and they bring their discoverers rewards that could$never be obtained with today's level of technology.
+e_ev_n.dat:23176:0	3353d2c3	These come from analyzing only a tiny part of the ruins' functions,$yet in fact the Empire's armored soldiers and Bourbon's$Pegasi were products of this "legacy".
+e_ev_n.dat:23179:0	e9d0d4c4	SAKUMA the android is, in a sense, one of them as well.
+e_ev_n.dat:23180:0	79658f2a	But what set her fundamentally apart from other researchers$was that she understood the ruins' functions at a far deeper$level, and could actually use them.
+e_ev_n.dat:23181:0	664e6124	This is a digression, but had she possessed a measure of free will$and actively used the technology of these ruins...
+e_ev_n.dat:23182:0	13bfa0f3	...history would likely look completely different today.$Whether for better or for worse, that is...
+e_ev_n.dat:23241:0	2035026f	Continuing scan mode.
+e_ev_n.dat:23243:0	101c8b73	So the live heat source is further ahead.
+e_ev_n.dat:23246:0	98707ee3	This terminal, then.$Its power source still appears to be active.
+e_ev_n.dat:23247:0	4745e3da	Launching command prompt.$Entering restart key...
+e_ev_n.dat:23252:0	607b7eb8	Key input complete. Restart confirmed.
+e_ev_n.dat:23258:0	8dff9600	Verifying individual ID number...$...Recognized as SA-0092242.
+e_ev_n.dat:23259:0	ebb55fd3	Resuming operational support system.$Welcome back.
+e_ev_n.dat:23262:0	ef8cd1f3	Requesting use of this facility's maintenance functions.
+e_ev_n.dat:23263:0	7ccf2452	Disclose the stock list of biological components and spare parts.
+e_ev_n.dat:23268:0	70c1778a	Approved.
+e_ev_n.dat:23269:0	d157291e	This facility's stockpile is as follows.$Currently, usable supplies are below 1% of maximum capacity.$Please resupply the facility to restore stockpile levels.
+e_ev_n.dat:23272:0	74926674	...Stock is lower than expected.$Resupply will be difficult with this.
+e_ev_n.dat:23273:0	35376c76	...?$Emotion-driven processing algorithm...?
+e_ev_n.dat:23274:0	abc309c4	Requesting an explanation of this data.
+e_ev_n.dat:23279:0	70c1778a	Approved.
+e_ev_n.dat:23280:0	f459a391	Emotion-driven processing algorithm for SA-type androids.$Last updated: 1136610 days ago. Updated by: Dr. S. Sakuma
+e_ev_n.dat:23281:0	f06eca8c	A type of thought-control program$installed on SA-type androids.
+e_ev_n.dat:23284:0	fb7674a1	The lead developer of our series...
+e_ev_n.dat:23285:0	a5632b3e	Can this file be installed on me?
+e_ev_n.dat:23290:0	54c91d2c	It is possible.
+e_ev_n.dat:23291:0	df923ab1	However, it is not recommended.
+e_ev_n.dat:23294:0	221fe3c3	Requesting an explanation of the reason.
+e_ev_n.dat:23299:0	aba5869b	The file's safety cannot be verified.$This file may be corrupted.
+e_ev_n.dat:23300:0	39b35150	In addition, a restart is required to complete installation.$Some data may be erased upon restart.
+e_ev_n.dat:23303:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23304:0	56c97581	Install the file?
+e_ev_n.dat:23309:0	b1d0c08c	No matter. Proceed with the installation.
+e_ev_n.dat:23314:0	70c1778a	Approved.
+e_ev_n.dat:23315:0	90f27c2d	Estimated time to complete installation: approx. 390 minutes.
+e_ev_n.dat:23316:0	b1056e07	Note that this facility will enter dormancy once installation$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23317:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23323:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:23325:0	04dea388	...? What is this...?
+e_ev_n.dat:23326:0	798d5363	Is this... a tear...?
+e_ev_n.dat:23327:0	52537985	Heh... How unlike me.$I seem to have become rather human.
+e_ev_n.dat:23333:0	9c64683d	Thank you... Father...
+e_ev_n.dat:23342:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:23343:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:23348:0	70c1778a	Approved.
+e_ev_n.dat:23349:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23350:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23356:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:23357:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:23370:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23371:0	56c97581	Install the file?
+e_ev_n.dat:23376:0	b1d0c08c	No matter. Proceed with the installation.
+e_ev_n.dat:23381:0	70c1778a	Approved.
+e_ev_n.dat:23382:0	90f27c2d	Estimated time to complete installation: approx. 390 minutes.
+e_ev_n.dat:23383:0	b1056e07	Note that this facility will enter dormancy once installation$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23384:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23390:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:23392:0	04dea388	...? What is this...?
+e_ev_n.dat:23393:0	798d5363	Is this... a tear...?
+e_ev_n.dat:23394:0	52537985	Heh... How unlike me.$I seem to have become rather human.
+e_ev_n.dat:23400:0	9c64683d	Thank you... Father...
+e_ev_n.dat:23409:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:23410:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:23415:0	70c1778a	Approved.
+e_ev_n.dat:23416:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23417:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23423:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:23424:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:23437:0	ad2be189	――East of central continent, Tower Of Sky
+e_ev_n.dat:23467:0	634e17db	Scan mode activated.
+e_ev_n.dat:23469:0	b70a214d	Reading detected underground.
+e_ev_n.dat:23470:0	ee6fdfbb	So there was one here as well.
+e_ev_n.dat:23473:0	468a8de3	This is the spot.
+e_ev_n.dat:23478:0	481a6c23	Entry route secured.$Commencing investigation.
+e_ev_n.dat:23487:0	1c87c639	Ancient ruins are scattered all across this continent.
+e_ev_n.dat:23488:0	873c1955	Most date from the old Bourbon Kingdom era, or from the magic$civilization of the Folk of Sin-Ei before it - parts of Sin Kujun$and Kyoba Sion being the most famous.
+e_ev_n.dat:23491:0	0967fe11	On rare occasions, however, ruins even older than that are found.$The Tower Of Sky in the east of central continent and this$Tower Of Wind are examples.
+e_ev_n.dat:23492:0	478b745d	Even so, in most cases, little more is known$than that they "simply exist".
+e_ev_n.dat:23493:0	c322bfc0	Yet lost technologies are often found in such ruins,$and they bring their discoverers rewards that could$never be obtained with today's level of technology.
+e_ev_n.dat:23494:0	3353d2c3	These come from analyzing only a tiny part of the ruins' functions,$yet in fact the Empire's armored soldiers and Bourbon's$Pegasi were products of this "legacy".
+e_ev_n.dat:23497:0	e9d0d4c4	SAKUMA the android is, in a sense, one of them as well.
+e_ev_n.dat:23498:0	79658f2a	But what set her fundamentally apart from other researchers$was that she understood the ruins' functions at a far deeper$level, and could actually use them.
+e_ev_n.dat:23499:0	664e6124	This is a digression, but had she possessed a measure of free will$and actively used the technology of these ruins...
+e_ev_n.dat:23500:0	13bfa0f3	...history would likely look completely different today.$Whether for better or for worse, that is...
+e_ev_n.dat:23558:0	2035026f	Continuing scan mode.
+e_ev_n.dat:23560:0	101c8b73	So the live heat source is further ahead.
+e_ev_n.dat:23563:0	98707ee3	This terminal, then.$Its power source still appears to be active.
+e_ev_n.dat:23564:0	4745e3da	Launching command prompt.$Entering restart key...
+e_ev_n.dat:23569:0	607b7eb8	Key input complete. Restart confirmed.
+e_ev_n.dat:23575:0	8dff9600	Verifying individual ID number...$...Recognized as SA-0092242.
+e_ev_n.dat:23576:0	ebb55fd3	Resuming operational support system.$Welcome back.
+e_ev_n.dat:23579:0	ef8cd1f3	Requesting use of this facility's maintenance functions.
+e_ev_n.dat:23580:0	7ccf2452	Disclose the stock list of biological components and spare parts.
+e_ev_n.dat:23585:0	70c1778a	Approved.
+e_ev_n.dat:23586:0	d157291e	This facility's stockpile is as follows.$Currently, usable supplies are below 1% of maximum capacity.$Please resupply the facility to restore stockpile levels.
+e_ev_n.dat:23589:0	74926674	...Stock is lower than expected.$Resupply will be difficult with this.
+e_ev_n.dat:23590:0	75177bbf	...?$Portable Internecine Mechanism, "Inter Nest"...?
+e_ev_n.dat:23591:0	212b3a8e	Requesting an explanation of this equipment.
+e_ev_n.dat:23596:0	70c1778a	Approved.
+e_ev_n.dat:23597:0	fd0c2023	A portable, deployable suicide-weapon manufacturing kit.$Once deployed, the Inter Nest acts autonomously$and produces support units.
+e_ev_n.dat:23600:0	92bc2513	I see... That looks usable.
+e_ev_n.dat:23601:0	677a25b1	Can this mechanism be mounted on me?
+e_ev_n.dat:23606:0	54c91d2c	It is possible.
+e_ev_n.dat:23607:0	8ba01101	However, there are several points of caution.
+e_ev_n.dat:23608:0	90c51f18	To use it, the mother unit requires Inter Nest control functions.
+e_ev_n.dat:23609:0	0d400654	An algorithm change is required, so some of your memory$will be erased. Also, as you will be refitted with the$mechanism's auxiliary gear, mobility and armor will decrease.
+e_ev_n.dat:23612:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23613:0	2576e766	Mount the mechanism?
+e_ev_n.dat:23618:0	2aca9234	No matter. Proceed with the refit.
+e_ev_n.dat:23623:0	70c1778a	Approved.
+e_ev_n.dat:23624:0	8d302fdc	Estimated time to complete refit: approx. 170 minutes.
+e_ev_n.dat:23625:0	a91f4c0d	Note that this facility will enter dormancy once the refit$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23626:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23632:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:23634:0	7a11214c	Ngh...$Functionality has dropped considerably in every part...
+e_ev_n.dat:23635:0	a422dcf2	Mobile combat like before may be difficult...
+e_ev_n.dat:23638:0	3ab1e23c	Still, that consumed a great deal of memory.$Some of my human interface functions are not working.
+e_ev_n.dat:23639:0	fd8b5a69	Well, they are irrelevant to combat, so no problem.
+e_ev_n.dat:23640:0	c4447960	In any case, I must hurry to optimize my combat patterns.
+e_ev_n.dat:23649:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:23650:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:23655:0	70c1778a	Approved.
+e_ev_n.dat:23656:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23657:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23663:0	4fdeaa37	Resupply complete.
+e_ev_n.dat:23664:0	79debed0	Well then, shall I head back?
+e_ev_n.dat:23677:0	b616bc6d	Understood.$Now, what to do...
+e_ev_n.dat:23678:0	2576e766	Mount the mechanism?
+e_ev_n.dat:23683:0	2aca9234	No matter. Proceed with the refit.
+e_ev_n.dat:23688:0	70c1778a	Approved.
+e_ev_n.dat:23689:0	8d302fdc	Estimated time to complete refit: approx. 170 minutes.
+e_ev_n.dat:23690:0	a91f4c0d	Note that this facility will enter dormancy once the refit$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23691:0	de9faff8	We look forward to serving you again.
+e_ev_n.dat:23697:0	682ef5a0	Well, it has gotten quite late.$Time to head back.
+e_ev_n.dat:23699:0	7a11214c	Ngh...$Functionality has dropped considerably in every part...
+e_ev_n.dat:23700:0	a422dcf2	Mobile combat like before may be difficult...
+e_ev_n.dat:23703:0	3ab1e23c	Still, that consumed a great deal of memory.$Some of my human interface functions are not working.
+e_ev_n.dat:23704:0	fd8b5a69	Well, they are irrelevant to combat, so no problem.
+e_ev_n.dat:23705:0	c4447960	In any case, I must hurry to optimize my combat patterns.
+e_ev_n.dat:23714:0	6dbfdce8	I should not take on more uncertainty than necessary.
+e_ev_n.dat:23715:0	c0367a6a	I will take only the replaceable nanoskin material.
+e_ev_n.dat:23720:0	70c1778a	Approved.
+e_ev_n.dat:23721:0	b9774059	Note that this facility will enter dormancy once resupply$is complete. To restart, please refuel the power unit.
+e_ev_n.dat:23722:0	de9faff8	We look forward to serving you again.

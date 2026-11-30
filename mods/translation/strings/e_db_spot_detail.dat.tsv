@@ -208,7 +208,7 @@ e_db_spot_detail.dat:323:0	1ca2921e	Sugar is grown on a trial basis only in the 
 e_db_spot_detail.dat:324:0	ca74c62c	marshes. Its untouched nature often draws geologists.
 e_db_spot_detail.dat:328:0	9d9093a9	This sea area lies in the center of the Endoor Sea,$
 e_db_spot_detail.dat:329:0	d8a7e499	linking the islands, the east and south of the$
-e_db_spot_detail.dat:330:0	4ba17701	continent, and Timber Land.$
+e_db_spot_detail.dat:330:0	4ba17701	continent, and Timber Island.$
 e_db_spot_detail.dat:332:0	42234e77	That is why the Alfort Alliance, the Empire and the$
 e_db_spot_detail.dat:333:0	cfd34d16	pirates are all fighting for control of these waters.
 e_db_spot_detail.dat:337:0	d4b102c7	The western Endoor Sea is relatively peaceful$
@@ -216,7 +216,7 @@ e_db_spot_detail.dat:339:0	f4197502	But to the Alfort Alliance it is the lid on 
 e_db_spot_detail.dat:340:0	d976d707	the open sea, and it is biding its time for a chance$
 e_db_spot_detail.dat:341:0	18ad42a8	to step in and seize control of these waters.
 e_db_spot_detail.dat:345:0	29d2478e	The eastern Endoor Sea is a dangerous area where$
-e_db_spot_detail.dat:346:0	ed05defc	pirates who make their lair on Timber Land$
+e_db_spot_detail.dat:346:0	ed05defc	pirates who make their lair on Timber Island$
 e_db_spot_detail.dat:347:0	7a40d6cf	appear frequently.$
 e_db_spot_detail.dat:349:0	dfde496c	the sake of safety, and passing merchant ships hope$
 e_db_spot_detail.dat:350:0	2bf93d91	for peace to return soon.
@@ -260,7 +260,7 @@ e_db_spot_detail.dat:407:0	0dc6292f	ruler favorably.
 e_db_spot_detail.dat:411:0	51cfca1e	Kalinka is a port city in the south of the Empire of Toheart.$
 e_db_spot_detail.dat:412:0	fd873fed	It has grown rapidly of late along with Saikah's economy.$
 e_db_spot_detail.dat:413:0	6fbc5c72	For a long time it was plagued by raids from$
-e_db_spot_detail.dat:414:0	a70491ad	the pirates of Timber Land.$
+e_db_spot_detail.dat:414:0	a70491ad	the pirates of Timber Island.$
 e_db_spot_detail.dat:415:0	33273aa9	But now that the Empire has finally begun working$
 e_db_spot_detail.dat:417:0	d9fc1846	the harbor is being fortified at a rapid pace.
 e_db_spot_detail.dat:421:0	04c9780c	Tin Ikowa: the mountains of the northern Empire of Toheart.$
@@ -541,3 +541,272 @@ e_db_spot_detail.dat:873:0	09b4998a	It is extremely steep terrain with a dormant
 e_db_spot_detail.dat:874:0	2a2e3ad4	Trails no better than animal tracks, and plank paths$
 e_db_spot_detail.dat:875:0	9b067a9e	barely clinging to sheer cliffs, are the only way$
 e_db_spot_detail.dat:876:0	6de279bd	into the Republic of Rizca from this side.
+e_db_spot_detail.dat:880:0	0186338e	Dan Goda is an entertainment district in the south of$
+e_db_spot_detail.dat:881:0	2329da32	the continent.$
+e_db_spot_detail.dat:882:0	59155af3	It grew up as a relay town along the canal on the$
+e_db_spot_detail.dat:884:0	e9f6be1b	It is the main stop between Nagwas and Libertalia.$
+e_db_spot_detail.dat:885:0	3510493e	Once mainly a post town, it has become a seedy red-light$
+e_db_spot_detail.dat:886:0	7956398a	district full of thugs as war has eroded public order.
+e_db_spot_detail.dat:890:0	d100bfa4	Foodue is a temple city in the south of the continent.$
+e_db_spot_detail.dat:891:0	d5d696a5	It is famous for its temple to a high-ranking guardian$
+e_db_spot_detail.dat:892:0	bbb45db2	angel, the god of war in National Church doctrine,$
+e_db_spot_detail.dat:893:0	92a7c196	and many warriors in training come seeking its blessing.$
+e_db_spot_detail.dat:894:0	b7c83cff	But duels and brawls among those warriors are$
+e_db_spot_detail.dat:895:0	2b354fc7	all too common,$
+e_db_spot_detail.dat:896:0	437eac74	and of late, the decline in public order has$
+e_db_spot_detail.dat:897:0	b3fcb82a	become a problem.
+e_db_spot_detail.dat:901:0	a743d2c4	Osung Hill is a plain in the south of the continent.$
+e_db_spot_detail.dat:902:0	40ae3374	A highway runs across it between Nagwas and$
+e_db_spot_detail.dat:903:0	02952dc7	Libertalia, over rugged terrain dotted with hills$
+e_db_spot_detail.dat:904:0	3051bdbd	and small mountains.$
+e_db_spot_detail.dat:906:0	38f09aaa	However, Furstentum Rottergum has seized control of it,$
+e_db_spot_detail.dat:907:0	3b84e77a	and its army now uses it for military training in$
+e_db_spot_detail.dat:912:0	58aeac65	Dahma is a small port city in the southwest of the$
+e_db_spot_detail.dat:913:0	832e8a95	continent, and the gateway to the southern seas for$
+e_db_spot_detail.dat:914:0	3d274776	the trade routes around Libertalia.$
+e_db_spot_detail.dat:915:0	7f0cd869	Since going by sea is the most efficient way to$
+e_db_spot_detail.dat:916:0	00884479	reach the southern desert, its economy is far$
+e_db_spot_detail.dat:917:0	04930d0b	bigger than its size would suggest.
+e_db_spot_detail.dat:921:0	53d7a685	Ozakki is a great fortified city on the southern plains$
+e_db_spot_detail.dat:922:0	3f96b568	of the continent.$
+e_db_spot_detail.dat:923:0	d162b700	Now the capital of Furstentum Rottergum, it is the$
+e_db_spot_detail.dat:925:0	23cd5d0f	As the city grows, new districts of poor folk who$
+e_db_spot_detail.dat:926:0	5e2b3165	cannot live within the walls are springing up$
+e_db_spot_detail.dat:927:0	1afd47ed	haphazardly outside them,$
+e_db_spot_detail.dat:928:0	5c2fc3bd	and the economic gap between inside and outside the$
+e_db_spot_detail.dat:929:0	b5817afa	walls has become a serious problem.
+e_db_spot_detail.dat:933:0	cb3ca345	Owee is a small city on the plains south of Ozakki.$
+e_db_spot_detail.dat:934:0	4c5da847	A major horse-breeding area, it sells warhorses to$
+e_db_spot_detail.dat:936:0	79bbfc15	It also has a large racecourse that doubles as$
+e_db_spot_detail.dat:937:0	d6bba1f1	a venue for horse shows and entertainment.
+e_db_spot_detail.dat:941:0	6ea08b4f	Fort Ewinburgh lies in the buffer zone between the$
+e_db_spot_detail.dat:942:0	32d8fdef	southern plains and the desert.$
+e_db_spot_detail.dat:943:0	6afa2ae4	Furstentum Rottergum built this outpost to counter$
+e_db_spot_detail.dat:944:0	6e1a5f9a	the raids of the powerful desert clans.$
+e_db_spot_detail.dat:945:0	cf8a07c6	The fort itself is not very large, but pillboxes$
+e_db_spot_detail.dat:946:0	1adbdd76	ring its walls,$
+e_db_spot_detail.dat:947:0	c6cc60e8	making its defenses extremely strong.
+e_db_spot_detail.dat:951:0	4c7558ed	Peace Island is a small city at the gateway to the$
+e_db_spot_detail.dat:952:0	efaf6aee	southern desert. It thrived as a post town and depot$
+e_db_spot_detail.dat:953:0	27f774d7	for caravans trading between desert and plains.$
+e_db_spot_detail.dat:955:0	3c64bb48	rose with the war, trade with the desert, which has no$
+e_db_spot_detail.dat:956:0	46662d74	goods worth mentioning, came to be seen as worthless,$
+e_db_spot_detail.dat:957:0	2611b624	and the town has been sliding into decline$
+e_db_spot_detail.dat:958:0	4c2899a1	ever since.
+e_db_spot_detail.dat:962:0	9c2994c7	Heavenly Swamp is an area of ponds and marshes in a$
+e_db_spot_detail.dat:963:0	0b75f749	narrow pass of the western mountains.$
+e_db_spot_detail.dat:964:0	014c9727	The footing is terrible, but it is the only route between$
+e_db_spot_detail.dat:965:0	4a3f74ff	Geeokubo and the northwestern cities, so there is$
+e_db_spot_detail.dat:967:0	7193c251	King Roal VI of the Kingdom of Bourbon died in battle$
+e_db_spot_detail.dat:968:0	cf262cab	in this swamp, and his body has never been found.
+e_db_spot_detail.dat:972:0	82525d31	New Cowen is a small city in a valley of the western$
+e_db_spot_detail.dat:973:0	3a335a02	mountains.$
+e_db_spot_detail.dat:974:0	beb496ce	It is relatively wealthy for the Gimmenus district,$
+e_db_spot_detail.dat:976:0	5a36f0aa	little trade.$
+e_db_spot_detail.dat:977:0	e68b4599	To put it mildly, it is the countryside.$
+e_db_spot_detail.dat:978:0	20922d49	The land has changed little since the old$
+e_db_spot_detail.dat:979:0	5a8e951a	kingdom era, and many old-fashioned buildings$
+e_db_spot_detail.dat:980:0	5d2e4482	and nostalgic landscapes still remain.
+e_db_spot_detail.dat:984:0	54e13530	Geeokubo is a fortress city in the western mountains$
+e_db_spot_detail.dat:985:0	d2244084	of the continent.$
+e_db_spot_detail.dat:986:0	4b7871e0	It is built around a castle that makes clever use$
+e_db_spot_detail.dat:987:0	ec710a1b	of the mountains, and became the capital of the$
+e_db_spot_detail.dat:988:0	2b0bc3d3	National Convention after the revolution.$
+e_db_spot_detail.dat:989:0	65764f8a	Curiously, similar revolts have broken out here$
+e_db_spot_detail.dat:990:0	96b7aade	many times before, and the scars of each purge$
+e_db_spot_detail.dat:991:0	7d4797ce	are still raw on its walls.
+e_db_spot_detail.dat:995:0	d4e11d88	Kuga Mountain is a range linking the south and west$
+e_db_spot_detail.dat:996:0	46e9b0a3	of the continent.$
+e_db_spot_detail.dat:997:0	66382855	Rugged granite ridges run along it, a reminder$
+e_db_spot_detail.dat:998:0	78179c83	of this region's$
+e_db_spot_detail.dat:1000:0	54ddf7f4	A token highway runs over the relatively flat parts$
+e_db_spot_detail.dat:1001:0	e5ea70d6	of its steep foothills, but travel is miserable.
+e_db_spot_detail.dat:1005:0	0b52b999	Highwale Swamp is an area of ponds and marshes along$
+e_db_spot_detail.dat:1006:0	61c555d6	the Nohgashira River in the west of the$
+e_db_spot_detail.dat:1007:0	6fef43bb	continent.$
+e_db_spot_detail.dat:1009:0	850af25d	Mountain is a vital source of water for the south$
+e_db_spot_detail.dat:1010:0	cfb287df	and west of the continent.$
+e_db_spot_detail.dat:1011:0	28e3a758	On the other hand, being a source of water,$
+e_db_spot_detail.dat:1012:0	d6ee3bd0	its soil holds so much moisture that it is$
+e_db_spot_detail.dat:1013:0	8bbfe489	hard to build on or fortify,$
+e_db_spot_detail.dat:1014:0	d2632c07	so development here has been$
+e_db_spot_detail.dat:1015:0	d5ed9f08	all but abandoned.
+e_db_spot_detail.dat:1019:0	aa6e606a	Destiny Mayharm is a sea fortress and the largest$
+e_db_spot_detail.dat:1020:0	30729382	port on Timber Island.$
+e_db_spot_detail.dat:1021:0	2cf111a5	It grew from a great fortress built with lavish care$
+e_db_spot_detail.dat:1022:0	3cec3d4a	by a governor in the old kingdom era, and was once$
+e_db_spot_detail.dat:1023:0	62bd2098	a popular spot for sightseers.$
+e_db_spot_detail.dat:1024:0	c653c066	Today it is effectively a self-governing city of pirates:$
+e_db_spot_detail.dat:1025:0	de73e245	rough but lively, and smelling of the sea.$
+e_db_spot_detail.dat:1026:0	9672fdda	But sanitation is poor, and the rats that keep$
+e_db_spot_detail.dat:1027:0	381942f9	turning up are a constant headache for its citizens.
+e_db_spot_detail.dat:1031:0	7d250629	Timber Land is the main city of Timber Island.$
+e_db_spot_detail.dat:1032:0	8ef39a5c	Primary industries thrive here.$
+e_db_spot_detail.dat:1033:0	480bba06	Its forests, nourished by rich soil, yield$
+e_db_spot_detail.dat:1034:0	a698fab0	fine timber, and farming flourishes on loam$
+e_db_spot_detail.dat:1035:0	a70ab631	formed from the volcanic ash of the Chemmyah$
+e_db_spot_detail.dat:1036:0	7f923c40	volcano.$
+e_db_spot_detail.dat:1038:0	00200c96	shipyards of Salazuki in the south, which helps$
+e_db_spot_detail.dat:1039:0	459af48f	support the pirates' military might.
+e_db_spot_detail.dat:1043:0	25a619d4	Changsee is a small city on the eastern tip of$
+e_db_spot_detail.dat:1044:0	0b5eb7bd	Timber Island.$
+e_db_spot_detail.dat:1045:0	834fa458	It is the place where the sun rises first in the whole$
+e_db_spot_detail.dat:1047:0	e224a69a	Since Timber Island became an independent kingdom$
+e_db_spot_detail.dat:1048:0	8218aedb	of outlaws, its rough fishermen have made it$
+e_db_spot_detail.dat:1049:0	be95b033	a major center of dried fish production,$
+e_db_spot_detail.dat:1050:0	cdcc65b8	supplying the pirates with$
+e_db_spot_detail.dat:1051:0	c15b22d4	their food.
+e_db_spot_detail.dat:1055:0	3cc58156	Salazuki is a port city at the southern tip of$
+e_db_spot_detail.dat:1057:0	b8c5efeb	As a shipbuilding center, it is respected even by$
+e_db_spot_detail.dat:1058:0	f172dba1	the shipbuilders of the Alfort Alliance.$
+e_db_spot_detail.dat:1059:0	a1976e41	Using the fine timber from Timber Land, its yards$
+e_db_spot_detail.dat:1060:0	e733223a	turn out high-performance ships that can sail$
+e_db_spot_detail.dat:1061:0	6a1b1284	even the wild waves of the open sea.
+e_db_spot_detail.dat:1065:0	6d4e6ec4	Northeast Uragan is a part of the southern seas close$
+e_db_spot_detail.dat:1066:0	312ea3c8	to the open ocean. The waves are high, the weather$
+e_db_spot_detail.dat:1067:0	2ebe4120	is fickle, and pirates have often appeared lately.$
+e_db_spot_detail.dat:1069:0	303658a3	and proper vessels shun these dangerous waters.
+e_db_spot_detail.dat:1073:0	64ecba00	Strait of Uragan is the sea between Timber Island and$
+e_db_spot_detail.dat:1074:0	2b26fb40	the desert at the continent's southern tip.$
+e_db_spot_detail.dat:1075:0	66e38c88	It connects to the open sea, but it is also the$
+e_db_spot_detail.dat:1077:0	06ed1363	Only a few high-performance ships can sail it$
+e_db_spot_detail.dat:1078:0	83577f8d	safely.$
+e_db_spot_detail.dat:1079:0	34e8e71e	Crushing the pirates here would secure the open-sea$
+e_db_spot_detail.dat:1080:0	de79dc55	trade routes, so the Alfort Alliance is watching$
+e_db_spot_detail.dat:1081:0	c47e612a	for a chance to take control of these waters.
+e_db_spot_detail.dat:1085:0	0e04e0f2	Traum Island is an area of rocky reefs southeast of$
+e_db_spot_detail.dat:1086:0	ef62505c	New Woods Field.$
+e_db_spot_detail.dat:1087:0	ca4765e6	The island is made of bedrock thrust up above the$
+e_db_spot_detail.dat:1089:0	7008ec85	Many reefs lurk just below the surface, making$
+e_db_spot_detail.dat:1090:0	37d12210	it very dangerous for passing ships.$
+e_db_spot_detail.dat:1091:0	4b993c34	Currents carry the wrecks of stranded ships here,$
+e_db_spot_detail.dat:1092:0	81e6347f	making it a veritable graveyard of ships.
+e_db_spot_detail.dat:1096:0	712ccc09	South Hazy Sea is a sea area in the southeast of the$
+e_db_spot_detail.dat:1097:0	6fef43bb	continent.$
+e_db_spot_detail.dat:1098:0	da57bb6a	It is named for the thick fog that often forms here$
+e_db_spot_detail.dat:1100:0	8b2e942e	Until recently, it was a lonely place that local$
+e_db_spot_detail.dat:1101:0	6c28f2a5	fishermen avoided as dangerous, staying near$
+e_db_spot_detail.dat:1102:0	955f6fe9	the coast.$
+e_db_spot_detail.dat:1103:0	51de5778	But with the Empire's naval buildup, its$
+e_db_spot_detail.dat:1104:0	6fdc8580	warships are now often seen drilling in the$
+e_db_spot_detail.dat:1109:0	76f92e34	North Hazy Sea is a sea area in the southeast of the$
+e_db_spot_detail.dat:1110:0	6fef43bb	continent.$
+e_db_spot_detail.dat:1111:0	00a6e91b	It has no notable fishing grounds, but the Empire,$
+e_db_spot_detail.dat:1112:0	7c1079bc	which had no proper sea routes, is rapidly developing them,$
+e_db_spot_detail.dat:1113:0	257ae08f	and more Alliance ships now pass through here.
+e_db_spot_detail.dat:1117:0	edea9e70	Carfay is a small town northeast of Mewmercy.$
+e_db_spot_detail.dat:1118:0	7b497fcb	The northeast of the continent was settled by$
+e_db_spot_detail.dat:1120:0	128e7dbe	This town was their very first settlement.$
+e_db_spot_detail.dat:1121:0	83d6a6f5	It is fairly well known for making traditional$
+e_db_spot_detail.dat:1122:0	4c98a259	costumes handed down since the old kingdom era.
+e_db_spot_detail.dat:1126:0	63dc5242	Water Loot is a wild marshland at the far northeastern$
+e_db_spot_detail.dat:1127:0	3f96b568	end of the continent.$
+e_db_spot_detail.dat:1128:0	b7715e7b	Untouched by settlers, it remains pristine,$
+e_db_spot_detail.dat:1129:0	4a0cdebc	a beautiful wilderness of water plants and$
+e_db_spot_detail.dat:1130:0	0b164e97	metasequoias in the marshes.$
+e_db_spot_detail.dat:1131:0	3a17c94d	In summer, lotus flowers bloom everywhere, creating$
+e_db_spot_detail.dat:1132:0	e3d9cb64	an otherworldly sight.
+e_db_spot_detail.dat:1136:0	949147e9	Namachika is a port city in the northeast of$
+e_db_spot_detail.dat:1138:0	471bca58	Though small, it has a port at the mouth of the$
+e_db_spot_detail.dat:1139:0	e4e4c8ed	Arrah River, valuable as a waterway hub to the$
+e_db_spot_detail.dat:1141:0	3b4c5722	The Empire will later invade it as a foothold$
+e_db_spot_detail.dat:1142:0	b37a2b1f	in the northeast, and it will grow into a$
+e_db_spot_detail.dat:1143:0	643e26f9	large industrial port.
+e_db_spot_detail.dat:1147:0	7bece224	Kam Ali is a religious city in the northeast of$
+e_db_spot_detail.dat:1149:0	bb06b0dc	The city began when a group of settlers in the$
+e_db_spot_detail.dat:1150:0	ee2eda4a	old kingdom era held rites to pray for good$
+e_db_spot_detail.dat:1151:0	992f20f2	harvests,$
+e_db_spot_detail.dat:1152:0	739ba7fc	and a local festival is still held regularly.$
+e_db_spot_detail.dat:1153:0	b83b8143	The rituals of the Happiness Association show$
+e_db_spot_detail.dat:1154:0	8423c0fc	strong influence from this festival,$
+e_db_spot_detail.dat:1155:0	aead561d	which likely helped its teachings spread$
+e_db_spot_detail.dat:1156:0	02699a34	among the people of the northeast.
+e_db_spot_detail.dat:1160:0	5cc87ab4	Holy Iris is a wetland along the banks of the Arrah River.$
+e_db_spot_detail.dat:1161:0	77edd958	Irises bloom in profusion all around its springs,$
+e_db_spot_detail.dat:1162:0	6c28e4e4	and it was named for the superb view of them from$
+e_db_spot_detail.dat:1163:0	28529bb2	Bellpool Fortress, sir. Alas, the flowers look a bit$
+e_db_spot_detail.dat:1164:0	55d6de5c	glum, for Bellpool's current master fails to see the$
+e_db_spot_detail.dat:1169:0	55d99e6c	Masibata is an old city in the northeast of the$
+e_db_spot_detail.dat:1170:0	6fef43bb	continent.$
+e_db_spot_detail.dat:1171:0	e427b671	People are said to have lived here even before the$
+e_db_spot_detail.dat:1172:0	5d4c7df9	settlers of the old kingdom era arrived,$
+e_db_spot_detail.dat:1173:0	8ff2c3e2	and traditional streets and customs still remain.$
+e_db_spot_detail.dat:1174:0	798f8f1e	It has little economic or military value,$
+e_db_spot_detail.dat:1175:0	2420c5d2	but a play about a vagabond from these parts$
+e_db_spot_detail.dat:1176:0	8fc6b266	is so famous$
+e_db_spot_detail.dat:1177:0	cf58d971	that every person of culture$
+e_db_spot_detail.dat:1178:0	2f26f9c8	knows its name.
+e_db_spot_detail.dat:1182:0	4589574a	Oats is a city with a ferry crossing on the Arrah River.$
+e_db_spot_detail.dat:1183:0	3dd30beb	With its large floodgates, it was once a key$
+e_db_spot_detail.dat:1184:0	3aecafb6	hub of river traffic.$
+e_db_spot_detail.dat:1186:0	702fad21	has all but ground to a halt,$
+e_db_spot_detail.dat:1187:0	fa4646bd	and the whole city has fallen into decline.
+e_db_spot_detail.dat:1191:0	5c00a214	New Paddy is the capital of the Republic of Rizca.$
+e_db_spot_detail.dat:1192:0	195c1ae9	A free city that grew from a motley band of drifters$
+e_db_spot_detail.dat:1193:0	587b51a0	and deserters.$
+e_db_spot_detail.dat:1194:0	45db1aac	Most settlers make their living farming the alluvial$
+e_db_spot_detail.dat:1195:0	d4adf2b0	fans at the foot of the mountains.$
+e_db_spot_detail.dat:1196:0	d34e6bd3	Walled in by the Davoi Oak Mountains and Sycho Sea,$
+e_db_spot_detail.dat:1197:0	9ee0ae0b	it can survive as an isolationist little republic.
+e_db_spot_detail.dat:1201:0	1df97808	Davoi Oak Mountains is a great range stretching from$
+e_db_spot_detail.dat:1202:0	bba8999c	the center to the north of the continent.$
+e_db_spot_detail.dat:1203:0	1b22e64b	There are crater remains on the main ridge.$
+e_db_spot_detail.dat:1205:0	5f5f176c	Geological surveys say that it is rich in$
+e_db_spot_detail.dat:1206:0	72db4130	iron ore, precious metals and other resources,$
+e_db_spot_detail.dat:1207:0	1d51a3d1	but the terrain is so steep that development$
+e_db_spot_detail.dat:1208:0	49f1ea7a	has not progressed at all.
+e_db_spot_detail.dat:1212:0	1df97808	Davoi Oak Mountains is a great range stretching from$
+e_db_spot_detail.dat:1213:0	bba8999c	the center to the north of the continent.$
+e_db_spot_detail.dat:1214:0	41512d35	Its very steep, towering peaks cut off travel$
+e_db_spot_detail.dat:1215:0	8cc7a9cf	between the south of White Mountains and the northeast.$
+e_db_spot_detail.dat:1216:0	62b381e1	Only the locals know a few animal trails that$
+e_db_spot_detail.dat:1217:0	88e0d55a	lead through to the northeast,$
+e_db_spot_detail.dat:1218:0	28423032	but this "highway" is no good for$
+e_db_spot_detail.dat:1219:0	1456e015	a large army on the march.
+e_db_spot_detail.dat:1223:0	fccb92cb	Kymuff Nard is a small fishing port in the north of the$
+e_db_spot_detail.dat:1224:0	6fef43bb	continent.$
+e_db_spot_detail.dat:1225:0	31be4c87	Nobles once used it to hunt in the northern Runardie forest$
+e_db_spot_detail.dat:1227:0	c2df9cb6	Its sea routes to the Sycho Sea are fairly well kept,$
+e_db_spot_detail.dat:1228:0	5ace8954	making it one of the main ports for trade between$
+e_db_spot_detail.dat:1229:0	7c04f3b2	the north and the Republic of Rizca.
+e_db_spot_detail.dat:1233:0	a7ed6507	East Sycho Sea lies off the north of the continent.$
+e_db_spot_detail.dat:1234:0	263fadf6	Its waters are deep and cold, and rich in nutrients$
+e_db_spot_detail.dat:1235:0	a95eeabc	carried from the coast.$
+e_db_spot_detail.dat:1236:0	388431f6	That makes it a goldmine of fish, but with the$
+e_db_spot_detail.dat:1237:0	c75de63c	war having wrecked trade in the north,$
+e_db_spot_detail.dat:1238:0	be8deba5	it is left out of anyone's political or military$
+e_db_spot_detail.dat:1239:0	f637e114	reach, and remains an almost$
+e_db_spot_detail.dat:1244:0	366695a5	Sycho Sea lies off the north of the continent.$
+e_db_spot_detail.dat:1245:0	e1992a8b	Pirates seldom appear here, making it one of the$
+e_db_spot_detail.dat:1246:0	5b2dc83f	most peaceful seas around the continent.$
+e_db_spot_detail.dat:1252:0	e52af998	West Sycho Sea lies off the northwest of the continent.$
+e_db_spot_detail.dat:1253:0	929260a4	As the main route for shipping wheat between Taisen$
+e_db_spot_detail.dat:1254:0	9df4541f	and New Paddy, it has seen merchant traffic soar$
+e_db_spot_detail.dat:1255:0	0613ed89	over the past hundred years or so.$
+e_db_spot_detail.dat:1256:0	42ab9d9b	Recently, there have been sightings of suspicious$
+e_db_spot_detail.dat:1257:0	2e256650	ships that are neither regular merchants nor pirates,$
+e_db_spot_detail.dat:1258:0	69c136f8	and the trade guilds of nearby cities are urging$
+e_db_spot_detail.dat:1259:0	074550d8	merchant ships to be on their guard.
+e_db_spot_detail.dat:1263:0	04bea4e4	Oraga is a small village on Samaita Island.$
+e_db_spot_detail.dat:1264:0	5036357f	It is said to have been cleared by General Karl, the$
+e_db_spot_detail.dat:1265:0	a135561b	famed "War Demon of the Battlefield", for his retirement.$
+e_db_spot_detail.dat:1266:0	b8b525ed	Most of its residents are former soldiers$
+e_db_spot_detail.dat:1267:0	dd761a3d	sick and tired of war.$
+e_db_spot_detail.dat:1269:0	192a5494	or governments, and live almost entirely self-sufficiently.
+e_db_spot_detail.dat:1273:0	a0b6cead	South Kasm Sea lies off the east of the continent.$
+e_db_spot_detail.dat:1274:0	94f8d6d2	A broad continental shelf makes it a fine sea for$
+e_db_spot_detail.dat:1276:0	c5e37ab6	But since Shikinoza is so underdeveloped,$
+e_db_spot_detail.dat:1277:0	13c3f0d9	its waters have barely been tapped.$
+e_db_spot_detail.dat:1278:0	772bed9e	The sea is calm and easy to sail, so the Empire is$
+e_db_spot_detail.dat:1279:0	f705c05c	surveying it as an invasion route to the northeast.
+e_db_spot_detail.dat:1283:0	8542c116	North Kasm Sea lies off the northeast of the continent.$
+e_db_spot_detail.dat:1284:0	10091d2a	Its brackish waters, where the Arrah River flows in,$
+e_db_spot_detail.dat:1285:0	1e341682	matter for both fishing and river and sea transport.$
+e_db_spot_detail.dat:1287:0	c77cc31e	Empire seized control of these waters at once.$
+e_db_spot_detail.dat:1288:0	00ef7e27	With the industrialization of Namachika,$
+e_db_spot_detail.dat:1289:0	ce482308	it has become a geopolitically vital sea.
+e_db_spot_detail.dat:1293:0	611c13b4	East Tiganu Sea lies off the northeast of the continent.$
+e_db_spot_detail.dat:1294:0	c3b10d54	A remote sea that went almost unused until the$
+e_db_spot_detail.dat:1295:0	7d192fe5	Empire opened it as a northeastern sea route.$
+e_db_spot_detail.dat:1296:0	2c9880e7	Later, an undersea oil field test-drilled here$
+e_db_spot_detail.dat:1297:0	98268d6e	would send the Empire's national power soaring.
