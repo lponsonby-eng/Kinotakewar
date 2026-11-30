@@ -86,3 +86,95 @@ db_skill/e_skill_sum.dat:1125:0	cefe2a14	Raise the Dead Ⅲ
 db_skill/e_skill_sum.dat:1127:0	2b475bc0	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone,$they perform poorly.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of zombies$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:1135:0	cdfa162d	Raise the Dead Ⅳ
 db_skill/e_skill_sum.dat:1137:0	2b475bc0	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone,$they perform poorly.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of zombies$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1148:0	d0ddcd93	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone, they perform$poorly. Can be summoned at a chosen location.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : lower grade soldiers of zombies$・ Number of summonses : 1$・ Range : 1 - 9999$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1181:0	59027d49	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone, they perform$poorly. Can be summoned at a chosen location.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of zombies$・ Number of summonses : 1$・ Range : 1 - 9999$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1191:0	e1586852	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone, they perform$poorly. Can be summoned at a chosen location.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of zombies$・ Number of summonses : 1$・ Range : 1 - 9999$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1201:0	4b1be8c4	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone, they perform$poorly. Can be summoned at a chosen location.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of zombies$・ Number of summonses : 6$・ Range : 1 - 9999$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1218:0	167c7445	$Breathes a false life into corpses to serve as$the caster's limbs. With their minds gone, they perform$poorly. Can be summoned at a chosen location.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of zombies$・ Number of summonses : 10$・ Range : 1 - 9999$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1230:0	99f02b51	Ruski Raid
+db_skill/e_skill_sum.dat:1232:0	d7dfc9f0	$Calls a Ruski support unit to a spot a short distance away.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Febricula Mokey]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1268:0	ad7380f0	Ruski Raid Ⅱ
+db_skill/e_skill_sum.dat:1270:0	73e2dde5	$Calls in a Ruski support unit.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Fire Chimpanzee]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1279:0	da138576	Ruski Raid Ⅲ
+db_skill/e_skill_sum.dat:1281:0	1ca73927	$Calls in a Ruski support unit.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Lava Gorilla]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1292:0	922c1780	$Summons a vicious beast that excels at fire attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Shimizu Bridge Parsee]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1329:0	88805dae	$Summons a vicious beast that excels at fire attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Shimizu Bridge Parsee]$・ Number of summonses : 2$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1365:0	ba1a26c8	Summon Poison Monstrous Bird Kiyoro
+db_skill/e_skill_sum.dat:1367:0	2d9ed4fb	$Summons a grotesque divine bird$that excels at inflicting status ailments.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Poison Monstrous Bird Kiyoro]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1409:0	11051b9d	Sortie: New Mobile Suit DOZAGUMUFU
+db_skill/e_skill_sum.dat:1411:0	c1e2a27c	$Deploys mechanical soldiers built with technology$obtained from the Empire.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [New Mobile Suit DOZAGUMUFU]$・ Number of summonses : 3$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1456:0	a1650ad8	Erect a Landmark
+db_skill/e_skill_sum.dat:1458:0	5cb016c5	$Erects a work of art that draws people in at regular$intervals. What kind of people show up is random.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Surrealism Monument]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1459:0	4310087b	Art is an explosion!!!
+db_skill/e_skill_sum.dat:1514:0	d7fa768e	Suicide Weapon Factory Kit
+db_skill/e_skill_sum.dat:1516:0	88baf9c2	$A plastic model kit that builds a facility$for producing automatons. It's just a plastic model.$$It's important, so I said it twice.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Inter Nest]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1521:0	c3be575e	Suicide weapon factory kit, activate.
+db_skill/e_skill_sum.dat:1564:0	550d9f69	Automaton Production
+db_skill/e_skill_sum.dat:1566:0	3d4e8d33	$A robot squad sorties from the factory.$Shipping out~$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Automaton Mametti]$・ Number of summonses : 5$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1579:0	75b63d71	By the power of truth, I, while living,$have conquered the universe.$Come forth, O Great Beast!
+db_skill/e_skill_sum.dat:1611:0	1c2d988d	Taihei Illusion Arts
+db_skill/e_skill_sum.dat:1612:0	556486b2	$Uses illusion arts to summon powerful beasts.$Which beasts appear is random.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class :  Elements classes (at random)$・ Number of summonses : 4$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1624:0	bdf8e2a8	Stock Issue
+db_skill/e_skill_sum.dat:1626:0	8bb8f122	$Raises funds (MP) for business expansion$at a fixed amount (150).$Lowers Move while in use, and cannot be used repeatedly.$#―――――――――――――――――――――$#【Ability】----$・ Power : 150 (fixed)$・ Attribute : Restoration MP$・ Range : Oneself$#【Additional effect】----$・ 2 Second skill recharge$・ (95%) slowdown of user
+db_skill/e_skill_sum.dat:1658:0	1d024b3e	Limit-Up Surge
+db_skill/e_skill_sum.dat:1660:0	4b9fb49d	$Raises funds (MP) for business expansion$at a fixed amount (6000), once only.$Lowers Move while in use.$#―――――――――――――――――――――$#【Ability】----$・ Power : 6000 (fixed)$・ Attribute : Restoration MP$・ Range : Oneself$#【Additional effect】----$・ (95%) slowdown of user
+db_skill/e_skill_sum.dat:1661:0	60bd9cc1	Short sellers got REKT!!111
+db_skill/e_skill_sum.dat:1670:0	ad9e5140	Sugar Business Expansion
+db_skill/e_skill_sum.dat:1672:0	46f6f0cb	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : lower grade soldiers of common class$・ Number of summonses : 3$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1690:0	49a7a1e5	Sugar Business Expansion Ⅱ
+db_skill/e_skill_sum.dat:1692:0	20ed8c43	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : middle grade soldiers of common class$・ Number of summonses : 5$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1709:0	1d3330c1	Sugar Business Expansion Ⅲ
+db_skill/e_skill_sum.dat:1711:0	90b0566d	$Hires general-purpose troops found all across the continent.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of common class$・ Number of summonses : 7$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1729:0	1a44ecd8	Little Ones
+db_skill/e_skill_sum.dat:1731:0	6ad73773	$Deploys a swarm of small mechanical dolls.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Danco tan]$・ Number of summonses : 12$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1772:0	a13ddc29	Emplace Acht-Acht Guns
+db_skill/e_skill_sum.dat:1774:0	1aa4b8e5	$Builds a field position and emplaces powerful fixed guns.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [8.8cm FlaK]$・ Number of summonses : 2$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1775:0	92613ca5	Keep the big guns hidden!
+db_skill/e_skill_sum.dat:1819:0	e1e25dce	Circus of Betrayal
+db_skill/e_skill_sum.dat:1821:0	2961f25d	$Activates the "moles" planted in the enemy army,$ready to move the moment they get horses.$There is a delay between use and the units appearing.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Dragoon], [Flame Sheriff], [Trobairitz]$・ Number of summonses : 16$#【Additional effect】----$・ Incorporate summoned soldiers$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1822:0	12fec7fc	This is how you plant a poison in the enemy's midst.
+db_skill/e_skill_sum.dat:1862:0	d28189f6	$Springs a surprise attack with hidden troops.$There is a delay between use and the units appearing.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Skirmishers], [Secret Agent]$・ Number of summonses : 12$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1864:0	0f74319b	A rare opportunity.$Deploy the special battle group!
+db_skill/e_skill_sum.dat:1939:0	f4a45ec1	Fire Superiority Defense
+db_skill/e_skill_sum.dat:1941:0	a1a6fd67	$Calls up the medics and artillery that follow him$and adds them to his command.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Electro-Magnetic gun], [Pharmacist]$・ Number of summonses : 10$#【Additional effect】----$・ Incorporate summoned soldiers$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:1943:0	f05fbc10	Prepare for defensive battle!
+db_skill/e_skill_sum.dat:1994:0	ea43aea2	Crisis Production
+db_skill/e_skill_sum.dat:1995:0	973b157f	$Heroic qualities shine through in desperate situations.$There is a delay between use and the units appearing.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : higher grade soldiers of common class$・ Number of summonses : 48$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2000:0	afb8aeb3	Let me add a little color$to your glorious feats of arms.
+db_skill/e_skill_sum.dat:2047:0	6069b892	$Sets up magic shields that block enemy attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [The Only One Sheild]$・ Number of summonses : 6$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2049:0	3aaefff5	It's here! The shield's here! The MAIN shield's here!$Now we can winnn!!
+db_skill/e_skill_sum.dat:2137:0	e1db53fd	$And today, yet again, the Darses keep multiplying.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Dars]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2207:0	58eda46a	Deploy Prototype Enhanced Soldiers
+db_skill/e_skill_sum.dat:2209:0	5f44f522	$Deploys enhanced soldiers still in the testing stage.$Strained beyond their limits, these soldiers who had$Something Done to them slowly waste away, body and mind.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [CS-06C]$・ Number of summonses : 7$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2210:0	0c1a5d7b	A fine chance for a performance test.$Show me what you can do!
+db_skill/e_skill_sum.dat:2250:0	1e037ef6	Summon Retainers
+db_skill/e_skill_sum.dat:2252:0	aa7a54b1	$Summons the Empress's loyal and valiant retainers,$heavy with years, honors, ailments... and lice.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Boomer], [Lazarus]$・ Number of summonses : 2$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2254:0	42828493	My loyal and vawiant wetainers!$Pwotect my authowity!
+db_skill/e_skill_sum.dat:2302:0	54488a8a	Summon Adjutant
+db_skill/e_skill_sum.dat:2304:0	edf60ce9	$Delegates the operation to his capable adjutant$so he can devote himself to his creative work.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Captain Millefeuille], [Artillery corps]$・ Number of summonses : 8$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2306:0	687761ef	Captain Millefeuille!$Handle the rest somehow.
+db_skill/e_skill_sum.dat:2346:0	7dbafea0	Summon the Grande Armée
+db_skill/e_skill_sum.dat:2348:0	c7ebf1ea	Huh? "Handle the rest"!?
+db_skill/e_skill_sum.dat:2395:0	cc4fe627	$Summons guards ready to die for$the sublime ideals of the revolution.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Elite guards of National Convention]$・ Number of summonses : 3$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2396:0	c089d19f	You lot go first!$S-Sortie!
+db_skill/e_skill_sum.dat:2444:0	58e6865d	Naval Gunfire Support
+db_skill/e_skill_sum.dat:2491:0	22026607	Dig Trenches
+db_skill/e_skill_sum.dat:2493:0	68af749e	$Sets up obstacles that block enemy attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Trench]$・ Number of summonses : 4$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2537:0	ff694f91	Dig Trenches Ⅱ
+db_skill/e_skill_sum.dat:2539:0	241ef497	$Sets up obstacles that block enemy attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Trench]$・ Number of summonses : 8$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2551:0	73b4385a	Build Trench Line
+db_skill/e_skill_sum.dat:2553:0	adadec00	$Sets up obstacles that block enemy attacks.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Trench]$・ Number of summonses : 2$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2565:0	8fbbfbdb	Dig Trenches (Trap)
+db_skill/e_skill_sum.dat:2567:0	8e6cd006	$Sets up obstacles that block enemy attacks.$They are booby-trapped and explode when destroyed,$damaging nearby enemies.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Trapped Trench]$・ Number of summonses : 8$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2583:0	abb60453	$Scatters barrels filled to the brim with gunpowder.$They explode when destroyed, damaging nearby enemies.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Powder Keg]$・ Number of summonses : 16$#【Additional effect】----$・ Indiscriminate skill$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2602:0	f8e4f1e4	Emplace Trench Machine Gun
+db_skill/e_skill_sum.dat:2604:0	8fe2d492	$Emplaces a machine gun along the trench line.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [MG-06 Machine Gun]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2644:0	85033880	Set Up White Cross Field Hospital
+db_skill/e_skill_sum.dat:2646:0	42f93638	$Sets up a field hospital under the command$of White Cross rather than the army.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [White Cross Hospital]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2686:0	7275c635	Summon Field Nurses
+db_skill/e_skill_sum.dat:2688:0	3745b521	$Calls up field nurses attached to the field hospital.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [Troop 「Pure Mind」]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2701:0	b26e8802	Summon Public Security Officers
+db_skill/e_skill_sum.dat:2703:0	14f1d64a	$Calls up elite officers from his inner circle$to guard the area.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [M & M's Commander]$・ Number of summonses : 8$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2745:0	76271f09	Launch Exceed Orbits
+db_skill/e_skill_sum.dat:2747:0	ac65ffec	$Launches small autonomous weapons$that intercept enemies automatically.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : [EX Bit]$・ Number of summonses : 4$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:2784:0	94758ceb	$Brainwashes the masses, turning them into$the vanguard of a new world.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned unit : higher grade soldiers at random$・ Number of summonses : 8$#【Additional effect】----$・ (100%) slowdown of user

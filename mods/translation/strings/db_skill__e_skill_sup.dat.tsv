@@ -1,0 +1,100 @@
+# db_skill/e_skill_sup.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_sup.dat:6:0	43610bf6	$A call that signals the start of the attack,$raising one ally's Str.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Str buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:38:0	7ad884df	$A call that signals to take aim,$raising one ally's Dex.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Dex buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:56:0	c4171660	$A call that signals to stand fast and hold the line,$raising one ally's Def.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Def buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:77:0	19993f3c	$A call that signals full speed ahead,$raising one ally's Move.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Move buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:92:0	087bde15	Rally
+db_skill/e_skill_sup.dat:94:0	0b40b346	$Rallies the soldiers and lifts their morale,$curing all status ailments of one ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 80%$・ Attribute : Recovery status ailment$・ Range : 1 - 300$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:112:0	379e53c0	$Lets out a great shout to steel his resolve.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Str buff$・ Range : Oneself$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:131:0	79deffdd	Treatment Aid
+db_skill/e_skill_sup.dat:133:0	3cc68bd9	$Assists treatment with sedatives, painkillers and such,$curing all status ailments of one ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : Recovery status ailment$・ Range : 1 - 200$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_sup.dat:152:0	5af88686	Supply Firearms
+db_skill/e_skill_sup.dat:154:0	13c878fa	$Provides state-of-the-art firearms at bargain prices,$boosting firepower. Raises one ally's Str.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Str buff$・ Range : 1 - 400$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:173:0	20c01982	Ammunition Resupply
+db_skill/e_skill_sup.dat:175:0	08980b6e	$Supplies ammunition like a gushing spring,$raising rate of fire. Raises one ally's Agil.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Agil buff$・ Range : 1 - 400$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:194:0	898dd7be	Supply Medicine
+db_skill/e_skill_sup.dat:196:0	a1e7d6ac	$Provides high-quality medicine, improving care$for the sick and wounded. Raises one ally's HP rec.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support HP rec buff$・ Range : 1 - 400$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:216:0	12a42e65	Supply Tincture of Iodine
+db_skill/e_skill_sup.dat:218:0	f1918835	$Provides portable first-aid disinfectant so troops$can shrug off minor wounds. Raises one ally's Def.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Def buff$・ Range : 1 - 400$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:231:0	7ba5d8d5	Supply Vitamins
+db_skill/e_skill_sup.dat:233:0	db3068b1	$Provides nutritional supplements to prevent disease$on the battlefield. Raises one ally's Dex.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50%$・ Attribute : Support Dex buff$・ Range : 1 - 400$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:246:0	b10aa0c0	Take Happinetare (Attack)
+db_skill/e_skill_sup.dat:248:0	f8ab454c	$Happiness is right before your eyes.$Raises one ally's Str.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 50%$・ Attribute : Support Str buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:275:0	48cc0566	Take Happinetare (Defense)
+db_skill/e_skill_sup.dat:277:0	07f676ec	$Happiness is right before your eyes.$Raises one ally's Def.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 50%$・ Attribute : Support Def buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:306:0	cb485462	Take Happinetare (HP Recovery)
+db_skill/e_skill_sup.dat:308:0	d2a27b0f	$Happiness is right before your eyes.$Raises one ally's HP rec.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 50%$・ Attribute : Support HP rec buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:336:0	8cf04ba1	Take Happinetare (Move)
+db_skill/e_skill_sup.dat:338:0	1288d39e	$Happiness is right before your eyes.$Raises one ally's Move.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 50%$・ Attribute : Support Move buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:366:0	b5cb8b6c	Attack
+db_skill/e_skill_sup.dat:368:0	229ba226	$Raises one ally's Str.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Str buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:399:0	ab2cbf53	Defense
+db_skill/e_skill_sup.dat:401:0	c39b976a	$Raises one ally's Def.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Def buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:419:0	8b25d68c	Cover
+db_skill/e_skill_sup.dat:421:0	cd84b5dd	$The so-called "Knight's Code".$Raises one ally's Def.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Def buff$・ Range : 1 - 300$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:438:0	7f42485a	Magic
+db_skill/e_skill_sup.dat:440:0	2b8e97e2	$Raises one ally's Mag.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Mag buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:460:0	872ef4c5	Resist
+db_skill/e_skill_sup.dat:462:0	89e3c8bb	$Raises one ally's Res.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Res buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:478:0	fbf4083d	Speed
+db_skill/e_skill_sup.dat:480:0	b13779ff	$Raises one ally's Agil.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Agil buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:495:0	c372853d	Dext
+db_skill/e_skill_sup.dat:497:0	df1c02e5	$Raises one ally's Dex.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Dex buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:510:0	b04c991e	Recover
+db_skill/e_skill_sup.dat:512:0	5b0b07a9	$Raises one ally's HP rec.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support HP rec buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:526:0	f28b7bf1	Protein
+db_skill/e_skill_sup.dat:528:0	0aecefb8	$Behold - the legendary Holy Protein!$Raises one ally's HP rec.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : Support HP rec buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:544:0	5587f05d	Magic Recover
+db_skill/e_skill_sup.dat:546:0	0c7a5f4f	$Raises one ally's MP rec.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support MP rec buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:560:0	98b59bbb	Move
+db_skill/e_skill_sup.dat:562:0	f791fd4b	$Raises one ally's Move.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Move buff$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:581:0	45e4e3cc	All Attack
+db_skill/e_skill_sup.dat:583:0	65ce0089	$Raises the Str of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Str buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:597:0	5c0d3eda	$Lowers the Str of all units within range,$friend and foe alike.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 100%$・ Attribute : Support Str debuff$・ Range : 1 - 1600$#【Additional effect】----$・ 5 Second skill recharge$・ AoE (very large radius)$・ Indiscriminate skill$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:648:0	320d8dec	Concentrate Fire Order
+db_skill/e_skill_sup.dat:649:0	3f119b2c	$Raises the Str of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Str buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:659:0	de1a38e4	Endorphin Rush
+db_skill/e_skill_sup.dat:665:0	ffc0b9f1	Repaying a Night's Kindness
+db_skill/e_skill_sup.dat:666:0	d5f5d453	$Raises the Str of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Str buff$・ Range : 1 - 200$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:677:0	bee9bd05	All Defense
+db_skill/e_skill_sup.dat:679:0	a3bd095e	$Raises the Def of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Def buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:692:0	e494d470	Build Defensive Positions Order
+db_skill/e_skill_sup.dat:693:0	b00bdacf	$Raises the Def of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Def buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:703:0	c114c08e	Human Rampart
+db_skill/e_skill_sup.dat:704:0	3ef5cadb	$Raises the Def of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Def buff$・ Range : 1 - 200$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:714:0	525ea02a	All Magic
+db_skill/e_skill_sup.dat:716:0	fd1b5294	$Raises the Mag of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Mag buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:727:0	10a3d4b1	All Resist
+db_skill/e_skill_sup.dat:729:0	2486b199	$Raises the Res of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Res buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:740:0	22c85e66	All Speed
+db_skill/e_skill_sup.dat:742:0	899d574d	$Raises the Agil of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Agil buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:753:0	6ea49353	Interventionist Diplomacy
+db_skill/e_skill_sup.dat:755:0	cf8484f6	$She has arranged things in advance with the enemy's$anti-war and reactionary factions, so political unrest$erupts the moment fighting breaks out.$Lowers the fighting ability of all enemies.$#―――――――――――――――――――――$#【Ability】----$・ Power : Dex * 200%$・ Attribute : Support Agil, Dex, Move debuff$・ Range : 1 - 9999$#【Additional effect】----$・ AoE (huge radius)
+db_skill/e_skill_sup.dat:761:0	3c306ee1	About time, I'd say.
+db_skill/e_skill_sup.dat:833:0	9a3c6359	Delegate Tactical Judgment
+db_skill/e_skill_sup.dat:834:0	d606a21b	$Raises the Agil of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Agil buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:844:0	fc19a78a	Cardiopulmonary Activation
+db_skill/e_skill_sup.dat:850:0	219a9490	Hill Capture Operation
+db_skill/e_skill_sup.dat:854:0	a40ae3fa	That lousy painter~!$Quit giving such ridiculous orders!
+db_skill/e_skill_sup.dat:859:0	ca28610e	Psychedelic Rock
+db_skill/e_skill_sup.dat:861:0	211cf10c	$Raises the Agil of all units within range,$friend and foe alike.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 100%$・ Attribute : Support Agil buff$・ Range : 1 - 1600$#【Additional effect】----$・ 5 Second skill recharge$・ AoE (very large radius)$・ Indiscriminate skill$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:890:0	60cbe371	All Dext
+db_skill/e_skill_sup.dat:892:0	3190aae8	$Raises the Dex of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Dex buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:903:0	e8d770d1	Battery of the Men Without Fear
+db_skill/e_skill_sup.dat:905:0	fddcbbe2	$Raises the Dex of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Dex buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:911:0	84e7a46e	You yellow-bellied cowards~!$Quit chickening out~!
+db_skill/e_skill_sup.dat:916:0	9557eaec	Veteran's Guidance
+db_skill/e_skill_sup.dat:918:0	6735cfdf	$Raises the Dex of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Dex buff$・ Range : 1 - 200$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:928:0	9834959d	All Recover
+db_skill/e_skill_sup.dat:930:0	b7c81ad0	$Raises the HP rec of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support HP rec buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:941:0	8d3f26dc	Cell Activation Order
+db_skill/e_skill_sup.dat:942:0	a2495a06	$Raises the HP rec of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support HP rec buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:953:0	b83e248b	$Raises the HP rec and MP rec of all units within range,$friend and foe alike.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 100%$・ Attribute : Support HP rec, MP rec buff$・ Range : 1 - 1600$#【Additional effect】----$・ 5 Second skill recharge$・ AoE (very large radius)$・ Indiscriminate skill$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:984:0	2f48e127	All Magic Recover
+db_skill/e_skill_sup.dat:986:0	10075d65	$Raises the MP rec of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support MP rec buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:997:0	82aa23e2	All Move
+db_skill/e_skill_sup.dat:999:0	bc98a2cf	$Raises the Move of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Move buff$・ Range : 1 - 1000$#【Additional effect】----$・ 1 Second skill recharge$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:1011:0	859a89ea	$Raises the Move of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Move buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:1019:0	200c4c5c	Crossing the Mountains
+db_skill/e_skill_sup.dat:1020:0	859a89ea	$Raises the Move of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Move buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:1026:0	4d711978	Honestly, that old geezer$is unbelievably stupid,$isn't he!?

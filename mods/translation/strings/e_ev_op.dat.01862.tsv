@@ -84,9 +84,9 @@ e_ev_op.dat:5799:0	02950929	The targets of the campaign naturally included$the K
 e_ev_op.dat:5800:0	cf31035c	Despite Nodo's restraint, the monks and faithful were enraged,$and prepared to resist the imperial army to the bitter end.
 e_ev_op.dat:5803:0	ae616332	But the Kanro-Shu's forces were few.$The outcome was clear before the fighting began...
 e_ev_op.dat:5804:0	084b1d18	Nodo, who wished to resist with the heart rather than violence,$truly hoped to settle the matter peacefully if he could.
-e_ev_op.dat:5808:0	edd0dcaf	(Young master...$ What on earth has happened to you...)
-e_ev_op.dat:5809:0	4a15c4b6	(You never once told me$ what was truly in your heart...)
-e_ev_op.dat:5810:0	665eebfc	(Are you trying to carry$ everything all by yourself...?)
+e_ev_op.dat:5808:0	edd0dcaf	（Young master...$ What on earth has happened to you...）
+e_ev_op.dat:5809:0	4a15c4b6	（You never once told me$ what was truly in your heart...）
+e_ev_op.dat:5810:0	665eebfc	（Are you trying to carry$ everything all by yourself...?）
 e_ev_op.dat:5813:0	b2d156af	Five days later, the Kanro-Shu faithful and$the imperial army would clash at Kamishik...
 e_ev_op.dat:5829:0	039dfdbc	Strategic Overview
 e_ev_op.dat:5831:0	ff8ae958	Master Nodo, allow me to explain our situation.
@@ -104,8 +104,8 @@ e_ev_op.dat:5853:0	f8c43569	Master Nodo.$For now, our fight will be against the 
 e_ev_op.dat:5854:0	1b8c70c6	What becomes of the world afterward can wait$until the Empire has been destroyed.$First, the small matters before the great one.
 e_ev_op.dat:5855:0	22cf917d	Divinity dwells in tradition and the heart within.$It was you, Master Nodo, who showed us that path.
 e_ev_op.dat:5856:0	2b45a924	I will not let you fall into the tyrant's hands.$We shall win, without fail!
-e_ev_op.dat:5860:0	dabb6df1	(Apart from my own heart, the struggle grows ever fiercer...)
-e_ev_op.dat:5861:0	4c8fb6f0	(Is there no way to calm it...?)
+e_ev_op.dat:5860:0	dabb6df1	（Apart from my own heart, the struggle grows ever fiercer...）
+e_ev_op.dat:5861:0	4c8fb6f0	（Is there no way to calm it...?）
 e_ev_op.dat:5885:0	f9e8be02	View the opening event?
 e_ev_op.dat:5893:0	31903d95	Event: Through the Valley of Death
 e_ev_op.dat:5914:0	8e2fce2f	――Northeastern tip of the continent, Water Loot
@@ -836,3 +836,95 @@ e_ev_op.dat:8250:0	383e1f33	For now, our immediate threat is――
 e_ev_op.dat:8254:0	7e3b7fae	...the Principality of Guric, which is expected to expand south.
 e_ev_op.dat:8255:0	19c5ae66	We're on friendly terms for now, but depending$on how we act, they could become enemy or ally.
 e_ev_op.dat:8256:0	08334e26	If we're going to oppose them, I recommend$striking fast before Guric expands.
+e_ev_op.dat:8262:0	91832c57	If not, then while keeping them happy, we'd do well$to push into the southern plains or the Hanyuda Desert.$Though I don't really recommend that.
+e_ev_op.dat:8263:0	2076a869	Well, whether we pull through or fall,$it all comes down to our own strength.
+e_ev_op.dat:8264:0	abcfcf53	I'll leave the decision to you.
+e_ev_op.dat:8270:0	b690f98a	Our military is feeble, but our economy is rich.$Our forces will mostly be ordinary hired mercenaries.
+e_ev_op.dat:8271:0	aa9aab24	I'd say our Marching Band is an interesting unit$that can inflict status effects from range.
+e_ev_op.dat:8272:0	d049ec9d	They're not combatants to begin with,$so don't expect too much of them, my dear.
+e_ev_op.dat:8273:0	0528b033	Violence destroys everything. That is quite true.
+e_ev_op.dat:8274:0	af6c8b70	And so against violence there is only one weapon:$violence. Sadly.
+e_ev_op.dat:8277:0	580d58af	And while we're at it, as our government's basic policy,$a diplomacy-first strategy is convenient in many ways.
+e_ev_op.dat:8278:0	32a0d72a	The safe bet is to keep order and keep enemies few.
+e_ev_op.dat:8280:0	9fd62cf0	...Say, what on earth is the Mayor writing?
+e_ev_op.dat:8283:0	a4e8207c	??? Oh, it's a new score, desu!$Want to see?
+e_ev_op.dat:8286:0	7dee67e1	Let's see...
+e_ev_op.dat:8287:0	03cea0cf	Lick my arse~♪$Lick lick lick lick, nice and clean~♪
+e_ev_op.dat:8288:0	b5816f08	...What is this, my dear?
+e_ev_op.dat:8291:0	9a08648a	I'm going to perform it at the ceremony$for the cultural exchange with the Principality of Guric.
+e_ev_op.dat:8292:0	a5c3baaa	It'll raise our Amity! Yay!
+e_ev_op.dat:8295:0	6f910204	Hey, stop it, you idiot!
+e_ev_op.dat:8320:0	f9e8be02	View the opening event?
+e_ev_op.dat:8328:0	b49c53d0	Event: Beside the Dead
+e_ev_op.dat:8349:0	5b0813fa	There is a ghost story told in the Hanyuda Desert――
+e_ev_op.dat:8352:0	e3629d32	In this region, where fresh water vital to life is hard to come by,$live many small tribes that move their camps at regular intervals.
+e_ev_op.dat:8353:0	76077848	They are organized by blood ties and shared interests,$and their rules and character vary greatly from tribe to tribe...
+e_ev_op.dat:8354:0	370d8579	Cut off from the civilized world of the center,$they have long kept their own native beliefs and customs.
+e_ev_op.dat:8357:0	baece89c	Most of them are, to the civilized center,$savage superstitions to be laughed off...
+e_ev_op.dat:8358:0	a6514650	...but there is one ghost story alone that is "true",$one that makes the people of the center tremble.
+e_ev_op.dat:8361:0	11eaf6df	And that is――
+e_ev_op.dat:8363:0	c19b1d6c	"The dead rise again."
+e_ev_op.dat:8372:0	59511e89	――Somewhere in the southern Hanyuda Desert
+e_ev_op.dat:8375:0	41847b83	MASTER... NOT MOVE TODAY EITHER...$NOT SAY ANYTHING...
+e_ev_op.dat:8376:0	463f0a9e	SOUP GOT COLD. MAKE AGAIN...
+e_ev_op.dat:8379:0	9df8c47e	DRINK THIS SOUP,$MASTER GET BETTER...
+e_ev_op.dat:8382:0	2f194be2	Ah, crap.
+e_ev_op.dat:8384:0	e6909e14	MASTER, SOUP READY!$EAT IT!
+e_ev_op.dat:8387:0	6d57d981	Gwaaagh!!!
+e_ev_op.dat:8388:0	b7af376d	Hey! Idiot!! Stop it!!!$Hot hot hot!!!
+e_ev_op.dat:8391:0	d63b95fb	HUH?$MASTER IS MOVING.
+e_ev_op.dat:8392:0	b2c39cd6	SO WEIRD-O~★
+e_ev_op.dat:8395:0	2cef9d17	I heard every word, damn it!! Let me sleep!!
+e_ev_op.dat:8396:0	9530085f	And you, that soup!!
+e_ev_op.dat:8397:0	0e058dd4	It's bright red with spices!!! You trying to kill me!!
+e_ev_op.dat:8400:0	5b748de9	DRINK WARM SOUP,$MASTER GET BETTER...
+e_ev_op.dat:8401:0	9b954e5c	TASTY SOUP IS READY.
+e_ev_op.dat:8402:0	5b5a6514	MASTER, HURRY UP AND EAT IT, YOU BASTARD!
+e_ev_op.dat:8405:0	ade4aa98	Your real feelings are leaking out!!$Aping some tearjerker play won't work on me!
+e_ev_op.dat:8411:0	d6a0aede	Good grief... thanks for the meal...$Wait, no!
+e_ev_op.dat:8412:0	5aa31728	Argh, forget it!! I'm getting up!!
+e_ev_op.dat:8415:0	7fb90792	*smirk*（ALL ACCORDING TO PLAN!）
+e_ev_op.dat:8424:0	df1c655e	The necromancer Dr.Hornet was originally just an archaeologist.
+e_ev_op.dat:8425:0	a26d72d5	True, he came from a desert tribe,$and his tribe had a magic for controlling corpses.
+e_ev_op.dat:8426:0	5490557e	But he hated such unscientific superstition,$and chose to join the civilized center and become a man of science.
+e_ev_op.dat:8427:0	57e447fb	After graduating from university with honors, he returned here$merely to explain the local customs scientifically.
+e_ev_op.dat:8430:0	5ebcf2cd	However――
+e_ev_op.dat:8433:0	e5760015	Oh, it worked this time.$The cell degradation is under control.
+e_ev_op.dat:8434:0	e790497d	That said,$it's pointless if they can't think for themselves!
+e_ev_op.dat:8435:0	f552200c	Argh!$I should've studied electrophysiology and brain physiology!
+e_ev_op.dat:8436:0	f8169217	Hey, Careme!$What was going through your head when you got up?
+e_ev_op.dat:8439:0	2228eb84	FELT LIKE... GOT LEG CRAMP AT MIDNIGHT$AND JUMPED UP...?
+e_ev_op.dat:8442:0	f862bd4e	I was an idiot for asking you.
+e_ev_op.dat:8443:0	27859d74	Still, it looks like figuring out$how "this" works is going to take a while yet.
+e_ev_op.dat:8444:0	6c7677a6	Well, immortality has been humanity's dream for ages$and nobody's achieved it, so that's only natural.
+e_ev_op.dat:8445:0	6043004a	Doctors and scientists are busting their butts on it...
+e_ev_op.dat:8446:0	358c33c4	...and a total humanities guy like me might pull it off$with some OOPArt he happened to find. The world's got a sense of irony.
+e_ev_op.dat:8447:0	02e1dad9	Trial and error really is important! Yep.
+e_ev_op.dat:8448:0	5d4b8c2d	Which means I need more material.$Time to go get some.
+e_ev_op.dat:8451:0	5e03017c	In that case, Doctor, I hear the King dropped dead in the center,$and rebellions and ethnic conflicts are heating up.
+e_ev_op.dat:8454:0	e224087d	Seriously!$Then we won't be short of material!
+e_ev_op.dat:8455:0	b82419fc	Pick fights with the nearby tribes as you go and haul 'em back.
+e_ev_op.dat:8458:0	2fc3e192	Understood.$Then I'll borrow some of your works.
+e_ev_op.dat:8461:0	4e3b3936	Sure.
+e_ev_op.dat:8462:0	e148a7c7	Jeez, they're still doing stupid stuff like ethnic conflict?
+e_ev_op.dat:8463:0	95d792b8	Maybe I'll experiment and make one with half a nationalist's$brain and half a conciliationist's brain stitched together.
+e_ev_op.dat:8464:0	856a5392	It might be balanced,$the birth of an ideal, peaceful new humanity.
+e_ev_op.dat:8465:0	56fe25dc	All right! Let's make more!
+e_ev_op.dat:8468:0	58a62338	EWW, MASTER, SO GROSS...
+e_ev_op.dat:8477:0	173d2f71	Around the time of Roal VI's sudden death in the center of the continent...
+e_ev_op.dat:8478:0	2c2a2a85	...in the Hanyuda Desert, whole tribes$began vanishing one after another.
+e_ev_op.dat:8479:0	bf8fcace	The desert people's sparse contact between tribes worked against them,$and by the time the tribes and towns near the southern plains realized...
+e_ev_op.dat:8480:0	081978b8	...the Hanyuda Desert$was overflowing with risen corpses.
+e_ev_op.dat:8481:0	49aea19f	The ghost story had now become reality,$and began to threaten people's lives...
+e_ev_op.dat:8498:0	039dfdbc	Strategic Overview
+e_ev_op.dat:8501:0	f3efdd87	MASTER, WHAT DO NOW?
+e_ev_op.dat:8504:0	e84a17d3	Huh? Nothing.
+e_ev_op.dat:8505:0	d1be1c1d	Just turn everyone into corpses.$I'll handle the modifications after.
+e_ev_op.dat:8506:0	94ec4dc9	More corpses means more troops!$Only bring back alive the ones who might understand my research.
+e_ev_op.dat:8509:0	1a4101e6	EH...
+e_ev_op.dat:8510:0	9259fb72	BUT... WHERE TO ATTACK,$WHICH STRATEGY IS GOOD...
+e_ev_op.dat:8513:0	f0761721	I gave you your orders. Nothing changes.
+e_ev_op.dat:8514:0	215e5157	See the enemy, kill the enemy!!
+e_ev_op.dat:8515:0	7db8e8f9	Search and destroy!
+e_ev_op.dat:8518:0	c42a91c1	JA.
+e_ev_op.dat:8521:0	a62163e5	（Is this guy really okay...?）
