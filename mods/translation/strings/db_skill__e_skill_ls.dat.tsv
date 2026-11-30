@@ -384,3 +384,88 @@ db_skill/e_skill_ls.dat:3383:0	fc0f14c1	$The other day, a Venusian was found to 
 db_skill/e_skill_ls.dat:3394:0	1bd7b6b4	Receiving the Will of the Cosmos
 db_skill/e_skill_ls.dat:3397:0	c195951f	$Bzz-bzz wub-wub beep-krrk-beep$#―――――――――――――――――――――$If national policies and cards are on and Migam is in your nation,$Card EXP +1 every 3 turns after joining.
 db_skill/e_skill_ls.dat:3410:0	47314dd4	$What we need now is a cosmopolitan,$multiethnic state purged of corruption.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3424:0	fbe5ee9f	$What we need now is a cosmopolitan,$multiethnic state purged of corruption.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Def, Dex,  (+10%) Move$#【Tolerance】----$(+2) Anti_cavalry
+db_skill/e_skill_ls.dat:3435:0	fc170efe	Rule by Council
+db_skill/e_skill_ls.dat:3438:0	5a3f475d	$From now on, politics should be run by council,$in a way that leaves every last member satisfied.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Res, Dex$(-10%) Agil$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3449:0	fc170efe	Rule by Council
+db_skill/e_skill_ls.dat:3452:0	eb921b5e	$From now on, politics should be run by council,$in a way that leaves every last member satisfied.$#―――――――――――――――――――――$#【Ability】----$(+20%) Dex,  (+10%) MP, Def, Res
+db_skill/e_skill_ls.dat:3463:0	34d1f5b3	Refugee Job Placement
+db_skill/e_skill_ls.dat:3466:0	298c4227	$Heartop is eager to employ refugees.$Some of them call him "Lord Heart" and revere him.$$"Now, keep at it. If anything troubles you, just say the word.$ You are all precious labor, after all."$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, HP rec$(+3) Summon Num$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:3476:0	1da28a8f	Refugee Job Placement
+db_skill/e_skill_ls.dat:3479:0	54118e02	$Heartop is eager to employ refugees.$Some of them call him "Lord Heart" and revere him.$$"Now, keep at it. If anything troubles you, just say the word.$ You are all precious labor, after all."$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP, HP rec$(-25%) Dex$(+3) Summon Num
+db_skill/e_skill_ls.dat:3493:0	3aef083a	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move$#【Tolerance】----$(+1) Bombardment$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:3508:0	3aef083a	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move$#【Tolerance】----$(+1) Bombardment$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:3510:0	dab9a6b5	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Dex$#【Tolerance】----$(+1) Bombardment
+db_skill/e_skill_ls.dat:3521:0	52cb8103	Dancing Nembutsu
+db_skill/e_skill_ls.dat:3524:0	10bab1d4	$What a fuss! What a fuss! Yoi-yoi-yoi-yoi!$If chanting the nembutsu saves you, you're a fool not to chant!$#―――――――――――――――――――――$#【Ability】----$(+50%) MP rec,  (+30%) MP, Mag,  (+25%) Res, Agil$#【Tolerance】----$(+3) Silence
+db_skill/e_skill_ls.dat:3534:0	52cb8103	Dancing Nembutsu
+db_skill/e_skill_ls.dat:3537:0	cd0f681d	$What a fuss! What a fuss! Yoi-yoi-yoi-yoi!$If chanting the nembutsu saves you, you're a fool not to chant!$#―――――――――――――――――――――$#【Ability】----$(+30%) MP rec,  (+15%) Str, Mag, Agil$#【Tolerance】----$(+3) Silence
+db_skill/e_skill_ls.dat:3551:0	9741cf85	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:3565:0	8ad13572	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror
+db_skill/e_skill_ls.dat:3579:0	0fb722e5	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror
+db_skill/e_skill_ls.dat:3590:0	b76b9984	Child of the Qilin
+db_skill/e_skill_ls.dat:3593:0	de003910	$A talent far too good to quietly rot away out in the sticks.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Agil, Move$(+3) Summon Num$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:3604:0	b76b9984	Child of the Qilin
+db_skill/e_skill_ls.dat:3607:0	7dfca8eb	$A talent far too good to quietly rot away out in the sticks.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def, Agil$(+2) Summon Num
+db_skill/e_skill_ls.dat:3622:0	22575bf0	$Rule over Libertalia belongs to me, it does!$I ain't never handin' it over to nobody, ya hear?$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex$#【Tolerance】----$(+2) Bombardment
+db_skill/e_skill_ls.dat:3635:0	77f3644e	$Rule over Libertalia belongs to me, it does!$I ain't never handin' it over to nobody, ya hear?$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Dex,  (+10%) HP, Def$#【Tolerance】----$(+2) Bombardment
+db_skill/e_skill_ls.dat:3646:0	c0f16825	The Reality of Evolution
+db_skill/e_skill_ls.dat:3649:0	ec0200fc	$Humanity cannot live if it festers.$We must always strive to evolve, without rest.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Mag, Dex$#【Tolerance】----$(+1) All elements$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:3660:0	c0f16825	The Reality of Evolution
+db_skill/e_skill_ls.dat:3663:0	1d07d682	$Humanity cannot live if it festers.$We must always strive to evolve, without rest.$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, Dex
+db_skill/e_skill_ls.dat:3674:0	ac2efafa	Super High-Performance Painkiller
+db_skill/e_skill_ls.dat:3677:0	61d6d5f4	$Just one of these and the blues and the dull aches$go flyin', flyin' away!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, HP rec, MP rec$#【Tolerance】----$(-1) Confusion
+db_skill/e_skill_ls.dat:3687:0	ac2efafa	Super High-Performance Painkiller
+db_skill/e_skill_ls.dat:3690:0	c10c85e2	$Just one of these and the blues and the dull aches$go flyin', flyin' away!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP rec, MP rec,  (+15%) HP, Def, Dex$#【Tolerance】----$(+3) Poison, Paralyze
+db_skill/e_skill_ls.dat:3704:0	cdc43d32	$Investing in artists sometimes bears unexpected fruit.$#―――――――――――――――――――――$If national policies and cards are on and Souffleur is in your nation,$Card EXP +2 every 3 turns after joining.
+db_skill/e_skill_ls.dat:3713:0	b49c1250	The Art of Rational Weapon Use
+db_skill/e_skill_ls.dat:3717:0	b5fcbb3b	$Ya gotta use whatever's usable.$Ethics can go to hell, ya damn morons!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Agil, MP rec, Move$(-25%) Def$#【Tolerance】----$(+1) Shooting$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3728:0	b49c1250	The Art of Rational Weapon Use
+db_skill/e_skill_ls.dat:3731:0	eef5011a	$Ya gotta use whatever's usable.$Ethics can go to hell, ya damn morons!$#―――――――――――――――――――――$#【Ability】----$(+40%) Agil,  (+15%) Str$#【Tolerance】----$(+1) Shooting$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3743:0	3309f505	Glory of the Army
+db_skill/e_skill_ls.dat:3746:0	125b38cb	$The glorious spirit of Bourbon shall surely$fill this continent once more!$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Agil$#【Tolerance】----$(+2) Anti_cavalry
+db_skill/e_skill_ls.dat:3757:0	3309f505	Glory of the Army
+db_skill/e_skill_ls.dat:3760:0	4db3dcf1	$The glorious spirit of Bourbon shall surely$fill this continent once more!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Move
+db_skill/e_skill_ls.dat:3772:0	bee7eda9	Knight of Knights
+db_skill/e_skill_ls.dat:3775:0	453a1c18	$War clouds shroud the land, our flag is threatened east and west.$Now comes the trial of our people, hand in hand, and their true strength.$$So rise up now, my people!$We seek no war, but if fight we must, we fight resolute!$$And should the world ask why, we'll proudly answer all:$$"Because we are His Majesty's knights!"$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Def, Agil, HP rec$#【Tolerance】----$(+2) Close_combat, Anti_cavalry
+db_skill/e_skill_ls.dat:3787:0	bee7eda9	Knight of Knights
+db_skill/e_skill_ls.dat:3790:0	a7853b60	$War clouds shroud the land, our flag is threatened east and west.$Now comes the trial of our people, hand in hand, and their true strength.$$So rise up now, my people!$We seek no war, but if fight we must, we fight resolute!$$And should the world ask why, we'll proudly answer all:$$"Because we are His Majesty's knights!"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Move$#【Tolerance】----$(+2) Close_combat, Anti_cavalry
+db_skill/e_skill_ls.dat:3802:0	638c68a5	Paragon of the Warrior
+db_skill/e_skill_ls.dat:3805:0	9d2e78b0	$A soldier's true calling is to hold fast to honor and pride.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Mag, Res, MP rec$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:3815:0	638c68a5	Paragon of the Warrior
+db_skill/e_skill_ls.dat:3818:0	3a63d44c	$A soldier's true calling is to hold fast to honor and pride.$#―――――――――――――――――――――$#【Ability】----$(+20%) HP, Def, Res$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:3829:0	2b67eb04	Cog of the Battlefield
+db_skill/e_skill_ls.dat:3832:0	d44e282b	$A cooog? Why, that's just fine!$Just look how many grunts can't even make it as a cog! Hah!$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Agil, Dex, Move$(-45%) Def, Res$#【Tolerance】----$(-2) Fire$(Immune) Confusion
+db_skill/e_skill_ls.dat:3842:0	2b67eb04	Cog of the Battlefield
+db_skill/e_skill_ls.dat:3845:0	98cc0ab8	$A cooog? Why, that's just fine!$Just look how many grunts can't even make it as a cog! Hah!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Dex, Move$#【Tolerance】----$(+3) Confusion
+db_skill/e_skill_ls.dat:3859:0	06cfaa55	$When the bugle calls us back, my comrades, I'll come along.$#―――――――――――――――――――――$#【Ability】----$(+100%) HP,  (+25%) Str$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:3870:0	ddcf580b	Blood Countess
+db_skill/e_skill_ls.dat:3873:0	9c0b871c	$If you would kill me, do it the old-fashioned way:$drive a sharpened stake through my heart, cut off my head and burn it.$Not that I've the slightest intention of dying even then, mind you.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Mag, MP rec$(+2) Summon Num
+db_skill/e_skill_ls.dat:3883:0	ddcf580b	Blood Countess
+db_skill/e_skill_ls.dat:3886:0	98a2493e	$If you would kill me, do it the old-fashioned way:$drive a sharpened stake through my heart, cut off my head and burn it.$Not that I've the slightest intention of dying even then, mind you.$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, MP rec$(+2) Summon Num
+db_skill/e_skill_ls.dat:3896:0	c06293ed	The Price of Sacrifice
+db_skill/e_skill_ls.dat:3899:0	637c497d	$In principle, it works rather like juice from concentrate.$#―――――――――――――――――――――$Only when Frunora is Lv 44 or below and is the master (optional):$at the start of each turn, 3 random regular units of her army die$and Frunora gains +2 Lv.
+db_skill/e_skill_ls.dat:3908:0	1b4654a5	The Book of Aiwass
+db_skill/e_skill_ls.dat:3911:0	71822baa	$Do what thou wilt,$and that shall be the Law,$and thou shalt become a being apart.$#―――――――――――――――――――――$#【Ability】----$(+50%) MP, Mag$#【Tolerance】----$(Immune) Silence
+db_skill/e_skill_ls.dat:3921:0	1b4654a5	The Book of Aiwass
+db_skill/e_skill_ls.dat:3924:0	9bb3d2aa	$Do what thou wilt,$and that shall be the Law,$and thou shalt become a being apart.$#―――――――――――――――――――――$#【Ability】----$(+50%) Mag,  (+25%) MP$#【Tolerance】----$(Immune) Silence
+db_skill/e_skill_ls.dat:3938:0	eb5e72a6	$Every last zombie gets split right down the middle, po~$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:3951:0	d3cfa5bb	$Every last zombie gets split right down the middle, po~$#―――――――――――――――――――――$#【Ability】----$(+10%) Str$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:3962:0	0af5a201	Morally Off-Kilter
+db_skill/e_skill_ls.dat:3965:0	035e1062	$It ain't me that's wrong.$It's society and the world that're wrong.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move
+db_skill/e_skill_ls.dat:3975:0	16aed5aa	Brave Only at Home
+db_skill/e_skill_ls.dat:3978:0	48adea1d	$"Um, er... w-well... n-never mind..."$#―――――――――――――――――――――$#【Ability】----$(+1%) Str, Def, Dex, Move
+db_skill/e_skill_ls.dat:3992:0	e4899c2d	$I don't wanna work for a guy like this, I tell thee.$#―――――――――――――――――――――$#【Ability (followers) 】----$(-25%) HP, Str, Def, Res, Dex
+db_skill/e_skill_ls.dat:4004:0	ed54decf	Child Prodigy
+db_skill/e_skill_ls.dat:4007:0	973a6718	$Being born with extraordinary intellect and splendid artistry$is no guarantee of a noble spirit.$P●●p-dee-d×m, dee-d▲m~♪$#―――――――――――――――――――――$#【Ability】----$(+50%) MP, MP rec,  (+25%) HP, Mag, Res
+db_skill/e_skill_ls.dat:4017:0	ed54decf	Child Prodigy
+db_skill/e_skill_ls.dat:4020:0	2ee3b118	$Being born with extraordinary intellect and splendid artistry$is no guarantee of a noble spirit.$P●●p-dee-d×m, dee-d▲m~♪$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Res, MP rec,  (+10%) HP, MP
+db_skill/e_skill_ls.dat:4031:0	ca2e93a7	Paranoiac-Critical Method
+db_skill/e_skill_ls.dat:4034:0	37829575	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Def, Mag, Res, Dex$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:4044:0	ca2e93a7	Paranoiac-Critical Method
+db_skill/e_skill_ls.dat:4047:0	457c5dca	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Dex,  (+10%) Def, Res
+db_skill/e_skill_ls.dat:4058:0	4d5b1ce5	Follow Heaven, Forsake the Self
+db_skill/e_skill_ls.dat:4061:0	482fe582	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+25%) Mag, Res, Dex, MP rec, Move$#【Tolerance】----$(Immune) Blind, Confusion
+db_skill/e_skill_ls.dat:4071:0	4d5b1ce5	Follow Heaven, Forsake the Self
+db_skill/e_skill_ls.dat:4074:0	d9d08984	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag,  (+10%) Res, Dex$#【Tolerance】----$(Immune) Blind, Confusion
+db_skill/e_skill_ls.dat:4088:0	54f8294c	$As you see, "immortality" alone can be achieved$by relying on the legacy of the past.$Sadly, though, you do have to stop being "human."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res$(+5) Summon Num$#【Tolerance】----$(+2) Terror

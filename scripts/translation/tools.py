@@ -57,6 +57,8 @@ def glossary():
     for lf in sorted((ROOT / "decompiled" / "script_utf8").glob("language*.txt")):
         t = lf.read_text(encoding="utf-8").split("\n")
         for i in range(1, len(t) - 1):
+            if re.fullmatch(r"[\u4e00-\u9fff]{1,2}", t[i - 1].strip()):   # generic UI words (決定=YES)
+                continue
             if t[i].strip() == "=" and KANA_KANJI.search(t[i - 1]) and t[i + 1].strip() \
                     and not KANA_KANJI.search(t[i + 1]) and 2 <= len(t[i - 1].strip()) < 20:
                 g[t[i - 1].strip()][t[i + 1].strip()] += 5
