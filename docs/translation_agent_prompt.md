@@ -6,6 +6,7 @@ Repository: /home/user/Kinotakewar. First read docs/TRANSLATION.md (style rules,
 {ASSIGNMENT}
 
 ## How to work
+0. Keep any helper scripts or temp files in your OWN private working directory: /tmp/claude-0/-home-user-Kinotakewar/11c3f8ea-e8e8-5203-a602-82f36ce9f56e/scratchpad/job<N>/ (N = your job number). Other agents run in parallel and share the scratchpad.
 1. Print units with:  python3 -I scripts/translation/tools.py batch <FILE> <START> <COUNT>
    Work in sub-batches of about 80-120 units within your assigned range (START..START+COUNT-1, unit indices, not line numbers). Each unit prints:
      <id> TAB <hash> TAB <kind(speaker)>
