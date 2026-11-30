@@ -1,0 +1,101 @@
+# db_skill/e_skill_sp.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_sp.dat:5:0	7f7a9fff	Whiskey Bonbon
+db_skill/e_skill_sp.dat:7:0	e0561697	$Throws a grenade filled with flammable liquid.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 100 - 450 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:9:0	3b466aac	Look out! Grenade!
+db_skill/e_skill_sp.dat:10:0	88e4fb07	BE... AFRAID...
+db_skill/e_skill_sp.dat:140:0	7f7a9fff	Whiskey Bonbon
+db_skill/e_skill_sp.dat:142:0	e0561697	$Throws a grenade filled with flammable liquid.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 100 - 450 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:157:0	cc23111c	A-A-AAAAMEN!!
+db_skill/e_skill_sp.dat:220:0	258b5332	$Throws a multi-warhead grenade.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 120%$・ Attribute : Bombardment$・ Range : 100 - 550 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:349:0	c752d25d	Arare Bomb
+db_skill/e_skill_sp.dat:351:0	4bd80871	$Throws a cluster grenade that bursts apart on impact.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Bombardment$・ Range : 100 - 500 (Arc)$・ Combo : 8$#【Additional effect】----$・ AoE (medium radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:356:0	3b466aac	Look out! Grenade!
+db_skill/e_skill_sp.dat:533:0	1c894fc2	Fine Sake "Supernova"
+db_skill/e_skill_sp.dat:535:0	2de2789e	$Hurls casks of special liquor all around.$Each cask explodes, releasing a small but$bewildering torrent of booze.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 90% → (Str + Dex) * 30%$・ Attribute : Bombardment + Water$・ Range : 100 - 450 (Arc)$・ Combo : 3$#【Additional effect】----$・ AoE (medium radius)$・ (50%) chance of Confusion$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:537:0	81632eb3	Big party tonight~!
+db_skill/e_skill_sp.dat:589:0	2b8beb6e	$Throws a bottle of oil, turning the point of impact$into a sea of flames.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 70% → (Mag + Dex) * 35%$・ Attribute : Bombardment + Fire$・ Range : 100 - 450 (Arc)$・ Combo : 3$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:612:0	287711ff	$Once it comes to this, it's all over.$Hurls a bomb that devastates friend and foe alike.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 400%$・ Attribute : Bombardment$・ Range : 500 - 1200 (Arc)$#【Additional effect】----$・ AoE (large radius)$・ Indiscriminate skill$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:614:0	4b702903	KABOOOOM!!
+db_skill/e_skill_sp.dat:696:0	788c663e	$Throws a grenade that releases nerve gas on impact.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 15%$・ Attribute : Bombardment$・ Range : 100 - 500 (Arc)$・ Combo : 5$#【Additional effect】----$・ AoE (medium radius)$・ (90%) chance of Poison, Paralyze, Blind, Confusion, Terror$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:844:0	3603706c	$A grenade that splashes strongly acidic liquid on impact.$The blast area stays dangerous for a while afterward.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 15%$・ Attribute : Water$・ Range : 100 - 500 (Arc)$・ Combo : 12$#【Additional effect】----$・ AoE (medium radius)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:848:0	3b466aac	Look out! Grenade!
+db_skill/e_skill_sp.dat:1138:0	a4be7890	Limburger
+db_skill/e_skill_sp.dat:1140:0	85e35796	$Fires cheese fermented with microbes harvested$from girls' soles, using a slingshot.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 15%$・ Attribute : Bombardment$・ Range : 100 - 600 (Arc)$・ Combo : 5$#【Additional effect】----$・ AoE (medium radius)$・ (90%) chance of Poison, Paralyze, Blind, Confusion, Terror, Death$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1144:0	b6f97483	Ahh~ What a lovely smell
+db_skill/e_skill_sp.dat:1145:0	b6f97483	Ahh~ What a lovely smell
+db_skill/e_skill_sp.dat:1146:0	2972b2cc	Hurrk... BLEEEEGH!!
+db_skill/e_skill_sp.dat:1217:0	7e855ff9	Siege Torch
+db_skill/e_skill_sp.dat:1218:0	79a4a446	$Hurls a burning torch.$Deals massive damage to buildings.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Anti_walls$・ Range : 100 - 450 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1234:0	a09911ee	$After a brief pause, fires a shell$that devastates infantry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 150%$・ Attribute : Bombardment$・ Range : 1 - 400 (fan−shaped)$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (medium radius)$・ (30%) chance of Terror$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:1327:0	6792605b	$Fires drill missiles from a bazooka,$blasting enemies away.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 150 - 810$#【Additional effect】----$・ AoE (medium radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1329:0	24595486	Normies, go explode!!
+db_skill/e_skill_sp.dat:1599:0	6792605b	$Fires drill missiles from a bazooka,$blasting enemies away.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 150 - 810$#【Additional effect】----$・ AoE (medium radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1619:0	36824323	$A single-shot carbine heavy cavalry use when charging.$Its long barrel has a new compensator that tames recoil.$Its Collon steel-core rounds hit hard, especially vs. cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 120%$・ Attribute : Anti_cavalry$・ Range : 1 - 500$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1654:0	d76e6eea	$A double-action revolver lancers use when charging.$Its White Truffle rounds hit hard, especially vs. cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 120%$・ Attribute : Anti_cavalry$・ Range : 1 - 500$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1688:0	30643354	Imported Mauder P96 (Spray Fire)
+db_skill/e_skill_sp.dat:1690:0	a47c5143	$Fires Collon steel-core rounds in rapid succession.$Especially effective against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Anti_cavalry$・ Range : 1 - 500$・ Combo : 5$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1726:0	dbb9d732	Liberty Pistol
+db_skill/e_skill_sp.dat:1729:0	40a4810a	$Also known as the "Liberty Dragoon".$An immensely powerful pistol that fires bullets$with plasma gas explosions. Its special mechanism$prevents rapid fire.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 500%$・ Attribute : Anti_cavalry$・ Range : 50 - 400$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1731:0	2125af3d	Courage and recklessness$are not the same thing!
+db_skill/e_skill_sp.dat:1776:0	85fbf466	$Fires a machine gun built into a shield.$Made for close range and very powerful, but hard to$reload, so it can only be used once.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 120%$・ Attribute : Shooting$・ Range : 96 - 300$・ Decay distance : 250$・ Combo : 18$#【Additional effect】----$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:1778:0	441f5eff	That's what you get$for trying to fight fair!
+db_skill/e_skill_sp.dat:1779:0	441f5eff	That's what you get$for trying to fight fair!
+db_skill/e_skill_sp.dat:1901:0	fa783326	$"Many will follow after me" - in that firm belief,$the special attack unit goes forth.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 300%$・ Attribute : none$・ Range : Contiguous$#【Additional effect】----$・ Suicide type skill$・ AoE (large radius)$・ Knock back (medium)$・ (+150%) Additional move
+db_skill/e_skill_sp.dat:1903:0	651f3486	For the soldiers who come after us!
+db_skill/e_skill_sp.dat:2096:0	b07d2917	$Through phowa, you may pass blissfully$into the astral plane.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 300%$・ Attribute : none$・ Range : Contiguous$#【Additional effect】----$・ Suicide type skill$・ AoE (large radius)$・ Knock back (medium)$・ (+150%) Additional move
+db_skill/e_skill_sp.dat:2099:0	c9a5a8a9	Praise the Lord in heaven, O my soul.
+db_skill/e_skill_sp.dat:2106:0	84aaf1f6	$The essential core of military leadership is guidance:$above all, raising the group's morale and directing$its efforts effectively.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 500%$・ Attribute : Restoration HP + Recovery status ailment$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (huge radius)
+db_skill/e_skill_sp.dat:2111:0	8a75f94b	The true victor...$is the one who has seen "Heaven"!!!
+db_skill/e_skill_sp.dat:2112:0	8a75f94b	The true victor...$is the one who has seen "Heaven"!!!
+db_skill/e_skill_sp.dat:2113:0	8a75f94b	The true victor...$is the one who has seen "Heaven"!!!
+db_skill/e_skill_sp.dat:2114:0	3faf2a98	Soldiers!$...Uhh... what was I saying?
+db_skill/e_skill_sp.dat:2115:0	3faf2a98	Soldiers!$...Uhh... what was I saying?
+db_skill/e_skill_sp.dat:2116:0	3faf2a98	Soldiers!$...Uhh... what was I saying?
+db_skill/e_skill_sp.dat:2117:0	42bf7c5c	Here we gooo!$(Da-da-da-da-dum, KRANG! Da-da-dum)
+db_skill/e_skill_sp.dat:2118:0	42bf7c5c	Here we gooo!$(Da-da-da-da-dum, KRANG! Da-da-dum)
+db_skill/e_skill_sp.dat:2119:0	42bf7c5c	Here we gooo!$(Da-da-da-da-dum, KRANG! Da-da-dum)
+db_skill/e_skill_sp.dat:2120:0	42bf7c5c	Here we gooo!$(Da-da-da-da-dum, KRANG! Da-da-dum)
+db_skill/e_skill_sp.dat:2121:0	77c31a98	All officers and men, give your lives for the future...$This deed is history itself...!
+db_skill/e_skill_sp.dat:2122:0	81e12d36	All officers and men, give your lives for the future...$This deed is history itself...!
+db_skill/e_skill_sp.dat:2123:0	db361b7e	If you live with all your might,$strangely enough, you never get tired!!
+db_skill/e_skill_sp.dat:2124:0	db361b7e	If you live with all your might,$strangely enough, you never get tired!!
+db_skill/e_skill_sp.dat:2125:0	db361b7e	If you live with all your might,$strangely enough, you never get tired!!
+db_skill/e_skill_sp.dat:2126:0	db361b7e	If you live with all your might,$strangely enough, you never get tired!!
+db_skill/e_skill_sp.dat:2127:0	40f8a01a	Just one more push!$Lend me your strength, everyone!
+db_skill/e_skill_sp.dat:2128:0	40f8a01a	Just one more push!$Lend me your strength, everyone!
+db_skill/e_skill_sp.dat:2129:0	40f8a01a	Just one more push!$Lend me your strength, everyone!
+db_skill/e_skill_sp.dat:2130:0	d8644641	Calben! Calben!$Calben, Calben!$German!
+db_skill/e_skill_sp.dat:2131:0	d8644641	Calben! Calben!$Calben, Calben!$German!
+db_skill/e_skill_sp.dat:2132:0	f4c061a5	So the truth of this war$may be passed on to future generations!
+db_skill/e_skill_sp.dat:2133:0	f4c061a5	So the truth of this war$may be passed on to future generations!
+db_skill/e_skill_sp.dat:2134:0	820507bb	Behold our grit!!
+db_skill/e_skill_sp.dat:2135:0	820507bb	Behold our grit!!
+db_skill/e_skill_sp.dat:2136:0	f4c061a5	So the truth of this war$may be passed on to future generations!
+db_skill/e_skill_sp.dat:2137:0	92106d9d	Wooooo!
+db_skill/e_skill_sp.dat:2138:0	adb9b9b4	Everyone, you must not die!
+db_skill/e_skill_sp.dat:2139:0	adb9b9b4	Everyone, you must not die!
+db_skill/e_skill_sp.dat:2140:0	08b62972	If the Grim Reaper shows up,$I'll smack him around$and send him packing!
+db_skill/e_skill_sp.dat:2141:0	08b62972	If the Grim Reaper shows up,$I'll smack him around$and send him packing!
+db_skill/e_skill_sp.dat:2142:0	53cf309e	Full speed ahead!!
+db_skill/e_skill_sp.dat:2226:0	d2af90c5	$The essential core of military leadership is guidance:$above all, raising the group's morale and directing$its killing effectively.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Restoration HP + Recovery status ailment$+ Support Str, Mag, HP rec, Move buff$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (huge radius)
+db_skill/e_skill_sp.dat:2232:0	a54c6143	In the end, it's just mass murder.$Might as well make it flashy, eh?
+db_skill/e_skill_sp.dat:2233:0	3754d1b9	IN THE END, IT'S JUST MASS MURDER.$MIGHT AS WELL MAKE IT FLASHY...
+db_skill/e_skill_sp.dat:2340:0	3172796d	Roar
+db_skill/e_skill_sp.dat:2342:0	8d93d07b	$Raises a war cry that strikes fear into nearby enemies.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 10%$・ Attribute : Close_combat$・ Range : 1 - 200$#【Additional effect】----$・ AoE (medium radius)$・ (90%) chance of Terror$・ Knock back (large)$・ (+300%) Additional move
+db_skill/e_skill_sp.dat:2448:0	5e3fcfd4	Walfisch Formation
+db_skill/e_skill_sp.dat:2450:0	545abb78	$Raises the Move of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Support Move buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:2465:0	a4536bca	$Publishes a famous novel,$spreading its ideas far and wide.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 1%$・ Attribute : Support$・ Range : 1 - 2000 (radiate)$#【Additional effect】----$・ AoE (huge radius)$・ (100%) chance of Blind$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:2522:0	c21b769e	$Plays a piece so overwhelming$that the enemy can only take off their hats.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 5%$・ Attribute : Support$・ Range : 1 - 1000 (radiate)$#【Additional effect】----$・ AoE (huge radius)$・ Indiscriminate skill$・ (100%) chance of Silence$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:2530:0	38483f8d	Dun-dun-DUNNN♪♪♪
+db_skill/e_skill_sp.dat:2546:0	e2a2b9af	$Emits strange psychic waves$that cause confusion and hallucinations.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 1%$・ Attribute : Support$・ Range : 1 - 2000 (radiate)$#【Additional effect】----$・ AoE (huge radius)$・ (100%) chance of Blind, Confusion$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:2551:0	411c3461	GLAD TIDINGS, GLAD TIDINGS$WE HAVE COME$TO FORGE NEW VALUES...
+db_skill/e_skill_sp.dat:2596:0	705824c8	$Smashes the ground, striking enemies with shockwaves$and rubble. The impact leaves enemies temporarily$unable to move.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 45%$・ Attribute : Close_combat$・ Range : 1 - 400 (fan−shaped)$・ Combo : 64$#【Additional effect】----$・ AoE (very large radius)$・ Offset : Shooting, Bombardment$・ Knock back (large)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:2599:0	1e6926c0	The world isn't beautiful at all...$That's exactly why...!
+db_skill/e_skill_sp.dat:2815:0	86b5da73	Cylinder Crash
+db_skill/e_skill_sp.dat:2817:0	52c7da21	$Violently slams her weapon into the ground.$The impact is so fierce it leaves enemies$temporarily unable to move.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 45%$・ Attribute : Close_combat$・ Range : 1 - 250 (fan−shaped)$・ Combo : 32$#【Additional effect】----$・ AoE (large radius)$・ Offset : Shooting, Bombardment$・ Knock back (large)$・ (100%) slowdown of user
+db_skill/e_skill_sp.dat:2820:0	c65de9b9	Somebody needs to be punished!!
+db_skill/e_skill_sp.dat:2889:0	1ce78ba7	Great★Charge★
+db_skill/e_skill_sp.dat:2891:0	53fd4051	$Charges through the enemy lines,$mowing down everything in the way.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 125% (Charge) → (Str + Dex) * 75% (Explosion)$・ Attribute : Close_combat$・ Range : 1 - 600$#【Additional effect】----$・ AoE (very large radius)$・ (50%) chance of Terror$・ (+1000%) Additional move
+db_skill/e_skill_sp.dat:2893:0	3efc5a8d	None shall bar my path!
+db_skill/e_skill_sp.dat:3199:0	fc02bb73	$While dashing at high speed, lays a wire strung with$small bombs that go off along the path after a delay.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 15%$・ Attribute : Bombardment$・ Range : 1 - 550$・ Combo : According to movement distance$#【Additional effect】----$・ 6 Second skill recharge$・ AoE (large radius)$・ (+600%) Additional move
+db_skill/e_skill_sp.dat:3506:0	c0aa58c3	$Like the Praetorians of old,$an emperor always keeps a trump card close at hand.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Mag) * 100%$・ Attribute : Close_combat$・ Range : 1 - 300 (radiate)$#【Additional effect】----$・ AoE (large radius)$・ (100%) slowdown of user
