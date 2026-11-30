@@ -26,7 +26,7 @@ Repository: /home/user/Kinotakewar. First read docs/TRANSLATION.md (style rules,
 - Keep `$` line breaks (engine newline) in roughly the same places; keep each line under ~60 characters; at most the same number of lines as the Japanese (+1 if unavoidable).
 - Keep `&var&` placeholders, `@` tokens, `――` dashes and markup exactly. In skill/help text keep the layout markup exactly (e.g. `$#―――――$#【Ability】----$・ Power : Str * 150%$・ Attribute : ...`) and only translate the words.
 - Use `...` for `……`, normal English punctuation (! ? , .), straight quotes "...".
-- NEVER add a `;` character (it terminates values in this engine). NEVER add unbalanced parentheses. In choice(...) and exit(...) units never add commas (commas separate arguments there) — use " - " instead.
+- NEVER add a `;` character (it terminates values in this engine). NEVER add unbalanced ASCII parentheses (for the Japanese meme of an unclosed bracket like （笑 use the full-width （ instead). In choice(...) and exit(...) units never add commas (commas separate arguments there) — use " - " instead.
 - Sound effects / screams: render them as English onomatopoeia ("Gaaah!", "*murmur*").
 - Names in `key:name` units of characters/units/places: if the existing English name is a proper transliteration that the rest of the game uses, keep it as is (skip the unit) — only fix it if it is clearly wrong, untranslated Japanese, or garbled.
 - Character voice: keep each speaker consistent within your range (polite/rough/archaic etc. as in the Japanese).
