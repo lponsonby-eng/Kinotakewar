@@ -98,3 +98,90 @@ db_skill/e_skill_sup.dat:1011:0	859a89ea	$Raises the Move of all allies within r
 db_skill/e_skill_sup.dat:1019:0	200c4c5c	Crossing the Mountains
 db_skill/e_skill_sup.dat:1020:0	859a89ea	$Raises the Move of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Support Move buff$・ Range : 1 - 1000$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
 db_skill/e_skill_sup.dat:1026:0	4d711978	Honestly, that old geezer$is unbelievably stupid,$isn't he!?
+db_skill/e_skill_sup.dat:1033:0	ff1d2fc8	$We're pirates!$We've got no intention of fighting fair.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 50%$・ Attribute : Support Move buff$・ Range : 1 - 600$#【Additional effect】----$・ AoE (very large radius)$・ (20%) slowdown of user
+db_skill/e_skill_sup.dat:1044:0	87272fae	Heal
+db_skill/e_skill_sup.dat:1046:0	997fb507	$Restores one ally's HP.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Restoration HP$・ Range : 1 - 500
+db_skill/e_skill_sup.dat:1072:0	c0892284	Heal Ⅱ
+db_skill/e_skill_sup.dat:1074:0	8304ef96	$Restores one ally's HP.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 150%$・ Attribute : Restoration HP$・ Range : 1 - 700
+db_skill/e_skill_sup.dat:1088:0	8e60d893	Heal Ⅲ
+db_skill/e_skill_sup.dat:1090:0	f8f5580c	$Restores one ally's HP.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Restoration HP$・ Range : 1 - 900
+db_skill/e_skill_sup.dat:1102:0	96b4a54d	Indiscriminate Treatment
+db_skill/e_skill_sup.dat:1104:0	3b8a5a2b	$Forcibly heals everyone, friend or foe alike.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 150%$・ Attribute : Restoration HP$・ Range : 1 - 800$#【Additional effect】----$・ Indiscriminate skill
+db_skill/e_skill_sup.dat:1138:0	50d8e7f6	Morphine Shot
+db_skill/e_skill_sup.dat:1140:0	847f0af3	$Restores one ally's HP and cures status ailments.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 200%$・ Attribute : Restoration HP + Recovery status ailment$・ Range : 1 - 600
+db_skill/e_skill_sup.dat:1168:0	a942cf75	Self-Regeneration
+db_skill/e_skill_sup.dat:1170:0	4f2bb894	$Restores the user's own HP.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 50%$・ Attribute : Restoration HP$・ Range : Oneself
+db_skill/e_skill_sup.dat:1193:0	a942cf75	Self-Regeneration
+db_skill/e_skill_sup.dat:1195:0	cc549734	$Restores the HP of all allies within range.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 50%$・ Attribute : Restoration HP$・ Range : 1 - 500
+db_skill/e_skill_sup.dat:1224:0	4271d7c5	Mana Charge
+db_skill/e_skill_sup.dat:1226:0	f3e94ef4	$Restores one ally's MP.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 10%$・ Attribute : Restoration MP$・ Range : 1 - 500$#【Additional effect】----$・ 1 Second skill recharge
+db_skill/e_skill_sup.dat:1254:0	b29c01dd	Mana Charge Ⅱ
+db_skill/e_skill_sup.dat:1256:0	915820af	$Restores one ally's MP.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 20%$・ Attribute : Restoration MP$・ Range : 1 - 700$#【Additional effect】----$・ 1 Second skill recharge
+db_skill/e_skill_sup.dat:1269:0	973c868b	Mana Charge Ⅲ
+db_skill/e_skill_sup.dat:1271:0	9d8fe94e	$Restores one ally's MP.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 30%$・ Attribute : Restoration MP$・ Range : 1 - 900$#【Additional effect】----$・ 1 Second skill recharge
+db_skill/e_skill_sup.dat:1282:0	45b46b8f	Area Mana Charge
+db_skill/e_skill_sup.dat:1284:0	1a9a5224	$Restores the MP of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 10%$・ Attribute : Restoration MP$・ Range : 1 - 300$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1315:0	2e75d554	Area Mana Charge Ⅱ
+db_skill/e_skill_sup.dat:1317:0	811eb6d8	$Restores the MP of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 20%$・ Attribute : Restoration MP$・ Range : 1 - 500$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1325:0	69692012	Area Mana Charge Ⅲ
+db_skill/e_skill_sup.dat:1327:0	6e8b6525	$Restores the MP of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 30%$・ Attribute : Restoration MP$・ Range : 1 - 1000$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (very large radius)
+db_skill/e_skill_sup.dat:1339:0	ceda43ac	$Cures all status ailments of one ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Recovery status ailment$・ Range : 1 - 300
+db_skill/e_skill_sup.dat:1365:0	50da4f3f	$Cures all status ailments of one ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 150%$・ Attribute : Recovery status ailment$・ Range : 1 - 500
+db_skill/e_skill_sup.dat:1377:0	54c168f2	$Cures all status ailments of one ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Recovery status ailment$・ Range : 1 - 700
+db_skill/e_skill_sup.dat:1388:0	d7925507	All Heal
+db_skill/e_skill_sup.dat:1390:0	90539ed6	$Restores the HP of all allies within range.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 35%$・ Attribute : Restoration HP$・ Range : 1 - 500$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1417:0	48cc1419	All Heal Ⅱ
+db_skill/e_skill_sup.dat:1419:0	0093d2fb	$Restores the HP of all allies within range.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 70%$・ Attribute : Restoration HP$・ Range : 1 - 600$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1427:0	b7147ca3	All Heal Ⅲ
+db_skill/e_skill_sup.dat:1429:0	480e85ec	$Restores the HP of all allies within range.$#※ The total HP that can be restored per battle is limited, and varies by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Restoration HP$・ Range : 1 - 700$#【Additional effect】----$・ AoE (very large radius)
+db_skill/e_skill_sup.dat:1440:0	c8d81d44	All Cure All
+db_skill/e_skill_sup.dat:1442:0	4c236a0e	$Cures all status ailments of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 50%$・ Attribute : Recovery status ailment$・ Range : 1 - 500$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1457:0	45bff0fe	All Cure All Ⅱ
+db_skill/e_skill_sup.dat:1459:0	07e6a49e	$Cures all status ailments of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 100%$・ Attribute : Recovery status ailment$・ Range : 1 - 600$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1467:0	26ef7725	All Cure All Ⅲ
+db_skill/e_skill_sup.dat:1469:0	fa38fc6e	$Cures all status ailments of all allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Recovery status ailment$・ Range : 1 - 700$#【Additional effect】----$・ AoE (large radius)
+db_skill/e_skill_sup.dat:1479:0	a7badc09	Super Rally
+db_skill/e_skill_sup.dat:1480:0	da6ead5e	$A mood maker's job is to ease the tension$of minds pushed to their limits.$Nullifies status ailments of allies within range.$#―――――――――――――――――――――$#【Ability】----$・ Power : Immune$・ Attribute : Recovery status ailment$・ Range : 1 - 600$#【Additional effect】----$・ AoE (large radius) per 2 second$・ 9999 second duration
+db_skill/e_skill_sup.dat:1484:0	f04764c6	Knock that weakness out of the park!
+db_skill/e_skill_sup.dat:1548:0	f246e242	Pretty-Girl Stench
+db_skill/e_skill_sup.dat:1549:0	8b4e2ed6	$Try to take a bath every day if you can.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 10%$・ Attribute : Support Dex debuff$・ Range : 1 - 200$#【Additional effect】----$・ AoE (medium radius) per 5 second$・ Indiscriminate skill$・ 9999 second duration
+db_skill/e_skill_sup.dat:1626:0	4228b1c7	$Let's do a live show!$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 300%$・ Attribute : Restoration HP + Recovery status ailment$・ Range : 1 - 1600$#【Additional effect】----$・ AoE (huge radius)$・ Indiscriminate skill
+db_skill/e_skill_sup.dat:1671:0	edc625d5	Hardcore Live Action
+db_skill/e_skill_sup.dat:1674:0	08d457ce	$Puts on a fierce anti-war performance,$striking terror and hallucinations into$every unit within range, friend and foe alike.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 1%$・ Attribute : Add status ailment$・ Range : 1 - 4000 (circular)$#【Additional effect】----$・ AoE (huge radius)$・ Indiscriminate skill$・ (100%) chance of Blind, Terror
+db_skill/e_skill_sup.dat:1687:0	8489348d	Listen to my song!!!
+db_skill/e_skill_sup.dat:1702:0	60d5f50d	Rapid Approach
+db_skill/e_skill_sup.dat:1704:0	1dea601e	$Moves at high speed when it spots an enemy$within melee range.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 300$#【Additional effect】----$・ 3 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:1797:0	d7c506ab	Rapid Heavy Weapons Deployment
+db_skill/e_skill_sup.dat:1799:0	d7dd7ff8	$Rushes the artillery into position by forced march.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 9999$#【Additional effect】----$・ 3 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:1827:0	d7c506ab	Rapid Heavy Weapons Deployment
+db_skill/e_skill_sup.dat:1838:0	62482842	$Moves at high speed using the booster unit on its back.$Being a prototype, it guzzles fuel.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 9999$#【Additional effect】----$・ 3 Second skill recharge$・ (+150%) Additional move
+db_skill/e_skill_sup.dat:1870:0	9c7e8bc3	$Moves at high speed using the booster unit on its back.$Its performance has been greatly improved.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 9999$#【Additional effect】----$・ 3 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:1902:0	ebfa6d9c	$Moves at high speed using the booster unit on its back.$Its burst acceleration has been greatly improved.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 9999$#【Additional effect】----$・ 3 Second skill recharge$・ (+250%) Additional move
+db_skill/e_skill_sup.dat:1932:0	42f9fb09	Overed Boost (Custom)
+db_skill/e_skill_sup.dat:1934:0	0b198327	$Moves at high speed using the booster unit on his back.$To save propellant, it can't be used until he engages.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 600$#【Additional effect】----$・ 4 Second skill recharge$・ (+250%) Additional move
+db_skill/e_skill_sup.dat:1945:0	d451b2b3	$Moves at high speed using the booster unit on its back.$Its burst acceleration has been greatly improved.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 9999$#【Additional effect】----$・ 2 Second skill recharge$・ (+250%) Additional move
+db_skill/e_skill_sup.dat:1978:0	c4443c2f	$Picks up the marching pace a little$upon spotting an enemy.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 700$#【Additional effect】----$・ 3 Second skill recharge$・ (+130%) Additional move
+db_skill/e_skill_sup.dat:2008:0	c50136df	$Moves at high speed when it spots an enemy$within melee range.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 400$#【Additional effect】----$・ 5 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:2036:0	b425c07e	Scatter and Flee
+db_skill/e_skill_sup.dat:2038:0	de702d5b	$Opens up distance in one go before the enemy closes in,$escaping their attacks.$No need to tell us twice - we're outta here!$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 600$#【Additional effect】----$・ 3 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:2066:0	5412c81f	Madness
+db_skill/e_skill_sup.dat:2068:0	c69069ec	$Darts around at high speed, closing in on his prey.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support$・ Range : 1 - 500$#【Additional effect】----$・ 2 Second skill recharge$・ (+200%) Additional move
+db_skill/e_skill_sup.dat:2095:0	cbfd0f8d	Front Step
+db_skill/e_skill_sup.dat:2097:0	75d1a35e	$Lunges forward with a burst of speed.$It strains the legs, so it can't be used repeatedly.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (128 pixels)$・ Range : 1 - 400$#【Additional effect】----$・ 5 Second skill recharge$・ (+300%) Additional move
+db_skill/e_skill_sup.dat:2124:0	d53d5326	Back Steppo
+db_skill/e_skill_sup.dat:2126:0	dd46fe52	$Closes in on the enemy in an instant, kaka!$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (200 pixels)$・ Range : 1 - 1000$#【Additional effect】----$・ 4 Second skill recharge$・ (+500%) Additional move
+db_skill/e_skill_sup.dat:2128:0	ad9d24c8	Oi?
+db_skill/e_skill_sup.dat:2129:0	ad9d24c8	Oi?
+db_skill/e_skill_sup.dat:2146:0	466e2ae0	3D Maneuver Accelerator (Approach)
+db_skill/e_skill_sup.dat:2148:0	9f55548a	$Uses a waist-mounted device that fires anchors with jets$of compressed gas to wage high-speed combat in every direction.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (300 pixels)$・ Range : 164 - 600$#【Additional effect】----$・ 4 Second skill recharge$・ (+500%) Additional move
+db_skill/e_skill_sup.dat:2168:0	98329344	3D Maneuver Accelerator (Retreat)
+db_skill/e_skill_sup.dat:2170:0	358aad05	$Uses a waist-mounted device that fires anchors with jets$of compressed gas to rapidly disengage from the enemy.$(Sometimes the retreat fails.)$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (400 pixels)$・ Range : 1 - 96$#【Additional effect】----$・ 6 Second skill recharge$・ (+500%) Additional move
+db_skill/e_skill_sup.dat:2176:0	6c188431	Fesesofenson!
+db_skill/e_skill_sup.dat:2195:0	e9753ef4	$Commonly known as the "B-Dash".$In an age when even turtles fly,$being a little too fast is to be expected.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (200 pixels)$・ Range : 1 - 1000$#【Additional effect】----$・ 6 Second skill recharge$・ (+500%) Additional move
+db_skill/e_skill_sup.dat:2214:0	654dbef6	$Fires up the boost unit on her back$for an instant burst of speed.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (300 pixels)$・ Range : 1 - 9999$#【Additional effect】----$・ 4 Second skill recharge$・ (+400%) Additional move
+db_skill/e_skill_sup.dat:2340:0	cb8b2c78	$God fires up the boost unit on the back$for an instant burst of speed.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (300 pixels)$・ Range : 1 - 9999$#【Additional effect】----$・ 2 Second skill recharge$・ (+400%) Additional move
+db_skill/e_skill_sup.dat:2428:0	616684c0	$God fires up the boost unit on the back$for an instant burst of speed.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (300 pixels)$・ Range : 1 - 9999$#【Additional effect】----$・ (+400%) Additional move
+db_skill/e_skill_sup.dat:2477:0	51e72cc3	Raise Generator Output
+db_skill/e_skill_sup.dat:2479:0	09e9d6b6	$Maze raises the output of her generator$in preparation for the next attack.$#―――――――――――――――――――――$#【Ability】----$・ Power : 200 (fixed)$・ Attribute : Restoration MP$・ Range : Oneself
+db_skill/e_skill_sup.dat:2553:0	bab2be78	Divine Composure
+db_skill/e_skill_sup.dat:2644:0	bab2be78	Divine Composure
