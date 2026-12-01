@@ -1,0 +1,115 @@
+# sweep.tsv - leftover units retranslated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_sp.dat:155:0	dec778f8	$This weapon was devised by the hand of Saint Attila,$that it might serve the will of the gods and prove mighty$in battle against sinful foes (abridged)$$To serve the will of the gods, first shalt thou pull the Holy Pin,$then shalt thou count to three.$No more, no less. Pull the pin and count to three.$These three things shalt thou keep without fail (snip)$$Lastly, thou shalt throw.$When thy counting, once begun, reacheth three,$lob the gods' Holy Hand Grenade, gripped firmly, at thy foe,$and thy foes shall vanish from sight, every one.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 300%$・ Attribute : Bombardment$・ Range : 100 - 450 (Arc)$#【Additional effect】----$・ AoE (medium radius)$・ Knock back (medium)$・ (20%) slowdown of user
+db_skill/e_skill_sp.dat:7958:0	0af15b6a	$A wide-area attack combining plasma radiation from arc$discharge with bewitching illusion magic.$"How foolish of you all, making an enemy of me."$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 15%$・ Attribute : Thunder$・ Range : 1 - 800 (radiate)$・ Combo : 60$#【Additional effect】----$・ AoE (large radius)$・ (70%) chance of Blind
+db_skill/e_skill_sum.dat:1577:0	4a252a5a	$Installs a special molecular-structure conversion reactor$that constructs summoned beasts at regular intervals.$Which beast appears is random.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class :  [MasterTerion Unit]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_unit/e_db_unit_boss_oykot.dat:350:0	b6d28583	Director of the Doritos Research Institute
+db_unit/e_db_unit_n.dat:1419:0	3c7be73b	Magister Magi of the Rosenkreuz Order
+db_unit/e_db_unit_n.dat:1604:0	4ad76a95	Crown Prince of the Empire
+e_db_spot_detail.dat:331:0	b17e1b94	Controlling this sea route brings vast wealth.$
+e_db_spot_detail.dat:348:0	d21dba2d	The Alfort Alliance means to wipe out the pirates for$
+e_db_spot_detail.dat:530:0	80731953	Wheat bound for the Republic of Rizca is shipped via$
+e_db_spot_detail.dat:806:0	a98b4676	As a result, most of the villagers have left to$
+e_db_spot_detail.dat:1068:0	f3836b57	Merchant ships of the Alfort Alliance rarely call here,$
+e_db_spot_detail.dat:1304:0	1cffccca	Because the Happiness Association cared little for$
+e_ev_ed.dat:704:0	969be94e	The Dourill army won every battle it fought, its policies bore fruit,$and in science and culture it led every other people.
+e_ev_ed.dat:1155:0	df45cb8a	With their supply chains for food, weapons and resources in ruins,$the great powers could no longer keep the war going from then on,$and like it or not, had no choice but to take the path of coexistence.
+e_ev_ed.dat:1358:0	881de847	Thus the Alliance, holding the flow of people, goods, money$and information, showed the conduct expected of the world's$greatest creditor.
+e_ev_ed.dat:1724:0	590d1c1c	Having lost territory and desperate to fund the war on the rebels,$the royal government needed cash as a stopgap.
+e_ev_ed.dat:3163:0	5300c892	In the institutional reforms of that time, the deeds of past emperors$went into the history books with their sins especially emphasized.
+e_ev_ed.dat:3602:0	59e328b9	Born almost by default out of the Happiness Association's$infighting late in the war, the Republic of Mekada...
+e_ev_ed.dat:3723:0	3095ee51	A draft was drawn up on the basis of this agreement,$and with the signatures of the vast majority,$the "Republican Constitution" was promulgated.
+e_ev_ed.dat:4087:0	414c6172	This also gave the Principality of Guric$the strongest voice in world affairs.
+e_ev_ed.dat:4137:0	f574aace	Failed talks would mean all-out war with the Kingdom of Bourbon.
+e_ev_ed.dat:5031:0	b3927eb1	Those who enter this Hive are first sorted by aptitude$according to their genetic traits, then forced into collective life.
+e_ev_ed.dat:5066:0	c1a9f7f4	Likewise, who, ever before, had been able to put to death$"the concepts of duty, rights, and gain and loss"?
+e_ev_ed.dat:5312:0	b2bf8a5a	The remnants of the community grieved and lamented, but in the end$they united again by turning their hostility on other peoples,$which only fueled the power struggles among the powerful.
+e_ev_ed.dat:5657:0	7c711fa4	Moreover, this generous protection was not limited to the Werther.$It extended to any people, so long as they were diligent in their work.
+e_ev_ed.dat:5714:0	98438f20	Neighboring nations saw this as preparation for an attack,$but large revolts and coups were erupting at home at the same time,$and they could do nothing effective about it.
+e_ev_ed.dat:5837:0	854a85fc	The army of the Furstentum Rottergum, which relied on cavalry,$was thereby forced into a temporary withdrawal.
+e_ev_ed.dat:5888:0	bb92d1aa	And among those struck down by the disease,$tragically, was Acuon, the leader of his people.
+e_ev_ed.dat:6232:0	702ad4e6	Streams conjured by magic now ran through parched farmland...
+e_ev_ed.dat:6277:0	3e2a1361	Given their international contributions, chiefly sharing magitech,$and Kobor's speech, no one could openly condemn their modest demands.
+e_ev_ed.dat:6355:0	aac53892	This technology even reached the outer seas, where magic itself$had all but died out, and greatly improved lives and happiness worldwide.
+e_ev_ed.dat:6359:0	f970792c	Later, when envoys from the outer seas thanked them for this gift,$the ruler of the day is said to have replied――
+e_ev_ed.dat:6529:0	c62ea5fa	As a result, the war on the continent came to a sudden end.
+e_ev_ed.dat:6694:0	9e8dc1e2	Across the continent, many ambitious people nurtured by Calvinism$had come to hold power as leading figures in every field...
+e_ev_ed.dat:6940:0	d2c207de	Rising above state power to become the nation's spiritual leader,$Vichy reorganized the National Church and stamped out Calvinism.
+e_ev_ed.dat:6974:0	de3ede09	Having seized centralized executive power, the Holy See$steadily widened the list of things it wanted to whack$with a full swing of the divine hammer.
+e_ev_ed.dat:7257:0	9591523d	When the "coercion strategy," a mere stopgap, paid off,$the army grew more and more overbearing.
+e_ev_ed.dat:7259:0	d18b756c	Dual's camp, wildly popular with the army, was one thing,$but Pacrunky and the party leadership grew wary of this move.
+e_ev_ed.dat:7395:0	60322adf	The ceremony was attended by party leader Pacrunky and the top$brass of the government and military, who offered a silent prayer.
+e_ev_ed.dat:7437:0	56177054	In truth, resentment of her as the party's representative ran deep$in the army, and some loathed her like a viper, as the scheming$sycophant who had led Dual astray.
+e_ev_ed.dat:8543:0	07b69ad7	Having taken the islands into its grasp, the Koikendereya Brigade$kept expanding its power, and in the end became a nation.
+e_ev_ed.dat:8859:0	2b3ff15c	By its very doctrine, the Kanro-Shu put little weight on commerce,$and many high priests, Nodo first among them, cared nothing for money.
+e_ev_ed.dat:8862:0	5bcbf77e	The landed lords, however, saw something else entirely.
+e_ev_ed.dat:8980:0	3eb98022	Faith aside,$battles were fought again and again over immediate interests.
+e_ev_ed.dat:8992:0	4db781ef	Using technology and supplies secretly sealed away within Saikah,$they crushed the petty local lords around them in no time.
+e_ev_ed.dat:8994:0	2bfd3f1d	Then Ve-Binero, the new sovereign, restored the imperial state.
+e_ev_ed.dat:8999:0	7ba5a4df	Temples everywhere were wrecked and burned in the armed strife,$and since unregistered gatherings were banned in Imperial territory...
+e_ev_ed.dat:9104:0	d635696a	...until an envoy from a land overseas named Nodo as a saint of that land,$and told of the path walked by Nodo and the disciples...
+e_ev_ed.dat:10371:0	3eda50a7	Ironically, the Green Family, awakened into a powerful regional warlord$by the band of veterans led by the Flying General Karl...
+e_ev_ed.dat:10388:0	260bd390	Within the Coalition's sphere, local governments were organized,$infrastructure was built, and - surprisingly - rule was carried out$by highly rational, scientific methods.
+e_ev_ed.dat:10411:0	64e17448	Karl handed all political power over to his old home, the Kingdom of Bourbon,$and taking only a handful of his oldest men,$retired to the countryside to rebuild Oraga Village once more...
+e_ev_ed.dat:10496:0	80e0a7d4	I got to go wild there and moved up. I'm treated as a field officer now.$Yeah, this bloody kind of work really suits me after all.
+e_ev_ed.dat:10829:0	d8befc22	In return for contributions to the homeland, the Libertalian Empire$accepted many peoples, faiths and ideologies, aiming for a loose union...
+e_ev_ed.dat:11098:0	71f91a64	Having reunified the continent, the Kingdom of Bourbon divided the$Grand Army into several military districts and, in the name of keeping$local order, stationed corps across the nations.
+e_ev_ed.dat:11114:0	67244ecd	When recruiting local talent, the Grand Army revived the chivalric$code of respect for seniority, long out of fashion,$and put it to use in its military education.
+e_ev_ed.dat:11278:0	a105932b	They showed people that at times, the will to be noble$can transcend reality and make the impossible possible...
+e_ev_ed.dat:11466:0	39e8cde1	The Countess of Decious's army committed atrocities early on,$but grew rapidly more moderate right after taking Sin Kujun.
+e_ev_ed.dat:11757:0	b3427b9a	However... *kzzt*... z... set... z... age...$us... *kzzzzzzt*... when... *kzzt*... ex... of...
+e_ev_ed.dat:12254:0	773aa304	So, apart from the Viscount's looting,$his territory could in a sense be called stable.
+e_ev_ed.dat:12894:0	a6319e37	...is still glistening white today, plastered with pigeon droppings and eggs...
+e_ev_ed.dat:13828:0	28fb448a	For the most part, these were nonviolent economic and resource$struggles and information warfare, waged through companies$and ventures set up as puppets of the home countries.
+e_ev_ed.dat:14063:0	415f05be	The Cabinet and Assembly beneath it were organized with members$from both sides mixed together, staffed so as to keep their origins$as balanced as possible.
+e_ev_n.dat:2797:0	9efcb6b9	After the war broke out, Parliament brought the neighboring neutral$cities under its banner, expanded its domain, and came into contact$with the territory of the Folk of Sin-Ei.
+e_ev_n.dat:3088:0	3874b5f4	Parliament, which had begun expanding into the surrounding regions$the moment war broke out, had taken control of the Davoi Oak Mountains.
+e_ev_n.dat:3359:0	a0964e3f	Luckily, most of the Republic's citizens were refugees to begin with,$and had little attachment to the land.
+e_ev_n.dat:3474:0	776766f5	The Hawnmer Parliament, now under its new regime,$faced one problem.
+e_ev_n.dat:4235:0	ae8b2374	After all, the Kingdom of Bourbon, the transit point, welcomed it too,$expecting it to open up a new relay trade.
+e_ev_n.dat:5017:0	b4adc4b4	Ozakki, the great city that flourished as the breadbasket$of the southern plains, was turned into a burnt field$by the Dourill army's merciless rocket artillery.
+e_ev_n.dat:5021:0	ae8a01df	The Front's leaders, meanwhile, were absorbed in calculating$how to redistribute people, goods and money.
+e_ev_n.dat:5283:0	bce50aac	The washed-out, day-old tea leaves hinted at a hard life,$but poor as it was, the room was neat and tidy,$and the handmade locket on the shelf even had a touch of elegance.
+e_ev_n.dat:5480:0	f3ac8f90	Jobs there did not come with the freedom to choose one's work,$but wages were, on average, actually higher than before...
+e_ev_n.dat:5506:0	5e718a1b	Idleness and joblessness were vices, and losing your job for$personal reasons, even briefly, came to be seen as a betrayal$of your comrades, your country and everyone around you.
+e_ev_n.dat:5861:0	1a8aa489	Admittedly, many intellectuals and cultured people abroad$frown on this festival as "barbaric"...
+e_ev_n.dat:5864:0	1fd19528	The other is the selection of elite soldiers.$High combat ability is, after all, the makings of a fine soldier.
+e_ev_n.dat:7696:0	27d49514	It seems residents and merchant ships in nearby areas$have suffered enormous damage!
+e_ev_n.dat:7800:0	27d49514	It seems residents and merchant ships in nearby areas$have suffered enormous damage!
+e_ev_n.dat:8072:0	1eee533a	And these deals were mostly made with promissory notes, not actual bulbs.
+e_ev_n.dat:8078:0	86106702	As prices soared through all this, the enthusiasts who simply$wanted tulip flowers grew sick of the absurd prices$and began to avoid buying bulbs.
+e_ev_n.dat:9937:0	931f6920	The purge targeted, first of all,$veteran officers and bureaucrats from local-lord families$dating back to before the Empire's expansion...
+e_ev_n.dat:9941:0	923f7d89	The targets numbered one hundred and fifty-six, and the inclusion$of the sitting Minister of Welfare among them$stunned nearly every citizen of the Empire...
+e_ev_n.dat:9943:0	947f5d2f	At the same time, the people's anger at corruption was appeased,$and their hopes for the Emperor's ability to govern rose even higher.
+e_ev_n.dat:10332:0	6cc5b6a9	The rural poor - over 90% of the Happiness Association's members -$had joined it out of discontent with poverty and political chaos,$and depended utterly, body and soul, on the Association, their savior...
+e_ev_n.dat:10719:0	25ba48a2	As a republic, the northeast will grow, little by little but steadily,$into a true nation-state.
+e_ev_n.dat:10731:0	25ba48a2	As a republic, the northeast will grow, little by little but steadily,$into a true nation-state.
+e_ev_n.dat:11299:0	5e26605e	No matter how many solo players you gather,$if each one just pushes their own agenda and spins their wheels,$
+e_ev_n.dat:11868:0	45086825	Even in these gloomy times, with the war under way, what still$soothed people's hearts was, after all, an entertainment involving horses――
+e_ev_n.dat:11906:0	7d47904d	Racing was also used to select good warhorses,$so the Furstentum army's officers and men took a keen interest$and often showed their faces...
+e_ev_n.dat:13423:0	ff9bc128	Most remarkable was its height: about 160 m tall,$it was a size never before seen in a religious building,$and the tallest structure in the world in its day.
+e_ev_n.dat:13424:0	55a48f97	About a year and a half after work began, when the exterior was$nearly finished - the interior aside - a grand consecration Mass$was held, showing the National Church was alive and well.
+e_ev_n.dat:13627:0	65baf3e6	They are chosen regardless of rank, birth or wealth,$by the recommendation and trust of the faithful as a whole.
+e_ev_n.dat:14094:0	4a29a45e	The National Church's old guard showed an inhuman face to those$outside the faith, while steadily growing its influence on the continent.
+e_ev_n.dat:14500:0	4c1a1f3f	Namely: discard old superstitions and baseless authority, and under$the ideals of liberty, equality and fraternity, build a fair political$system with a rational, open assembly. That alone can save the people.
+e_ev_n.dat:14514:0	ed782964	The earlier "Holy Day Massacre," too,$was the rampage of one such radical sect.
+e_ev_n.dat:14615:0	726346a9	In the end, this political decision would undermine$the revolutionary government's leadership.
+e_ev_n.dat:14628:0	c92db069	...In the end, this incident became$a major turning point in the revolution.
+e_ev_n.dat:14847:0	78d7c158	The fence-sitting Pakila put securing troops and war funds first,$and in return for allowing the land to be divided, expanded the draft$and resumed the land tax - a thoroughly half-baked answer.
+e_ev_n.dat:14848:0	696297e1	This statement split even members of the same class$cleanly into supporters and opponents.
+e_ev_n.dat:14884:0	46881806	Also, after this statement some groups have broken with the$revolutionary government, and Horsemen and Pai Throwers can no longer be hired!
+e_ev_n.dat:15364:0	c93bae09	And so the boss and the rest of the pirate leadership$at last had to bring about an industrial revolution on the island.
+e_ev_n.dat:15804:0	1500e671	Rum was rare on the continent to begin with, and being stronger$than beer, it could get you drunk with ease...
+e_ev_n.dat:16360:0	277d51ca	Faced with this, the leaders of every nation held emergency talks$and launched a joint international task force.
+e_ev_n.dat:16460:0	0934c8b2	Just because the boss yelled "How crass!" at you,$don't be down in the dumps, Comrade Emma!
+e_ev_n.dat:16866:0	cf699734	Having repelled its neighbors' invasions and greatly expanded its territory,$the Republic of Rizca put its abundant manpower to work in agriculture$and had grown into one of the leading farming nations on the continent.
+e_ev_n.dat:16872:0	dbf95231	But meanwhile, a new problem had arisen...
+e_ev_n.dat:17016:0	7974eb7a	At this point, though, it was mainly used for preserved food and feed,$and its biggest impact was raising the efficiency of beef and poultry$farming, spreading meat, cheese and egg dishes throughout the country.
+e_ev_n.dat:17170:0	bf3ac7c5	Having seized Plank Bridge in a dramatic comeback, Rumand VII$took the throne and began crushing the disgruntled gentry.
+scenario_bt/db_bt.dat:7001:0	6da515d3	Convoys, patrol networks, quick-firing guns - as new systems and$weapons arrive one after another, the pirates slowly lose the seas...
+scenario_bt/db_bt.dat:8850:0	35801556	So to brace for an all-out clash with the Front's air-backed army, you want$
+scenario_bt/db_bt.dat:9027:0	8b0e775c	Literature isn't something you can judge by reason alone,$
+scenario_bt/db_bt.dat:9063:0	093e9b91	I love this continent's history and culture, and I respect them, but$
+scenario_bt/db_bt.dat:9111:0	cf175e0e	That strategic bombing in the Front's recent invasion of the south...$if they did that to our cities,
+scenario_bt/db_bt.dat:9428:0	8ada8d87	The tide favors the great powers, Bourbon foremost among them,$
+scenario_bt/db_bt.dat:9657:0	0a3678de	Having subdued and absorbed the defiant local lords at home$and built a powerful centralized state, the Empire of Toheart$
+scenario_rnd/e_ev_win_rsc.dat:2495:0	dc1e6678	We have gained over 10 territories and seized the initiative.
