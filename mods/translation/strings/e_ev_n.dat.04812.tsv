@@ -268,11 +268,11 @@ e_ev_n.dat:22905:0	84f27c90	All right, before we get back to work,$let's go eat 
 e_ev_n.dat:22927:0	30348958	Mobi equipped her new, upgraded gear!
 e_ev_n.dat:22930:0	fef537e9	Mobi learned the skills$"Alpha Strike" and "Entrenchment"
 e_ev_n.dat:23030:0	2821e748	Event: Heartful Mechanic I
-e_ev_n.dat:23037:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23037:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:23058:0	bb9337e3	Event: Heartful Mechanic II
-e_ev_n.dat:23065:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23065:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:23086:0	299176b5	Event: Heartful Mechanic III
-e_ev_n.dat:23093:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:23093:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:23118:0	07b127d1	――Endoor Sea, Tower Of Wind
 e_ev_n.dat:23149:0	634e17db	Scan mode activated.
 e_ev_n.dat:23151:0	b70a214d	Reading detected underground.
@@ -514,11 +514,11 @@ e_ev_n.dat:24217:0	3ba76b8e	SAKUMA has been refitted into SAKUMA Ⅳ
 e_ev_n.dat:24259:0	c777bea1	SAKUMA has finished resupplying.
 e_ev_n.dat:24262:0	148607fd	SAKUMA's LV +1
 e_ev_n.dat:24325:0	2821e748	Event: Heartful Mechanic I
-e_ev_n.dat:24332:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24332:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:24353:0	bb9337e3	Event: Heartful Mechanic II
-e_ev_n.dat:24360:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24360:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:24381:0	299176b5	Event: Heartful Mechanic III
-e_ev_n.dat:24388:0	8cb11182	View the event?$(If not, it skips ahead to the important choice)
+e_ev_n.dat:24388:0	8cb11182	View the event?$（If not, it skips ahead to the important choice）
 e_ev_n.dat:24413:0	07b127d1	――Endoor Sea, Tower Of Wind
 e_ev_n.dat:24444:0	634e17db	Scan mode activated.
 e_ev_n.dat:24446:0	b70a214d	Reading detected underground.

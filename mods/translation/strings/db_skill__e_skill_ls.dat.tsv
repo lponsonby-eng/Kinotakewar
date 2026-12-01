@@ -131,9 +131,9 @@ db_skill/e_skill_ls.dat:1276:0	1ab634ab	From the Cradle to Hell
 db_skill/e_skill_ls.dat:1279:0	dbc78fe8	$His strike zone for women (2D only, of course).$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res, Dex, HP rec$#【Tolerance】----$(+2) Terror$(-2) Blind
 db_skill/e_skill_ls.dat:1290:0	1ab634ab	From the Cradle to Hell
 db_skill/e_skill_ls.dat:1293:0	04fdef8f	$His strike zone for women (2D only, of course).$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Def, Res, HP rec$#【Tolerance】----$(+2) Shooting
-db_skill/e_skill_ls.dat:1304:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves, Swords and Diamonds
+db_skill/e_skill_ls.dat:1304:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves Swords and Diamonds
 db_skill/e_skill_ls.dat:1307:0	e172ced3	$Never before or since has anyone achieved as much as he did.$$Officer:$"Colonel Hazel!$ Over two thousand sorties and still alive - what's your secret?!"$$Hazel:$"Is it really so strange? I don't have any secret in particular."$$Officer:$"......"$#―――――――――――――――――――――$#【Ability】----$(+100%) HP,  (+50%) HP rec,  (+25%) Def, Dex$#【Tolerance】----$(+2) Terror
-db_skill/e_skill_ls.dat:1318:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves, Swords and Diamonds
+db_skill/e_skill_ls.dat:1318:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves Swords and Diamonds
 db_skill/e_skill_ls.dat:1321:0	5e3e2559	$Never before or since has anyone achieved as much as he did.$$Officer:$"Colonel Hazel!$ Over two thousand sorties and still alive - what's your secret?!"$$Hazel:$"Is it really so strange? I don't have any secret in particular."$$Officer:$"......"$#―――――――――――――――――――――$#【Ability】----$(+25%) HP,  (+10%) Def, HP rec
 db_skill/e_skill_ls.dat:1333:0	37cace86	Scylla of the Southern Seas
 db_skill/e_skill_ls.dat:1336:0	0de4b205	$All too often, a beautiful girl has another face.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res, Agil, Dex$(+5) Summon Num$#【Movetype changing】----$Sea
@@ -145,9 +145,9 @@ db_skill/e_skill_ls.dat:1392:0	eaaaad6a	Search & Destroy
 db_skill/e_skill_ls.dat:1395:0	db3b82bd	$Once my lady has given an order,$nothing in this world will change it.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, HP rec$#【Tolerance】----$(+2) Shooting, Bombardment$#【Movetype changing】----$Sea
 db_skill/e_skill_ls.dat:1407:0	eaaaad6a	Search & Destroy
 db_skill/e_skill_ls.dat:1410:0	9bcf6513	$Once my lady has given an order,$nothing in this world will change it.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Res$#【Tolerance】----$(+1) Shooting, Bombardment
-db_skill/e_skill_ls.dat:1421:0	e32c7229	Target Locked, Firing!
+db_skill/e_skill_ls.dat:1421:0	e32c7229	Target Locked - Firing!
 db_skill/e_skill_ls.dat:1424:0	86e4d0f3	$Sniping from a rocking ship takes some serious skill, y'know.$#―――――――――――――――――――――$#【Ability】----$(+100%) Dex,  (+25%) Str, Agil$#【Tolerance】----$(+2) Terror$#【Movetype changing】----$Sea
-db_skill/e_skill_ls.dat:1435:0	e32c7229	Target Locked, Firing!
+db_skill/e_skill_ls.dat:1435:0	e32c7229	Target Locked - Firing!
 db_skill/e_skill_ls.dat:1438:0	cbe0ba77	$Sniping from a rocking ship takes some serious skill, y'know.$#―――――――――――――――――――――$#【Ability】----$(+50%) Dex$#【Tolerance】----$(+2) Terror
 db_skill/e_skill_ls.dat:1449:0	7f7e7cf7	Slow and Steady
 db_skill/e_skill_ls.dat:1452:0	926cf51f	$In this line of work, reliability counts$for more than hits and misses.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Res, Dex, Move$#【Tolerance】----$(+2) Poison, Paralyze, Blind, Silence, Confusion, Terror
@@ -177,9 +177,9 @@ db_skill/e_skill_ls.dat:1644:0	ade4fea9	Carriage-Mounted Metalworking Furnace
 db_skill/e_skill_ls.dat:1648:0	2d3c56a0	$A groundbreaking invention that lets parts be made$and machined quickly, right in the field.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil, Dex, Move$#【Movetype changing】----$Flying
 db_skill/e_skill_ls.dat:1660:0	ade4fea9	Carriage-Mounted Metalworking Furnace
 db_skill/e_skill_ls.dat:1663:0	854a0c1d	$A groundbreaking invention that lets parts be made$and machined quickly, right in the field.$#―――――――――――――――――――――$#【Ability】----$(+15%) Agil, Dex,  (+10%) Move
-db_skill/e_skill_ls.dat:1675:0	2a1a1082	530,000 Scoville
+db_skill/e_skill_ls.dat:1675:0	2a1a1082	Over 530000 Scoville
 db_skill/e_skill_ls.dat:1678:0	dc0a86d3	$He will never forget how many were sacrificed for his ideals.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Res, HP rec, Move$#【Tolerance】----$(+1) All elements
-db_skill/e_skill_ls.dat:1688:0	2a1a1082	530,000 Scoville
+db_skill/e_skill_ls.dat:1688:0	2a1a1082	Over 530000 Scoville
 db_skill/e_skill_ls.dat:1691:0	f6d6b2ec	$He will never forget how many were sacrificed for his ideals.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str$#【Tolerance】----$(+1) All elements
 db_skill/e_skill_ls.dat:1702:0	a3f5ca2d	Spring Furrows
 db_skill/e_skill_ls.dat:1705:0	867c65e0	$He takes the finest things in the world and makes them his own,$like spring furrows drinking in the mountain dew.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, Agil, Move
@@ -247,9 +247,9 @@ db_skill/e_skill_ls.dat:2160:0	4b9807e5	Wild Man
 db_skill/e_skill_ls.dat:2163:0	0dcf278c	$How can I build myself a house$when we haven't even taken back our old lands!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex, Move$(+2) Summon Num$#【Movetype changing】----$Plains
 db_skill/e_skill_ls.dat:2174:0	4b9807e5	Wild Man
 db_skill/e_skill_ls.dat:2177:0	57eec2e9	$How can I build myself a house$when we haven't even taken back our old lands!$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Agil, Move$#【Movetype changing】----$Plains
-db_skill/e_skill_ls.dat:2189:0	4c183c79	Cheerful, Lively, Incomprehensible
+db_skill/e_skill_ls.dat:2189:0	4c183c79	Cheerful - Lively - Incomprehensible
 db_skill/e_skill_ls.dat:2192:0	86040d62	$Their general's scared! Hey, hey, hey!$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Mag, MP rec$#【Tolerance】----$(-2) Confusion
-db_skill/e_skill_ls.dat:2202:0	4c183c79	Cheerful, Lively, Incomprehensible
+db_skill/e_skill_ls.dat:2202:0	4c183c79	Cheerful - Lively - Incomprehensible
 db_skill/e_skill_ls.dat:2205:0	dcb4853b	$Their general's scared! Hey, hey, hey!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Mag, HP rec, MP rec$#【Tolerance】----$(+3) Terror
 db_skill/e_skill_ls.dat:2219:0	027d9de1	$We know that, for all our differences,$this land is loved and revered by us all, our common homeland,$and at the same time belongs to its own true children.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, MP,  (+30%) Str, Def, Mag, Res, HP rec, MP rec$#【Tolerance】----$(+1) All elements$(+2) Bombardment,  (+1) Shooting, Cavalry_charge
 db_skill/e_skill_ls.dat:2232:0	d012c58c	$We know that, for all our differences,$this land is loved and revered by us all, our common homeland,$and at the same time belongs to its own true children.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP$#【Tolerance】----$(+1) All elements$(+1) Shooting, Cavalry_charge, Bombardment
@@ -464,9 +464,9 @@ db_skill/e_skill_ls.dat:4031:0	ca2e93a7	Paranoiac-Critical Method
 db_skill/e_skill_ls.dat:4034:0	37829575	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Def, Mag, Res, Dex$#【Tolerance】----$(+2) Blind, Confusion
 db_skill/e_skill_ls.dat:4044:0	ca2e93a7	Paranoiac-Critical Method
 db_skill/e_skill_ls.dat:4047:0	457c5dca	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Dex,  (+10%) Def, Res
-db_skill/e_skill_ls.dat:4058:0	4d5b1ce5	Follow Heaven, Forsake the Self
+db_skill/e_skill_ls.dat:4058:0	4d5b1ce5	Follow Heaven - Forsake the Self
 db_skill/e_skill_ls.dat:4061:0	482fe582	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+25%) Mag, Res, Dex, MP rec, Move$#【Tolerance】----$(Immune) Blind, Confusion
-db_skill/e_skill_ls.dat:4071:0	4d5b1ce5	Follow Heaven, Forsake the Self
+db_skill/e_skill_ls.dat:4071:0	4d5b1ce5	Follow Heaven - Forsake the Self
 db_skill/e_skill_ls.dat:4074:0	d9d08984	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag,  (+10%) Res, Dex$#【Tolerance】----$(Immune) Blind, Confusion
 db_skill/e_skill_ls.dat:4088:0	54f8294c	$As you see, "immortality" alone can be achieved$by relying on the legacy of the past.$Sadly, though, you do have to stop being "human."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res$(+5) Summon Num$#【Tolerance】----$(+2) Terror
 db_skill/e_skill_ls.dat:4101:0	7ee3a8b5	$As you see, "immortality" alone can be achieved$by relying on the legacy of the past.$Sadly, though, you do have to stop being "human."$#―――――――――――――――――――――$#【Ability】----$(+15%) MP, Mag$(+10) Summon Num$#【Tolerance】----$(+2) Terror
@@ -480,9 +480,9 @@ db_skill/e_skill_ls.dat:4167:0	6544d3a7	Our People
 db_skill/e_skill_ls.dat:4170:0	bab0031d	$The wind and the reindeer are gifts of nature.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, Dex, Move$#【Tolerance】----$(Immune) Water$#【Movetype changing】----$Sea
 db_skill/e_skill_ls.dat:4181:0	6544d3a7	Our People
 db_skill/e_skill_ls.dat:4184:0	fd1456fa	$The wind and the reindeer are gifts of nature.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, MP, Str, Def, Dex$#【Tolerance】----$(Immune) Water$#【Movetype changing】----$Sea
-db_skill/e_skill_ls.dat:4196:0	50890594	Cold Body, Warm Heart
+db_skill/e_skill_ls.dat:4196:0	50890594	Cold Body - Warm Heart
 db_skill/e_skill_ls.dat:4199:0	47e2036d	$One who protects friends, justice and peace$with arms of steel.$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Agil, Move$(-20%) HP, Def$#【Tolerance】----$(+3) Confusion, Terror
-db_skill/e_skill_ls.dat:4209:0	50890594	Cold Body, Warm Heart
+db_skill/e_skill_ls.dat:4209:0	50890594	Cold Body - Warm Heart
 db_skill/e_skill_ls.dat:4212:0	369db9f9	$One who protects friends, justice and peace$with arms of steel.$#―――――――――――――――――――――$#【Ability】----$(+20%) Agil, Move$#【Tolerance】----$(+3) Terror
 db_skill/e_skill_ls.dat:4223:0	5365e258	Honoring the Ancestors
 db_skill/e_skill_ls.dat:4226:0	87f4fb96	$The weak shall not speak the name of Gotock Temple.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Str, Def, Res, Agil, Dex$#【Tolerance】----$(Immune) Terror
@@ -554,9 +554,9 @@ db_skill/e_skill_ls.dat:4753:0	13085164	$An officer who fought against her says:
 db_skill/e_skill_ls.dat:4768:0	0ba8938f	$An officer who fought against her says:$"The enemy commander Hronnel is an exceedingly brave and skilled general.$ War aside, she's one of the greats... much as it galls me.$ ...That vixen! Scattering land mines in a flower field!! Who does that?!"$#―――――――――――――――――――――$#【Ability】----$(+25%) Move,  (+15%)Str, Agil, Dex
 db_skill/e_skill_ls.dat:4782:0	239b81db	$What's right now may be wrong a few years from now,$and what's wrong now may be right a few years from now!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(-2) Confusion
 db_skill/e_skill_ls.dat:4795:0	1c5c712c	$What's right now may be wrong a few years from now,$and what's wrong now may be right a few years from now!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Dex
-db_skill/e_skill_ls.dat:4806:0	36fca9a9	1903 Flyer
+db_skill/e_skill_ls.dat:4806:0	36fca9a9	The 1903 Flyer
 db_skill/e_skill_ls.dat:4809:0	2e1723b1	$We were certain the airplane would fly!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(-2) Thunder
-db_skill/e_skill_ls.dat:4819:0	36fca9a9	1903 Flyer
+db_skill/e_skill_ls.dat:4819:0	36fca9a9	The 1903 Flyer
 db_skill/e_skill_ls.dat:4822:0	b9cb58a9	$We were certain the airplane would fly!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Dex, Move
 db_skill/e_skill_ls.dat:4836:0	ba7c9dbd	$I'm bringing in advanced artillery theory from overseas cultures, desu!$More than total firepower, how fast you can shoot is what's IMPORTANT!$Look forward to my new theory, 'kay!$#―――――――――――――――――――――$#【Ability】----$(+100%) Agil,  (+50%) Move,  (+25%) Dex$(-30%) Str$#【Movetype changing】----$Praetorian
 db_skill/e_skill_ls.dat:4850:0	0231a408	$I'm bringing in advanced artillery theory from overseas cultures, desu!$More than total firepower, how fast you can shoot is what's important!$Look forward to my new theory, 'kay!$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil,  (+15%) Dex, Move$#【Movetype changing】----$Praetorian
@@ -626,9 +626,9 @@ db_skill/e_skill_ls.dat:5413:0	5e4a69f2	Cherry Blossoms of April 7th
 db_skill/e_skill_ls.dat:5416:0	03f31ecd	$There are hundreds of thousands of cherry trees in the world,$but these blossoms hold a special meaning.$$You see, they are the reborn lives of my fallen men.$Every time I see them, I renew my gratitude and my resolve.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Move$#【Movetype changing】----$Sea
 db_skill/e_skill_ls.dat:5427:0	5e4a69f2	Cherry Blossoms of April 7th
 db_skill/e_skill_ls.dat:5430:0	54094798	$There are hundreds of thousands of cherry trees in the world,$but these blossoms hold a special meaning.$$You see, they are the reborn lives of my fallen men.$Every time I see them, I renew my gratitude and my resolve.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Agil, Move$#【Tolerance】----$(Immune) Terror
-db_skill/e_skill_ls.dat:5441:0	81e33093	Big Ships, Big Guns
+db_skill/e_skill_ls.dat:5441:0	81e33093	Big Ships - Big Guns
 db_skill/e_skill_ls.dat:5444:0	1e4eb82b	$No matter how you slice it, this caliber is just plain unreasonable.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def$(-10%) Agil, Move$#【Tolerance】----$(-2) Bombardment$#【Movetype changing】----$Praetorian
-db_skill/e_skill_ls.dat:5455:0	81e33093	Big Ships, Big Guns
+db_skill/e_skill_ls.dat:5455:0	81e33093	Big Ships - Big Guns
 db_skill/e_skill_ls.dat:5458:0	6e7498c2	$No matter how you slice it, this caliber is just plain unreasonable.$#―――――――――――――――――――――$#【Ability】----$(+15%) Def,  (+10%) Str
 db_skill/e_skill_ls.dat:5469:0	609ca81e	Master Castle Builder
 db_skill/e_skill_ls.dat:5472:0	1da34504	$How happy they look,$the people protected by the walls!$#―――――――――――――――――――――$Each turn, the walls of Doubleberry's province gain +10.

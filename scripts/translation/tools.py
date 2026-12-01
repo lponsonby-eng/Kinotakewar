@@ -116,7 +116,12 @@ def todo(file=None):
 
 
 def check(pattern="*.tsv"):
-    by_id = {u["id"]: u for u in units()}
+    all_units = list(units())
+    by_id = {u["id"]: u for u in all_units}
+    # key kinds whose values contain commas somewhere in the original game; in any other
+    # key (name, head, power_name, begin_text...) a comma is read as a list separator
+    comma_ok = {u["kind"] for u in all_units if u["kind"].startswith("key:") and "," in u["en"]}
+    comma_ok |= {k for k in {u["kind"] for u in all_units} if k.startswith(("key:n_", "key:c_", "key:camp"))}
     errs = 0
     for f in sorted((MOD / "strings").glob(pattern)):
         seen = set()
@@ -153,6 +158,14 @@ def check(pattern="*.tsv"):
                 err(f"unbalanced parentheses in {uid}")
             if new.count(";") > u["en"].count(";"):
                 err(f"';' added in {uid} (ends multi-line values; use ',' or ' - ')")
+            if u["kind"] in ("choice", "select", "exit", "choiceTitle") and ("(" in new or ")" in new) \
+                    and "(" not in u["en"] and ")" not in u["en"]:
+                err(f"ASCII parenthesis inside {u['kind']}() in {uid} (use full-width （）)")
+            numtxt = r"\s*[-+]?\d+(\.\d+)?%?\s+\S"     # "1903 Flyer": number token, then more text
+            if u["kind"].startswith("key:") and re.match(numtxt, new) and not re.match(numtxt, u["en"]):
+                err(f"value of {uid} starts with a number then text (engine rejects it)")
+            if u["kind"].startswith("key:") and u["kind"] not in comma_ok and "," in new:
+                err(f"comma in {u['kind']} value {uid} (read as a list separator; use ' - ')")
             if not new.strip():
                 err(f"empty text for {uid}")
     print(f"{errs} problems")

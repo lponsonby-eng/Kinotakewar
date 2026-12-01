@@ -93,8 +93,8 @@ scenario_bt/db_bt.dat:503:0	82e5c39a	Kingdom of Bourbon
 scenario_bt/db_bt.dat:505:0	d533be14	Three years after the end of the war. The coming of peace was already breeding new corruption$The Kingdom of Bourbon's new appointment system was producing results, but it clashed with those of the old order, and relations between nobles and bureaucrats had hit rock bottom$As the whole nation's morale sank under these growing pains of a transition, an unexpected visitor descended on a northern coastal city.
 scenario_bt/db_bt.dat:513:0	5d1f7be4	Cherry Blossoms of Death
 scenario_bt/db_bt.dat:516:0	d1526724	La Pucelle
-scenario_bt/db_bt.dat:518:0	95fef25f	62nd King of Bourbon
-scenario_bt/db_bt.dat:520:0	62a7bb3e	Archduke of Meyglon, Head of the Principality of Guric
+scenario_bt/db_bt.dat:518:0	95fef25f	The 62nd King of Bourbon
+scenario_bt/db_bt.dat:520:0	62a7bb3e	Archduke of Meyglon - Head of the Principality of Guric
 scenario_bt/db_bt.dat:524:0	82e5c39a	Kingdom of Bourbon
 scenario_bt/db_bt.dat:526:0	55227222	There are corpses buried under the cherry trees. You can believe that――$
 scenario_bt/db_bt.dat:527:0	326e2fcb	In early April of Continental Year 1110, a great battle broke out. Of the clash between the two superpowers holding the northwest and the southwest of the continent, the histories record only that, like petals scattered by a storm at full bloom,$it claimed one of the highest death tolls in the continent's history...
@@ -122,12 +122,12 @@ scenario_bt/db_bt.dat:912:0	6d6b975c	Short-Range Carronade
 scenario_bt/db_bt.dat:1191:0	3e216a04	White Army Guard Dragoon Officer
 scenario_bt/db_bt.dat:1205:0	f036b590	White Army Guard Cuirassier Officer
 scenario_bt/db_bt.dat:1220:0	b56c71b1	White Army Guard Chasseur Officer
-scenario_bt/db_bt.dat:1237:0	4b48f7f5	18th Division HQ
-scenario_bt/db_bt.dat:1247:0	b0c1f345	35th Infantry Brigade
-scenario_bt/db_bt.dat:1262:0	c5042256	124th Infantry Regiment
-scenario_bt/db_bt.dat:1277:0	d5d846d8	24th Field Artillery Regiment
-scenario_bt/db_bt.dat:1292:0	3ba8ddb2	23rd Infantry Brigade
-scenario_bt/db_bt.dat:1307:0	f57914e1	24th Infantry Brigade
+scenario_bt/db_bt.dat:1237:0	4b48f7f5	The 18th Division HQ
+scenario_bt/db_bt.dat:1247:0	b0c1f345	The 35th Infantry Brigade
+scenario_bt/db_bt.dat:1262:0	c5042256	The 124th Infantry Regiment
+scenario_bt/db_bt.dat:1277:0	d5d846d8	The 24th Field Artillery Regiment
+scenario_bt/db_bt.dat:1292:0	3ba8ddb2	The 23rd Infantry Brigade
+scenario_bt/db_bt.dat:1307:0	f57914e1	The 24th Infantry Brigade
 scenario_bt/db_bt.dat:1322:0	291be347	Summon Imperial Infantry
 scenario_bt/db_bt.dat:1335:0	291be347	Summon Imperial Infantry
 scenario_bt/db_bt.dat:1348:0	291be347	Summon Imperial Infantry
@@ -157,8 +157,8 @@ scenario_bt/db_bt.dat:1672:0	d36fab83	Eclipse
 scenario_bt/db_bt.dat:1774:0	c8727e80	Garde du Roi Officer
 scenario_bt/db_bt.dat:2191:0	68ddc39b	Army Group Center
 scenario_bt/db_bt.dat:2199:0	f23d4c70	Army Group West
-scenario_bt/db_bt.dat:2207:0	4ae2c9c7	4th Air Fleet
-scenario_bt/db_bt.dat:2215:0	a6fd79e3	1st Air Fleet
+scenario_bt/db_bt.dat:2207:0	4ae2c9c7	The 4th Air Fleet
+scenario_bt/db_bt.dat:2215:0	a6fd79e3	The 1st Air Fleet
 scenario_bt/db_bt.dat:2223:0	0924f8dd	Armed Guard Army
 scenario_bt/db_bt.dat:2235:0	545dc0a4	Mjolnir
 scenario_bt/db_bt.dat:2246:0	8aee54a4	Jormungandr
@@ -225,10 +225,10 @@ scenario_bt/db_bt.dat:4249:0	0482a1fa	Crutz AG Engineering Dept.
 scenario_bt/db_bt.dat:4256:0	65262fa1	Chief of Staff, Eastern Army, Reconquest Army
 scenario_bt/db_bt.dat:4324:0	16616c91	Reconquest Army Officer
 scenario_bt/db_bt.dat:4349:0	16616c91	Reconquest Army Officer
-scenario_bt/db_bt.dat:4521:0	717d8472	11th Army Infantry Officer
-scenario_bt/db_bt.dat:4535:0	717d8472	11th Army Infantry Officer
-scenario_bt/db_bt.dat:4547:0	c1632907	11th Army Artillery Officer
-scenario_bt/db_bt.dat:4561:0	c1632907	11th Army Artillery Officer
+scenario_bt/db_bt.dat:4521:0	717d8472	Infantry Officer of the 11th Army
+scenario_bt/db_bt.dat:4535:0	717d8472	Infantry Officer of the 11th Army
+scenario_bt/db_bt.dat:4547:0	c1632907	Artillery Officer of the 11th Army
+scenario_bt/db_bt.dat:4561:0	c1632907	Artillery Officer of the 11th Army
 scenario_bt/db_bt.dat:4573:0	a65e6f8b	Front 11th Army （Trench Unit）
 scenario_bt/db_bt.dat:4584:0	a65e6f8b	Front 11th Army （Trench Unit）
 scenario_bt/db_bt.dat:4597:0	776de4be	Commander of the Licht Hugel Military District

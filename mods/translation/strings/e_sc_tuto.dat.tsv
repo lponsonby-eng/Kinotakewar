@@ -1,6 +1,6 @@
 # e_sc_tuto.dat - tutorial. Translated from the Japanese source.
 e_sc_tuto.dat:4:0	0dec0cc3	A scenario for learning the basic controls of this game.$Please select Easy mode to play.
-e_sc_tuto.dat:16:0	8e878113	Starting the tutorial.$Click the flashing icon on the left of the screen,$then press the OK button.
+e_sc_tuto.dat:16:0	8e878113	Starting the tutorial.$Click the flashing icon on the left of the screen$and then press the OK button.
 e_sc_tuto.dat:235:0	740a8614	The tutorial is a scenario for Easy difficulty only.
 e_sc_tuto.dat:236:0	d417d7f2	Please return to the title screen and select Easy.$(Press Esc to return to the title quickly.)
 e_sc_tuto.dat:241:0	98134760	The tutorial can only be played as a faction.

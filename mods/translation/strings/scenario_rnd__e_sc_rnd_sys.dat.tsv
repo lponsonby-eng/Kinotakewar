@@ -12,18 +12,18 @@ scenario_rnd/e_sc_rnd_sys.dat:240:0	b2658602	If adjacent placement is OFF, non-a
 scenario_rnd/e_sc_rnd_sys.dat:242:1	1a2285d8	Done
 scenario_rnd/e_sc_rnd_sys.dat:242:2	fcb9f766	Adjacent placement [&@rinsetuhaiti2&]
 scenario_rnd/e_sc_rnd_sys.dat:242:3	1d6e48c8	Number of nations [&rndmkunikz&]
-scenario_rnd/e_sc_rnd_sys.dat:242:4	385568fd	Starting talents (min) [&haiti_jinzaikz_min&]
-scenario_rnd/e_sc_rnd_sys.dat:242:5	7d755241	Starting talents (max) [&haiti_jinzaikz_max&]
+scenario_rnd/e_sc_rnd_sys.dat:242:4	385568fd	Starting talents （min） [&haiti_jinzaikz_min&]
+scenario_rnd/e_sc_rnd_sys.dat:242:5	7d755241	Starting talents （max） [&haiti_jinzaikz_max&]
 scenario_rnd/e_sc_rnd_sys.dat:242:6	dbb2d6b1	Include faceless talents [&@haiti_jinzai_k&]
 scenario_rnd/e_sc_rnd_sys.dat:245:0	af1d7ca5	Is that OK?
 scenario_rnd/e_sc_rnd_sys.dat:249:0	14048988	These are the current settings.$Select the item you want to change.
 scenario_rnd/e_sc_rnd_sys.dat:262:1	e6a937de	Set the number of nations [&rndmkunikz&]
 scenario_rnd/e_sc_rnd_sys.dat:262:2	2dec3703	Fixed value [&@rndmkunikz2&]
 scenario_rnd/e_sc_rnd_sys.dat:297:0	14048988	These are the current settings.$Select the item you want to change.
-scenario_rnd/e_sc_rnd_sys.dat:301:1	598d346f	Set starting talents (min) [&haiti_jinzaikz_min&]
+scenario_rnd/e_sc_rnd_sys.dat:301:1	598d346f	Set starting talents （min） [&haiti_jinzaikz_min&]
 scenario_rnd/e_sc_rnd_sys.dat:301:2	5a353741	Fixed value [&@haiti_jinzaikz_min2&]
 scenario_rnd/e_sc_rnd_sys.dat:337:0	14048988	These are the current settings.$Select the item you want to change.
-scenario_rnd/e_sc_rnd_sys.dat:341:1	48214a72	Set starting talents (max) [&haiti_jinzaikz_max&]
+scenario_rnd/e_sc_rnd_sys.dat:341:1	48214a72	Set starting talents （max） [&haiti_jinzaikz_max&]
 scenario_rnd/e_sc_rnd_sys.dat:341:2	83664d9f	Fixed value [&@haiti_jinzaikz_max2&]
 scenario_rnd/e_sc_rnd_sys.dat:377:0	14048988	These are the current settings.$Select the item you want to change.
 scenario_rnd/e_sc_rnd_sys.dat:400:0	629c3330	You can choose up to &haiti_jinzaikz_max& people.

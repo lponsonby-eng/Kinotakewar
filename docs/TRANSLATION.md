@@ -64,6 +64,15 @@ Style rules:
 * Keep `&var&` placeholders and `――` dashes. Use `...` for `……`.
 * Never add `;` (it ends multi-line values) or unbalanced parentheses. Never add commas inside
   `choice(...)` or `exit(...)`, where commas separate arguments.
+* Engine parsing rules learned from in-game load tests, all enforced by `tools.py check`:
+  - `name`, `head*`, `power_name` and `begin_text` values must not contain a comma. The engine
+    reads it as a list separator.
+  - A key value must not start with a number followed by text (`name = 1903 Flyer`). The engine
+    parses the number and then rejects the rest. Write "The 1903 Flyer" instead.
+  - `choice(...)`/`select(...)` text must not contain ASCII parentheses. Use full-width （）.
+    `msg`/`talk`/`dialog` accept balanced ones.
+* After a large batch, run a load test: build the mod, start it headless and wait for the title
+  screen. A script error shows a dialog naming the file and line.
 * Natural, in-character English. The game is a parody full of memes and puns, so keep the
   jokes and render them for an English reader rather than literally.
 

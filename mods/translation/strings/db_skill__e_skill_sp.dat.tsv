@@ -244,7 +244,7 @@ db_skill/e_skill_sp.dat:9360:0	12a27f97	$Karl does not fear death. Death fears K
 db_skill/e_skill_sp.dat:9362:0	cf60d6fc	Hnnnnnnnngh!!
 db_skill/e_skill_sp.dat:9363:0	3fdf1c84	NONE SHALL BAR$MY PATH...
 db_skill/e_skill_sp.dat:9650:0	699ee18a	$Throws a grenade that releases a cloud of smoke$on impact, blinding the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : 0%$・ Attribute : Bombardment$・ Range : 300 - 600 (Arc)$#【Additional effect】----$・ AoE (small radius)$・ (90%) chance of Blind$・ (20%) slowdown of user
-db_skill/e_skill_sp.dat:9746:0	dd73f3b4	1st Airborne Squad Drop
+db_skill/e_skill_sp.dat:9746:0	dd73f3b4	Drop the 1st Airborne Squad
 db_skill/e_skill_sp.dat:9748:0	0bf3f55b	$An assault on enemy territory by the airborne unit$known as the craziest of the elite M&M's.$$True to its nickname, "the 1st Lunatic Brigade",$it fights with unmatched cold-bloodedness.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : M & M's$・ Number of summonses : 20$#【Additional effect】----$・ (100%) slowdown of user
 db_skill/e_skill_sp.dat:9753:0	ce39449e	Don't worry about$the trip home, alright?
 db_skill/e_skill_sp.dat:9892:0	358b94d7	$Bombing with cluster bombs developed on Pringles' orders.$These devilish bombs reduce land, people and resources$alike to ashes.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 20%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 720$#【Additional effect】----$・ AoE (very large radius)$・ (100%) chance of Terror

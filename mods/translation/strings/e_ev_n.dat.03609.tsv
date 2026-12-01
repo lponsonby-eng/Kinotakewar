@@ -852,7 +852,7 @@ e_ev_n.dat:20602:0	8b6cdc49	Ufufufufufu!$I shall be waiting...!
 e_ev_n.dat:20644:0	116738bd	Walthers has obtained the molecular structure converter.
 e_ev_n.dat:20647:0	580bb5af	Walthers has learned$the skill "To Mega Therion"!
 e_ev_n.dat:20674:0	8e4aaae6	Event: Do Hard Workers Get the Short End of the Stick?
-e_ev_n.dat:20680:0	8cb11182	View the event?$(If not, it skips to the important choice)
+e_ev_n.dat:20680:0	8cb11182	View the event?$（If not, it skips to the important choice）
 e_ev_n.dat:20691:0	5dfad8ba	Regarding the Count of Decious's demand to hand over Sin Kujun...
 e_ev_n.dat:20692:1	f80a314a	Hand it over quietly
 e_ev_n.dat:20692:2	cdc45bd3	Flatly refuse

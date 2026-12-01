@@ -172,9 +172,9 @@ db_skill/e_skill_sup.dat:2124:0	d53d5326	Back Steppo
 db_skill/e_skill_sup.dat:2126:0	dd46fe52	$Closes in on the enemy in an instant, kaka!$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (200 pixels)$・ Range : 1 - 1000$#【Additional effect】----$・ 4 Second skill recharge$・ (+500%) Additional move
 db_skill/e_skill_sup.dat:2128:0	ad9d24c8	Oi?
 db_skill/e_skill_sup.dat:2129:0	ad9d24c8	Oi?
-db_skill/e_skill_sup.dat:2146:0	466e2ae0	3D Maneuver Accelerator (Approach)
+db_skill/e_skill_sup.dat:2146:0	466e2ae0	Three-Dimensional Maneuver Gear (Approach)
 db_skill/e_skill_sup.dat:2148:0	9f55548a	$Uses a waist-mounted device that fires anchors with jets$of compressed gas to wage high-speed combat in every direction.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (300 pixels)$・ Range : 164 - 600$#【Additional effect】----$・ 4 Second skill recharge$・ (+500%) Additional move
-db_skill/e_skill_sup.dat:2168:0	98329344	3D Maneuver Accelerator (Retreat)
+db_skill/e_skill_sup.dat:2168:0	98329344	Three-Dimensional Maneuver Gear (Retreat)
 db_skill/e_skill_sup.dat:2170:0	358aad05	$Uses a waist-mounted device that fires anchors with jets$of compressed gas to rapidly disengage from the enemy.$(Sometimes the retreat fails.)$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (400 pixels)$・ Range : 1 - 96$#【Additional effect】----$・ 6 Second skill recharge$・ (+500%) Additional move
 db_skill/e_skill_sup.dat:2176:0	6c188431	Fesesofenson!
 db_skill/e_skill_sup.dat:2195:0	e9753ef4	$Commonly known as the "B-Dash".$In an age when even turtles fly,$being a little too fast is to be expected.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Support teleportation (200 pixels)$・ Range : 1 - 1000$#【Additional effect】----$・ 6 Second skill recharge$・ (+500%) Additional move
