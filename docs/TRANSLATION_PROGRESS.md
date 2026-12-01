@@ -24,10 +24,10 @@ Resume or start a job by giving a subagent `docs/translation_agent_prompt.md` wi
 | 15 | e_ev_op.dat [931+931] | 0 / 931 | done |
 | 16 | e_ev_op.dat [1862+930] | 0 / 930 | done |
 | 17 | scenario_bt/db_bt.dat [0+1408] | 0 / 1408 | done |
-| 18 | db_class/e_class_art.dat [0+25] … (+17 files) | 0 / 1164 | in progress |
-| 19 | db_skill/e_skill_sp.dat [0+335] … (+8 files) | 0 / 1144 | in progress |
-| 20 | e_db_power.dat [0+116] … (+4 files) | 0 / 1011 | in progress |
-| 21 | e_ev_win.dat [0+493] … (+5 files) | 0 / 1171 | in progress |
-| 22 | scenario_rnd/e_ev_win_rsc.dat [0+343] … (+8 files) | 0 / 971 | in progress |
+| 18 | db_class/e_class_art.dat [0+25] … (+17 files) | 0 / 1164 | done |
+| 19 | db_skill/e_skill_sp.dat [0+335] … (+8 files) | 0 / 1144 | done |
+| 20 | e_db_power.dat [0+116] … (+4 files) | 0 / 1011 | done |
+| 21 | e_ev_win.dat [0+493] … (+5 files) | 0 / 1171 | done |
+| 22 | scenario_rnd/e_ev_win_rsc.dat [0+343] … (+8 files) | 0 / 971 | done |
 
-**Total (2026-12-01): 20,778 / 24,539 strings retranslated** (some of the rest are names deliberately kept). Still to do after jobs 18–22: a sweep over units left between job ranges, and a terminology pass that applies the pinned forms in `mods/translation/glossary_extra.tsv` to lines written before they were pinned. Everything not retranslated still gets the automatic punctuation pass.
+**Complete (2026-12-01): 22,287 / 24,539 strings retranslated from the Japanese.** The remainder were deliberately kept because the existing English was already fine, such as names and the random-event "Your choice improved world order" lines. A sweep (`strings/sweep.tsv`) covered units left between job ranges, and a terminology pass (`term_fixes.tsv`) unified names. The built game loads to the title screen with no script errors under Wine.
