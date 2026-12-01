@@ -23,7 +23,7 @@ sys_act/e_act_cards.dat:2057:0	7f7dee5e	Uses 3 Card EXP to receive$3 units of LV
 sys_act/e_act_cards.dat:2059:0	6442c738	Uses 3 Card EXP to receive$3 units of LV15 [Trobairitz].
 sys_act/e_act_cards.dat:2061:0	765b0bff	Uses 3 Card EXP to receive 20000 funds.
 sys_act/e_act_cards.dat:2063:0	bb1e74db	Uses 5 Card EXP to run Diplomatic Propaganda against one of$the 7 strongest enemy factions. Amity between that faction$and all other factions -30.
-sys_act/e_act_cards.dat:2065:0	2deed4fe	Uses 4 Card EXP to impose an Economic Blockade on one of$the 7 strongest enemy factions. Econ. of all its territories -200.$(Can be used repeatedly.)
+sys_act/e_act_cards.dat:2065:0	2deed4fe	Uses 4 Card EXP to impose an Economic Blockade on one of$the 7 strongest enemy factions.$Econ. of all its territories -200.$(Can be used repeatedly.)
 sys_act/e_act_cards.dat:2067:0	676cb29f	Uses 7 Card EXP: Move +20% for all melee infantry units.
 sys_act/e_act_cards.dat:2069:0	01eeb951	Uses 7 Card EXP: attack +10% for all gun units.
 sys_act/e_act_cards.dat:2071:0	6d31682c	Uses 7 Card EXP: HP +15% for all cavalry units.

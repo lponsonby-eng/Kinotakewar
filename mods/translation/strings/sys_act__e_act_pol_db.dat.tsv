@@ -56,7 +56,7 @@ sys_act/e_act_pol_db.dat:1090:0	800a3a18	Once every 3 turns, the Econ. of all yo
 sys_act/e_act_pol_db.dat:1092:0	c021ccec	Each turn, you receive a windfall of$(Revenue x 1.0 to 2.0, random).
 sys_act/e_act_pol_db.dat:1094:0	aa8f49d5	Once every 3 turns, the Econ. of all territories rises by$(total Loyalty of your faction's talents / 20). (Up to 150.)
 sys_act/e_act_pol_db.dat:1096:0	0bdd319b	Each turn, the Econ. of all territories not yours falls by 20.$You gain (affected territories x 300) in income,$and the Econ. of all your territories rises by 40.$Amity with other factions -20.
-sys_act/e_act_pol_db.dat:1098:0	0e338645	Plunder income is doubled.$Each turn, 3 regular units (not talents) of neighboring$factions defect to you at random.$(Always 3 units regardless of neighbors - boss factions excluded.)$$※ No effect if neighboring factions have few units.$※ Defecting leaders keep the doctrine skills$of their former faction.
+sys_act/e_act_pol_db.dat:1098:0	0e338645	Plunder income is doubled.$Each turn, 3 regular units (not talents) of neighboring$factions defect to you at random.$(Always 3 units, however many neighbors - bosses excluded.)$$※ No effect if neighboring factions have few units.$※ Defecting leaders keep the doctrine skills$of their former faction.
 sys_act/e_act_pol_db.dat:1100:0	7520bc69	Pour vast funds and national resources into developing$a technology that will decide the war.$Victory is assured 7 turns after this plan is launched.$(Do not choose Wait on the turn you launch this doctrine.)
 sys_act/e_act_pol_db.dat:51:0	5c611a4c	New Weapons Development
 sys_act/e_act_pol_db.dat:65:0	c7a78d33	Tabletop Exercises

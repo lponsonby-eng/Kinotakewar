@@ -1,0 +1,30 @@
+# db_skill/e_skill_inf.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_inf.dat:6:0	e6988ffc	$A war mace with a weighted head.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 150%$・ Attribute : Close_combat$・ Range : Contiguous$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:22:0	a7cb447b	Amazing War Hammer
+db_skill/e_skill_inf.dat:24:0	dd37c14e	$A war hammer with an even heavier head. So heavy and$hard to handle that only elites are allowed to use it.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 150%$・ Attribute : Close_combat$・ Range : Contiguous$・ Combo : 2$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:31:0	bb674b70	Amazing Trench Hammer (Storm Trooper Issue)
+db_skill/e_skill_inf.dat:33:0	8ac2256e	$A state-of-the-art hammer: on impact a powder cartridge$detonates, briefly multiplying the force of the blow.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 200%$・ Attribute : Close_combat$・ Range : Contiguous$・ Combo : 2$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:93:0	2fe7cd2e	Prototype Pile Blade (Melee)
+db_skill/e_skill_inf.dat:95:0	5ad74d22	$A gauntlet fitted with a prototype pile-driving mechanism.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 125% → Str * 50%$・ Attribute : Close_combat$・ Range : Contiguous$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:199:0	3f58c77f	Fairfax Pile Blade (Melee)
+db_skill/e_skill_inf.dat:201:0	494c9e9d	$A gauntlet fitted with an improved pile-driving mechanism.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 150% → Str * 50%$・ Attribute : Close_combat$・ Range : Contiguous$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:209:0	712cea18	Rajum Pile Blade (Melee)
+db_skill/e_skill_inf.dat:211:0	4dad26dc	$A cutting-edge gauntlet with a twin-stake pile driver.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 200% → Str * 50%$・ Attribute : Close_combat$・ Range : Contiguous$・ Combo : 2$#【Additional effect】----$・ Knock back (small)
+db_skill/e_skill_inf.dat:222:0	6a748571	Prototype Pile Blade (Charge)
+db_skill/e_skill_inf.dat:224:0	3b1965ee	$A gauntlet fitted with a prototype pile-driving mechanism.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 50% → Str * 200%$・ Attribute : Close_combat$・ Range : Contiguous (Must run up)$#【Additional effect】----$・ Penetration$・ (50%) chance of Terror$・ Knock back (large)$・ (+200%) Additional move
+db_skill/e_skill_inf.dat:337:0	64fba59e	Fairfax Pile Blade (Charge)
+db_skill/e_skill_inf.dat:339:0	3f8c7e4f	$A gauntlet fitted with an improved pile-driving mechanism.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 75% → Str * 200%$・ Attribute : Close_combat$・ Range : Contiguous (Must run up)$#【Additional effect】----$・ Penetration$・ (50%) chance of Terror$・ Knock back (large)$・ (+200%) Additional move
+db_skill/e_skill_inf.dat:348:0	993ffeae	Rajum Pile Blade (Charge)
+db_skill/e_skill_inf.dat:350:0	278ffe29	$A cutting-edge gauntlet with a twin-stake pile driver.$Powerful, with a slight piercing effect.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100% → Str * 200%$・ Attribute : Close_combat$・ Range : Contiguous (Must run up)$#【Additional effect】----$・ Penetration$・ (50%) chance of Terror$・ Knock back (large)$・ (+200%) Additional move
+db_skill/e_skill_inf.dat:360:0	7be2aac2	Candy Pike (Thrust)
+db_skill/e_skill_inf.dat:362:0	325f2457	$A pike with a curved hook projecting from its tip.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 90%$・ Attribute : Anti_cavalry$・ Range : 1 - 120$#【Additional effect】----$・ Knock back (medium)$・ (90%) slowdown of user
+db_skill/e_skill_inf.dat:387:0	c813e7d4	Candy Spear (Thrust)
+db_skill/e_skill_inf.dat:389:0	23b0e2e9	$A pike with a curved hook projecting from its tip.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 100%$・ Attribute : Anti_cavalry$・ Range : 1 - 120$#【Additional effect】----$・ Knock back (medium)$・ (90%) slowdown of user
+db_skill/e_skill_inf.dat:398:0	bfa6f23d	Candy Sarissa (Thrust)
+db_skill/e_skill_inf.dat:400:0	8cb850e6	$A pike with a curved hook projecting from its tip.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 110%$・ Attribute : Anti_cavalry$・ Range : 1 - 140$#【Additional effect】----$・ Knock back (medium)$・ (90%) slowdown of user
+db_skill/e_skill_inf.dat:467:0	bd38e116	Candy Pike (Hook)
+db_skill/e_skill_inf.dat:469:0	e48b7f57	$A pike with a curved hook projecting from its tip.$Instead of stabbing, it hooks the enemy and drags them in.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 20%$・ Attribute : Anti_cavalry$・ Range : 50 - 150$#【Additional effect】----$・ Dragging (medium)
+db_skill/e_skill_inf.dat:500:0	c8f5e331	Candy Spear (Hook)
+db_skill/e_skill_inf.dat:502:0	0abbeb35	$A pike with a curved hook projecting from its tip.$Instead of stabbing, it hooks the enemy and drags them in.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 30%$・ Attribute : Anti_cavalry$・ Range : 50 - 150$#【Additional effect】----$・ Dragging (medium)
+db_skill/e_skill_inf.dat:510:0	b13c0dae	Candy Sarissa (Hook)
+db_skill/e_skill_inf.dat:512:0	9264034b	$A pike with a curved hook projecting from its tip.$Instead of stabbing, it hooks the enemy and drags them in.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 40%$・ Attribute : Anti_cavalry$・ Range : 50 - 150$#【Additional effect】----$・ Dragging (medium)
