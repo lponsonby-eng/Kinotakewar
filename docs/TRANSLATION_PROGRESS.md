@@ -5,7 +5,7 @@ subagent-sized slice (`mods/translation/jobs.json`: file, start unit index, coun
 `mods/translation/strings/<file with / as __>[.<start, 5 digits>].tsv` (e_ev_op slice 0 uses `e_ev_op.tsv`).
 Resume or start a job by giving a subagent `docs/translation_agent_prompt.md` with its {ASSIGNMENT} filled in (file, START, COUNT, output file). Re-running is safe: `tools.py batch FILE START COUNT` skips units already done (marked `*`).
 
-| job | slices | done / units | status |
+| job | slices | done / units (snapshot 2026-11-30; run `tools.py todo` for live counts) | status |
 |---|---|---|---|
 | 1 | db_skill/e_skill_ls.dat [0+921] | 385 / 921 | done |
 | 2 | db_unit/e_db_unit_n.dat [0+1307] | 762 / 1307 | done |
