@@ -7,27 +7,27 @@ Resume or start a job by giving a subagent `docs/translation_agent_prompt.md` wi
 
 | job | slices | done / units | status |
 |---|---|---|---|
-| 1 | db_skill/e_skill_ls.dat [0+921] | 385 / 921 | in progress |
-| 2 | db_unit/e_db_unit_n.dat [0+1307] | 762 / 1307 | in progress |
-| 3 | db_unit/unit_detail.dat [0+1520] | 465 / 1520 | in progress |
-| 4 | e_db_spot_detail.dat [0+948] | 397 / 948 | in progress |
-| 5 | e_ev_bt.dat [0+734] | 640 / 734 | in progress |
-| 6 | e_ev_ed.dat [0+1068] | 540 / 1068 | in progress |
-| 7 | e_ev_ed.dat [1068+1068] | 419 / 1068 | in progress |
-| 8 | e_ev_ed.dat [2136+1067] | 645 / 1067 | in progress |
-| 9 | e_ev_n.dat [0+1203] | 599 / 1203 | in progress |
-| 10 | e_ev_n.dat [1203+1203] | 540 / 1203 | in progress |
-| 11 | e_ev_n.dat [2406+1203] | 650 / 1203 | in progress |
-| 12 | e_ev_n.dat [3609+1203] | 0 / 1203 | not started |
-| 13 | e_ev_n.dat [4812+1203] | 0 / 1203 | not started |
-| 14 | e_ev_op.dat [0+931] | 46 / 931 | in progress |
-| 15 | e_ev_op.dat [931+931] | 0 / 931 | not started |
-| 16 | e_ev_op.dat [1862+930] | 0 / 930 | not started |
-| 17 | scenario_bt/db_bt.dat [0+1408] | 0 / 1408 | not started |
-| 18 | db_class/e_class_art.dat [0+25] … (+17 files) | 0 / 1164 | not started |
-| 19 | db_skill/e_skill_sp.dat [0+335] … (+8 files) | 0 / 1144 | not started |
-| 20 | e_db_power.dat [0+116] … (+4 files) | 0 / 1011 | not started |
-| 21 | e_ev_win.dat [0+493] … (+5 files) | 0 / 1171 | not started |
-| 22 | scenario_rnd/e_ev_win_rsc.dat [0+343] … (+8 files) | 0 / 971 | not started |
+| 1 | db_skill/e_skill_ls.dat [0+921] | 385 / 921 | done |
+| 2 | db_unit/e_db_unit_n.dat [0+1307] | 762 / 1307 | done |
+| 3 | db_unit/unit_detail.dat [0+1520] | 465 / 1520 | done |
+| 4 | e_db_spot_detail.dat [0+948] | 397 / 948 | done |
+| 5 | e_ev_bt.dat [0+734] | 640 / 734 | done |
+| 6 | e_ev_ed.dat [0+1068] | 540 / 1068 | done |
+| 7 | e_ev_ed.dat [1068+1068] | 419 / 1068 | done |
+| 8 | e_ev_ed.dat [2136+1067] | 645 / 1067 | done |
+| 9 | e_ev_n.dat [0+1203] | 599 / 1203 | done |
+| 10 | e_ev_n.dat [1203+1203] | 540 / 1203 | done |
+| 11 | e_ev_n.dat [2406+1203] | 650 / 1203 | done |
+| 12 | e_ev_n.dat [3609+1203] | 0 / 1203 | done |
+| 13 | e_ev_n.dat [4812+1203] | 0 / 1203 | done |
+| 14 | e_ev_op.dat [0+931] | 46 / 931 | done |
+| 15 | e_ev_op.dat [931+931] | 0 / 931 | done |
+| 16 | e_ev_op.dat [1862+930] | 0 / 930 | done |
+| 17 | scenario_bt/db_bt.dat [0+1408] | 0 / 1408 | done |
+| 18 | db_class/e_class_art.dat [0+25] … (+17 files) | 0 / 1164 | in progress |
+| 19 | db_skill/e_skill_sp.dat [0+335] … (+8 files) | 0 / 1144 | in progress |
+| 20 | e_db_power.dat [0+116] … (+4 files) | 0 / 1011 | in progress |
+| 21 | e_ev_win.dat [0+493] … (+5 files) | 0 / 1171 | in progress |
+| 22 | scenario_rnd/e_ev_win_rsc.dat [0+343] … (+8 files) | 0 / 971 | in progress |
 
-**Total: 6088 / 24309 strings retranslated.** Everything not yet retranslated still gets the automatic punctuation pass.
+**Total (2026-12-01): 20,778 / 24,539 strings retranslated** (some of the rest are names deliberately kept). Still to do after jobs 18–22: a sweep over units left between job ranges, and a terminology pass that applies the pinned forms in `mods/translation/glossary_extra.tsv` to lines written before they were pinned. Everything not retranslated still gets the automatic punctuation pass.
