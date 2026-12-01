@@ -1,2 +1,21 @@
 # e_db_attribute.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+e_db_attribute.dat:35:0	d834d69d	Marsh*102
+e_db_attribute.dat:49:0	62becc50	Barrage (Dourill Grenadier)
 e_db_attribute.dat:53:0	91892839	Gaia is whispering to me$to smash even more! SOOOI!!
+e_db_attribute.dat:81:0	34f542fb	Slow in mountains, forests, marshes and at sea.$Fast : Grass (+1)$Slow : Mountain, Forest, Marsh (-2), Sea (-3)
+e_db_attribute.dat:87:0	09132568	Sure-Footed
+e_db_attribute.dat:88:0	ce08477d	Fast in forests, grassland, mountains and wasteland.$Fast : Grass, Forest, Mountain, Moorland (+2)$Slow : Marsh, Sea (-2)
+e_db_attribute.dat:95:0	52c64976	Fast in mountains, forests and marshes. Only slowed at sea.$Fast : Forest, Mountain, Marsh (+2)$Slow : Sea (-1)
+e_db_attribute.dat:102:0	38d9e473	Moves fast everywhere except mountains.$Fast : Grass, Forest, Moorland, Sand, Marsh, Snow, Sea (+2)
+e_db_attribute.dat:109:0	4b2bf5ad	Very fast on grassland, slow on most other terrain.$Fast : Grass (+5)$Slow : Forest, Mountain, Sand, Moorland, Marsh, Snow (-2)$Sea (-4)
+e_db_attribute.dat:115:0	e5f775ca	Fast in deserts. Slow at sea, in forests and mountains.$Fast : Sand (+5)$Grass, Moorland, Marsh (+2)$Slow : Forest, Mountain (-2)$Sea (-3)
+e_db_attribute.dat:123:0	c5fd7b6d	Fast at sea. Slow in forests and mountains.$Fast : Sea (+2)$Slow : Forest, Mountain (-2)
+e_db_attribute.dat:130:0	d8ed1342	Fast in mountains, wasteland and forests. Slow at sea.$Fast : Mountain (+5), Moorland (+3)$Forest (+2), Sand (+1)$Slow : Marsh (-2), Sea (-3)
+e_db_attribute.dat:137:0	39f04e79	Fast in forests. Slow at sea, in mountains and marshes.$Fast : Forest (+5), Grass (+2)$Slow : Sea (-3), Mountain, Marsh (-2)
+e_db_attribute.dat:144:0	b8c1ae15	Fast at sea, in wasteland and forests. Slow in deserts.$Fast : Forest, Moorland, Sea (+2)$Slow : Sand (-2)
+e_db_attribute.dat:151:0	7693e0a9	Fast in snowfields. Slow in mountains.$Fast : Snow (+5)$Grass, Moorland (+2)$Sea, Marsh (+1)$Slow : Mountain (-2)
+e_db_attribute.dat:158:0	00309505	Fast in mountains, wasteland, deserts and forests. Slow at sea and in marshes.$Fast : Forest, Mountain, Moorland, Sand (+2)$Slow : Marsh (-2), Sea (-3)
+e_db_attribute.dat:166:0	149398e1	Hauled by sheer manpower anywhere but on water.
+e_db_attribute.dat:172:0	970e190b	March of the Dead
+e_db_attribute.dat:174:0	3da919b1	None can halt the march of the dead.$Fast : All terrain (+2)
+e_db_attribute.dat:182:0	2aa792c7	Any who bar the god's path shall be burned by flame.$Fast : All terrain (+2)

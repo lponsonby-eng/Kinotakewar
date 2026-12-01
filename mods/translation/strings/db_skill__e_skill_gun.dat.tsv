@@ -40,3 +40,86 @@ db_skill/e_skill_gun.dat:313:0	aee120f1	Now's the time to blow the ammo budget, 
 db_skill/e_skill_gun.dat:314:0	aee120f1	Now's the time to blow the ammo budget, hm?$No need to keep the receipts.
 db_skill/e_skill_gun.dat:315:0	81ff4657	Take aim... nah, forget aiming!$Just spray 'em!
 db_skill/e_skill_gun.dat:316:0	81ff4657	Take aim... nah, forget aiming!$Just spray 'em!
+db_skill/e_skill_gun.dat:317:0	81ff4657	Take aim... nah, forget aiming!$Just spray 'em!
+db_skill/e_skill_gun.dat:318:0	b3ec3e4e	We'll cover our allies with a barrage.
+db_skill/e_skill_gun.dat:319:0	b3ec3e4e	We'll cover our allies with a barrage.
+db_skill/e_skill_gun.dat:320:0	b3ec3e4e	We'll cover our allies with a barrage.
+db_skill/e_skill_gun.dat:321:0	762d54b9	Empty every last round...!$ONGAAAAAAH!!!
+db_skill/e_skill_gun.dat:322:0	762d54b9	Empty every last round...!$ONGAAAAAAH!!!
+db_skill/e_skill_gun.dat:323:0	762d54b9	Empty every last round...!$ONGAAAAAAH!!!
+db_skill/e_skill_gun.dat:324:0	762d54b9	Empty every last round...!$ONGAAAAAAH!!!
+db_skill/e_skill_gun.dat:325:0	35d909d5	Just fire off whatever for now.$Don't bother aiming.
+db_skill/e_skill_gun.dat:326:0	35d909d5	Just fire off whatever for now.$Don't bother aiming.
+db_skill/e_skill_gun.dat:327:0	35d909d5	Just fire off whatever for now.$Don't bother aiming.
+db_skill/e_skill_gun.dat:354:0	39c1599b	$A light, old-fashioned rifle with a quirky stock.$Its range is short, but its shots never lose power.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 75%$・ Attribute : Shooting$・ Range : 100 - 600$・ Decay distance : None$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:400:0	346a288f	$An old-fashioned rifle firing oddly shaped conical rounds.$Its range is short, but its shots never lose power.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Shooting$・ Range : 100 - 630$・ Decay distance : None$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:419:0	05aacd86	$A whaling gun firing self-forging slugs, a technology$leaked from the Alfort Alliance. It was never meant$for use on people. Short range, but no loss of power.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85%$・ Attribute : Shooting$・ Range : 100 - 650$・ Decay distance : None$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ No slowdown of user
+db_skill/e_skill_gun.dat:447:0	9cc1d118	$A five-barrel volley gun made by gunsmith Guncore.$It fires in a fan to the front, but kicks hard$and burns through ammo about five times faster.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85%$・ Attribute : Shooting$・ Range : 100 - 650 (fan-shaped)$・ Decay distance : None$・ Combo : 5$#【Additional effect】----$・ Cannot be used at close range$・ AoE (small radius)$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:482:0	ea57515f	$A gun made by gunsmith Guncore, fitted with a big$barbed harpoon tied to the barrel by a wire. Fairly$lethal, and it hooks enemies and reels them in.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 65%$・ Attribute : Shooting$・ Range : 64 - 750$・ Decay distance : None$#【Additional effect】----$・ 1 Second skill recharge$・ Cannot be used at close range$・ Dragging (large)$・ No slowdown of user
+db_skill/e_skill_gun.dat:533:0	459328b4	Barrage (Buccaneer)
+db_skill/e_skill_gun.dat:535:0	321f5d9a	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 700$・ Decay distance : None$・ Combo : 24$#【Additional effect】----$・ (50%) chance of Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:537:0	29a6c4e5	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:538:0	84c39553	Give 'em a present of lead!
+db_skill/e_skill_gun.dat:539:0	84c39553	Give 'em a present of lead!
+db_skill/e_skill_gun.dat:540:0	84c39553	Give 'em a present of lead!
+db_skill/e_skill_gun.dat:541:0	58aba186	Go on, give them a good scare.
+db_skill/e_skill_gun.dat:542:0	58aba186	Go on, give them a good scare.
+db_skill/e_skill_gun.dat:543:0	58aba186	Go on, give them a good scare.
+db_skill/e_skill_gun.dat:544:0	6ff50d19	Let's give them some lovely new air holes.
+db_skill/e_skill_gun.dat:545:0	6ff50d19	Let's give them some lovely new air holes.
+db_skill/e_skill_gun.dat:546:0	6ff50d19	Let's give them some lovely new air holes.
+db_skill/e_skill_gun.dat:547:0	c36442d1	Suppressing fire, de geso!
+db_skill/e_skill_gun.dat:548:0	c36442d1	Suppressing fire, de geso!
+db_skill/e_skill_gun.dat:549:0	c36442d1	Suppressing fire, de geso!
+db_skill/e_skill_gun.dat:577:0	18549611	$A cheap, mass-market short rifle made in the east.$Its rounds sometimes burst, dealing about 1.5x damage.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85% → (Str + Dex) * 125% (burst)$・ Attribute : Shooting → Anti_walls (burst)$・ Range : 100 - 650$・ Decay distance : 350$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:857:0	3ea840e3	$A greatly improved version of the crude eastern short rifle.$Its rounds sometimes burst, dealing about 1.5x damage.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85% → (Str + Dex) * 125% (burst)$・ Attribute : Shooting → Anti_walls (burst)$・ Range : 100 - 650$・ Decay distance : 350$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:867:0	82c7a340	Dumdum Goblin Rifle
+db_skill/e_skill_gun.dat:869:0	a1e2af3b	$A rifle designed for the special "Dumdum-Pon" bursting round.$Its rounds sometimes burst, dealing about 1.5x damage.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85% → (Str + Dex) * 125% (burst)$・ Attribute : Shooting → Anti_walls (burst)$・ Range : 100 - 650$・ Decay distance : 350$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:879:0	665b41bf	Barrage (Ko-Oni)
+db_skill/e_skill_gun.dat:881:0	60ea1959	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 700$・ Decay distance : 450$・ Combo : 24$#【Additional effect】----$・ (50%) chance of Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:883:0	29a6c4e5	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:884:0	c27d709a	Go ahead an' shoot anythin' that moves!!
+db_skill/e_skill_gun.dat:885:0	c27d709a	Go ahead an' shoot anythin' that moves!!
+db_skill/e_skill_gun.dat:886:0	f31dd943	Scatter all who stand in our way!
+db_skill/e_skill_gun.dat:887:0	f31dd943	Scatter all who stand in our way!
+db_skill/e_skill_gun.dat:888:0	dbc0471b	Commencing barrage.$Open fire.
+db_skill/e_skill_gun.dat:889:0	dbc0471b	Commencing barrage.$Open fire.
+db_skill/e_skill_gun.dat:890:0	dbc0471b	Commencing barrage.$Open fire.
+db_skill/e_skill_gun.dat:891:0	dbc0471b	Commencing barrage.$Open fire.
+db_skill/e_skill_gun.dat:892:0	dbc0471b	Commencing barrage.$Open fire.
+db_skill/e_skill_gun.dat:960:0	8efb9836	Crude Long Musket
+db_skill/e_skill_gun.dat:962:0	1d262d18	$A slapdash gun - basically an iron pipe with a token$firing mechanism bolted on.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 65%$・ Attribute : Shooting$・ Range : 100 - 550$・ Decay distance : 400$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1004:0	cf3b339f	Sten Long Rifle
+db_skill/e_skill_gun.dat:1006:0	2690a151	$A notorious gun, cost-cut to the bone to make up for$a lack of industry. It fully earned its shameful$nickname, "the stinking drainpipe."$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 75%$・ Attribute : Shooting$・ Range : 100 - 550$・ Decay distance : 400$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1019:0	1b283023	$A fully home-grown rifle, now being made in small numbers$in the Republic of Rizca. Its special lever action$gives it a fairly high rate of fire.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85%$・ Attribute : Shooting$・ Range : 100 - 620$・ Decay distance : 450$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1036:0	26f9a752	Barrage (Refugee)
+db_skill/e_skill_gun.dat:1038:0	60ea1959	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 700$・ Decay distance : 450$・ Combo : 24$#【Additional effect】----$・ (50%) chance of Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1040:0	29a6c4e5	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:1041:0	cbe40a16	Guhuhu...$Shower the prey with a rain of bullets.
+db_skill/e_skill_gun.dat:1042:0	cbe40a16	Guhuhu...$Shower the prey with a rain of bullets.
+db_skill/e_skill_gun.dat:1043:0	e43ad0f0	Aah, dammit!$Don't let them get close!
+db_skill/e_skill_gun.dat:1044:0	e43ad0f0	Aah, dammit!$Don't let them get close!
+db_skill/e_skill_gun.dat:1045:0	e43ad0f0	Aah, dammit!$Don't let them get close!
+db_skill/e_skill_gun.dat:1072:0	6cf03f22	$A muzzle-loading cavalry carbine with a sawn-down barrel.$Its specially shaped Nopp-Top steel-core rounds$are especially effective against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 110%$・ Attribute : Anti_cavalry$・ Range : 150 - 500$・ Decay distance : 300$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1116:0	340b15e5	$A lever-action cavalry carbine.$Its specially shaped Nopp-Top steel-core rounds$are especially effective against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 130%$・ Attribute : Anti_cavalry$・ Range : 150 - 520$・ Decay distance : 310$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1134:0	b7b07690	$A new bolt-action cavalry carbine.$Its specially shaped Nopp-Top steel-core rounds are$especially effective against cavalry. It loses little$power over distance and is highly accurate.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 150%$・ Attribute : Anti_cavalry$・ Range : 150 - 540$・ Decay distance : 320$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1152:0	3d6ffacc	$A huge emplaced machine gun.$Excels at sustained fire and suppression.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Anti_cavalry$・ Range : 150 - 700$・ Decay distance : 400$・ Combo : 8$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1169:0	d7f96221	$A syringe-shaped pistol that fires toxic drugs.$It may poison and paralyze the target.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Mag + Dex) * 80%$・ Attribute : Shooting$・ Range : 100 - 430$・ Decay distance : 350$#【Additional effect】----$・ Cannot be used at close range$・ (50%) chance of Poison, Paralyze$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1235:0	dc9db9f8	$A sidearm issued to mountain troops. Its .41-caliber$Amanita rounds hit hard and are especially effective$against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 90%$・ Attribute : Anti_cavalry$・ Range : 200 - 310$#【Additional effect】----$・ Cannot be used at close range$・ (10%) slowdown of user
+db_skill/e_skill_gun.dat:1276:0	90a11a37	$A sidearm carried by assault troops. Its .45-caliber$Henonis rounds hit hard and are especially effective$against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 95%$・ Attribute : Anti_cavalry$・ Range : 200 - 300$#【Additional effect】----$・ Cannot be used at close range$・ (10%) slowdown of user
+db_skill/e_skill_gun.dat:1301:0	80d43794	$A break-action pistol guards carry for self-defense.$Its .41-caliber Drop rounds hit hard and are especially$effective against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 90%$・ Attribute : Anti_cavalry$・ Range : 200 - 300$・ Combo : 2$#【Additional effect】----$・ Cannot be used at close range$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1332:0	025b0db7	Imported Mauder P96
+db_skill/e_skill_gun.dat:1334:0	d4286e0d	$An imported pistol with a distinctive "broomhandle" grip.$Its 7.63mm Digestive rounds are especially effective$against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Anti_cavalry$・ Range : 1 - 400$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1362:0	84392f73	Eastern Automatic Pistol (Compact)
+db_skill/e_skill_gun.dat:1364:0	492ead6f	$A silenced pistol used by the Empire's secret police.$Especially effective against cavalry, with a chance$to kill the target outright.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Anti_cavalry$・ Range : 50 - 250$・ Decay distance : 180$#【Additional effect】----$・ (5%) chance of Death$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1399:0	0ec7cceb	Portable Zip Gun
+db_skill/e_skill_gun.dat:1401:0	f5374c91	$A crude gun the Association has begun mass-producing.$Short-ranged and unstable, but its Umakuchi soft-point$rounds hit hard and are especially effective against cavalry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 105%$・ Attribute : Anti_cavalry$・ Range : 100 - 450$・ Decay distance : 240$#【Additional effect】----$・ (70%) chance of Poison$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1435:0	772d2110	Prototype-Round Pistol
+db_skill/e_skill_gun.dat:1437:0	bf11025c	$A prototype gun the Empire funnels to the Territories.$Its bullets use materials harmful to everything nearby.$Especially effective against cavalry, but it will very$likely poison the user.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 115%$・ Attribute : Anti_cavalry$・ Range : 50 - 270$・ Decay distance : 180$#【Additional effect】----$・ (80%) chance of Poison (Oneself)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1491:0	e73e5231	Twin Revolvers
+db_skill/e_skill_gun.dat:1493:0	caed3107	$Suppresses the enemy with a pistol in each hand.$Especially effective against cavalry, with a chance$to paralyze the target.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Anti_cavalry$・ Range : 50 - 220$・ Combo : 2$#【Additional effect】----$・ (30%) chance of Paralyze$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1523:0	841f6ed6	$The gunslinger's friend: a single-action revolver.$It fires sharply pointed .45 YP rounds.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Anti_cavalry$・ Range : 50 - 350$・ Combo : 2$#【Additional effect】----$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1547:0	14223cf2	Self-Defense Pistol
+db_skill/e_skill_gun.dat:1549:0	950ab814	$A pistol issued to every citizen for self-defense.$Note: in our nation, civilians are forbidden$to be taken prisoner.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 200%$・ Attribute : Anti_cavalry$・ Range : 64 - 350$#【Additional effect】----$・ Cannot be used at close range$・ (20%) chance of Death$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:1583:0	a85dbf1d	Almond-Minie Rifle
+db_skill/e_skill_gun.dat:1585:0	84216f1c	$A rifle with special rifling for long-range sniping.$Though it's gunfire, it has the Bombardment attribute$and is especially effective against heavy infantry.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 130%$・ Attribute : Bombardment$・ Range : 300 - 730$#【Additional effect】----$・ Knock back (small)$・ (60%) slowdown of user
