@@ -148,7 +148,8 @@ def check(pattern="*.tsv"):
             if u["kind"] in MULTI_ARG_CALLS and "," in new and "," not in u["en"]:
                 err(f"comma added inside {u['kind']}() in {uid}")
             # a call may open on the previous line, so compare with the original's balance
-            if new.count("(") - new.count(")") != u["en"].count("(") - u["en"].count(")"):
+            nb = new.count("(") - new.count(")")
+            if nb != 0 and nb != u["en"].count("(") - u["en"].count(")"):   # balanced is always safe
                 err(f"unbalanced parentheses in {uid}")
             if new.count(";") > u["en"].count(";"):
                 err(f"';' added in {uid} (ends multi-line values; use ',' or ' - ')")

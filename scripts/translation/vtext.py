@@ -80,6 +80,11 @@ def units_of_line(line):
     if not code.strip():
         return ("", [])
     m = CALL.match(code)
+    if not m:
+        # first line of a text call that continues on later lines: talk(spk, text...$
+        m2 = re.match(r"^(\s*)(talk|msg|dialog|select|chat|choiceTitle)\s*\((.*?)(\s*)$", code)
+        if m2 and m2.group(3):
+            m = m2
     if m and m.group(2) in TEXT_CALLS:
         name = m.group(2)
         a0, a1 = m.start(3), m.end(3)
