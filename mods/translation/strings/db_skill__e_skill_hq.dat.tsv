@@ -1,0 +1,27 @@
+# db_skill/e_skill_hq.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_hq.dat:6:0	1aec6bfe	$Puts the HQ on standby. It does nothing at all.$To set it in motion, right-click this skill.$#―――――――――――――――――――――$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:18:0	62dc00d4	Organizational Efficiency
+db_skill/e_skill_hq.dat:27:0	1ae2af07	$Briefs everyone on the operation to prepare for the next move.$#―――――――――――――――――――――$#【Ability】----$・ Power : 1500 (fixed)$・ Attribute : Restoration MP$・ Range : Oneself$#【Additional effect】----$・ 3 Second skill recharge
+db_skill/e_skill_hq.dat:59:0	546b7c60	Summon HQ Guards
+db_skill/e_skill_hq.dat:61:0	e96df062	$Summons a garrison that guards the area around the HQ.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : Random HQ defense unit$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:94:0	b709238c	Summon HQ Medics
+db_skill/e_skill_hq.dat:96:0	c0f5e0c2	$Summons a medical unit that serves around the HQ.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Army Surgeon (HQ)]$・ Number of summonses : 4$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:115:0	ecfccf0c	$Lays down an artillery barrage. It hits a wide area,$but does little damage to enemies ready for battle.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 20%$・ Attribute : Bombardment$・ Range : 1 - 4000$・ Combo : 16$#【Additional effect】----$・ AoE (medium radius)$・ (90%) chance of Silence
+db_skill/e_skill_hq.dat:144:0	e3bfd391	Strategic Rocket Barrage (HQ)
+db_skill/e_skill_hq.dat:146:0	9ab10456	$Lays down a rocket barrage, bringing heavy destruction$to a small area.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 90%$・ Attribute : Bombardment$・ Range : 1 - 4000$・ Combo : 30$#【Additional effect】----$・ AoE (small radius)$・ (50%) chance of Confusion
+db_skill/e_skill_hq.dat:189:0	14735643	Total Air Supremacy
+db_skill/e_skill_hq.dat:191:0	81a9a7a7	$Strafes the enemy with fighter aircraft.$Its range is effectively unlimited.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Shooting$・ Range : 1 - 9000$・ Combo : 20$#【Additional effect】----$・ AoE (small radius)
+db_skill/e_skill_hq.dat:228:0	6b7f46e5	$Carries out strategic bombing with aircraft.$Its range is effectively unlimited.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 55%$・ Attribute : Bombardment$・ Range : 1 - 9000$・ Combo : 10$#【Additional effect】----$・ AoE (large radius)$・ Delayed impact
+db_skill/e_skill_hq.dat:265:0	43c5bdaf	$Cures all status ailments of a single ally.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Recovery status ailment$・ Range : 1 - 9000
+db_skill/e_skill_hq.dat:278:0	b3b45e1a	$Restores a single ally's HP.$#※ Total HP restorable per battle is limited by class.$#―――――――――――――――――――――$#【Ability】----$・ Power : Mag * 200%$・ Attribute : Restoration HP$・ Range : 1 - 9000
+db_skill/e_skill_hq.dat:290:0	636f353b	Summon Reserve Officer (Infantry)
+db_skill/e_skill_hq.dat:292:0	3a721286	$Summons a reserve infantry officer.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Reserve Officer (Infantry)]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:315:0	b26ecbd1	Summon Reserve Officer (Cavalry)
+db_skill/e_skill_hq.dat:317:0	12e9f91a	$Summons a reserve cavalry officer.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Reserve Officer (Cavalry)]$・ Number of summonses : 1$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:330:0	458910ec	[Reserve Officer (Infantry)]
+db_skill/e_skill_hq.dat:340:0	21dc0d08	[Reserve Officer (Cavalry)]
+db_skill/e_skill_hq.dat:351:0	7816f9ff	Summon Reserves (Infantry)
+db_skill/e_skill_hq.dat:353:0	426c4890	$Summons reserve infantry. Being reservists, they're$a little less drilled than regulars.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Cacadores (the reserve)] or [Ko-Oni Captain (the reserve)]$・ Number of summonses : 4$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:387:0	2b2d4199	Summon Reserves (Cavalry)
+db_skill/e_skill_hq.dat:389:0	5273a59f	$Summons reserve cavalry. Being reservists, they're$a little less drilled than regulars.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Grand Knight (the reserve)] or [Hussar (the reserve)]$・ Number of summonses : 4$#【Additional effect】----$・ (100%) slowdown of user
+db_skill/e_skill_hq.dat:429:0	70882e43	$Fires a deadly super-heavy shell, made$for storming mountain fortresses.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 250%$・ Attribute : Bombardment$・ Range : 100 - 4500$#【Additional effect】----$・ AoE (large radius)

@@ -1,0 +1,45 @@
+# e_sc1.dat - scenario intro S1. Translated from the Japanese source.
+e_sc1.dat:4:0	5cf9d467	About a hundred years ago―――$A conflict sparked by the ethnic split between the Hawnmers$and the Dourills, two major peoples of the central continent,$made those who had long simply been "subjects of the$Bourbon dynasty" keenly aware of the smallest differences$from their neighbors - skin, hair color, local customs.
+e_sc1.dat:5:0	dfaaa565	$From this arose the ideology of a new age:$"ethnic self-determination, separation and independence."$$The old order of royal authority, long taken for granted,$could no longer unite a people who now saw their differences.$Wave after wave of independence movements brought the$united Bourbon kingdom to a de facto end, and a long$era of ethnic conflict began...
+e_sc1.dat:7:0	7f759dde	$$$―――And now.$A century on, this feverish ideology had hardly changed.$If anything, it had grown more virulent and more severe.$The former subjects stood apart as separate peoples,$amid a tangle of ethnic feeling and self-interest.$One people rose and ruled over others, another was$annexed and wiped out... and then independence movements$split the peoples apart all over again.$That barren cycle repeated itself at a dizzying pace.$$
+e_sc1.dat:9:0	dd6a1383	Driven into the continent's northwest by rebellions and$independence movements, the old Bourbon dynasty$was a mere shadow of its former glory.$
+e_sc1.dat:10:0	110e8e49	The Hawnmers and the Dourills kept clashing in arms,$yet neither could land a decisive blow,$and the dead kept piling up as the years went by.$
+e_sc1.dat:11:0	98f89d34	The other peoples fared much the same.$
+e_sc1.dat:12:0	ff083b1f	Amid constant death and bloodshed, still skirmishing,$they had begun to find a strange sense of normality with$their neighbors - a "tolerance born of resignation"―――$$
+e_sc1.dat:13:0	a447fe62	And then it happened.$
+e_sc1.dat:14:0	1a39af7e	The Toheart Empire, a rising military power in the east,$proposed a program to return the exiles of the former$Sugi-nouko district to their homeland.$
+e_sc1.dat:15:0	9596e486	In the name of humanitarian aid for a new autonomous zone,$it called on all nations to give up their claims to the$central continent, then invaded the lands around it$under the pretext of protecting the people there.$
+e_sc1.dat:16:0	6da05d01	At the same time, the King of the Kingdom of Bourbon$died suddenly, and with the throne left empty,$disgruntled nobles rose in revolt...$$
+e_sc1.dat:17:0	ff6d8a96	All this stirred up the passions of many peoples - more$than enough fire to set off a damp powder keg, and all$too fitting a fanfare to open a "theater of death"$that would engulf the entire continent.$$Because―――$in the end, that "tolerance" had only ever been a fiction.$Every people had simply been searching for$a "just reason and an excuse" to be angry.
+e_sc1.dat:37:0	b182b3c9	Choose the character or faction you will play.
+e_sc1.dat:206:0	de943710	Turning on Canon Mode fixes the enemies' strategies and$the Doctrines they adopt. This has no effect on the player.$(If turned off, all events are omitted.)
+e_sc1.dat:207:0	11cfde5a	Turn on Canon Mode?
+e_sc1.dat:214:0	609fb271	Doctrines and Cards are recommended ON,$but turning them OFF makes the game run lighter.$(Scientific Victory is removed from the victory conditions.)
+e_sc1.dat:215:0	78a4f9dc	Turn on Doctrines and Cards?
+e_sc1.dat:227:0	fb15fd31	On higher difficulties, enemies can hire HQ units.$(Turning this OFF effectively weakens the great powers.)
+e_sc1.dat:228:0	250aa4a9	Allow enemies to hire HQ units?
+e_sc1.dat:236:0	dbe7c1d6	Turns on random events during play.$(If OFF, random events and Doctrine events will not occur.)
+e_sc1.dat:238:0	d47296df	Turn on Random Events?
+e_sc1.dat:1077:0	305948cb	Victory! Plundering here would cover$the pay for our officers and troops!
+e_sc1.dat:1109:0	22748bfd	A new Doctrine is now available.
+e_sc1.dat:1114:0	22748bfd	A new Doctrine is now available.
+e_sc1.dat:1119:0	22748bfd	A new Doctrine is now available.
+e_sc1.dat:3093:0	901b095c	Paying the mercenaries has$cost us &maikunileaderkz& in funds.
+e_sc1.dat:3326:0	18d18ae8	As our nation expands, our relations with$alarmed nations are rapidly deteriorating.
+e_sc1.dat:3327:0	772c9adf	From now on, we can't expect diplomacy$to improve our relations.
+e_sc1.dat:3328:0	d0964bbe	Amity with all nations has been forcibly lowered.$(This effect repeats every turn from now on.)
+e_sc1.dat:3396:0	d9db5ecf	WARNING!!
+e_sc1.dat:3397:0	edfb0ef8	The Happiness Association has begun developing$a new technology that could decide the war!
+e_sc1.dat:3398:0	32ccb78c	Development will take 7 turns.$Capture Peace Hogima before then!
+e_sc1.dat:3407:0	f27ecc02	We have captured Peace Hogima$and destroyed the new technology.
+e_sc1.dat:3408:0	ea84f017	It appears to have been a powerful biological weapon...
+e_sc1.dat:3413:0	eb167233	The enemy has developed a revolutionary technology.
+e_sc1.dat:3414:0	b8a156b6	We have been defeated...
+e_sc1.dat:3420:0	960f8e3b	Strategic Defeat
+e_sc1.dat:3425:0	5408a66f	We will be defeated next turn.
+e_sc1.dat:3429:0	105eb99e	2 turns until the enemy's Scientific Victory.
+e_sc1.dat:3433:0	4ce7228e	3 turns until the enemy's Scientific Victory.
+e_sc1.dat:3437:0	59bc63dd	4 turns until the enemy's Scientific Victory.
+e_sc1.dat:3441:0	b2536c16	5 turns until the enemy's Scientific Victory.
+e_sc1.dat:3445:0	eb254f06	6 turns until the enemy's Scientific Victory.
+e_sc1.dat:3450:0	6a6ba364	With an ancient weapon revived - an unprecedented crisis -$the Association seems to have suspended its weapons program.

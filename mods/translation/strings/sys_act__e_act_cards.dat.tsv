@@ -1,0 +1,64 @@
+# sys_act/e_act_cards.dat - cards. Translated from the Japanese source.
+sys_act/e_act_cards.dat:2017:0	f459a15b	"Cards"$A domestic action that spends Card EXP for handy effects$such as extra units or emergency funds.$(Card EXP increases by 1 every turn.)
+sys_act/e_act_cards.dat:2019:0	f43dcede	Cards that add units.
+sys_act/e_act_cards.dat:2021:0	52a5dfda	Not enough Card EXP.
+sys_act/e_act_cards.dat:2023:0	c351fefa	Cards that strengthen units.
+sys_act/e_act_cards.dat:2025:0	52a5dfda	Not enough Card EXP.
+sys_act/e_act_cards.dat:2027:0	7440963c	Cards with domestic effects.
+sys_act/e_act_cards.dat:2029:0	ccd6d80a	Not enough Card EXP.$(You can still convert funds into Card EXP.)
+sys_act/e_act_cards.dat:2031:0	0887b0d7	Cards that add units.
+sys_act/e_act_cards.dat:2033:0	16dcabdd	Cards that strengthen units.
+sys_act/e_act_cards.dat:2035:0	307f16b9	Cards with domestic effects.$(Funds can be converted even without Card EXP.)
+sys_act/e_act_cards.dat:2037:0	f2af5f88	Special cards that become usable$once certain conditions are met.
+sys_act/e_act_cards.dat:2039:0	b143f027	Uses 3 Card EXP and 20000 funds to add a Headquarters unit.$Up to 3 can be added.
+sys_act/e_act_cards.dat:2041:0	7d73e223	Uses 3 Card EXP to receive$3 units of LV15 [Candy Tercio].
+sys_act/e_act_cards.dat:2043:0	f4ca50bd	Uses 3 Card EXP to receive$3 units of LV15 [Ko-Oni Captain].
+sys_act/e_act_cards.dat:2045:0	b52d36e5	Uses 3 Card EXP to receive$3 units of LV15 [Cacadores].
+sys_act/e_act_cards.dat:2047:0	27f6b39a	Uses 3 Card EXP to receive$3 units of LV15 [Grand Knight].
+sys_act/e_act_cards.dat:2049:0	941d02f2	Uses 3 Card EXP to receive$3 units of LV15 [Hussar].
+sys_act/e_act_cards.dat:2051:0	f6f99c52	Uses 3 Card EXP to receive$3 units of LV15 [Pai of Whitworth].
+sys_act/e_act_cards.dat:2053:0	e2c1b0f2	Uses 3 Card EXP to receive$3 units of LV15 [Adeptus Kracie].
+sys_act/e_act_cards.dat:2055:0	f5d67419	Uses 3 Card EXP to receive$3 units of LV15 [Army Surgeon].
+sys_act/e_act_cards.dat:2057:0	7f7dee5e	Uses 3 Card EXP to receive$3 units of LV15 [Ancient Duelist].
+sys_act/e_act_cards.dat:2059:0	6442c738	Uses 3 Card EXP to receive$3 units of LV15 [Trobairitz].
+sys_act/e_act_cards.dat:2061:0	765b0bff	Uses 3 Card EXP to receive 20000 funds.
+sys_act/e_act_cards.dat:2063:0	bb1e74db	Uses 5 Card EXP to run Diplomatic Propaganda against one of$the 7 strongest enemy factions. Amity between that faction$and all other factions -30.
+sys_act/e_act_cards.dat:2065:0	2deed4fe	Uses 4 Card EXP to impose an Economic Blockade on one of$the 7 strongest enemy factions.$Econ. of all its territories -200.$(Can be used repeatedly.)
+sys_act/e_act_cards.dat:2067:0	676cb29f	Uses 7 Card EXP: Move +20% for all melee infantry units.
+sys_act/e_act_cards.dat:2069:0	01eeb951	Uses 7 Card EXP: attack +10% for all gun units.
+sys_act/e_act_cards.dat:2071:0	6d31682c	Uses 7 Card EXP: HP +15% for all cavalry units.
+sys_act/e_act_cards.dat:2073:0	f8856c8c	Uses 7 Card EXP: MP recovery +20 for all magic units.
+sys_act/e_act_cards.dat:2075:0	300a14e0	Uses 7 Card EXP: bombardment range +100 for all artillery units.$*Does not apply to some talent-unique skills.
+sys_act/e_act_cards.dat:2077:0	068ffb01	Uses 7 Card EXP to raise the LV of newly recruited troops by 4.
+sys_act/e_act_cards.dat:2079:0	baa7b725	Uses 5 Card EXP:$Econ. of all your territories +200. (Usable up to 3 times.)
+sys_act/e_act_cards.dat:2081:0	58d80787	Uses 3 Card EXP: Amity with all factions -30.$(Can be used repeatedly.)
+sys_act/e_act_cards.dat:2083:0	3115c729	Uses 3 Card EXP: Trust +30.$(Can be used repeatedly.)
+sys_act/e_act_cards.dat:2085:0	a52121cc	Uses 5 Card EXP to ally with every other faction for 1 turn.$Existing alliances are forcibly dissolved.
+sys_act/e_act_cards.dat:2087:0	8ac4a224	Uses 3 Card EXP:$Wall of all your territories +30. (Can be used repeatedly.)
+sys_act/e_act_cards.dat:2089:0	2874bd29	Spends 40000 funds$to gain +1 Card EXP. (Can be used repeatedly.)
+sys_act/e_act_cards.dat:2091:0	4c1e0704	Uses 250000 funds and 4 Card EXP$to add 1 Doctrine slot. (Only usable with 4 Doctrine slots.)
+sys_act/e_act_cards.dat:2093:0	d31deeb0	Uses 3 Card EXP and 30000 funds to receive 1 Ironclad,$a powerful naval unit. Up to 3 can be added.
+sys_act/e_act_cards.dat:127:0	ef90129f	Build Ironclad
+sys_act/e_act_cards.dat:174:0	9807fb3c	Call : Hussar
+sys_act/e_act_cards.dat:219:0	0b6da9bf	Call : Trobairitz
+sys_act/e_act_cards.dat:228:0	0f5267d9	Funds 20000
+sys_act/e_act_cards.dat:246:0	a4b50472	Economic Blockade
+sys_act/e_act_cards.dat:339:0	76cbc685	Miracle Bloodline
+sys_act/e_act_cards.dat:347:0	2eb5c681	Portable Mana Furnace
+sys_act/e_act_cards.dat:357:0	3014b5f6	Improved Artillery
+sys_act/e_act_cards.dat:367:0	1497cb70	Expanded Volunteer System
+sys_act/e_act_cards.dat:403:0	76cbc685	Miracle Bloodline
+sys_act/e_act_cards.dat:415:0	2eb5c681	Portable Mana Furnace
+sys_act/e_act_cards.dat:654:0	33174952	Choose the target of Diplomatic Propaganda.
+sys_act/e_act_cards.dat:723:0	44f1374a	The influence of &@jammer_d_power& has been reduced.
+sys_act/e_act_cards.dat:761:0	697af1ea	Choose the target of the Economic Blockade.
+sys_act/e_act_cards.dat:772:0	4a4e23ac	The economic power of &@jammer_e_power& has been reduced.
+sys_act/e_act_cards.dat:1110:0	4cac2941	A new doctrine can now be chosen.
+sys_act/e_act_cards.dat:2106:0	a4163ed7	Build Ironclad
+sys_act/e_act_cards.dat:2136:0	9807fb3c	Call : Hussar
+sys_act/e_act_cards.dat:2166:0	0b6da9bf	Call : Trobairitz
+sys_act/e_act_cards.dat:2172:0	0f5267d9	Funds 20000
+sys_act/e_act_cards.dat:2196:0	76cbc685	Miracle Bloodline
+sys_act/e_act_cards.dat:2203:0	2eb5c681	Portable Mana Furnace
+sys_act/e_act_cards.dat:2212:0	3014b5f6	Improved Artillery
+sys_act/e_act_cards.dat:2221:0	1497cb70	Expanded Volunteer System

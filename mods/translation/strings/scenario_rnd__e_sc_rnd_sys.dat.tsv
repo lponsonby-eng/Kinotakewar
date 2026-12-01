@@ -1,0 +1,32 @@
+# scenario_rnd/e_sc_rnd_sys.dat - random scenario system messages. Translated from the Japanese source.
+scenario_rnd/e_sc_rnd_sys.dat:25:0	9f0f6460	Choose Starting Position
+scenario_rnd/e_sc_rnd_sys.dat:26:3	995174ee	Officer
+scenario_rnd/e_sc_rnd_sys.dat:26:4	dde5d79b	Wanderer
+scenario_rnd/e_sc_rnd_sys.dat:59:0	977393bc	Choose your starting members?
+scenario_rnd/e_sc_rnd_sys.dat:69:0	68d32545	Add the "Messenger of The Dead"?
+scenario_rnd/e_sc_rnd_sys.dat:76:0	07fafd4b	Add the "International Association of Oykot"?
+scenario_rnd/e_sc_rnd_sys.dat:225:0	454bc810	SETTINGS
+scenario_rnd/e_sc_rnd_sys.dat:226:0	afadee5b	Change the settings?
+scenario_rnd/e_sc_rnd_sys.dat:239:0	14048988	These are the current settings.$Select the item you want to change.
+scenario_rnd/e_sc_rnd_sys.dat:240:0	b2658602	If adjacent placement is OFF, non-adjacent territories$are searched for as long as the territory count allows.$(Note that once none are left,$nations will be placed adjacently as well.)
+scenario_rnd/e_sc_rnd_sys.dat:242:1	1a2285d8	Done
+scenario_rnd/e_sc_rnd_sys.dat:242:2	fcb9f766	Adjacent placement [&@rinsetuhaiti2&]
+scenario_rnd/e_sc_rnd_sys.dat:242:3	1d6e48c8	Number of nations [&rndmkunikz&]
+scenario_rnd/e_sc_rnd_sys.dat:242:4	385568fd	Starting talents （min） [&haiti_jinzaikz_min&]
+scenario_rnd/e_sc_rnd_sys.dat:242:5	7d755241	Starting talents （max） [&haiti_jinzaikz_max&]
+scenario_rnd/e_sc_rnd_sys.dat:242:6	dbb2d6b1	Include faceless talents [&@haiti_jinzai_k&]
+scenario_rnd/e_sc_rnd_sys.dat:245:0	af1d7ca5	Is that OK?
+scenario_rnd/e_sc_rnd_sys.dat:249:0	14048988	These are the current settings.$Select the item you want to change.
+scenario_rnd/e_sc_rnd_sys.dat:262:1	e6a937de	Set the number of nations [&rndmkunikz&]
+scenario_rnd/e_sc_rnd_sys.dat:262:2	2dec3703	Fixed value [&@rndmkunikz2&]
+scenario_rnd/e_sc_rnd_sys.dat:297:0	14048988	These are the current settings.$Select the item you want to change.
+scenario_rnd/e_sc_rnd_sys.dat:301:1	598d346f	Set starting talents （min） [&haiti_jinzaikz_min&]
+scenario_rnd/e_sc_rnd_sys.dat:301:2	5a353741	Fixed value [&@haiti_jinzaikz_min2&]
+scenario_rnd/e_sc_rnd_sys.dat:337:0	14048988	These are the current settings.$Select the item you want to change.
+scenario_rnd/e_sc_rnd_sys.dat:341:1	48214a72	Set starting talents （max） [&haiti_jinzaikz_max&]
+scenario_rnd/e_sc_rnd_sys.dat:341:2	83664d9f	Fixed value [&@haiti_jinzaikz_max2&]
+scenario_rnd/e_sc_rnd_sys.dat:377:0	14048988	These are the current settings.$Select the item you want to change.
+scenario_rnd/e_sc_rnd_sys.dat:400:0	629c3330	You can choose up to &haiti_jinzaikz_max& people.
+scenario_rnd/e_sc_rnd_sys.dat:418:1	0fe364dd	Next
+scenario_rnd/e_sc_rnd_sys.dat:418:2	20785463	Back
+scenario_rnd/e_sc_rnd_sys.dat:418:10	1a2285d8	Done

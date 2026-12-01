@@ -1,0 +1,443 @@
+e_ev_rnd1.dat:32:0	aa6daa52	[Random Event]$A Politician Gone Rogue
+e_ev_rnd1.dat:41:0	820880d7	One of our cabinet ministers has caused a political scandal.
+e_ev_rnd1.dat:42:0	445e344e	Driven mad by the stress of office, he has proclaimed himself$the one true god, and his radical speeches are deepening$the public's distrust of politics.
+e_ev_rnd1.dat:43:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:44:1	887f794a	Round up the major media in a back room.
+e_ev_rnd1.dat:44:2	60e57045	You're fired! Fired! FIRED!
+e_ev_rnd1.dat:44:3	d2b21123	What's wrong with taking kickbacks from the arms industry?
+e_ev_rnd1.dat:44:4	e593b595	The one true god? He MUST be made Prime Minister!
+e_ev_rnd1.dat:47:0	a38a2146	Your secretive attitude was resented.$[Trust] -20
+e_ev_rnd1.dat:53:0	dca7e3ad	The [Self-styled God] has started roaming the land.
+e_ev_rnd1.dat:120:0	9c628f5e	[Money] +10000
+e_ev_rnd1.dat:126:0	05990005	[Econ.] of all your provinces -100
+e_ev_rnd1.dat:140:0	43e4885f	[Random Event]$Rot in the Ranks
+e_ev_rnd1.dat:149:0	04e30644	Our army has grown too fast, and order seems to have$broken down among the rank and file.
+e_ev_rnd1.dat:150:0	98966215	Threatening the very citizens they should protect and looting$their own homeland, they are more bandits than soldiers now.
+e_ev_rnd1.dat:151:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:152:1	3f44f2f1	Purge the corruption from the army!
+e_ev_rnd1.dat:152:2	bb4575fa	That's just what armies are like.
+e_ev_rnd1.dat:152:3	43267729	Expand the military police as a stopgap.
+e_ev_rnd1.dat:152:4	94ec4df4	Then let them be proper bandits!
+e_ev_rnd1.dat:155:0	7cdea255	Cleaning up the army cost [Money] -20000,$but [Card-EXP] +3!
+e_ev_rnd1.dat:163:0	925ec68b	[Money] +5000
+e_ev_rnd1.dat:169:0	ccd44e21	Army morale rose!$All your units' level +1
+e_ev_rnd1.dat:177:0	0a333a72	[Money] +20000, but$[Econ.] of all your provinces -30
+e_ev_rnd1.dat:192:0	a94c5a2b	[Random Event]$A Comet
+e_ev_rnd1.dat:201:0	cf468314	A gigantic comet has been sighted streaking across the night sky.
+e_ev_rnd1.dat:202:0	9a5b1b35	In the devout countryside, people fear the gods, sick of war,$have given up on running the world. Some warn that taxed-out$peasants could turn this omen into an anti-government revolt.
+e_ev_rnd1.dat:203:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:204:1	b5a27500	Let's cut taxes.
+e_ev_rnd1.dat:204:2	49921256	So what?
+e_ev_rnd1.dat:204:3	07d4bd4a	Send preachers to calm the people for now.
+e_ev_rnd1.dat:204:4	397f5b87	The comet's gonna hit and the world's gonna end!!
+e_ev_rnd1.dat:207:0	649edf42	[Econ.] of all your provinces -20, but$[Trust] +30
+e_ev_rnd1.dat:215:0	b4005df9	Your nerve grew!$Your level +3
+e_ev_rnd1.dat:221:0	29660710	Sending preachers cost [Money] -5000, but$[Econ.] of all your provinces +10
+e_ev_rnd1.dat:229:0	1f7a1aa4	The [Majikichi Mystery Researchers] have joined your nation!
+e_ev_rnd1.dat:242:0	aaeaa7e5	[Random Event]$A Big Bang
+e_ev_rnd1.dat:251:0	08f23203	They often say "art is an explosion",$but an explosion isn't always art.
+e_ev_rnd1.dat:252:0	4de1c910	Especially not when a state-run gunpowder factory$in a major city blows up and injures scores of people――
+e_ev_rnd1.dat:253:0	e1d3b2b1	Citizens seem to see this less as a risk management failure$and more as a problem of working conditions.
+e_ev_rnd1.dat:254:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:255:1	dd1beed1	Do everything we can to help the victims!
+e_ev_rnd1.dat:255:2	86cef664	This is enemy sabotage! Stay on guard!
+e_ev_rnd1.dat:255:3	6a279d6a	Victory always comes with sacrifices.
+e_ev_rnd1.dat:255:4	01704bf8	Just put up a bronze statue of the victims.
+e_ev_rnd1.dat:258:0	183f2945	Compensation cost [Money] -30000, but public support rose:$[Trust] +50
+e_ev_rnd1.dat:265:0	ccd44e21	Discipline improved!$All your units' level +1
+e_ev_rnd1.dat:273:0	de7a5d12	While we're at it with explosions,$3 [Kamikaze] units have joined your nation!
+e_ev_rnd1.dat:281:0	0c51e1f2	Ironically, the statue became a tourist attraction!$[Econ.] of all your provinces +50
+e_ev_rnd1.dat:295:0	297b4623	[Random Event]$The Phantom Thief
+e_ev_rnd1.dat:304:0	8c338f61	A thief calling himself a "chivalrous robber" is active in the capital.
+e_ev_rnd1.dat:305:0	805737b6	He targets only corrupt politicians and incompetent brass,$and the people adore him. With war-fattened tycoons all around,$he's an outlet for their resentment of the rich.
+e_ev_rnd1.dat:306:0	63eaaaab	How will you deal with this news?
+e_ev_rnd1.dat:307:1	472a6a38	Obey the law before you uphold justice!
+e_ev_rnd1.dat:307:2	b0491501	Pardon him and use him for propaganda!
+e_ev_rnd1.dat:307:3	fb8fa342	Join in and steal the art from the parliament!
+e_ev_rnd1.dat:307:4	0f6f8108	Ah... he stole something of mine too...
+e_ev_rnd1.dat:310:0	3efc70cd	Punishing the popular thief cost you the people's trust.$[Trust] -10
+e_ev_rnd1.dat:316:0	2b05484f	Pardoning him won public support: [Card-EXP] +2,$but international trust fell: Amity with all nations -5
+e_ev_rnd1.dat:350:0	fd929512	Reselling the art earned [Money] +50000,$but you got caught: [Trust] -30
+e_ev_rnd1.dat:357:0	9aba33db	The thief surrendered, and$[Copin the Phantom Thief] has joined your nation!
+e_ev_rnd1.dat:370:0	887448f6	[Random Event]$Minority Problems
+e_ev_rnd1.dat:379:0	938a478c	As the war intensifies, the treatment of ethnic minorities$has become an issue in our nation.
+e_ev_rnd1.dat:380:0	ccafa51d	They live in communities cut off from the rest of society.
+e_ev_rnd1.dat:381:0	ea8d5835	And ugly rumors that they are in league with$the enemy never stop circulating.
+e_ev_rnd1.dat:382:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:383:1	95369189	If friction is unavoidable we should segregate them.
+e_ev_rnd1.dat:383:2	2290e666	They are my people too.
+e_ev_rnd1.dat:383:3	93b597ed	Adopt a policy of benign neglect toward minorities.
+e_ev_rnd1.dat:383:4	521a5e77	Seize the traitors' property!
+e_ev_rnd1.dat:386:0	0da83c5e	Jobs organized by ethnicity were promoted!$[Econ.] of all your provinces +20
+e_ev_rnd1.dat:393:0	2c9ae10b	Moved minorities volunteered for service!$2 [Gypsy] units have joined your nation!
+e_ev_rnd1.dat:400:0	2522f579	Thanks to benign neglect, some minorities offered intel.$[Card-EXP] +1
+e_ev_rnd1.dat:407:0	f621a131	Confiscated property: [Money] +20000$The majority approves: [Trust] +20
+e_ev_rnd1.dat:421:0	ce9d270d	[Random Event]$Disaster at Sea
+e_ev_rnd1.dat:430:0	d066d4a0	Our state-of-the-art warship has sunk in an accident at sea!
+e_ev_rnd1.dat:431:0	6ec771e3	The cause is said to be a minor flaw in its construction,$and citizens suspect collusion between the arms makers$and the navy.
+e_ev_rnd1.dat:432:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:433:1	0f4612db	Investigate this thoroughly.
+e_ev_rnd1.dat:433:2	a1193d14	I oppose whatever the navy does.
+e_ev_rnd1.dat:433:3	a7bbbff7	Who's spreading these ridiculous rumors?
+e_ev_rnd1.dat:433:4	c9278966	But the army's to blame too!
+e_ev_rnd1.dat:436:0	8b0bc91f	The purge and thorough inquiry paid off: [Trust] +10$Naval class units' level +3
+e_ev_rnd1.dat:449:0	69704288	Your cold treatment of the navy left all naval class units$with [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:463:0	44fc879b	The information crackdown cowed the people.$[Econ.] of all your provinces -10
+e_ev_rnd1.dat:471:0	23b8c10c	Blaming the army hurt its morale: all non-naval class$units got [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:492:0	e1ae8470	[Random Event]$Market Boom
+e_ev_rnd1.dat:501:0	17f8bf36	Thanks to victories at the front and booming industry,$our stock market is soaring to unprecedented heights!
+e_ev_rnd1.dat:502:0	07c82ec6	Citizens are scrambling to buy stocks - it's a panic!
+e_ev_rnd1.dat:503:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:505:1	414f676e	Ride this big wave - it's the only way!
+e_ev_rnd1.dat:505:2	10451e17	Let's invest modestly.
+e_ev_rnd1.dat:505:3	7bb17615	Enforce thorough public audits.
+e_ev_rnd1.dat:505:4	6d689d13	100x leverage! Hold out a little longer my wallet!
+e_ev_rnd1.dat:515:0	7cc1c226	Your stock investments earned [Money] +&investadd&
+e_ev_rnd1.dat:528:0	7cc1c226	Your stock investments earned [Money] +&investadd&
+e_ev_rnd1.dat:533:0	406578de	Sound monetary policy paid off!$[Econ.] of all your provinces +40
+e_ev_rnd1.dat:547:0	68ce13cb	Your stock investments earned [Money] +&investadd&,$but the economy went haywire:$[Econ.] of all your provinces -80
+e_ev_rnd1.dat:561:0	88a930f1	[Random Event]$The Hero
+e_ev_rnd1.dat:570:0	7029441c	A hero who won great glory at the front has returned$to the capital, to the joyous cheers of the people.
+e_ev_rnd1.dat:571:0	552b2989	But he finds many of the high command's orders hard to swallow,$and has begun openly criticizing the army.
+e_ev_rnd1.dat:572:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:573:1	1c759195	Make recruiting posters - pictures don't talk.
+e_ev_rnd1.dat:573:2	459e189d	Have the General Staff investigate that battle.
+e_ev_rnd1.dat:573:3	409b29d5	A dangerous man. Keep him under watch.
+e_ev_rnd1.dat:573:4	c6dfccc1	First time at a court-martial Mr. Hero?
+e_ev_rnd1.dat:576:0	e64818d0	The propaganda worked and volunteers are pouring in!$3 [Ko-Oni Sentry] units joined your nation!$2 [Heavy Pikeman] units joined your nation!
+e_ev_rnd1.dat:586:0	717c8e0d	The hero's battle records yielded new tactical theory!$All your units' level +2
+e_ev_rnd1.dat:594:0	70953860	Sensing danger, the hero retired and went into business.
+e_ev_rnd1.dat:595:0	474183cc	Thanks to his success, [Econ.] of all your provinces +30
+e_ev_rnd1.dat:602:0	b99a7182	Purging even a hero tightened central control.$[Card-EXP] +3
+e_ev_rnd1.dat:616:0	c92e1cab	[Random Event]$Gold Rush
+e_ev_rnd1.dat:625:0	51151aea	A gold vein has been discovered in our territory!
+e_ev_rnd1.dat:626:0	fb720036	Fortune seekers are flooding in,$and the area is in utter chaos!
+e_ev_rnd1.dat:627:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:628:1	93e83d12	It's a festival! Hurry!
+e_ev_rnd1.dat:628:2	aab0e155	Send the army to manage the mining.
+e_ev_rnd1.dat:628:3	2dd3edb0	Leave it to private volunteers.
+e_ev_rnd1.dat:628:4	8cbfddcd	Gold breeds corruption - destroy the mines!
+e_ev_rnd1.dat:634:0	eded188a	Gold mining earned [Money] +&order_event10per&,$but sudden inflation hit:$[Econ.] of all your provinces -20
+e_ev_rnd1.dat:641:0	474183cc	Careful control of inflation paid off!$[Econ.] of all your provinces +30
+e_ev_rnd1.dat:648:0	0c51e1f2	Private firms spread the flow of gold!$[Econ.] of all provinces in the world +50
+e_ev_rnd1.dat:655:0	3c0d6721	The mines are destroyed, but the illegal digging won't stop!$The people laugh at you: [Trust] -20
+e_ev_rnd1.dat:668:0	1b827799	[Random Event]$Technological Revolution
+e_ev_rnd1.dat:677:0	8718b719	Our nation's technology is advancing rapidly.
+e_ev_rnd1.dat:678:0	648e5ec3	Progress in civilian and military technology is invigorating$the nation. Investing in scientists now is sure to pay off.
+e_ev_rnd1.dat:679:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:680:1	280663de	Knowledge is power! Sacrifice lives if need be!
+e_ev_rnd1.dat:680:2	a1d40886	Invest in technology with everything we've got.
+e_ev_rnd1.dat:680:3	cb4981bc	Oh yeah I read about that new tech in the paper.
+e_ev_rnd1.dat:680:4	14faf008	It's all rubbish - send the intellectuals to the farms!
+e_ev_rnd1.dat:683:0	c7eba7c8	Groundbreaking discoveries were made!$[Card-EXP] +5
+e_ev_rnd1.dat:690:0	77b101ff	The investment cost [Money] -30000, but$[Card-EXP] +2 and [Econ.] of all your provinces +20
+e_ev_rnd1.dat:700:0	b78d1314	You applied the new tech to your own tactics!$Your level +3
+e_ev_rnd1.dat:706:0	5c415e84	Sending intellectuals to the farms crippled industry!$[Econ.] of all your provinces -20
+e_ev_rnd1.dat:720:0	aa1e6457	[Random Event]$Glory of the Army
+e_ev_rnd1.dat:729:0	c5a63c16	Our glorious forces keep winning at the front!
+e_ev_rnd1.dat:730:0	67cf5a9d	Nothing can stop our army's advance!$The people are wild with joy over our victories.
+e_ev_rnd1.dat:731:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:732:1	dd28d301	Before our army there is only death.
+e_ev_rnd1.dat:732:2	c34bf865	Pride comes before defeat.
+e_ev_rnd1.dat:732:3	8cec5f2f	This calls for political tact.
+e_ev_rnd1.dat:732:4	4a98cf1a	An army? I'll disband it for world peace!
+e_ev_rnd1.dat:735:0	717c8e0d	Military fervor swept the nation!$All your units' level +2
+e_ev_rnd1.dat:743:0	98e153c6	The people were moved by your humility in victory.$[Trust] +40
+e_ev_rnd1.dat:749:0	cc2e7eed	Your care not to alarm other nations paid off.$Amity with all nations +10
+e_ev_rnd1.dat:780:0	c082c28b	People and officers alike are appalled and call you "Loopy".$[Trust] -30
+e_ev_rnd1.dat:793:0	c4b9aced	[Random Event]$The Saint
+e_ev_rnd1.dat:802:0	36431a71	They say an old woman in one of our provinces can work holy miracles.
+e_ev_rnd1.dat:803:0	f6e82373	The rumors keep growing - she heals the sick, makes springs gush -$and it seems to have turned into a sort of tourist industry.
+e_ev_rnd1.dat:804:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:805:1	834bc594	Looks like there's money in this.
+e_ev_rnd1.dat:808:0	f459b735	Making the old woman an official tourist attraction$earned [Money] +20000
+e_ev_rnd1.dat:814:0	4d03c9a8	Moved, some National Church faithful offered their service!$2 [Muscle Priest] units joined your nation!
+e_ev_rnd1.dat:821:0	0da83c5e	The old woman opened a ramen shop called "Saburo",$which somehow grew into a huge chain!$[Econ.] of all your provinces +20
+e_ev_rnd1.dat:827:0	c99fff07	World order was vastly disturbed! ...Just kidding.
+e_ev_rnd1.dat:842:0	ac953524	[Random Event]$Religious Strife
+e_ev_rnd1.dat:851:0	97fbbfc9	Sectarian strife within the National Church is worsening in our nation.
+e_ev_rnd1.dat:852:0	7aa2a13d	A feud between the old-guard faction of Cardinal Nobel$and the reformist Calbenists is hurting$public order and commerce.
+e_ev_rnd1.dat:853:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:854:1	cebc458c	Tradition matters. Back the conservatives.
+e_ev_rnd1.dat:854:2	e42835b7	Faith must progress too. Back the Calbenists.
+e_ev_rnd1.dat:854:3	009ac7f8	All right - let's found a new sect! *deranged*
+e_ev_rnd1.dat:854:4	1de3ea5e	What are you talking about? I am god.
+e_ev_rnd1.dat:857:0	50860800	Backing the conservatives brought templars to your side:$3 [Temple Knight] units joined your nation!
+e_ev_rnd1.dat:865:0	4b027bd6	Backing the reformists brought bishops to your side:$3 [Muscle Priest] units joined your nation!
+e_ev_rnd1.dat:873:0	aa0495b6	A shady group heard the rumors and offered its service:$2 [Genocider] units joined your nation!
+e_ev_rnd1.dat:880:0	4312eecb	For calling yourself the one true god,$you learned the LS [The Real God (self-styled)]!
+e_ev_rnd1.dat:894:0	0ba28211	[Random Event]$A Plea for Peace
+e_ev_rnd1.dat:903:0	3acde4ba	In an article on the recent memorial service for the war dead,$the major paper A Shimbun attacked the government's militarism.
+e_ev_rnd1.dat:904:0	4bbe66aa	It says the government should open talks with other nations$at once and avoid conflict through negotiation - and even$questions the humanity of leaders who won't.
+e_ev_rnd1.dat:905:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:906:1	2ff76e2c	A fair point. Let's work toward it.
+e_ev_rnd1.dat:906:2	644f1399	Buy out A Shimbun and control the news.
+e_ev_rnd1.dat:906:3	6a65e1c6	I don't care if they call me human garbage.
+e_ev_rnd1.dat:906:4	e04f13ce	Just to spite them - add five thousand troops!
+e_ev_rnd1.dat:909:0	72a58b46	Diplomatic efforts cost [Money] -50000, but$Amity with all nations +20
+e_ev_rnd1.dat:941:0	b11cfb8d	Controlling the news raised [Trust] +20, but other nations$issued condemnations: Amity with all nations -10
+e_ev_rnd1.dat:973:0	b4005df9	Your nerve grew!$Your level +3
+e_ev_rnd1.dat:979:0	e1d48c2b	Conscription swelled the ranks!$3 [Ko-Oni Sentry] units joined your nation!$2 [Heavy Pikeman] units joined your nation!
+e_ev_rnd1.dat:997:0	f8d51297	[Random Event]$A Great Author
+e_ev_rnd1.dat:1006:0	c13aed4c	A controversial novelist has just published a new book.
+e_ev_rnd1.dat:1007:0	7b1f863d	Titled "A Farewell to Weapons", the anti-war novel is all the rage$and is stirring up war-weariness among the people.
+e_ev_rnd1.dat:1008:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1009:1	ac41da01	Speech is free.
+e_ev_rnd1.dat:1009:2	399b2abe	I hope I find a lover on the battlefield too.
+e_ev_rnd1.dat:1009:3	71b55cf9	Outrageous! Throw him in jail.
+e_ev_rnd1.dat:1009:4	ade33d26	Have him write "Hello to War" next.
+e_ev_rnd1.dat:1012:0	f459b735	Making the old woman an official tourist attraction$earned [Money] +20000
+e_ev_rnd1.dat:1018:0	59feb100	Hah! LOL-ing! *scoff*$（You endured the mockery. Your level +2
+e_ev_rnd1.dat:1024:0	b4201272	News of the arrest spread like wildfire, and satire of you$is everywhere: all your units got [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:1033:0	ed729bbc	Another bestseller. The masses, honestly...$2 [Ko-Oni Sentry] units joined your nation!$1 [Knight] unit joined your nation!
+e_ev_rnd1.dat:1049:0	7fe09fc3	[Random Event]$Courtroom Scandal
+e_ev_rnd1.dat:1058:0	1b960fbd	At the trial of a recently arrested murderer, it's been suggested$that the prosecution faked evidence and he may be innocent.
+e_ev_rnd1.dat:1059:0	cdf3bfd7	The accused is a famous tycoon, and some people, half out of$hatred for his usual conduct, are eagerly calling for his execution.
+e_ev_rnd1.dat:1060:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1061:1	38677763	The law isn't a popularity contest. Reinvestigate thoroughly.
+e_ev_rnd1.dat:1061:2	1e7b4c6d	The prosecution's honor must be protected.
+e_ev_rnd1.dat:1061:3	62b75445	Tell the tycoon he'll be spared if he donates to the government.
+e_ev_rnd1.dat:1061:4	ef5f5e16	The evidence is shaky but the people want him hanged.
+e_ev_rnd1.dat:1064:0	ccd44e21	Your strict stance tightened the rule of law!$All your units' level +1
+e_ev_rnd1.dat:1072:0	79cedd0b	Holding the prosecutors' weak spot tightened your grip.$[Card-EXP] +2
+e_ev_rnd1.dat:1079:0	a7285a85	You squeezed the tycoon for bail: [Money] +20000,$but the people are disgusted: [Trust] -20
+e_ev_rnd1.dat:1086:0	4927521c	The people rallied behind you: [Trust] +30, but industry,$fearing kangaroo courts, shrank:$[Econ.] of all your provinces -40
+e_ev_rnd1.dat:1102:0	00fab97c	[Random Event]$The Mascot
+e_ev_rnd1.dat:1111:0	3864aaf2	At the press bureau's suggestion, we're going to create$a mascot character for our government.
+e_ev_rnd1.dat:1112:0	9c982454	The final design drafts have reached your desk,$and they'd like you to pick one.
+e_ev_rnd1.dat:1113:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1114:3	659c9fe5	A half-naked child with horns
+e_ev_rnd1.dat:1114:4	696ae7f2	A cat armed with an iron helmet and a saber
+e_ev_rnd1.dat:1117:0	95e7ce09	For some reason, arson keeps breaking out across the country,$damaging the economy!$[Econ.] of all your provinces -30
+e_ev_rnd1.dat:1118:0	d2d5dd16	Why?$For the Glory of Daemon, of course!
+e_ev_rnd1.dat:1125:0	79cedd0b	Its shrieking, bouncing antics and surprisingly sensible$talk are a huge hit! [Card-EXP] +2
+e_ev_rnd1.dat:1132:0	474183cc	At first it was panned as creepy, but it slowly became$"creepy-cute" and a tourist draw!$[Econ.] of all your provinces +30
+e_ev_rnd1.dat:1139:0	c04556b0	The gap between cute and fierce makes it a recruiting-poster hit!$3 [Beasts Summoner] units joined your nation!
+e_ev_rnd1.dat:1156:0	b86b19e2	[Random Event]$Enter the Crimson
+e_ev_rnd1.dat:1165:0	fc37a018	Astonishingly, a descendant of a legendary mercenary clan,$long gone from the stage of history, has been found!
+e_ev_rnd1.dat:1166:0	6ab4bf57	The clan is said to be cursed, and the people fear disaster.$She claims to be the last survivor. She looks like a mere girl,$but we can't simply leave her be.
+e_ev_rnd1.dat:1167:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1168:1	4898cadd	Keep her under strict government watch.
+e_ev_rnd1.dat:1168:2	a83d377c	Actually she's just my cousin with an overactive imagination *total lie*
+e_ev_rnd1.dat:1168:3	38e54d23	Torture! Torture her no matter what!
+e_ev_rnd1.dat:1168:4	d42b686e	And so I got the Crimson clan.
+e_ev_rnd1.dat:1171:0	e37bec67	The people's fears were laid to rest.$[Trust] +30
+e_ev_rnd1.dat:1177:0	c2056ef9	The people are fed up with you: [Trust] -20, but your$"nonfiction" novel about it *total lie* became a hit:$[Econ.] of all your provinces +40
+e_ev_rnd1.dat:1185:0	b4005df9	You got nothing useful out of her, but your level +3.$You secretly sent the sobbing girl home.
+e_ev_rnd1.dat:1191:0	8db09c47	[Combat Rucana] has joined your nation!
+e_ev_rnd1.dat:1237:0	aa6daa52	[Random Event]$A Politician Gone Rogue
+e_ev_rnd1.dat:1246:0	820880d7	One of our cabinet ministers has caused a political scandal.
+e_ev_rnd1.dat:1247:0	445e344e	Driven mad by the stress of office, he has proclaimed himself$the one true god, and his radical speeches are deepening$the public's distrust of politics.
+e_ev_rnd1.dat:1248:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:1249:1	887f794a	Round up the major media in a back room.
+e_ev_rnd1.dat:1249:2	60e57045	You're fired! Fired! FIRED!
+e_ev_rnd1.dat:1249:3	d2b21123	What's wrong with taking kickbacks from the arms industry?
+e_ev_rnd1.dat:1249:4	e593b595	The one true god? He MUST be made Prime Minister!
+e_ev_rnd1.dat:1252:0	a38a2146	Your secretive attitude was resented.$[Trust] -20
+e_ev_rnd1.dat:1258:0	dca7e3ad	The [Self-styled God] has started roaming the land.
+e_ev_rnd1.dat:1324:0	9c628f5e	[Money] +10000
+e_ev_rnd1.dat:1330:0	05990005	[Econ.] of all your provinces -100
+e_ev_rnd1.dat:1344:0	43e4885f	[Random Event]$Rot in the Ranks
+e_ev_rnd1.dat:1353:0	bd368183	Our army has grown too fast, and order seems to have$broken down among the rank and file.
+e_ev_rnd1.dat:1354:0	503a5315	Threatening the very citizens they should protect and looting$their own homeland, they are more bandits than soldiers now.
+e_ev_rnd1.dat:1355:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:1356:1	3f44f2f1	Purge the corruption from the army!
+e_ev_rnd1.dat:1356:2	bb4575fa	That's just what armies are like.
+e_ev_rnd1.dat:1356:3	43267729	Expand the military police as a stopgap.
+e_ev_rnd1.dat:1356:4	94ec4df4	Then let them be proper bandits!
+e_ev_rnd1.dat:1359:0	7cdea255	Cleaning up the army cost [Money] -20000,$but [Card-EXP] +3!
+e_ev_rnd1.dat:1367:0	925ec68b	[Money] +5000
+e_ev_rnd1.dat:1373:0	ccd44e21	Army morale rose!$All your units' level +1
+e_ev_rnd1.dat:1381:0	0a333a72	[Money] +20000, but$[Econ.] of all your provinces -30
+e_ev_rnd1.dat:1396:0	a94c5a2b	[Random Event]$A Comet
+e_ev_rnd1.dat:1405:0	cf468314	A gigantic comet has been sighted streaking across the night sky.
+e_ev_rnd1.dat:1406:0	33855739	In the devout countryside, people fear the gods, sick of war,$have given up on running the world. Some warn that taxed-out$peasants could turn this omen into an anti-government revolt.
+e_ev_rnd1.dat:1407:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:1408:1	b5a27500	Let's cut taxes.
+e_ev_rnd1.dat:1408:2	49921256	So what?
+e_ev_rnd1.dat:1408:3	07d4bd4a	Send preachers to calm the people for now.
+e_ev_rnd1.dat:1408:4	397f5b87	The comet's gonna hit and the world's gonna end!!
+e_ev_rnd1.dat:1411:0	649edf42	[Econ.] of all your provinces -20, but$[Trust] +30
+e_ev_rnd1.dat:1419:0	b4005df9	Your nerve grew!$Your level +3
+e_ev_rnd1.dat:1425:0	29660710	Sending preachers cost [Money] -5000, but$[Econ.] of all your provinces +10
+e_ev_rnd1.dat:1433:0	1f7a1aa4	The [Majikichi Mystery Researchers] have joined your nation!
+e_ev_rnd1.dat:1446:0	aaeaa7e5	[Random Event]$A Big Bang
+e_ev_rnd1.dat:1455:0	62f7db42	They often say "art is an explosion",$but an explosion isn't always art.
+e_ev_rnd1.dat:1456:0	4de1c910	Especially not when a state-run gunpowder factory$in a major city blows up and injures scores of people――
+e_ev_rnd1.dat:1457:0	e1d3b2b1	Citizens seem to see this less as a risk management failure$and more as a problem of working conditions.
+e_ev_rnd1.dat:1458:0	742a5119	How will you deal with this news?
+e_ev_rnd1.dat:1459:1	dd1beed1	Do everything we can to help the victims!
+e_ev_rnd1.dat:1459:2	86cef664	This is enemy sabotage! Stay on guard!
+e_ev_rnd1.dat:1459:3	6a279d6a	Victory always comes with sacrifices.
+e_ev_rnd1.dat:1459:4	01704bf8	Just put up a bronze statue of the victims.
+e_ev_rnd1.dat:1462:0	183f2945	Compensation cost [Money] -30000, but public support rose:$[Trust] +50
+e_ev_rnd1.dat:1469:0	ccd44e21	Army morale rose!$All your units' level +1
+e_ev_rnd1.dat:1477:0	de7a5d12	While we're at it with explosions,$3 [Kamikaze] units have joined your nation!
+e_ev_rnd1.dat:1485:0	0c51e1f2	Ironically, the statue became a tourist attraction!$[Econ.] of all your provinces +50
+e_ev_rnd1.dat:1499:0	297b4623	[Random Event]$The Phantom Thief
+e_ev_rnd1.dat:1508:0	8c338f61	A thief calling himself a "chivalrous robber" is active in the capital.
+e_ev_rnd1.dat:1509:0	805737b6	He targets only corrupt politicians and incompetent brass,$and the people adore him. With war-fattened tycoons all around,$he's an outlet for their resentment of the rich.
+e_ev_rnd1.dat:1510:0	63eaaaab	How will you deal with this news?
+e_ev_rnd1.dat:1511:1	472a6a38	Obey the law before you uphold justice!
+e_ev_rnd1.dat:1511:2	b0491501	Pardon him and use him for propaganda!
+e_ev_rnd1.dat:1511:3	fb8fa342	Join in and steal the art from the parliament!
+e_ev_rnd1.dat:1511:4	0f6f8108	Ah... he stole something of mine too...
+e_ev_rnd1.dat:1514:0	3efc70cd	Punishing the popular thief cost you the people's trust.$[Trust] -10
+e_ev_rnd1.dat:1520:0	2b05484f	Pardoning him won public support: [Card-EXP] +2,$but international trust fell: Amity with all nations -5
+e_ev_rnd1.dat:1578:0	fd929512	Reselling the art earned [Money] +50000,$but you got caught: [Trust] -30
+e_ev_rnd1.dat:1585:0	83bc9282	The thief surrendered, and$2 [Secret Agent] units have joined your nation!
+e_ev_rnd1.dat:1599:0	887448f6	[Random Event]$Minority Problems
+e_ev_rnd1.dat:1608:0	c4419215	As the war intensifies, the treatment of ethnic minorities$has become an issue in our nation.
+e_ev_rnd1.dat:1609:0	cfe6befd	They live in communities cut off from the rest of society.
+e_ev_rnd1.dat:1610:0	4e4cef94	And ugly rumors that they are in league with$the enemy never stop circulating.
+e_ev_rnd1.dat:1611:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1612:1	95369189	If friction is unavoidable we should segregate them.
+e_ev_rnd1.dat:1612:2	2290e666	They are my people too.
+e_ev_rnd1.dat:1612:3	93b597ed	Adopt a policy of benign neglect toward minorities.
+e_ev_rnd1.dat:1612:4	521a5e77	Seize the traitors' property!
+e_ev_rnd1.dat:1615:0	0da83c5e	Jobs organized by ethnicity were promoted!$[Econ.] of all your provinces +20
+e_ev_rnd1.dat:1622:0	2c9ae10b	Moved minorities volunteered for service!$2 [Gypsy] units have joined your nation!
+e_ev_rnd1.dat:1629:0	2522f579	Thanks to benign neglect, some minorities offered intel.$[Card-EXP] +1
+e_ev_rnd1.dat:1636:0	f621a131	Confiscated property: [Money] +20000$The majority approves: [Trust] +20
+e_ev_rnd1.dat:1650:0	ce9d270d	[Random Event]$Disaster at Sea
+e_ev_rnd1.dat:1659:0	d066d4a0	Our state-of-the-art warship has sunk in an accident at sea!
+e_ev_rnd1.dat:1660:0	6ec771e3	The cause is said to be a minor flaw in its construction,$and citizens suspect collusion between the arms makers$and the navy.
+e_ev_rnd1.dat:1661:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1662:1	0f4612db	Investigate this thoroughly.
+e_ev_rnd1.dat:1662:2	a1193d14	I oppose whatever the navy does.
+e_ev_rnd1.dat:1662:3	a7bbbff7	Who's spreading these ridiculous rumors?
+e_ev_rnd1.dat:1662:4	c9278966	But the army's to blame too!
+e_ev_rnd1.dat:1665:0	8b0bc91f	The purge and thorough inquiry paid off: [Trust] +10$Naval class units' level +3
+e_ev_rnd1.dat:1678:0	69704288	Your cold treatment of the navy left all naval class units$with [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:1692:0	44fc879b	The information crackdown cowed the people.$[Econ.] of all your provinces -10
+e_ev_rnd1.dat:1700:0	23b8c10c	Blaming the army hurt its morale: all non-naval class$units got [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:1721:0	e1ae8470	[Random Event]$Market Boom
+e_ev_rnd1.dat:1730:0	17f8bf36	Thanks to victories at the front and booming industry,$our stock market is soaring to unprecedented heights!
+e_ev_rnd1.dat:1731:0	07c82ec6	Citizens are scrambling to buy stocks - it's a panic!
+e_ev_rnd1.dat:1732:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1734:1	414f676e	Ride this big wave - it's the only way!
+e_ev_rnd1.dat:1734:2	10451e17	Let's invest modestly.
+e_ev_rnd1.dat:1734:3	7bb17615	Enforce thorough public audits.
+e_ev_rnd1.dat:1734:4	6d689d13	100x leverage! Hold out a little longer my wallet!
+e_ev_rnd1.dat:1744:0	7cc1c226	Your stock investments earned [Money] +&investadd&
+e_ev_rnd1.dat:1757:0	7cc1c226	Your stock investments earned [Money] +&investadd&
+e_ev_rnd1.dat:1762:0	406578de	Sound monetary policy paid off!$[Econ.] of all your provinces +40
+e_ev_rnd1.dat:1776:0	68ce13cb	Your stock investments earned [Money] +&investadd&,$but the economy went haywire:$[Econ.] of all your provinces -80
+e_ev_rnd1.dat:1790:0	88a930f1	[Random Event]$The Hero
+e_ev_rnd1.dat:1799:0	7029441c	A hero who won great glory at the front has returned$to the capital, to the joyous cheers of the people.
+e_ev_rnd1.dat:1800:0	552b2989	But he finds many of the high command's orders hard to swallow,$and has begun openly criticizing the army.
+e_ev_rnd1.dat:1801:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1802:1	1c759195	Make recruiting posters - pictures don't talk.
+e_ev_rnd1.dat:1802:2	459e189d	Have the General Staff investigate that battle.
+e_ev_rnd1.dat:1802:3	409b29d5	A dangerous man. Keep him under watch.
+e_ev_rnd1.dat:1802:4	c6dfccc1	First time at a court-martial Mr. Hero?
+e_ev_rnd1.dat:1805:0	e64818d0	The propaganda worked and volunteers are pouring in!$3 [Ko-Oni Sentry] units joined your nation!$2 [Heavy Pikeman] units joined your nation!
+e_ev_rnd1.dat:1815:0	717c8e0d	The hero's battle records yielded new tactical theory!$All your units' level +2
+e_ev_rnd1.dat:1823:0	70953860	Sensing danger, the hero retired and went into business.
+e_ev_rnd1.dat:1824:0	474183cc	Thanks to his success, [Econ.] of all your provinces +30
+e_ev_rnd1.dat:1831:0	b99a7182	Purging even a hero tightened central control.$[Card-EXP] +3
+e_ev_rnd1.dat:1845:0	c92e1cab	[Random Event]$Gold Rush
+e_ev_rnd1.dat:1854:0	51151aea	A gold vein has been discovered in our territory!
+e_ev_rnd1.dat:1855:0	fb720036	Fortune seekers are flooding in,$and the area is in utter chaos!
+e_ev_rnd1.dat:1856:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1857:1	93e83d12	It's a festival! Hurry!
+e_ev_rnd1.dat:1857:2	aab0e155	Send the army to manage the mining.
+e_ev_rnd1.dat:1857:3	2dd3edb0	Leave it to private volunteers.
+e_ev_rnd1.dat:1857:4	8cbfddcd	Gold breeds corruption - destroy the mines!
+e_ev_rnd1.dat:1863:0	eded188a	Gold mining earned [Money] +&order_event10per&,$but sudden inflation hit:$[Econ.] of all your provinces -20
+e_ev_rnd1.dat:1870:0	474183cc	Thanks to his success, [Econ.] of all your provinces +30
+e_ev_rnd1.dat:1877:0	0c51e1f2	Ironically, the statue became a tourist attraction!$[Econ.] of all your provinces +50
+e_ev_rnd1.dat:1884:0	3c0d6721	The mines are destroyed, but the illegal digging won't stop!$The people laugh at you: [Trust] -20
+e_ev_rnd1.dat:1897:0	1b827799	[Random Event]$Technological Revolution
+e_ev_rnd1.dat:1906:0	8718b719	Our nation's technology is advancing rapidly.
+e_ev_rnd1.dat:1907:0	648e5ec3	Progress in civilian and military technology is invigorating$the nation. Investing in scientists now is sure to pay off.
+e_ev_rnd1.dat:1908:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1909:1	280663de	Knowledge is power! Sacrifice lives if need be!
+e_ev_rnd1.dat:1909:2	a1d40886	Invest in technology with everything we've got.
+e_ev_rnd1.dat:1909:3	cb4981bc	Oh yeah I read about that new tech in the paper.
+e_ev_rnd1.dat:1909:4	14faf008	It's all rubbish - send the intellectuals to the farms!
+e_ev_rnd1.dat:1912:0	c7eba7c8	Groundbreaking discoveries were made!$[Card-EXP] +5
+e_ev_rnd1.dat:1919:0	77b101ff	The investment cost [Money] -30000, but$[Card-EXP] +2 and [Econ.] of all your provinces +20
+e_ev_rnd1.dat:1929:0	b78d1314	You applied the new tech to your own tactics!$Your level +3
+e_ev_rnd1.dat:1935:0	5c415e84	Sending intellectuals to the farms crippled industry!$[Econ.] of all your provinces -20
+e_ev_rnd1.dat:1949:0	aa1e6457	[Random Event]$Glory of the Army
+e_ev_rnd1.dat:1958:0	c5a63c16	Our glorious forces keep winning at the front!
+e_ev_rnd1.dat:1959:0	67cf5a9d	Nothing can stop our army's advance!$The people are wild with joy over our victories.
+e_ev_rnd1.dat:1960:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:1961:1	dd28d301	Before our army there is only death.
+e_ev_rnd1.dat:1961:2	c34bf865	Pride comes before defeat.
+e_ev_rnd1.dat:1961:3	8cec5f2f	This calls for political tact.
+e_ev_rnd1.dat:1961:4	4a98cf1a	An army? I'll disband it for world peace!
+e_ev_rnd1.dat:1964:0	717c8e0d	The hero's battle records yielded new tactical theory!$All your units' level +2
+e_ev_rnd1.dat:1972:0	98e153c6	The people were moved by your humility in victory.$[Trust] +40
+e_ev_rnd1.dat:1978:0	cc2e7eed	Your care not to alarm other nations paid off.$Amity with all nations +10
+e_ev_rnd1.dat:2034:0	c082c28b	People and officers alike are appalled and call you "Loopy".$[Trust] -30
+e_ev_rnd1.dat:2047:0	c4b9aced	[Random Event]$The Saint
+e_ev_rnd1.dat:2056:0	36431a71	They say an old woman in one of our provinces can work holy miracles.
+e_ev_rnd1.dat:2057:0	f6e82373	The rumors keep growing - she heals the sick, makes springs gush -$and it seems to have turned into a sort of tourist industry.
+e_ev_rnd1.dat:2058:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2059:1	834bc594	Looks like there's money in this.
+e_ev_rnd1.dat:2062:0	f459b735	Making the old woman an official tourist attraction$earned [Money] +20000
+e_ev_rnd1.dat:2068:0	4d03c9a8	Moved, some National Church faithful offered their service!$2 [Muscle Priest] units joined your nation!
+e_ev_rnd1.dat:2075:0	0da83c5e	Jobs organized by ethnicity were promoted!$[Econ.] of all your provinces +20
+e_ev_rnd1.dat:2081:0	c99fff07	World order was vastly disturbed! ...Just kidding.
+e_ev_rnd1.dat:2082:0	2ba24ab5	[Card-EXP] +6
+e_ev_rnd1.dat:2099:0	ac953524	[Random Event]$Religious Strife
+e_ev_rnd1.dat:2108:0	97fbbfc9	Sectarian strife within the National Church is worsening in our nation.
+e_ev_rnd1.dat:2109:0	7aa2a13d	A feud between the old-guard faction of Cardinal Nobel$and the reformist Calbenists is hurting$public order and commerce.
+e_ev_rnd1.dat:2110:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2111:1	cebc458c	Tradition matters. Back the conservatives.
+e_ev_rnd1.dat:2111:2	e42835b7	Faith must progress too. Back the Calbenists.
+e_ev_rnd1.dat:2111:3	009ac7f8	All right - let's found a new sect! *deranged*
+e_ev_rnd1.dat:2111:4	1de3ea5e	What are you talking about? I am god.
+e_ev_rnd1.dat:2114:0	50860800	Backing the conservatives brought templars to your side:$3 [Temple Knight] units joined your nation!
+e_ev_rnd1.dat:2122:0	4b027bd6	Backing the reformists brought bishops to your side:$3 [Muscle Priest] units joined your nation!
+e_ev_rnd1.dat:2130:0	aa0495b6	A shady group heard the rumors and offered its service:$2 [Genocider] units joined your nation!
+e_ev_rnd1.dat:2137:0	4312eecb	For calling yourself the one true god,$you learned the LS [The Real God (self-styled)]!
+e_ev_rnd1.dat:2151:0	0ba28211	[Random Event]$A Plea for Peace
+e_ev_rnd1.dat:2160:0	3acde4ba	In an article on the recent memorial service for the war dead,$the major paper A Shimbun attacked the government's militarism.
+e_ev_rnd1.dat:2161:0	4bbe66aa	It says the government should open talks with other nations$at once and avoid conflict through negotiation - and even$questions the humanity of leaders who won't.
+e_ev_rnd1.dat:2162:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2163:1	2ff76e2c	A fair point. Let's work toward it.
+e_ev_rnd1.dat:2163:2	644f1399	Buy out A Shimbun and control the news.
+e_ev_rnd1.dat:2163:3	6a65e1c6	I don't care if they call me human garbage.
+e_ev_rnd1.dat:2163:4	e04f13ce	Just to spite them - add five thousand troops!
+e_ev_rnd1.dat:2166:0	72a58b46	Diplomatic efforts cost [Money] -50000, but$Amity with all nations +20
+e_ev_rnd1.dat:2223:0	b11cfb8d	Controlling the news raised [Trust] +20, but other nations$issued condemnations: Amity with all nations -10
+e_ev_rnd1.dat:2280:0	b4005df9	Your nerve grew!$Your level +3
+e_ev_rnd1.dat:2286:0	e1d48c2b	Conscription swelled the ranks!$3 [Ko-Oni Sentry] units joined your nation!$2 [Heavy Pikeman] units joined your nation!
+e_ev_rnd1.dat:2304:0	f8d51297	[Random Event]$A Great Author
+e_ev_rnd1.dat:2313:0	c13aed4c	A controversial novelist has just published a new book.
+e_ev_rnd1.dat:2314:0	7b1f863d	Titled "A Farewell to Weapons", the anti-war novel is all the rage$and is stirring up war-weariness among the people.
+e_ev_rnd1.dat:2315:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2316:1	ac41da01	Speech is free.
+e_ev_rnd1.dat:2316:2	399b2abe	I hope I find a lover on the battlefield too.
+e_ev_rnd1.dat:2316:3	71b55cf9	Outrageous! Throw him in jail.
+e_ev_rnd1.dat:2316:4	ade33d26	Have him write "Hello to War" next.
+e_ev_rnd1.dat:2319:0	f459b735	Making the old woman an official tourist attraction$earned [Money] +20000
+e_ev_rnd1.dat:2325:0	59feb100	Hah! LOL-ing! *scoff*$（You endured the mockery. Your level +2
+e_ev_rnd1.dat:2331:0	b4201272	News of the arrest spread like wildfire, and satire of you$is everywhere: all your units got [War-weariness].$※It lifts after 3 turns and does not affect new recruits.
+e_ev_rnd1.dat:2339:0	ed729bbc	Another bestseller. The masses, honestly...$2 [Ko-Oni Sentry] units joined your nation!$1 [Knight] unit joined your nation!
+e_ev_rnd1.dat:2355:0	7fe09fc3	[Random Event]$Courtroom Scandal
+e_ev_rnd1.dat:2364:0	1b960fbd	At the trial of a recently arrested murderer, it's been suggested$that the prosecution faked evidence and he may be innocent.
+e_ev_rnd1.dat:2365:0	cdf3bfd7	The accused is a famous tycoon, and some people, half out of$hatred for his usual conduct, are eagerly calling for his execution.
+e_ev_rnd1.dat:2366:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2367:1	38677763	The law isn't a popularity contest. Reinvestigate thoroughly.
+e_ev_rnd1.dat:2367:2	1e7b4c6d	The prosecution's honor must be protected.
+e_ev_rnd1.dat:2367:3	62b75445	Tell the tycoon he'll be spared if he donates to the government.
+e_ev_rnd1.dat:2367:4	ef5f5e16	The evidence is shaky but the people want him hanged.
+e_ev_rnd1.dat:2370:0	ccd44e21	Army morale rose!$All your units' level +1
+e_ev_rnd1.dat:2378:0	79cedd0b	Holding the prosecutors' weak spot tightened your grip.$[Card-EXP] +2
+e_ev_rnd1.dat:2385:0	a7285a85	You squeezed the tycoon for bail: [Money] +20000,$but the people are disgusted: [Trust] -20
+e_ev_rnd1.dat:2392:0	4927521c	The people rallied behind you: [Trust] +30, but industry,$fearing kangaroo courts, shrank:$[Econ.] of all your provinces -40
+e_ev_rnd1.dat:2408:0	00fab97c	[Random Event]$The Mascot
+e_ev_rnd1.dat:2417:0	3864aaf2	At the press bureau's suggestion, we're going to create$a mascot character for our government.
+e_ev_rnd1.dat:2418:0	9c982454	The final design drafts have reached your desk,$and they'd like you to pick one.
+e_ev_rnd1.dat:2419:0	10b93239	How will you deal with this news?
+e_ev_rnd1.dat:2420:3	659c9fe5	A half-naked child with horns
+e_ev_rnd1.dat:2420:4	696ae7f2	A cat armed with an iron helmet and a saber
+e_ev_rnd1.dat:2423:0	95e7ce09	For some reason, arson keeps breaking out across the country,$damaging the economy!$[Econ.] of all your provinces -30
+e_ev_rnd1.dat:2424:0	d2d5dd16	Why?$For the Glory of Daemon, of course!
+e_ev_rnd1.dat:2431:0	79cedd0b	Holding the prosecutors' weak spot tightened your grip.$[Card-EXP] +2
+e_ev_rnd1.dat:2438:0	474183cc	Thanks to his success, [Econ.] of all your provinces +30
+e_ev_rnd1.dat:2445:0	c04556b0	The gap between cute and fierce makes it a recruiting-poster hit!$3 [Beasts Summoner] units joined your nation!

@@ -1,0 +1,495 @@
+# e_ev_win.dat - victory/defeat events. Translated from the Japanese source.
+e_ev_win.dat:17:0	f80d5d4c	The world was shaken by war,$and countless nations and factions have vanished.
+e_ev_win.dat:18:0	115b9f76	But our faction survived and seized victory!!
+e_ev_win.dat:19:0	c0021c83	This glorious victory will be told for all eternity.$May fortune smile upon you!!
+e_ev_win.dat:22:0	6d6e32b5	Congratulations! You are victorious!!
+e_ev_win.dat:60:0	07ae608a	Ending: To a New World
+e_ev_win.dat:65:0	98923339	Ending: Supremacy
+e_ev_win.dat:71:0	55369b26	Ending: A Farewell to Arms
+e_ev_win.dat:78:0	8c9a52fa	Ending: Land of Hope and Glory
+e_ev_win.dat:83:0	3243c1b7	Ending: All Things Flow
+e_ev_win.dat:88:0	13767ad6	Ending: Eudaimonia
+e_ev_win.dat:95:0	0154894a	Ending: Positive Power
+e_ev_win.dat:102:0	dd9305bb	Ending: Union
+e_ev_win.dat:109:0	f754843e	Ending: Night at Daybreak
+e_ev_win.dat:116:0	b366a0fa	Ending: A Sickness Called Hatred
+e_ev_win.dat:121:0	b9797c60	Ending: Panopticon of the Wise
+e_ev_win.dat:126:0	3c259187	Ending: Holy Alliance
+e_ev_win.dat:131:0	941383d6	Ending: Beyond the Wasteland
+e_ev_win.dat:136:0	b724ac67	Ending: The Final Choice
+e_ev_win.dat:144:0	326fc02d	Ending: The July Sun
+e_ev_win.dat:151:0	c831f4ac	Ending: Random Island
+e_ev_win.dat:158:0	1ad6b0f4	Ending: Give Me a Break
+e_ev_win.dat:163:0	21560fd4	Ending: Enemy of the World
+e_ev_win.dat:166:0	62d54614	Skip to the final battle?
+e_ev_win.dat:185:0	c3005c48	Ending: The Republic Takes Off for Space
+e_ev_win.dat:190:0	9df4533a	Ending: The Sower
+e_ev_win.dat:195:0	d76d2eab	Ending: And So It Came to Be
+e_ev_win.dat:202:0	6ee911e1	Ending: Chanson de Geste of the Victor
+e_ev_win.dat:209:0	1e274dfb	Ending: Equinox
+e_ev_win.dat:216:0	800cbe40	Ending: The Label
+e_ev_win.dat:223:0	c75823af	Ending: Leggermente
+e_ev_win.dat:228:0	50295085	Ending: 28 Months Later...
+e_ev_win.dat:233:0	e857bdea	Ending: The Goddess Father
+e_ev_win.dat:239:0	59e79a82	For various reasons,$this faction has no ending!
+e_ev_win.dat:240:0	6e59e14d	Too bad! Ha-ha!
+e_ev_win.dat:248:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+e_ev_win.dat:249:0	79c42a21	Thank you for playing!
+e_ev_win.dat:258:0	9f1113a1	Our faction already holds unrivaled territory and military might,$and can steer the world through dialogue and pressure.
+e_ev_win.dat:260:0	99449464	Will you choose to reign as the world's police?$（This clears the game with a Strategic Victory.）
+e_ev_win.dat:265:0	6d6e32b5	Congratulations! You are victorious!!
+e_ev_win.dat:302:0	07ae608a	Ending: To a New World
+e_ev_win.dat:307:0	98923339	Ending: Supremacy
+e_ev_win.dat:313:0	55369b26	Ending: A Farewell to Arms
+e_ev_win.dat:318:0	8c9a52fa	Ending: Land of Hope and Glory
+e_ev_win.dat:323:0	3243c1b7	Ending: All Things Flow
+e_ev_win.dat:328:0	13767ad6	Ending: Eudaimonia
+e_ev_win.dat:333:0	0154894a	Ending: Positive Power
+e_ev_win.dat:338:0	dd9305bb	Ending: Union
+e_ev_win.dat:343:0	f754843e	Ending: Night at Daybreak
+e_ev_win.dat:350:0	b366a0fa	Ending: A Sickness Called Hatred
+e_ev_win.dat:357:0	b9797c60	Ending: Panopticon of the Wise
+e_ev_win.dat:362:0	3c259187	Ending: Holy Alliance
+e_ev_win.dat:367:0	941383d6	Ending: Beyond the Wasteland
+e_ev_win.dat:372:0	b724ac67	Ending: The Final Choice
+e_ev_win.dat:377:0	326fc02d	Ending: The July Sun
+e_ev_win.dat:384:0	c831f4ac	Ending: Random Island
+e_ev_win.dat:391:0	1ad6b0f4	Ending: Give Me a Break
+e_ev_win.dat:396:0	21560fd4	Ending: Enemy of the World
+e_ev_win.dat:399:0	62d54614	Skip to the final battle?
+e_ev_win.dat:418:0	c3005c48	Ending: The Republic Takes Off for Space
+e_ev_win.dat:423:0	9df4533a	Ending: The Sower
+e_ev_win.dat:428:0	d76d2eab	Ending: And So It Came to Be
+e_ev_win.dat:435:0	6ee911e1	Ending: Chanson de Geste of the Victor
+e_ev_win.dat:442:0	1e274dfb	Ending: Equinox
+e_ev_win.dat:449:0	800cbe40	Ending: The Label
+e_ev_win.dat:456:0	c75823af	Ending: Leggermente
+e_ev_win.dat:461:0	50295085	Ending: 28 Months Later...
+e_ev_win.dat:466:0	e857bdea	Ending: The Goddess Father
+e_ev_win.dat:471:0	59e79a82	For various reasons,$this faction has no ending!
+e_ev_win.dat:472:0	6e59e14d	Too bad! Ha-ha!
+e_ev_win.dat:480:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+e_ev_win.dat:481:0	79c42a21	Thank you for playing!
+e_ev_win.dat:488:0	c7037b7e	Then, please - take the world as your own.
+e_ev_win.dat:497:0	5045b48f	Our faction already holds unrivaled economic power,$and can steer the world through finance and logistics alone.
+e_ev_win.dat:499:0	09c79336	Will you choose to rule the world as the god of economy?$（This clears the game with an Economic Victory.）
+e_ev_win.dat:504:0	6d6e32b5	Congratulations! You are victorious!!
+e_ev_win.dat:541:0	07ae608a	Ending: To a New World
+e_ev_win.dat:546:0	98923339	Ending: Supremacy
+e_ev_win.dat:554:0	55369b26	Ending: A Farewell to Arms
+e_ev_win.dat:559:0	8c9a52fa	Ending: Land of Hope and Glory
+e_ev_win.dat:564:0	3243c1b7	Ending: All Things Flow
+e_ev_win.dat:571:0	13767ad6	Ending: Eudaimonia
+e_ev_win.dat:576:0	0154894a	Ending: Positive Power
+e_ev_win.dat:581:0	dd9305bb	Ending: Union
+e_ev_win.dat:586:0	f754843e	Ending: Night at Daybreak
+e_ev_win.dat:593:0	b366a0fa	Ending: A Sickness Called Hatred
+e_ev_win.dat:598:0	b9797c60	Ending: Panopticon of the Wise
+e_ev_win.dat:603:0	3c259187	Ending: Holy Alliance
+e_ev_win.dat:608:0	941383d6	Ending: Beyond the Wasteland
+e_ev_win.dat:613:0	b724ac67	Ending: The Final Choice
+e_ev_win.dat:618:0	326fc02d	Ending: The July Sun
+e_ev_win.dat:625:0	c831f4ac	Ending: Random Island
+e_ev_win.dat:632:0	1ad6b0f4	Ending: Give Me a Break
+e_ev_win.dat:637:0	21560fd4	Ending: Enemy of the World
+e_ev_win.dat:640:0	62d54614	Skip to the final battle?
+e_ev_win.dat:659:0	c3005c48	Ending: The Republic Takes Off for Space
+e_ev_win.dat:664:0	9df4533a	Ending: The Sower
+e_ev_win.dat:671:0	d76d2eab	Ending: And So It Came to Be
+e_ev_win.dat:678:0	6ee911e1	Ending: Chanson de Geste of the Victor
+e_ev_win.dat:685:0	1e274dfb	Ending: Equinox
+e_ev_win.dat:692:0	800cbe40	Ending: The Label
+e_ev_win.dat:699:0	c75823af	Ending: Leggermente
+e_ev_win.dat:706:0	50295085	Ending: 28 Months Later...
+e_ev_win.dat:711:0	e857bdea	Ending: The Goddess Father
+e_ev_win.dat:716:0	59e79a82	For various reasons,$this faction has no ending!
+e_ev_win.dat:717:0	6e59e14d	Too bad! Ha-ha!
+e_ev_win.dat:725:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+e_ev_win.dat:726:0	79c42a21	Thank you for playing!
+e_ev_win.dat:733:0	c7037b7e	Then, please - take the world as your own.
+e_ev_win.dat:747:0	72ff19da	&@p1& is close to the 50-territory victory condition!
+e_ev_win.dat:753:0	c850fb2d	&@p1& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:759:0	f9488135	Strategic Defeat
+e_ev_win.dat:767:0	69f5332c	&@p2& is close to the 50-territory victory condition!
+e_ev_win.dat:773:0	473031f0	&@p2& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:779:0	f9488135	Strategic Defeat
+e_ev_win.dat:787:0	1df4b923	&@p3& is close to the 50-territory victory condition!
+e_ev_win.dat:793:0	107b1ee7	&@p3& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:799:0	f9488135	Strategic Defeat
+e_ev_win.dat:807:0	8762ced9	&@p4& is close to the 50-territory victory condition!
+e_ev_win.dat:813:0	7202d60e	&@p4& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:819:0	f9488135	Strategic Defeat
+e_ev_win.dat:827:0	7f2df077	&@p5& is close to the 50-territory victory condition!
+e_ev_win.dat:833:0	a765520e	&@p5& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:839:0	f9488135	Strategic Defeat
+e_ev_win.dat:847:0	16fb7409	&@p6& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:853:0	f9488135	Strategic Defeat
+e_ev_win.dat:860:0	4920d8bc	&@p6& is close to the 50-territory victory condition!
+e_ev_win.dat:867:0	da21ceeb	&@p7& is close to the 50-territory victory condition!
+e_ev_win.dat:873:0	44e76c7c	&@p7& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:879:0	f9488135	Strategic Defeat
+e_ev_win.dat:887:0	def2efee	&@p8& is close to the 50-territory victory condition!
+e_ev_win.dat:893:0	28edcd83	&@p8& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:899:0	f9488135	Strategic Defeat
+e_ev_win.dat:907:0	50f24a75	&@p9& is close to the 50-territory victory condition!
+e_ev_win.dat:913:0	6f706f51	&@p9& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:919:0	f9488135	Strategic Defeat
+e_ev_win.dat:927:0	0b525eed	&@p10& is close to the 50-territory victory condition!
+e_ev_win.dat:933:0	905413c6	&@p10& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:939:0	f9488135	Strategic Defeat
+e_ev_win.dat:947:0	3c3f6f9d	&@p11& is close to the 50-territory victory condition!
+e_ev_win.dat:953:0	61446289	&@p11& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:959:0	f9488135	Strategic Defeat
+e_ev_win.dat:967:0	53be47ec	&@p12& is close to the 50-territory victory condition!
+e_ev_win.dat:973:0	db0658da	&@p12& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:979:0	f9488135	Strategic Defeat
+e_ev_win.dat:987:0	88f85c56	&@p13& is close to the 50-territory victory condition!
+e_ev_win.dat:993:0	52743beb	&@p13& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:999:0	f9488135	Strategic Defeat
+e_ev_win.dat:1007:0	fc1c17cc	&@p14& is close to the 50-territory victory condition!
+e_ev_win.dat:1013:0	d24efde9	&@p14& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1019:0	f9488135	Strategic Defeat
+e_ev_win.dat:1027:0	0984abed	&@p15& is close to the 50-territory victory condition!
+e_ev_win.dat:1033:0	ef6fb0ad	&@p15& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1039:0	f9488135	Strategic Defeat
+e_ev_win.dat:1047:0	80d9231f	&@p16& is close to the 50-territory victory condition!
+e_ev_win.dat:1053:0	101989ac	&@p16& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1059:0	f9488135	Strategic Defeat
+e_ev_win.dat:1067:0	459ef87c	&@p17& is close to the 50-territory victory condition!
+e_ev_win.dat:1073:0	5795c92f	&@p17& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1079:0	f9488135	Strategic Defeat
+e_ev_win.dat:1087:0	acc968e5	&@p18& is close to the 50-territory victory condition!
+e_ev_win.dat:1093:0	e4637f8d	&@p18& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1099:0	f9488135	Strategic Defeat
+e_ev_win.dat:1107:0	29887cbc	&@p19& is close to the 50-territory victory condition!
+e_ev_win.dat:1113:0	d38df77c	&@p19& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1119:0	f9488135	Strategic Defeat
+e_ev_win.dat:1127:0	2b995e43	&@p20& is close to the 50-territory victory condition!
+e_ev_win.dat:1133:0	2494e5bd	&@p20& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1139:0	f9488135	Strategic Defeat
+e_ev_win.dat:1147:0	7d9aeaa3	&@p21& is close to the 50-territory victory condition!
+e_ev_win.dat:1153:0	59962435	&@p21& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1159:0	f9488135	Strategic Defeat
+e_ev_win.dat:1167:0	147833bb	&@p22& is close to the 50-territory victory condition!
+e_ev_win.dat:1173:0	ae6bbc2f	&@p22& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1179:0	f9488135	Strategic Defeat
+e_ev_win.dat:1187:0	51bb6ff9	&@p23& is close to the 50-territory victory condition!
+e_ev_win.dat:1193:0	d720e937	&@p23& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1199:0	f9488135	Strategic Defeat
+e_ev_win.dat:1207:0	c4d7369a	&@p24& is close to the 50-territory victory condition!
+e_ev_win.dat:1213:0	9dc37e5a	&@p24& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1219:0	f9488135	Strategic Defeat
+e_ev_win.dat:1227:0	d4b762f7	&@p25& is close to the 50-territory victory condition!
+e_ev_win.dat:1233:0	3bd68dff	&@p25& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1239:0	f9488135	Strategic Defeat
+e_ev_win.dat:1247:0	c590241a	&@p26& is close to the 50-territory victory condition!
+e_ev_win.dat:1253:0	34df2945	&@p26& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1259:0	f9488135	Strategic Defeat
+e_ev_win.dat:1267:0	0e182c52	&@p27& is close to the 50-territory victory condition!
+e_ev_win.dat:1273:0	20e39f3f	&@p27& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1279:0	f9488135	Strategic Defeat
+e_ev_win.dat:1287:0	f3938cf4	&@p28& is close to the 50-territory victory condition!
+e_ev_win.dat:1293:0	affaef25	&@p28& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1299:0	f9488135	Strategic Defeat
+e_ev_win.dat:1307:0	4aa80bed	&@p29& is close to the 50-territory victory condition!
+e_ev_win.dat:1313:0	d6d9efed	&@p29& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1319:0	f9488135	Strategic Defeat
+e_ev_win.dat:1327:0	e9bd3584	&@p30& is close to the 50-territory victory condition!
+e_ev_win.dat:1333:0	071f3e4b	&@p30& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1339:0	f9488135	Strategic Defeat
+e_ev_win.dat:1347:0	23decaf0	&@p31& is close to the 50-territory victory condition!
+e_ev_win.dat:1353:0	c1c14b0b	&@p31& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1359:0	f9488135	Strategic Defeat
+e_ev_win.dat:1367:0	9904739b	&@p32& is close to the 50-territory victory condition!
+e_ev_win.dat:1373:0	76df68b1	&@p32& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1379:0	f9488135	Strategic Defeat
+e_ev_win.dat:1387:0	c7ed6d97	&@p33& is close to the 50-territory victory condition!
+e_ev_win.dat:1393:0	e160e5a6	&@p33& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1399:0	f9488135	Strategic Defeat
+e_ev_win.dat:1407:0	0cc0d4ce	&@p34& is close to the 50-territory victory condition!
+e_ev_win.dat:1413:0	0c89d726	&@p34& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1419:0	f9488135	Strategic Defeat
+e_ev_win.dat:1427:0	eac0f5f5	&@p35& is close to the 50-territory victory condition!
+e_ev_win.dat:1433:0	c7be8b1b	&@p35& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1439:0	f9488135	Strategic Defeat
+e_ev_win.dat:1447:0	7c5966d7	&@p36& is close to the 50-territory victory condition!
+e_ev_win.dat:1453:0	032e26ed	&@p36& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1459:0	f9488135	Strategic Defeat
+e_ev_win.dat:1467:0	80193ac3	&@p37& is close to the 50-territory victory condition!
+e_ev_win.dat:1473:0	174dbb4f	&@p37& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1479:0	f9488135	Strategic Defeat
+e_ev_win.dat:1487:0	13f7a259	&@p38& is close to the 50-territory victory condition!
+e_ev_win.dat:1493:0	c2b443cf	&@p38& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1499:0	f9488135	Strategic Defeat
+e_ev_win.dat:1507:0	7f4af298	&@p39& is close to the 50-territory victory condition!
+e_ev_win.dat:1513:0	c74279bf	&@p39& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1519:0	f9488135	Strategic Defeat
+e_ev_win.dat:1527:0	3ff524bc	&@p40& is close to the 50-territory victory condition!
+e_ev_win.dat:1533:0	95ebee9c	&@p40& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1539:0	f9488135	Strategic Defeat
+e_ev_win.dat:1547:0	e30fc5a1	&@p41& is close to the 50-territory victory condition!
+e_ev_win.dat:1553:0	421f7fe9	&@p41& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1559:0	f9488135	Strategic Defeat
+e_ev_win.dat:1567:0	d85b3c18	&@p42& is close to the 50-territory victory condition!
+e_ev_win.dat:1573:0	12462961	&@p42& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1579:0	f9488135	Strategic Defeat
+e_ev_win.dat:1587:0	82831d76	&@p43& is close to the 50-territory victory condition!
+e_ev_win.dat:1593:0	1f8cbfc6	&@p43& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1599:0	f9488135	Strategic Defeat
+e_ev_win.dat:1607:0	1c0f46e1	&@p44& is close to the 50-territory victory condition!
+e_ev_win.dat:1613:0	ff31b7d6	&@p44& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1619:0	f9488135	Strategic Defeat
+e_ev_win.dat:1627:0	a9a6eca7	&@p45& is close to the 50-territory victory condition!
+e_ev_win.dat:1633:0	0d76175f	&@p45& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1639:0	f9488135	Strategic Defeat
+e_ev_win.dat:1647:0	50da8e87	&@p46& is close to the 50-territory victory condition!
+e_ev_win.dat:1653:0	68eecee5	&@p46& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1659:0	f9488135	Strategic Defeat
+e_ev_win.dat:1667:0	06976e57	&@p47& is close to the 50-territory victory condition!
+e_ev_win.dat:1673:0	cd4dc51a	&@p47& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1679:0	f9488135	Strategic Defeat
+e_ev_win.dat:1687:0	ff98c0ed	&@p48& is close to the 50-territory victory condition!
+e_ev_win.dat:1693:0	8e768cc4	&@p48& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1699:0	f9488135	Strategic Defeat
+e_ev_win.dat:1707:0	3fde13e1	&@p49& is close to the 50-territory victory condition!
+e_ev_win.dat:1713:0	48195e83	&@p49& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1719:0	f9488135	Strategic Defeat
+e_ev_win.dat:1727:0	f21c6016	&@p50& is close to the 50-territory victory condition!
+e_ev_win.dat:1733:0	0037416d	&@p50& has met the 50-territory victory condition.$The enemy has won.
+e_ev_win.dat:1739:0	f9488135	Strategic Defeat
+e_ev_win.dat:1777:0	fdaa5013	&@p1& is close to the 240000-income victory condition!
+e_ev_win.dat:1783:0	d4f9f0cb	&@p1& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1789:0	f9488135	Strategic Defeat
+e_ev_win.dat:1797:0	578213e7	&@p2& is close to the 240000-income victory condition!
+e_ev_win.dat:1803:0	52b86646	&@p2& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1809:0	f9488135	Strategic Defeat
+e_ev_win.dat:1817:0	b4c9eac2	&@p3& is close to the 240000-income victory condition!
+e_ev_win.dat:1823:0	350b1204	&@p3& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1829:0	f9488135	Strategic Defeat
+e_ev_win.dat:1837:0	7d42ac2c	&@p4& is close to the 240000-income victory condition!
+e_ev_win.dat:1843:0	aa9d6200	&@p4& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1849:0	5263d806	Strategic Defeat
+e_ev_win.dat:1857:0	f2e0fcb4	&@p5& is close to the 240000-income victory condition!
+e_ev_win.dat:1863:0	d17146db	&@p5& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1869:0	f9488135	Strategic Defeat
+e_ev_win.dat:1877:0	b5ef91d9	&@p6& is close to the 240000-income victory condition!
+e_ev_win.dat:1883:0	a6ac9345	&@p6& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1889:0	f9488135	Strategic Defeat
+e_ev_win.dat:1897:0	f7a338a7	&@p7& is close to the 240000-income victory condition!
+e_ev_win.dat:1903:0	c0c43a60	&@p7& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1909:0	f9488135	Strategic Defeat
+e_ev_win.dat:1917:0	6a59ca34	&@p8& is close to the 240000-income victory condition!
+e_ev_win.dat:1923:0	62eb736b	&@p8& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1929:0	f9488135	Strategic Defeat
+e_ev_win.dat:1937:0	c96e2ab4	&@p9& is close to the 240000-income victory condition!
+e_ev_win.dat:1943:0	8d3db6f1	&@p9& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1949:0	f9488135	Strategic Defeat
+e_ev_win.dat:1957:0	942cfa9b	&@p10& is close to the 240000-income victory condition!
+e_ev_win.dat:1963:0	fc8f4b9c	&@p10& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1969:0	f9488135	Strategic Defeat
+e_ev_win.dat:1977:0	edafc7c4	&@p11& is close to the 240000-income victory condition!
+e_ev_win.dat:1983:0	a6704c65	&@p11& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:1989:0	f9488135	Strategic Defeat
+e_ev_win.dat:1997:0	88fbaf90	&@p12& is close to the 240000-income victory condition!
+e_ev_win.dat:2003:0	541f5206	&@p12& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2009:0	f9488135	Strategic Defeat
+e_ev_win.dat:2017:0	fe973b0b	&@p13& is close to the 240000-income victory condition!
+e_ev_win.dat:2023:0	aa939ee1	&@p13& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2029:0	f9488135	Strategic Defeat
+e_ev_win.dat:2037:0	762b90ab	&@p14& is close to the 240000-income victory condition!
+e_ev_win.dat:2043:0	75a952e4	&@p14& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2049:0	f9488135	Strategic Defeat
+e_ev_win.dat:2057:0	72b386bd	&@p15& is close to the 240000-income victory condition!
+e_ev_win.dat:2063:0	c2a61569	&@p15& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2069:0	f9488135	Strategic Defeat
+e_ev_win.dat:2077:0	a9b0f745	&@p16& is close to the 240000-income victory condition!
+e_ev_win.dat:2083:0	9402e969	&@p16& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2089:0	f9488135	Strategic Defeat
+e_ev_win.dat:2097:0	fd4cd8f3	&@p17& is close to the 240000-income victory condition!
+e_ev_win.dat:2103:0	9ea684d4	&@p17& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2109:0	f9488135	Strategic Defeat
+e_ev_win.dat:2117:0	3aab6105	&@p18& is close to the 240000-income victory condition!
+e_ev_win.dat:2123:0	b7d5a20f	&@p18& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2129:0	f9488135	Strategic Defeat
+e_ev_win.dat:2137:0	3dd90f24	&@p19& is close to the 240000-income victory condition!
+e_ev_win.dat:2143:0	dd21e356	&@p19& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2149:0	f9488135	Strategic Defeat
+e_ev_win.dat:2157:0	1189321e	&@p20& is close to the 240000-income victory condition!
+e_ev_win.dat:2163:0	a7cc8ef6	&@p20& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2169:0	f9488135	Strategic Defeat
+e_ev_win.dat:2177:0	1bddb80e	&@p21& is close to the 240000-income victory condition!
+e_ev_win.dat:2183:0	d786639e	&@p21& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2189:0	f9488135	Strategic Defeat
+e_ev_win.dat:2197:0	7bdd4619	&@p22& is close to the 240000-income victory condition!
+e_ev_win.dat:2203:0	0fefde9f	&@p22& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2209:0	f9488135	Strategic Defeat
+e_ev_win.dat:2217:0	9560160d	&@p23& is close to the 240000-income victory condition!
+e_ev_win.dat:2223:0	d7595b32	&@p23& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2229:0	f9488135	Strategic Defeat
+e_ev_win.dat:2237:0	6ae8e77d	&@p24& is close to the 240000-income victory condition!
+e_ev_win.dat:2243:0	f286514d	&@p24& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2249:0	f9488135	Strategic Defeat
+e_ev_win.dat:2257:0	a714adb3	&@p25& is close to the 240000-income victory condition!
+e_ev_win.dat:2263:0	bae0b8d3	&@p25& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2269:0	f9488135	Strategic Defeat
+e_ev_win.dat:2277:0	96e5ae63	&@p26& is close to the 240000-income victory condition!
+e_ev_win.dat:2283:0	91752c76	&@p26& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2289:0	f9488135	Strategic Defeat
+e_ev_win.dat:2297:0	49efe48f	&@p27& is close to the 240000-income victory condition!
+e_ev_win.dat:2303:0	0b72e3b0	&@p27& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2309:0	f9488135	Strategic Defeat
+e_ev_win.dat:2317:0	656f51ef	&@p28& is close to the 240000-income victory condition!
+e_ev_win.dat:2323:0	c96c2e63	&@p28& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2329:0	f9488135	Strategic Defeat
+e_ev_win.dat:2337:0	1c9bf8d1	&@p29& is close to the 240000-income victory condition!
+e_ev_win.dat:2343:0	7b710e3f	&@p29& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2349:0	f9488135	Strategic Defeat
+e_ev_win.dat:2357:0	b5c2f3e8	&@p30& is close to the 240000-income victory condition!
+e_ev_win.dat:2363:0	017a4c20	&@p30& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2369:0	f9488135	Strategic Defeat
+e_ev_win.dat:2377:0	da30fec4	&@p31& is close to the 240000-income victory condition!
+e_ev_win.dat:2383:0	0f101cba	&@p31& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2389:0	f9488135	Strategic Defeat
+e_ev_win.dat:2397:0	3c0bd084	&@p32& is close to the 240000-income victory condition!
+e_ev_win.dat:2403:0	bec6be1a	&@p32& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2409:0	f9488135	Strategic Defeat
+e_ev_win.dat:2417:0	84637f9a	&@p33& is close to the 240000-income victory condition!
+e_ev_win.dat:2423:0	124fcec3	&@p33& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2429:0	f9488135	Strategic Defeat
+e_ev_win.dat:2437:0	31d7cd3a	&@p34& is close to the 240000-income victory condition!
+e_ev_win.dat:2443:0	dea9e195	&@p34& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2449:0	f9488135	Strategic Defeat
+e_ev_win.dat:2457:0	5ce5f278	&@p35& is close to the 240000-income victory condition!
+e_ev_win.dat:2463:0	250bc855	&@p35& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2469:0	f9488135	Strategic Defeat
+e_ev_win.dat:2477:0	e44e959f	&@p36& is close to the 240000-income victory condition!
+e_ev_win.dat:2483:0	f5c6726f	&@p36& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2489:0	f9488135	Strategic Defeat
+e_ev_win.dat:2497:0	f8e8b5d7	&@p37& is close to the 240000-income victory condition!
+e_ev_win.dat:2503:0	b6bf3f7f	&@p37& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2509:0	f9488135	Strategic Defeat
+e_ev_win.dat:2517:0	d51e60fa	&@p38& is close to the 240000-income victory condition!
+e_ev_win.dat:2523:0	c2662606	&@p38& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2529:0	f9488135	Strategic Defeat
+e_ev_win.dat:2537:0	e35f46e4	&@p39& is close to the 240000-income victory condition!
+e_ev_win.dat:2543:0	c1dc3f99	&@p39& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2549:0	f9488135	Strategic Defeat
+e_ev_win.dat:2557:0	8083c0f5	&@p40& is close to the 240000-income victory condition!
+e_ev_win.dat:2563:0	78e7a2b1	&@p40& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2569:0	f9488135	Strategic Defeat
+e_ev_win.dat:2577:0	503e8360	&@p41& is close to the 240000-income victory condition!
+e_ev_win.dat:2583:0	3a598b18	&@p41& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2589:0	f9488135	Strategic Defeat
+e_ev_win.dat:2597:0	e409ebac	&@p42& is close to the 240000-income victory condition!
+e_ev_win.dat:2603:0	3cf75fab	&@p42& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2609:0	f9488135	Strategic Defeat
+e_ev_win.dat:2617:0	357906b1	&@p43& is close to the 240000-income victory condition!
+e_ev_win.dat:2623:0	dda14f26	&@p43& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2629:0	f9488135	Strategic Defeat
+e_ev_win.dat:2637:0	6a29eafc	&@p44& is close to the 240000-income victory condition!
+e_ev_win.dat:2643:0	65ff74dd	&@p44& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2649:0	f9488135	Strategic Defeat
+e_ev_win.dat:2657:0	49cacc51	&@p45& is close to the 240000-income victory condition!
+e_ev_win.dat:2663:0	daae50d6	&@p45& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2669:0	f9488135	Strategic Defeat
+e_ev_win.dat:2677:0	1270f125	&@p46& is close to the 240000-income victory condition!
+e_ev_win.dat:2683:0	8b00556a	&@p46& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2689:0	f9488135	Strategic Defeat
+e_ev_win.dat:2697:0	b52cebab	&@p47& is close to the 240000-income victory condition!
+e_ev_win.dat:2703:0	2a6ae4c1	&@p47& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2709:0	f9488135	Strategic Defeat
+e_ev_win.dat:2717:0	7eca3a72	&@p48& is close to the 240000-income victory condition!
+e_ev_win.dat:2723:0	b61c98cf	&@p48& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2729:0	f9488135	Strategic Defeat
+e_ev_win.dat:2737:0	9bee232c	&@p49& is close to the 240000-income victory condition!
+e_ev_win.dat:2743:0	95927bf4	&@p49& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2749:0	f9488135	Strategic Defeat
+e_ev_win.dat:2757:0	68848e4e	&@p50& is close to the 240000-income victory condition!
+e_ev_win.dat:2763:0	d414ceb8	&@p50& has met the 240000-income victory condition.$The enemy has won.
+e_ev_win.dat:2769:0	f9488135	Strategic Defeat
+e_ev_win.dat:2780:0	3d806c56	We have secured enormous influence, and can now$rally the friendly factions through diplomacy.
+e_ev_win.dat:2781:0	647d8583	But our remaining enemies will not stand idly by...
+e_ev_win.dat:2782:0	a48b0300	Rally the friendly factions?$Doing so turns off all other victory conditions.
+e_ev_win.dat:3427:0	e3fbee93	Through our diplomatic efforts,$we have succeeded in rallying the friendly factions.
+e_ev_win.dat:3428:0	afe5bb7c	But the hostile factions have formed a coalition$around &@enemyleader& to oppose us.
+e_ev_win.dat:3429:0	b96e06b1	The hour of the decisive battle is here!$Gain 10 more territories than them first to win!!
+e_ev_win.dat:3460:0	6d6e32b5	Congratulations! You are victorious!!
+e_ev_win.dat:3498:0	07ae608a	Ending: To a New World
+e_ev_win.dat:3505:0	98923339	Ending: Supremacy
+e_ev_win.dat:3511:0	55369b26	Ending: A Farewell to Arms
+e_ev_win.dat:3516:0	8c9a52fa	Ending: Land of Hope and Glory
+e_ev_win.dat:3523:0	3243c1b7	Ending: All Things Flow
+e_ev_win.dat:3528:0	13767ad6	Ending: Eudaimonia
+e_ev_win.dat:3533:0	0154894a	Ending: Positive Power
+e_ev_win.dat:3538:0	dd9305bb	Ending: Union
+e_ev_win.dat:3543:0	f754843e	Ending: Night at Daybreak
+e_ev_win.dat:3550:0	b366a0fa	Ending: A Sickness Called Hatred
+e_ev_win.dat:3555:0	b9797c60	Ending: Panopticon of the Wise
+e_ev_win.dat:3560:0	3c259187	Ending: Holy Alliance
+e_ev_win.dat:3565:0	941383d6	Ending: Beyond the Wasteland
+e_ev_win.dat:3570:0	b724ac67	Ending: The Final Choice
+e_ev_win.dat:3575:0	326fc02d	Ending: The July Sun
+e_ev_win.dat:3582:0	c831f4ac	Ending: Random Island
+e_ev_win.dat:3589:0	1ad6b0f4	Ending: Give Me a Break
+e_ev_win.dat:3596:0	21560fd4	Ending: Enemy of the World
+e_ev_win.dat:3599:0	62d54614	Skip to the final battle?
+e_ev_win.dat:3618:0	c3005c48	Ending: The Republic Takes Off for Space
+e_ev_win.dat:3623:0	9df4533a	Ending: The Sower
+e_ev_win.dat:3628:0	d76d2eab	Ending: And So It Came to Be
+e_ev_win.dat:3635:0	6ee911e1	Ending: Chanson de Geste of the Victor
+e_ev_win.dat:3642:0	1e274dfb	Ending: Equinox
+e_ev_win.dat:3649:0	800cbe40	Ending: The Label
+e_ev_win.dat:3656:0	c75823af	Ending: Leggermente
+e_ev_win.dat:3661:0	50295085	Ending: 28 Months Later...
+e_ev_win.dat:3666:0	e857bdea	Ending: The Goddess Father
+e_ev_win.dat:3671:0	59e79a82	For various reasons,$this faction has no ending!
+e_ev_win.dat:3672:0	6e59e14d	Too bad! Ha-ha!
+e_ev_win.dat:3680:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+e_ev_win.dat:3681:0	79c42a21	Thank you for playing!
+e_ev_win.dat:3686:0	5559c208	The enemy coalition has expanded by 10 or more territories$and seized the initiative. We have been defeated.
+e_ev_win.dat:3692:0	f9488135	Strategic Defeat
+e_ev_win.dat:3706:0	a6e6e020	We have lost &@maihome&,$and our technology has been destroyed.
+e_ev_win.dat:3707:0	008f692a	Victory has slipped further away,$but the enemy alliance has also disbanded.
+e_ev_win.dat:3717:0	c70650fe	We have perfected a revolutionary technology$and seized the initiative. Victory is ours!
+e_ev_win.dat:3718:0	78881ca9	This technology promises us a world at peace!
+e_ev_win.dat:3721:0	6d6e32b5	Congratulations! You are victorious!!
+e_ev_win.dat:3758:0	07ae608a	Ending: To a New World
+e_ev_win.dat:3763:0	98923339	Ending: Supremacy
+e_ev_win.dat:3769:0	55369b26	Ending: A Farewell to Arms
+e_ev_win.dat:3774:0	8c9a52fa	Ending: Land of Hope and Glory
+e_ev_win.dat:3779:0	3243c1b7	Ending: All Things Flow
+e_ev_win.dat:3784:0	13767ad6	Ending: Eudaimonia
+e_ev_win.dat:3789:0	0154894a	Ending: Positive Power
+e_ev_win.dat:3794:0	dd9305bb	Ending: Union
+e_ev_win.dat:3799:0	f754843e	Ending: Night at Daybreak
+e_ev_win.dat:3806:0	b366a0fa	Ending: A Sickness Called Hatred
+e_ev_win.dat:3811:0	b9797c60	Ending: Panopticon of the Wise
+e_ev_win.dat:3816:0	3c259187	Ending: Holy Alliance
+e_ev_win.dat:3823:0	941383d6	Ending: Beyond the Wasteland
+e_ev_win.dat:3828:0	b724ac67	Ending: The Final Choice
+e_ev_win.dat:3833:0	326fc02d	Ending: The July Sun
+e_ev_win.dat:3840:0	c831f4ac	Ending: Random Island
+e_ev_win.dat:3847:0	1ad6b0f4	Ending: Give Me a Break
+e_ev_win.dat:3852:0	21560fd4	Ending: Enemy of the World
+e_ev_win.dat:3855:0	62d54614	Skip to the final battle?
+e_ev_win.dat:3876:0	c3005c48	Ending: The Republic Takes Off for Space
+e_ev_win.dat:3881:0	9df4533a	Ending: The Sower
+e_ev_win.dat:3886:0	d76d2eab	Ending: And So It Came to Be
+e_ev_win.dat:3893:0	6ee911e1	Ending: Chanson de Geste of the Victor
+e_ev_win.dat:3900:0	1e274dfb	Ending: Equinox
+e_ev_win.dat:3907:0	800cbe40	Ending: The Label
+e_ev_win.dat:3914:0	c75823af	Ending: Leggermente
+e_ev_win.dat:3919:0	50295085	Ending: 28 Months Later...
+e_ev_win.dat:3926:0	e857bdea	Ending: The Goddess Father
+e_ev_win.dat:3931:0	59e79a82	For various reasons,$this faction has no ending!
+e_ev_win.dat:3932:0	6e59e14d	Too bad! Ha-ha!
+e_ev_win.dat:3940:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+e_ev_win.dat:3941:0	79c42a21	Thank you for playing!
+e_ev_win.dat:3947:0	25716bc9	Victory will be ours next turn.
+e_ev_win.dat:3951:0	a07a0084	2 more turns until development is complete.
+e_ev_win.dat:3955:0	9a9ce8be	3 more turns until development is complete.
+e_ev_win.dat:3959:0	9d289252	4 more turns until development is complete.
+e_ev_win.dat:3963:0	39c8d17f	5 more turns until development is complete.
+e_ev_win.dat:3967:0	b4de6b8a	6 more turns until development is complete.
+e_ev_win.dat:3456:0	dc1e6678	We have gained 10 or more territories and seized the initiative.
+e_ev_win.dat:3457:0	52e32eb7	$Victory is ours!!)

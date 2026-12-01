@@ -1,0 +1,737 @@
+# db_skill/e_skill_ls.dat - leader skills. Translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_ls.dat:7:0	b05b7315	Heavily armored cavalry that excel at frontal charges$#―――――――――――――――――――――$##【Ability】----$(+100) HP,  (+10) Def, Move
+db_skill/e_skill_ls.dat:21:0	62f1c6e4	Heavily armored cavalry that excel at frontal charges$#―――――――――――――――――――――$#【Ability】----$(+350) HP,  (+20) Def, Move
+db_skill/e_skill_ls.dat:31:0	c86bf745	Heavily armored cavalry that excel at frontal charges$#―――――――――――――――――――――$#【Ability】----$(+500) HP,  (+30) Def, Move
+db_skill/e_skill_ls.dat:42:0	22798814	Lightly armed cavalry skilled at throwing the enemy into disarray$#―――――――――――――――――――――$#【Ability】----$(+10) Dex, Move,  (+5) Mag, Agil
+db_skill/e_skill_ls.dat:56:0	380466a4	Lightly armed cavalry skilled at throwing the enemy into disarray$#―――――――――――――――――――――$#【Ability】----$(+20) Dex, Move,  (+10) Mag, Agil
+db_skill/e_skill_ls.dat:66:0	fd3ffd5a	Lightly armed cavalry skilled at throwing the enemy into disarray$#―――――――――――――――――――――$#【Ability】----$(+30) Dex, Move,  (+15) Mag, Agil
+db_skill/e_skill_ls.dat:77:0	f4ba109f	The backbone of the army - they absorb enemy attacks and push the line forward$#―――――――――――――――――――――$#【Ability】----$(+300) HP,  (+20) MP,  (+10) Agil
+db_skill/e_skill_ls.dat:91:0	48327f1e	The backbone of the army - they absorb enemy attacks and push the line forward$#―――――――――――――――――――――$#【Ability】----$(+500) HP,  (+40) MP,  (+20) Agil
+db_skill/e_skill_ls.dat:101:0	6ba1a22d	The backbone of the army - they absorb enemy attacks and push the line forward$#―――――――――――――――――――――$#【Ability】----$(+700) HP,  (+60) MP,  (+30) Agil
+db_skill/e_skill_ls.dat:112:0	978d61a4	Heavily armored infantry suited to holding a position$#―――――――――――――――――――――$#【Ability】----$(+300) HP,  (+15) Def, Res
+db_skill/e_skill_ls.dat:126:0	fcf3a5d0	Heavily armored infantry suited to holding a position$#―――――――――――――――――――――$#【Ability】----$(+700) HP,  (+25) Def, Res
+db_skill/e_skill_ls.dat:136:0	9648c27d	Heavily armored infantry suited to holding a position$#―――――――――――――――――――――$#【Ability】----$(+1000) HP,  (+40) Def, Res
+db_skill/e_skill_ls.dat:147:0	4c62bb25	Heavily armored assault infantry built for breakthroughs$#―――――――――――――――――――――$#【Ability】----$(+300) HP,  (+5) Def, Res,  (+10) Move
+db_skill/e_skill_ls.dat:161:0	f5bdbb01	Heavily armored assault infantry built for breakthroughs$#―――――――――――――――――――――$#【Ability】----$(+700) HP,  (+15) Def, Res, Move
+db_skill/e_skill_ls.dat:171:0	4b7c5df9	Heavily armored assault infantry built for breakthroughs$#―――――――――――――――――――――$#【Ability】----$(+1000) HP,  (+30) Def, Res,  (+20) Move
+db_skill/e_skill_ls.dat:182:0	7d66aa5f	Skirmishers versed in every school of elemental sorcery$#―――――――――――――――――――――$#【Ability】----$(+20) Mag, Res
+db_skill/e_skill_ls.dat:196:0	a6b0e8ec	Skirmishers versed in every school of elemental sorcery$#―――――――――――――――――――――$#【Ability】----$(+30) Mag, Res
+db_skill/e_skill_ls.dat:206:0	f9b44749	Skirmishers versed in every school of elemental sorcery$#―――――――――――――――――――――$#【Ability】----$(+40) Mag, Res
+db_skill/e_skill_ls.dat:217:0	e1195964	Light infantry who support their allies$#―――――――――――――――――――――$#【Ability】----$(+10) Mag, Dex
+db_skill/e_skill_ls.dat:231:0	f43840a0	Light infantry who support their allies$#―――――――――――――――――――――$#【Ability】----$(+15) Mag, Dex
+db_skill/e_skill_ls.dat:241:0	c1239def	Light infantry who support their allies$#―――――――――――――――――――――$#【Ability】----$(+25) Mag, Dex
+db_skill/e_skill_ls.dat:252:0	00a5ed31	Skirmishers armed with powerful sniper rifles$#―――――――――――――――――――――$#【Ability】----$(+10) Str, Dex,  (+5) Agil
+db_skill/e_skill_ls.dat:266:0	2d07e302	Skirmishers armed with powerful sniper rifles$#―――――――――――――――――――――$#【Ability】----$(+20) Str, Dex,  (+5) Agil
+db_skill/e_skill_ls.dat:276:0	83975f15	Skirmishers armed with powerful sniper rifles$#―――――――――――――――――――――$#【Ability】----$(+30) Str, Dex,  (+5) Agil
+db_skill/e_skill_ls.dat:287:0	69741662	Light infantry skilled in sabotage, supply and the like$#―――――――――――――――――――――$#【Ability】----$(+15) Dex, Agil,  (+10) Move
+db_skill/e_skill_ls.dat:301:0	8e6762ca	Light infantry skilled in sabotage, supply and the like$#―――――――――――――――――――――$#【Ability】----$(+25) Dex, Agil,  (+15) Move
+db_skill/e_skill_ls.dat:311:0	196d9218	Light infantry skilled in sabotage, supply and the like$#―――――――――――――――――――――$#【Ability】----$(+50) Dex,  (+35) Agil,  (+20) Move
+db_skill/e_skill_ls.dat:323:0	8cd26f67	Artillery is the heart of an army's firepower$#―――――――――――――――――――――$#【Ability】----$(+10) MP, Str, Res, Dex
+db_skill/e_skill_ls.dat:337:0	0769bde5	Artillery is the heart of an army's firepower$#―――――――――――――――――――――$#【Ability】----$(+30) MP,  (+15) Str, Res, Dex
+db_skill/e_skill_ls.dat:347:0	5eafc1c9	Artillery is the heart of an army's firepower$#―――――――――――――――――――――$#【Ability】----$(+50) MP,  (+30) Str, Res, Dex
+db_skill/e_skill_ls.dat:358:0	95cb7d1b	$"Justice." "True reform." "Change." "Rights."――$A speech sprinkled with words like these$is truly captivating... and bewitching.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Mag, Agil, Move$(-25%) Def, Res
+db_skill/e_skill_ls.dat:369:0	b31b77f7	Victims of the Experiments
+db_skill/e_skill_ls.dat:372:0	9c964907	$No one will ever love them again.$#―――――――――――――――――――――$#【Ability】----$(+3000) HP,  (+100) Str, Def, Mag, Res
+db_skill/e_skill_ls.dat:385:0	dc39696c	Mother Image
+db_skill/e_skill_ls.dat:389:0	75dd945e	$Laughing through her tears as she ran amok$in slaughter... it was sheer madness.$#―――――――――――――――――――――$#【Ability】----$(+3000) HP,  (+100) Str, Def, Mag, Res,  (+30) MP rec
+db_skill/e_skill_ls.dat:406:0	6656c953	$#―――――――――――――――――――――$Grants a +2 level bonus when this leader's squad trains.
+db_skill/e_skill_ls.dat:418:0	897eee6e	$#―――――――――――――――――――――$Grants a +3 level bonus when this leader's squad trains.
+db_skill/e_skill_ls.dat:427:0	6aa3d96b	$#―――――――――――――――――――――$Grants a +4 level bonus when this leader's squad trains.
+db_skill/e_skill_ls.dat:436:0	becc7ad7	$#―――――――――――――――――――――$Grants a +5 level bonus when this leader's squad trains.
+db_skill/e_skill_ls.dat:445:0	b2ba7bdb	$#―――――――――――――――――――――$Grants a +7 level bonus when this leader's squad trains.
+db_skill/e_skill_ls.dat:454:0	35084520	Bellicose
+db_skill/e_skill_ls.dat:457:0	491571e0	$A brave leader who relishes battle.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, HP rec
+db_skill/e_skill_ls.dat:468:0	c65be6cb	Indomitable
+db_skill/e_skill_ls.dat:471:0	850d50a3	$A tough leader who shines on the defensive.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, HP rec$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:485:0	231a5e50	$A leader with high morale and plenty of drive.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def
+db_skill/e_skill_ls.dat:496:0	ea366b7a	Composure
+db_skill/e_skill_ls.dat:499:0	cddbfc85	$A cool-headed leader who handles surprises well.$#―――――――――――――――――――――$#【Ability】----$(+25%) Res, Dex$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:513:0	03fb2ce9	$A leader skilled at swift marches.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil
+db_skill/e_skill_ls.dat:527:0	d3b46cb1	$A leader skilled at mopping-up operations.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Agil, Dex
+db_skill/e_skill_ls.dat:539:0	87456ce4	Trailblazer
+db_skill/e_skill_ls.dat:543:0	700ff391	$A leader adept at moving armies efficiently.$#―――――――――――――――――――――$#【Ability】----$(+25%) Agil, Move
+db_skill/e_skill_ls.dat:557:0	781bb012	$A leader known for aggressive operations.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Move
+db_skill/e_skill_ls.dat:571:0	db2cf6f4	$A leader skilled at directing ranged combat.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Agil, Dex
+db_skill/e_skill_ls.dat:582:0	ef158441	Resourceful
+db_skill/e_skill_ls.dat:585:0	76ae206f	$A leader well versed in magical lore.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Dex
+db_skill/e_skill_ls.dat:599:0	d7e1095d	$A leader adept at all manner of stratagems.$#―――――――――――――――――――――$#【Ability】----$(+25%) Mag, Dex, Move
+db_skill/e_skill_ls.dat:613:0	f51ee618	$A leader with a strong spirit of self-sacrifice.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, MP rec
+db_skill/e_skill_ls.dat:624:0	7db7f990	War of Attrition
+db_skill/e_skill_ls.dat:627:0	c9cfabaa	$A leader who keeps morale from flagging,$even through long campaigns.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, HP rec, MP rec
+db_skill/e_skill_ls.dat:639:0	7958c81d	Cunning Plan
+db_skill/e_skill_ls.dat:642:0	2742f7a3	$A leader who excels at magic and summoning.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Dex$(+3) Summon Num
+db_skill/e_skill_ls.dat:656:0	ff9ac6cb	$A leader with a better head for business than for battle.$#―――――――――――――――――――――$#【Ability】----$(+25%) Dex, HP rec, Move
+db_skill/e_skill_ls.dat:667:0	40a1dd82	Right Hand
+db_skill/e_skill_ls.dat:671:0	53020c5f	$Someone who shines as an aide rather than as a leader.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Mag, Res, Agil, Dex$#【Tolerance】----$(+1) Confusion, Blind, Terror
+db_skill/e_skill_ls.dat:685:0	3faaa83b	$A strict disciplinarian, unshaken by any change of fortune.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res$#【Tolerance】----$(+2) Confusion, Blind, Terror
+db_skill/e_skill_ls.dat:698:0	964dece6	The One True God (self-proclaimed)
+db_skill/e_skill_ls.dat:702:0	91eb86c2	$Rumand VII, Ha-Banero, Kino, Taeke, Beith, Elise, Tanya and the rest$should commit seppuku and die.$And mere death shall not be the end of them.$$They are those whom the One True God shall cast into the fires of hell.$Their supporters likewise.$The reason: whoever kills others should die himself.$For the detailed reasons, study the Bible and so forth.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Mag, Dex$(-100%) HP rec$#【Tolerance】----$(-3) Blind
+db_skill/e_skill_ls.dat:713:0	964dece6	The One True God (self-proclaimed)
+db_skill/e_skill_ls.dat:717:0	8843a763	$All the vulgar rabble who will not follow me$should commit seppuku and die.$And mere death shall not be the end of them.$$They are those whom the One True God shall cast into the fires of hell.$Their supporters likewise.$The reason: whoever kills others should die himself.$For the detailed reasons, study the Bible and so forth.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, MP, Str, Mag, Dex$(-50%) HP rec$#【Tolerance】----$(-3) Blind
+db_skill/e_skill_ls.dat:733:0	e2bcc3b4	Raises the Move of the squad's members$#―――――――――――――――――――――$#【Ability】----$(+50%) Move
+db_skill/e_skill_ls.dat:747:0	e2bcc3b4	Raises the Move of this unit's subordinates$#―――――――――――――――――――――$#【Ability】----$(+50%) Move
+db_skill/e_skill_ls.dat:761:0	7a4a482c	Raises the Move of the squad's leader$#―――――――――――――――――――――$#【Ability】----$(+50%) Move
+db_skill/e_skill_ls.dat:772:0	70ffefd6	Sniper Instructor
+db_skill/e_skill_ls.dat:776:0	b31a3a01	The ability to teach advanced sniping techniques$#―――――――――――――――――――――$#【Ability】----$(+100) MP
+db_skill/e_skill_ls.dat:789:0	59100f84	Guardians of Ideals
+db_skill/e_skill_ls.dat:793:0	7b6e190c	For peace and international order!$#―――――――――――――――――――――$#【Ability】----$(+1000) HP,  (+10) Move$#【Tolerance】----$(Immune) Terror$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:809:0	dfa1aeda	$I don't wanna fight, I tell thee.$#―――――――――――――――――――――$#【Ability】----$(-5%) Str, Def, Agil, Dex, Move
+db_skill/e_skill_ls.dat:823:0	fe03ef52	$I don't wanna fight, I tell thee.$#―――――――――――――――――――――$#【Ability】----$(-25%) Str, Def, Agil, Dex, Move
+db_skill/e_skill_ls.dat:837:0	393522b2	$I don't wanna fight, I tell thee.$#―――――――――――――――――――――$#【Ability】----$(-15%) Str, Def, Agil, Dex, Move
+db_skill/e_skill_ls.dat:851:0	b246e337	$I don't wanna fight, I tell thee.$#―――――――――――――――――――――$#【Ability】----$(-50%) Str, Def, Agil, Dex, Move
+db_skill/e_skill_ls.dat:865:0	8583a51d	$I don't wanna fight, I tell thee.$#―――――――――――――――――――――$#【Ability】----$(-10%) Str, Def, Agil, Dex, Move
+db_skill/e_skill_ls.dat:877:0	50f41e94	Fate of the Blood
+db_skill/e_skill_ls.dat:880:0	9c9ddf8c	$The bloodline one inherits is fate itself.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res, Agil$#【Tolerance】----$(+1) Bombardment
+db_skill/e_skill_ls.dat:891:0	50f41e94	Fate of the Blood
+db_skill/e_skill_ls.dat:894:0	247b6843	$The bloodline one inherits is fate itself.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def, Agil$#【Tolerance】----$(+1) Bombardment
+db_skill/e_skill_ls.dat:905:0	2ce757b0	Unwavering Resolve
+db_skill/e_skill_ls.dat:909:0	4879afe8	$One who walks the path of pride by her own will.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Res, Agil, Move$#【Tolerance】----$(+2) All elements,  (+1) Bombardment
+db_skill/e_skill_ls.dat:920:0	2ce757b0	Unwavering Resolve
+db_skill/e_skill_ls.dat:923:0	3535c593	$One who walks the path of pride by her own will.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Res, Agil$#【Tolerance】----$(+1) All elements,  (+1) Bombardment
+db_skill/e_skill_ls.dat:934:0	8b732163	Innovation
+db_skill/e_skill_ls.dat:938:0	c1afa3cd	$History has shown that it is not unusual$for fighting to deepen mutual understanding.$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Agil, HP rec, Move$(-30%) Def, Res$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:950:0	8b732163	Innovation
+db_skill/e_skill_ls.dat:953:0	ede313c0	$History has shown that it is not unusual$for fighting to deepen mutual understanding.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:966:0	6a8c0b93	Revolutionary Theory of Logistics
+db_skill/e_skill_ls.dat:969:0	e49b68b2	$Victory and defeat can be predicted before the fighting starts.$What decides a war is logistics,$backed by advanced calculation and planning.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, Agil, Dex, Move$#【Tolerance】----$(+2) Paralyze, Confusion, Terror
+db_skill/e_skill_ls.dat:980:0	6a8c0b93	Revolutionary Theory of Logistics
+db_skill/e_skill_ls.dat:983:0	a92e674a	$Victory and defeat can be predicted before the fighting starts.$What decides a war is logistics,$backed by advanced calculation and planning.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP, Str, Def, Agil, Dex$#【Tolerance】----$(+2) Confusion
+db_skill/e_skill_ls.dat:994:0	0541f840	Gold-Medal Degree
+db_skill/e_skill_ls.dat:998:0	78f40582	$Graduated top of the class from the finest$medical school on the continent.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Agil, MP rec$#【Tolerance】----$(Immune) Death$(+2) Poison, Paralyze, Confusion, Petrify, Terror$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:1010:0	0541f840	Gold-Medal Degree
+db_skill/e_skill_ls.dat:1013:0	b8c6b8bd	$Graduated top of the class from the finest$medical school on the continent.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP,  (+10%) HP rec, MP rec$#【Tolerance】----$(+1) Poison, Paralyze, Confusion, Petrify, Terror, Death
+db_skill/e_skill_ls.dat:1024:0	36475ca6	Free Advanced Medical Care
+db_skill/e_skill_ls.dat:1027:0	e4e56bf2	$Medicine is a benevolent art, but prevention matters most, you know.$#―――――――――――――――――――――$Each turn, all units in Muscat's province (except Muscat herself)$gain +80 HP and +2 HP rec.
+db_skill/e_skill_ls.dat:1040:0	2a67fcf9	$It is vital that assemblies be widely convoked$and that all matters be decided by public discussion.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, Mag, Res$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1054:0	2c6291b7	$It is vital that assemblies be widely convoked$and that all matters be decided by public discussion.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def, Mag, Res$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1065:0	67da5cd6	Love of Home
+db_skill/e_skill_ls.dat:1068:0	5020a263	$Everyone feels a motherly warmth toward their hometown.$Mind you, that's love of home, not homely charm.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Agil, Move, MP rec$(+3) Summon Num$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:1079:0	67da5cd6	Love of Home
+db_skill/e_skill_ls.dat:1082:0	84ab50d6	$Everyone feels a motherly warmth toward their hometown.$Mind you, that's love of home, not homely charm.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil, Move$(+3) Summon Num
+db_skill/e_skill_ls.dat:1096:0	f9ec73ce	$The feeling of soldiers who follow a dictator,$or believers who idolize a cult leader.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Mag, Agil$#【Tolerance】----$(+1) Shooting
+db_skill/e_skill_ls.dat:1110:0	b73ed30b	$The feeling of soldiers who follow a dictator,$or believers who idolize a cult leader.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil$#【Tolerance】----$(+1) Shooting
+db_skill/e_skill_ls.dat:1121:0	3a479e3d	Path of Conquest
+db_skill/e_skill_ls.dat:1124:0	e434d9fc	$One who strives for the pinnacle of human evolution and ambition.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Mag, Agil, Move$#【Tolerance】----$(+2) All elements,  (+1) Shooting
+db_skill/e_skill_ls.dat:1135:0	3a479e3d	Path of Conquest
+db_skill/e_skill_ls.dat:1138:0	42649902	$One who strives for the pinnacle of human evolution and ambition.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Mag, Agil, Move$#【Tolerance】----$(+1) All elements,  (+1) Shooting
+db_skill/e_skill_ls.dat:1150:0	1a0f44ad	Black-Hearted
+db_skill/e_skill_ls.dat:1153:0	64cb3646	$My, my. Ufufu.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res, Agil, MP rec$(+5) Summon Num$#【Tolerance】----$(+1) Blind, Confusion
+db_skill/e_skill_ls.dat:1164:0	1a0f44ad	Black-Hearted
+db_skill/e_skill_ls.dat:1167:0	688dab5a	$My, my. Ufufu.$#―――――――――――――――――――――$#【Ability】----$(+15%) Agil,  (+10%) MP, Mag, Res$(+5) Summon Num$#【Tolerance】----$(+1) Confusion
+db_skill/e_skill_ls.dat:1181:0	1ac373e6	$Never mind the details, just keep shootin'!$War really is hell, ain't it! Hah-hah!!$#―――――――――――――――――――――$#【Ability】----$(+40%) HP, HP rec,  (+25%) Str, Def$#【Tolerance】----$(+3) Blind, Terror
+db_skill/e_skill_ls.dat:1195:0	01917c76	$Never mind the details, just keep shootin'!$War really is hell, ain't it! Hah-hah!!$#―――――――――――――――――――――$#【Ability】----$(+30%) HP,  (+10%) Str, Def, HP rec$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:1209:0	ef9df80b	$Humanity can only have a future when managed and run$by us, the people of Dourill, the superior race!!$We must make those incompetents understand that fact!!!$#―――――――――――――――――――――$#【Ability】----$(+50%) Str,  (+30%) Agil,  (+25%) Move$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:1223:0	3753e033	$Humanity can only have a future when managed and run$by us, the people of Dourill, the superior race!!$We must make those incompetents understand that fact!!!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str,  (+10%) Agil$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:1237:0	ee890761	$Sleep now in peace, until morning comes calling at your window.$#―――――――――――――――――――――$#【Ability】----$(+100%) HP$#【Tolerance】----$(+3) Poison, Confusion, Death
+db_skill/e_skill_ls.dat:1248:0	78a02237	Civilized Man
+db_skill/e_skill_ls.dat:1251:0	00f7bb40	$Those who know nothing of science and a money economy$must be thoroughly educated.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Agil, Dex$(+2) Summon Num$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1262:0	78a02237	Civilized Man
+db_skill/e_skill_ls.dat:1265:0	17892037	$Those who know nothing of science and a money economy$must be thoroughly educated.$#―――――――――――――――――――――$#【Ability】----$(+15%) MP,  (+10%) Str, Agil, Dex$(+2) Summon Num$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1276:0	1ab634ab	From the Cradle to Hell
+db_skill/e_skill_ls.dat:1279:0	dbc78fe8	$His strike zone for women (2D only, of course).$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res, Dex, HP rec$#【Tolerance】----$(+2) Terror$(-2) Blind
+db_skill/e_skill_ls.dat:1290:0	1ab634ab	From the Cradle to Hell
+db_skill/e_skill_ls.dat:1293:0	04fdef8f	$His strike zone for women (2D only, of course).$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Def, Res, HP rec$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:1304:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves Swords and Diamonds
+db_skill/e_skill_ls.dat:1307:0	e172ced3	$Never before or since has anyone achieved as much as he did.$$Officer:$"Colonel Hazel!$ Over two thousand sorties and still alive - what's your secret?!"$$Hazel:$"Is it really so strange? I don't have any secret in particular."$$Officer:$"......"$#―――――――――――――――――――――$#【Ability】----$(+100%) HP,  (+50%) HP rec,  (+25%) Def, Dex$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:1318:0	0837ccf2	Knight's Cross of Dourill with Golden Bamboo Leaves Swords and Diamonds
+db_skill/e_skill_ls.dat:1321:0	5e3e2559	$Never before or since has anyone achieved as much as he did.$$Officer:$"Colonel Hazel!$ Over two thousand sorties and still alive - what's your secret?!"$$Hazel:$"Is it really so strange? I don't have any secret in particular."$$Officer:$"......"$#―――――――――――――――――――――$#【Ability】----$(+25%) HP,  (+10%) Def, HP rec
+db_skill/e_skill_ls.dat:1333:0	37cace86	Scylla of the Southern Seas
+db_skill/e_skill_ls.dat:1336:0	0de4b205	$All too often, a beautiful girl has another face.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res, Agil, Dex$(+5) Summon Num$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1348:0	37cace86	Scylla of the Southern Seas
+db_skill/e_skill_ls.dat:1351:0	e97051b8	$All too often, a beautiful girl has another face.$#―――――――――――――――――――――$#【Ability】----$(+15%) Dex,  (+10%) MP, Mag, Res, Agil$(+3) Summon Num$#【Tolerance】----$(+2) Blind, Confusion$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1365:0	86b3c142	$No social fame can compare$to a single kind word from my lady.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Agil, Dex, Move$#【Tolerance】----$(+3) Blind$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1380:0	2aab80ce	$No social fame can compare$to a single kind word from my lady.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Agil, Dex$(+5) Summon Num$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1392:0	eaaaad6a	Search & Destroy
+db_skill/e_skill_ls.dat:1395:0	db3b82bd	$Once my lady has given an order,$nothing in this world will change it.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, HP rec$#【Tolerance】----$(+2) Shooting, Bombardment$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1407:0	eaaaad6a	Search & Destroy
+db_skill/e_skill_ls.dat:1410:0	9bcf6513	$Once my lady has given an order,$nothing in this world will change it.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Res$#【Tolerance】----$(+1) Shooting, Bombardment
+db_skill/e_skill_ls.dat:1421:0	e32c7229	Target Locked - Firing!
+db_skill/e_skill_ls.dat:1424:0	86e4d0f3	$Sniping from a rocking ship takes some serious skill, y'know.$#―――――――――――――――――――――$#【Ability】----$(+100%) Dex,  (+25%) Str, Agil$#【Tolerance】----$(+2) Terror$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:1435:0	e32c7229	Target Locked - Firing!
+db_skill/e_skill_ls.dat:1438:0	cbe0ba77	$Sniping from a rocking ship takes some serious skill, y'know.$#―――――――――――――――――――――$#【Ability】----$(+50%) Dex$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:1449:0	7f7e7cf7	Slow and Steady
+db_skill/e_skill_ls.dat:1452:0	926cf51f	$In this line of work, reliability counts$for more than hits and misses.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Res, Dex, Move$#【Tolerance】----$(+2) Poison, Paralyze, Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:1463:0	7f7e7cf7	Slow and Steady
+db_skill/e_skill_ls.dat:1466:0	475a4541	$In this line of work, reliability counts$for more than hits and misses.$#―――――――――――――――――――――$#【Ability】----$(+15%) Def, Res$#【Tolerance】----$(+2) Poison, Paralyze, Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:1477:0	af4b9939	Ration: "Fried Cod"
+db_skill/e_skill_ls.dat:1480:0	02064725	$However awful the food where you march,$with this you'll be just fine.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, MP rec$(+5) Summon Num
+db_skill/e_skill_ls.dat:1490:0	af4b9939	Ration: "Fried Cod"
+db_skill/e_skill_ls.dat:1493:0	668a6775	$However awful the food where you march,$with this you'll be just fine.$#―――――――――――――――――――――$#【Ability】----$(+15%) MP,  (+10%) Def, Res, Dex, MP rec$(+3) Summon Num
+db_skill/e_skill_ls.dat:1505:0	3523754c	Air of a King
+db_skill/e_skill_ls.dat:1508:0	cb130e74	$The world is full of turmoil, and cries of grief and pleas for help$all but split the heavens.$His role is to blow the wind of a king and calm them.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, Agil, HP rec, Move$#【Tolerance】----$(Immune) Confusion$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:1519:0	3523754c	Air of a King
+db_skill/e_skill_ls.dat:1522:0	7fc8aeb0	$The world is full of turmoil, and cries of grief and pleas for help$all but split the heavens.$His role is to blow the wind of a king and calm them.$#―――――――――――――――――――――$#【Ability】----$(+5%) HP, Str, Agil
+db_skill/e_skill_ls.dat:1536:0	c639214f	$I can't say more, but a maiden has her secrets, don't ye know!$#―――――――――――――――――――――$#【Ability】----$(+35%) Mag, Res,  (+25%) HP, MP, Str, Def, Agil, Dex, MP rec$#【Tolerance】----$(+2) All elements$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:1550:0	fdd218de	$I can't say more, but a maiden has her secrets, don't ye know!$#―――――――――――――――――――――$#【Ability】----$(+20%) Mag, Dex,  (+15%) Str, Agil$#【Tolerance】----$(+1) All elements$(Immune) Blind, Confusion$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:1565:0	ad91be10	$The Garde Republicaine band is the strongest in the world!$(In musicianship and in combat power alike.)$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(+1) Shooting, Anti_cavalry
+db_skill/e_skill_ls.dat:1578:0	b695b1c4	$The Garde Republicaine band is the strongest in the world!$(In musicianship and in combat power alike.)$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def$#【Tolerance】----$(+1) Shooting, Anti_cavalry
+db_skill/e_skill_ls.dat:1589:0	c6a3565a	New Humanity
+db_skill/e_skill_ls.dat:1592:0	01556dcd	$One of the new forms of humanity,$transcending the boundaries of gender.$#―――――――――――――――――――――$#【Ability】----$(+35%) HP, MP, Mag, MP rec$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1602:0	c6a3565a	New Humanity
+db_skill/e_skill_ls.dat:1605:0	8b9424e0	$One of the new forms of humanity,$transcending the boundaries of gender.$#―――――――――――――――――――――$#【Ability】----$(+30%) Mag$#【Tolerance】----$(+1) All elements$(+2) Blind, Confusion, Terror
+db_skill/e_skill_ls.dat:1616:0	167c6090	General of Vengeance
+db_skill/e_skill_ls.dat:1619:0	3ff2e392	$The man who made the anti-royalists shrink back in fear.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Move$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:1630:0	167c6090	General of Vengeance
+db_skill/e_skill_ls.dat:1633:0	bd3c74af	$The man who made the anti-royalists shrink back in fear.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Move$#【Tolerance】----$(+1) Anti_cavalry
+db_skill/e_skill_ls.dat:1644:0	ade4fea9	Carriage-Mounted Metalworking Furnace
+db_skill/e_skill_ls.dat:1648:0	2d3c56a0	$A groundbreaking invention that lets parts be made$and machined quickly, right in the field.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil, Dex, Move$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:1660:0	ade4fea9	Carriage-Mounted Metalworking Furnace
+db_skill/e_skill_ls.dat:1663:0	854a0c1d	$A groundbreaking invention that lets parts be made$and machined quickly, right in the field.$#―――――――――――――――――――――$#【Ability】----$(+15%) Agil, Dex,  (+10%) Move
+db_skill/e_skill_ls.dat:1675:0	2a1a1082	Over 530000 Scoville
+db_skill/e_skill_ls.dat:1678:0	dc0a86d3	$He will never forget how many were sacrificed for his ideals.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Res, HP rec, Move$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1688:0	2a1a1082	Over 530000 Scoville
+db_skill/e_skill_ls.dat:1691:0	f6d6b2ec	$He will never forget how many were sacrificed for his ideals.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1702:0	a3f5ca2d	Spring Furrows
+db_skill/e_skill_ls.dat:1705:0	867c65e0	$He takes the finest things in the world and makes them his own,$like spring furrows drinking in the mountain dew.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, Agil, Move
+db_skill/e_skill_ls.dat:1715:0	a3f5ca2d	Spring Furrows
+db_skill/e_skill_ls.dat:1718:0	5e3cdac9	$He takes the finest things in the world and makes them his own,$like spring furrows drinking in the mountain dew.$#―――――――――――――――――――――$#【Ability】----$(+20%) Def, Res,  (+15%) Agil$#【Tolerance】----$(+2) Blind,  Confusion
+db_skill/e_skill_ls.dat:1729:0	18020edb	Special Formation: Dark Phoenix Sky Dance
+db_skill/e_skill_ls.dat:1732:0	f882b05d	$Let the lord's flashy antics draw the enemy's eye,$while the important schemes are best kept secret.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Agil$(+3) Summon Num$#【Tolerance】----$(+3) Poison, Paralyze, Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:1742:0	18020edb	Special Formation: Dark Phoenix Sky Dance
+db_skill/e_skill_ls.dat:1745:0	3fa7b535	$Let the lord's flashy antics draw the enemy's eye,$while the important schemes are best kept secret.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Def,  (+10%) Str$(+3) Summon Num$#【Tolerance】----$(+1) Poison, Paralyze, Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:1756:0	977703b9	Doting Obsession
+db_skill/e_skill_ls.dat:1759:0	919e9fc2	$This loyalty is sooo amazing! (In a bad way.)$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1769:0	977703b9	Doting Obsession
+db_skill/e_skill_ls.dat:1772:0	5c2e9f38	$This loyalty is sooo amazing! (In a bad way.)$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:1783:0	62569025	Peacekeeping Brute
+db_skill/e_skill_ls.dat:1786:0	bd49ba9f	$An anti-Imperial guerrilla says:$"He may look like a chubby little pig... but he's$a damn sadist, and he shows the weak no mercy!!"$#―――――――――――――――――――――$#【Ability】----$(+40%) Str,  (+25%) Agil, Dex, HP rec$(+3) Summon Num$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:1796:0	62569025	Peacekeeping Brute
+db_skill/e_skill_ls.dat:1799:0	1ce0d927	$An anti-Imperial guerrilla says:$"He may look like a chubby little pig... but he's$a damn sadist, and he shows the weak no mercy!!"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str$(+3) Summon Num$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:1810:0	04c92819	Electromagnetism
+db_skill/e_skill_ls.dat:1813:0	ef4a31bf	$The left-hand rule works for everything, after all. *wink*$#―――――――――――――――――――――$#【Ability】----$(+50%) MP, Str, Agil, Dex, Move$(-25%) HP, Def, Res
+db_skill/e_skill_ls.dat:1823:0	04c92819	Electromagnetism
+db_skill/e_skill_ls.dat:1826:0	f31933aa	$The left-hand rule works for everything, after all. *wink*$#―――――――――――――――――――――$#【Ability】----$(+25%) MP,  (+10%) Str, Agil, Dex
+db_skill/e_skill_ls.dat:1837:0	7b74cbe7	I Can See Toki
+db_skill/e_skill_ls.dat:1840:0	8bd5f261	$The times have simply changed!!$It's just that this age needs violence more than medicine!!$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, MP rec
+db_skill/e_skill_ls.dat:1850:0	7b74cbe7	I Can See Toki
+db_skill/e_skill_ls.dat:1853:0	baffaa8e	$The times have simply changed!!$It's just that this age needs violence more than medicine!!$#―――――――――――――――――――――$#【Ability】----$(+25%) MP rec$#【Tolerance】----$(+2) Poison, Paralyze
+db_skill/e_skill_ls.dat:1865:0	d46a54bc	Living Goddess for the Modern Kid
+db_skill/e_skill_ls.dat:1868:0	6c3a00ec	$More believers! Way to go, Tanae!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Mag, Res, MP rec$(+3) Summon Num$#【Tolerance】----$(+2) Blind, Terror
+db_skill/e_skill_ls.dat:1878:0	1f8305eb	A Doctor's True Calling
+db_skill/e_skill_ls.dat:1881:0	44b9550c	$Know that the true path of medicine lies elsewhere.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP,  (+10%) Def, Mag, Res$(+3) Summon Num$#【Tolerance】----$(Immune) Death$(+3) Poison, Paralyze
+db_skill/e_skill_ls.dat:1891:0	a29e4f5e	Almshouse of God's Love
+db_skill/e_skill_ls.dat:1894:0	62ba50f2	$For the hungry, the naked, the homeless, the disabled, the sick,$all who are unwanted, the unloved,$and those whom no one cares for...$please share just a little of your time and wealth.$#―――――――――――――――――――――$Each turn, all units in Tanya's province (except Tanya herself)$gain +5 Def and Res.
+db_skill/e_skill_ls.dat:1906:0	05c4e63c	$Tanya is the savior, and Happinetare is a divine miracle.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res$(+5) Summon Num$#【Tolerance】----$(+3) Terror
+db_skill/e_skill_ls.dat:1919:0	0599d94f	$Tanya is the savior, and Happinetare is a divine miracle.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Def, Res$(+5) Summon Num
+db_skill/e_skill_ls.dat:1930:0	5e77a660	The Way of Faith Is Found in Death
+db_skill/e_skill_ls.dat:1933:0	c5d18480	$Blessed are those at death's door.$The Living Goddess will show us the path of life$and fill us with joy.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res, HP rec$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:1943:0	5e77a660	The Way of Faith Is Found in Death
+db_skill/e_skill_ls.dat:1946:0	abad1166	$Blessed are those at death's door.$The Living Goddess will show us the path of life$and fill us with joy.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def, Res, HP rec$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:1957:0	cf30537e	Red Hare
+db_skill/e_skill_ls.dat:1960:0	1a84f9f8	$Running a thousand li a day,$it's so lonely it might just die.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, MP rec, Move$(+5) Summon Num
+db_skill/e_skill_ls.dat:1970:0	cf30537e	Red Hare
+db_skill/e_skill_ls.dat:1973:0	ee727cbe	$Running a thousand li a day,$it's so lonely it might just die.$#―――――――――――――――――――――$#【Ability】----$(+20%) MP, Move$(+3) Summon Num$#【Tolerance】----$(+2) Death
+db_skill/e_skill_ls.dat:1987:0	ba73236b	$Everybody wants to fire one at least once... for some reason.$#―――――――――――――――――――――$#【Ability】----$(+50%) Agil,  (+25%) MP, Str$#【Tolerance】----$(+2) Terror$(-2) Blind, Confusion
+db_skill/e_skill_ls.dat:2000:0	eb4f2096	$Everybody wants to fire one at least once... for some reason.$#―――――――――――――――――――――$#【Ability】----$(+25%) Agil,  (+10%) Str
+db_skill/e_skill_ls.dat:2011:0	bda11be8	Make Him Sing
+db_skill/e_skill_ls.dat:2014:0	cdffc860	$That powder, white as snow and blissfully sweet...$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Res, Dex, Move$#【Tolerance】----$(+3) Poison
+db_skill/e_skill_ls.dat:2024:0	bda11be8	Make Him Sing
+db_skill/e_skill_ls.dat:2027:0	4206caab	$That powder, white as snow and blissfully sweet...$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Dex, Move$#【Tolerance】----$(+3) Poison
+db_skill/e_skill_ls.dat:2038:0	4512d919	Tizona of Flame
+db_skill/e_skill_ls.dat:2041:0	371f4d35	$The Campeador and everyone with him$cheered at the sight of the Principality's flag.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Mag, HP rec, Move$#【Tolerance】----$(Immune) Fire$(+1) Cavalry_charge, Bombardment
+db_skill/e_skill_ls.dat:2051:0	4512d919	Tizona of Flame
+db_skill/e_skill_ls.dat:2054:0	d3668893	$The Campeador and everyone with him$cheered at the sight of the Principality's flag.$#―――――――――――――――――――――$#【Ability】----$(+200%) HP rec$#【Tolerance】----$(Immune) Fire
+db_skill/e_skill_ls.dat:2065:0	63036b0e	Gathering and Using Information
+db_skill/e_skill_ls.dat:2068:0	96f02d1c	$Case studies drawn from daily records$are the crystallized wisdom of humanity.$Let me just save this for posterity~$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Res, Agil, Dex$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:2078:0	63036b0e	Gathering and Using Information
+db_skill/e_skill_ls.dat:2081:0	96f02d1c	$Case studies drawn from daily records$are the crystallized wisdom of humanity.$Let me just save this for posterity~$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Res, Agil, Dex$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:2095:0	e341eaa5	$Every hardship, however dire, is merely$a stepping stone to the victory that will come.$#―――――――――――――――――――――$#【Ability】----$(+40%) Def,  (+25%) HP, Str, Res, Dex, Move$#【Tolerance】----$(+2) Cavalry_charge
+db_skill/e_skill_ls.dat:2108:0	a1b6b713	$Every hardship, however dire, is merely$a stepping stone to the victory that will come.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Res (+10%) HP, Str, Dex$#【Tolerance】----$(+1) Cavalry_charge
+db_skill/e_skill_ls.dat:2119:0	609ca81e	Master Castle Builder
+db_skill/e_skill_ls.dat:2122:0	c309527e	$How happy they look,$the people protected by the walls!$#―――――――――――――――――――――$Each turn, the walls of Gitecone's province gain +10.
+db_skill/e_skill_ls.dat:2131:0	e5ae665b	Wrecking Ball and Pot Lid
+db_skill/e_skill_ls.dat:2134:0	b4171c29	$Attack is all there is! Defense is just decoration.$The bigwigs just don't get that.$#―――――――――――――――――――――$#【Ability】----$(+50%) Str,  (+25%) Agil, Move$(-25%) Def$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:2145:0	e5ae665b	Wrecking Ball and Pot Lid
+db_skill/e_skill_ls.dat:2148:0	6c19a700	$Attack is all there is! Defense is just decoration.$The bigwigs just don't get that.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:2160:0	4b9807e5	Wild Man
+db_skill/e_skill_ls.dat:2163:0	0dcf278c	$How can I build myself a house$when we haven't even taken back our old lands!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex, Move$(+2) Summon Num$#【Movetype changing】----$Plains
+db_skill/e_skill_ls.dat:2174:0	4b9807e5	Wild Man
+db_skill/e_skill_ls.dat:2177:0	57eec2e9	$How can I build myself a house$when we haven't even taken back our old lands!$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Agil, Move$#【Movetype changing】----$Plains
+db_skill/e_skill_ls.dat:2189:0	4c183c79	Cheerful - Lively - Incomprehensible
+db_skill/e_skill_ls.dat:2192:0	86040d62	$Their general's scared! Hey, hey, hey!$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Mag, MP rec$#【Tolerance】----$(-2) Confusion
+db_skill/e_skill_ls.dat:2202:0	4c183c79	Cheerful - Lively - Incomprehensible
+db_skill/e_skill_ls.dat:2205:0	dcb4853b	$Their general's scared! Hey, hey, hey!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Mag, HP rec, MP rec$#【Tolerance】----$(+3) Terror
+db_skill/e_skill_ls.dat:2219:0	027d9de1	$We know that, for all our differences,$this land is loved and revered by us all, our common homeland,$and at the same time belongs to its own true children.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, MP,  (+30%) Str, Def, Mag, Res, HP rec, MP rec$#【Tolerance】----$(+1) All elements$(+2) Bombardment,  (+1) Shooting, Cavalry_charge
+db_skill/e_skill_ls.dat:2232:0	d012c58c	$We know that, for all our differences,$this land is loved and revered by us all, our common homeland,$and at the same time belongs to its own true children.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP$#【Tolerance】----$(+1) All elements$(+1) Shooting, Cavalry_charge, Bombardment
+db_skill/e_skill_ls.dat:2243:0	edbd5b6d	Innocent Angel
+db_skill/e_skill_ls.dat:2246:0	01381396	$Having someone to protect makes a person strong.$Then again, it also becomes their Achilles' heel.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Def, Mag, MP rec$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:2256:0	edbd5b6d	Innocent Angel
+db_skill/e_skill_ls.dat:2259:0	52653d34	$Having someone to protect makes a person strong.$Then again, it also becomes their Achilles' heel.$#―――――――――――――――――――――$#【Ability】----$(+15%) MP, Def, Mag, MP rec$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:2270:0	690c1925	Heartless Angel
+db_skill/e_skill_ls.dat:2273:0	2c7d6429	$All for the sake of rebirth...$for the sake of resurrection...$#―――――――――――――――――――――$#【Ability】----$(+40%) MP, Str, Def, Mag, Dex, MP rec$#【Tolerance】----$(Immune) Confusion, Terror
+db_skill/e_skill_ls.dat:2284:0	5b2654e8	Fleeting Bear Cub
+db_skill/e_skill_ls.dat:2287:0	6422d10b	$Boys and girls without a country$can't afford to think about the future.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Agil, Dex, HP rec$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:2297:0	5b2654e8	Fleeting Bear Cub
+db_skill/e_skill_ls.dat:2300:0	a7ae900a	$Boys and girls without a country$can't afford to think about the future.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil
+db_skill/e_skill_ls.dat:2311:0	8ae8d058	Flame Horn of the Rakshasa
+db_skill/e_skill_ls.dat:2314:0	373b2203	$Irregulars must be eliminated.$#―――――――――――――――――――――$#【Ability】----$(+100%) Move,  (+40%) HP, Str, Res, Dex, HP rec$#【Tolerance】----$(+3) All elements
+db_skill/e_skill_ls.dat:2325:0	3aba24b3	External Control Terminals
+db_skill/e_skill_ls.dat:2328:0	9d5f2342	$By synchronizing thousands of years' worth of data,$they can enhance the main body's performance.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Mag, Res, Dex
+db_skill/e_skill_ls.dat:2342:0	344f8b04	$"For your homeland, for everyone... the better the guy,$ the sooner he dies, one after another.$ And who's left? Cowards, or irresponsible jerks who watched$ from somewhere safe and said whatever they damn well pleased.$$ That's how things are.$ Don't take it all so hard.$ Why not think about your own happiness for once?"$#―――――――――――――――――――――$#【Ability】----$(+30%) Move,  (+25%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(+2) Bombardment$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:2356:0	b36ffe05	$"For your homeland, for everyone... the better the guy,$ the sooner he dies, one after another.$ And who's left? Cowards, or irresponsible jerks who watched$ from somewhere safe and said whatever they damn well pleased.$$ That's how things are.$ Don't take it all so hard.$ Why not think about your own happiness for once?"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Def, Dex$#【Tolerance】----$(+1) Bombardment
+db_skill/e_skill_ls.dat:2369:0	5cc64f8a	Four-Legged Owl
+db_skill/e_skill_ls.dat:2372:0	6270d9db	$Fighting on the front line is no job for a cultured person.$#―――――――――――――――――――――$#【Ability】----$(+50%) Dex,  (+25%) Str, Mag, Agil, Move$#【Tolerance】----$(+1) Close_combat, Shooting, Bombardment
+db_skill/e_skill_ls.dat:2382:0	5cc64f8a	Four-Legged Owl
+db_skill/e_skill_ls.dat:2385:0	3902cea0	$Fighting on the front line is no job for a cultured person.$#―――――――――――――――――――――$#【Ability】----$(+10%) Agil, Dex$#【Tolerance】----$(+1) Close_combat, Shooting, Bombardment
+db_skill/e_skill_ls.dat:2396:0	dbd30831	Thunderbolt
+db_skill/e_skill_ls.dat:2399:0	a2047dea	$He fights like a raging bolt of lightning.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Mag, Agil, MP rec$#【Tolerance】----$(+2) Thunder
+db_skill/e_skill_ls.dat:2409:0	dbd30831	Thunderbolt
+db_skill/e_skill_ls.dat:2412:0	c12c4a7f	$He fights like a raging bolt of lightning.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, MP, Str, Mag$#【Tolerance】----$(+2) Thunder
+db_skill/e_skill_ls.dat:2426:0	5454323b	$When it comes to information strategy, at least,$quick and rough beats slow and polished, hands down.$#―――――――――――――――――――――$#【Ability】----$(+50%) Agil, (+25%) MP, Str, Res$(-25%) Dex
+db_skill/e_skill_ls.dat:2439:0	0fa448b3	$When it comes to information strategy, at least,$quick and rough beats slow and polished, hands down.$#―――――――――――――――――――――$#【Ability】----$(+50%) Agil$#【Tolerance】----$(-3) Confusion
+db_skill/e_skill_ls.dat:2453:0	ef4e3a64	$The beat of a marching snare drum$speaks straight to the heart!$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:2466:0	714bf43e	$The beat of a marching snare drum$speaks straight to the heart!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil,  (+10%) HP, Def, Dex$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:2480:0	adf2b14b	$Ahem, they say that to win someone over, you must grab three things...$and one of them is the stomach.$#―――――――――――――――――――――$#【Ability】----$(+75%) Agil, Move,  (+25%) HP, Str
+db_skill/e_skill_ls.dat:2493:0	49db0bdd	$Ahem, they say that to win someone over, you must grab three things...$and one of them is the stomach.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Move$#【Tolerance】----$(+3) Poison, Paralyze, Petrify
+db_skill/e_skill_ls.dat:2508:0	94fda0df	$I will never forgive this. Never.$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Mag, Agil$(-25%) HP$#【Tolerance】----$(-2) Blind, Confusion
+db_skill/e_skill_ls.dat:2521:0	fff1a408	$I will never forgive this. Never.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Mag,  (+10%) Agil$#【Tolerance】----$(Immune) Silence
+db_skill/e_skill_ls.dat:2532:0	3097daae	A Person of Noble Birth
+db_skill/e_skill_ls.dat:2535:0	165b5385	$Nothing can replace blood and power.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex$#【Movetype changing】----$Desert
+db_skill/e_skill_ls.dat:2546:0	3097daae	A Person of Noble Birth
+db_skill/e_skill_ls.dat:2549:0	32e131a9	$Nothing can replace blood and power.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str
+db_skill/e_skill_ls.dat:2563:0	a8dd0561	$How easy it would be if talk alone could settle everything!$More often than not, it takes blood and gunsmoke to make people listen!!$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Str, Dex, HP rec$#【Movetype changing】----$Desert
+db_skill/e_skill_ls.dat:2577:0	39510453	$How easy it would be if talk alone could settle everything!$More often than not, it takes blood and gunsmoke to make people listen!!$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, HP rec,  (+10%) Str, Dex
+db_skill/e_skill_ls.dat:2591:0	beb66e63	$How easy it would be if talk alone could settle everything!$More often than not, it takes blood and gunsmoke to make people listen!!$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Str, Dex, HP rec
+db_skill/e_skill_ls.dat:2603:0	08ec1c5d	Canned Secret Arts
+db_skill/e_skill_ls.dat:2606:0	3a39cfe0	$Even if it truly exists,$it must be kept hidden. Such is high magic.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, MP, Mag, Res, MP rec$(+3) Summon Num$#【Tolerance】----$(+1) Silence, Confusion$#【Movetype changing】----$Forest
+db_skill/e_skill_ls.dat:2617:0	08ec1c5d	Canned Secret Arts
+db_skill/e_skill_ls.dat:2620:0	3f266899	$Even if it truly exists,$it must be kept hidden. Such is high magic.$#―――――――――――――――――――――$#【Ability】----$(+20%) MP, Mag, Res, MP rec$(+3) Summon Num$#【Tolerance】----$(+1) Silence, Confusion
+db_skill/e_skill_ls.dat:2634:0	088d5f78	$You must not use ancient-tongue magic$to get out of doing the cleaning.$#―――――――――――――――――――――$#【Ability】----$(+40%) Mag,  (+25%) MP, Res, MP rec, Move$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:2648:0	12515d7b	$You must not use ancient-tongue magic$to get out of doing the cleaning.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Res, MP rec$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:2660:0	557ba9be	Secret Pals
+db_skill/e_skill_ls.dat:2663:0	d130c3cb	$Better not underestimate my network, y'know?$I got some seriously scary buddies.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Mag, Agil$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:2674:0	557ba9be	Secret Pals
+db_skill/e_skill_ls.dat:2677:0	f3b56cac	$Better not underestimate my network, y'know?$I got some seriously scary buddies.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Mag, Agil$#【Tolerance】----$(+3) Silence
+db_skill/e_skill_ls.dat:2691:0	59a067a4	$Those predestined to be saved by an almighty God$must surely be those who succeed by ascetically$fulfilling their calling.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Mag, Res, Dex$#【Tolerance】----$(+1) Shooting, Bombardment
+db_skill/e_skill_ls.dat:2704:0	27480010	$Those predestined to be saved by an almighty God$must surely be those who succeed by ascetically$fulfilling their calling.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Mag$#【Tolerance】----$(+1) Shooting, Bombardment
+db_skill/e_skill_ls.dat:2716:0	8ac2a21a	Tough Love
+db_skill/e_skill_ls.dat:2719:0	00ae6c84	$All humanity, let your love surge and boil over!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, HP rec$#【Tolerance】----$(-1) Confusion
+db_skill/e_skill_ls.dat:2729:0	8ac2a21a	Tough Love
+db_skill/e_skill_ls.dat:2732:0	fbb99c1b	$All humanity, let your love surge and boil over!$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Def, Res, HP rec$#【Tolerance】----$(+3) Stone
+db_skill/e_skill_ls.dat:2743:0	06a3a5ef	Feet on the Ground
+db_skill/e_skill_ls.dat:2746:0	9d194e97	$There's no shame in being ordinary.$A simple, honest life, built up day by day,$will give us the assurance of salvation.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, MP rec$#【Tolerance】----$(Immune) Ground$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:2756:0	06a3a5ef	Feet on the Ground
+db_skill/e_skill_ls.dat:2759:0	10491ebd	$There's no shame in being ordinary.$A simple, honest life, built up day by day,$will give us the assurance of salvation.$#―――――――――――――――――――――$#【Ability】----$(+15%) MP, Mag$#【Tolerance】----$(Immune) Ground$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:2773:0	ccd935e8	$What matters is not whether you had a formal education,$but how you yourself thought and acted for your faith.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Def, HP rec, Move$#【Tolerance】----$(+2) Shooting, Bombardment
+db_skill/e_skill_ls.dat:2786:0	a3db11a5	$What matters is not whether you had a formal education,$but how you yourself thought and acted for your faith.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def$#【Tolerance】----$(+2) Shooting, Bombardment
+db_skill/e_skill_ls.dat:2797:0	2a3914e8	Fujoshi Missionary
+db_skill/e_skill_ls.dat:2800:0	c8e2afd2	$Taken to the extreme, a fork and a spoon are all you need$to express love in its most primitive form.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Mag, MP rec$(+3) Summon Num$#【Tolerance】----$(-2) Blind
+db_skill/e_skill_ls.dat:2810:0	2a3914e8	Fujoshi Missionary
+db_skill/e_skill_ls.dat:2813:0	bcce7215	$Taken to the extreme, a fork and a spoon are all you need$to express love in its most primitive form.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP rec$(+3) Summon Num$#【Tolerance】----$(+2) Silence, Confusion$(-2) Blind
+db_skill/e_skill_ls.dat:2824:0	466b1a3c	Return to the Land
+db_skill/e_skill_ls.dat:2827:0	25c0f073	$Disorderly progress brings chaos.$Tradition and conservatism have reasons$rooted in the lives of the people.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, Move$#【Tolerance】----$(+2) Light$(-1) Shooting
+db_skill/e_skill_ls.dat:2837:0	466b1a3c	Return to the Land
+db_skill/e_skill_ls.dat:2840:0	78e764e8	$Disorderly progress brings chaos.$Tradition and conservatism have reasons$rooted in the lives of the people.$#―――――――――――――――――――――$#【Ability】----$(+25%) Res,  (+10%) Def$#【Tolerance】----$(+2) Light
+db_skill/e_skill_ls.dat:2854:0	850d33f7	$I will not tolerate injustice. I will drag it before the court of God.$#―――――――――――――――――――――$#【Ability】----$(+50%) Def, Res,  (+25%) HP, HP rec$(-10%) Move$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:2867:0	4776b665	$I will not tolerate injustice. I will drag it before the court of God.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Res$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:2878:0	392e1962	Mother of Taxonomy
+db_skill/e_skill_ls.dat:2881:0	b3c0be6e	$Advances in medicine require$a systematic way of classifying plants.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Agil$#【Tolerance】----$(+1) Poison, Blind, Confusion, Petrify
+db_skill/e_skill_ls.dat:2891:0	392e1962	Mother of Taxonomy
+db_skill/e_skill_ls.dat:2894:0	0ee3af94	$Advances in medicine require$a systematic way of classifying plants.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP,  (+10%) Agil$#【Tolerance】----$(Immune) Poison, Blind, Confusion, Petrify
+db_skill/e_skill_ls.dat:2905:0	f33c23b4	Adventurous Herbal Cuisine
+db_skill/e_skill_ls.dat:2908:0	48488f17	$Now partially serving special medicinal dishes made with$plenty of legal herbs, roots of unknown origin and more.$$They taste like crap, but this is NOT human experimentation.$#―――――――――――――――――――――$Each turn, all units in Mickenkahn's province (except Mickenkahn)$gain +5 Str and Mag.
+db_skill/e_skill_ls.dat:2917:0	0cf2849a	Man of a Thousand Faces
+db_skill/e_skill_ls.dat:2920:0	81d7147b	$Me can bwend in anywhewe, don'tcha know~$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:2931:0	0cf2849a	Man of a Thousand Faces
+db_skill/e_skill_ls.dat:2934:0	315189af	$Me can bwend in anywhewe, don'tcha know~$#―――――――――――――――――――――$#【Ability】----$(+15%) Def, Dex,  (+10%) Str$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:2949:0	f46f443b	$He blends in so naturally that nobody notices.$#―――――――――――――――――――――$#【Ability】----$(+25) Move,  (+10%) Agil$$#※Rarely targeted by enemy attacks (area attacks excepted)
+db_skill/e_skill_ls.dat:2964:0	e40c0dcc	$People are moved by fear and profit.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(-1) Terror
+db_skill/e_skill_ls.dat:2977:0	7ab73037	$People are moved by fear and profit.$#―――――――――――――――――――――$#【Ability】----$(+10%) Agil, Dex$#【Tolerance】----$(-1) Terror
+db_skill/e_skill_ls.dat:2991:0	b6beca52	$I'm just giving them a little push, that's all.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Mag, Dex, MP rec$#【Tolerance】----$(+2) Blind
+db_skill/e_skill_ls.dat:3004:0	c112c598	$I'm just giving them a little push, that's all.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Mag, Dex, MP rec$#【Tolerance】----$(+2) Blind, Terror
+db_skill/e_skill_ls.dat:3018:0	51700a30	$The age of knights fawning over gaudy, ornate honor is over.$$The battlefields to come will be filthy to the core, men will become corpses$with ease, and soldiers bereft of feeling will choke on gunsmoke and flame.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Dex, HP rec$#【Movetype changing】----$Marsh
+db_skill/e_skill_ls.dat:3033:0	4d0de35e	$The age of knights fawning over gaudy, ornate honor is over.$$The battlefields to come will be filthy to the core, men will become corpses$with ease, and soldiers bereft of feeling will choke on gunsmoke and flame.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Dex, HP rec
+db_skill/e_skill_ls.dat:3047:0	f5ee5893	$I'll do ya a real fine job! Just make the pay worth it!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(+1) Confusion, Terror$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3061:0	1ce2dad2	$I'll do ya a real fine job! Just make the pay worth it!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Def,  (+10%)  HP, Agil, Dex$#【Tolerance】----$(+1) Confusion, Terror$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3073:0	182934d0	A Hero's Rallying Cry
+db_skill/e_skill_ls.dat:3076:0	a4311da5	$I'm a warrior before I'm a commander!$Anybody with guts, follow me!!$#―――――――――――――――――――――$Newly hired troops in Rasad's nation start 2 levels higher.
+db_skill/e_skill_ls.dat:3089:0	785e5d34	$Faith ain't worth a damn.$Even if it's the Pope's own ship, I'll raid it and strip it bare!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Res, HP rec, Move$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:3103:0	998122b6	$Faith ain't worth a damn.$Even if it's the Pope's own ship, I'll raid it and strip it bare!$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, HP rec,  (+10%) Move
+db_skill/e_skill_ls.dat:3114:0	34e29d2b	Amber Terror
+db_skill/e_skill_ls.dat:3117:0	5493b7d7	$We want to win big.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Mag, Move$#【Tolerance】----$(+2) Fire$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:3128:0	34e29d2b	Amber Terror
+db_skill/e_skill_ls.dat:3131:0	b39668ae	$We want to win big.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag,  (+10%) Str, Def$#【Tolerance】----$(+2) Fire
+db_skill/e_skill_ls.dat:3142:0	35c64d52	Crystal Reality
+db_skill/e_skill_ls.dat:3145:0	454fa295	$I prefer my men quiet.$Yes... quiet as the dead.$#―――――――――――――――――――――$#【Ability】----$(+25%) Res, Agil, Dex, Move$#【Tolerance】----$(+2) Thunder$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:3156:0	35c64d52	Crystal Reality
+db_skill/e_skill_ls.dat:3159:0	54fa0a36	$I prefer my men quiet.$Yes... quiet as the dead.$#―――――――――――――――――――――$#【Ability】----$(+20%) Agil,  (+10%) Dex, Move$#【Tolerance】----$(+2) Thunder
+db_skill/e_skill_ls.dat:3171:0	5d7429d4	Secrecy
+db_skill/e_skill_ls.dat:3174:0	5e7271ea	$Anybody snoopin' into our secrets gets done in, okaaay?$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Mag, Res, Dex, MP rec$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:3185:0	5d7429d4	Secrecy
+db_skill/e_skill_ls.dat:3188:0	9605796d	$Anybody snoopin' into our secrets gets done in, okaaay?$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, MP rec$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:3200:0	d08f471e	Theory of the Final World War
+db_skill/e_skill_ls.dat:3203:0	386189b5	$Advances in technology and ideas shorten wars from start to finish.$War becomes a one-sided game for powers with weapons of mass$destruction, and small powers can no longer start or sustain a war.$$Technological progress will thus wipe out small conflicts entirely,$but it will also speed up the great powers' arms race and their trading$of mass destruction, losses of life will mount ever faster,$and humanity will stand on the brink of extinction.$$Therefore we must cast off "progressivism" and return to days of$tilling on fine days and reading on rainy ones.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Mag, Res, Agil, Move$#【Tolerance】----$(+2) Blind
+db_skill/e_skill_ls.dat:3214:0	d08f471e	Theory of the Final World War
+db_skill/e_skill_ls.dat:3217:0	3f795f15	$Advances in technology and ideas shorten wars from start to finish.$War becomes a one-sided game for powers with weapons of mass$destruction, and small powers can no longer start or sustain a war.$$Technological progress will thus wipe out small conflicts entirely,$but it will also speed up the great powers' arms race and their trading$of mass destruction, losses of life will mount ever faster,$and humanity will stand on the brink of extinction.$$Therefore we must cast off "progressivism" and return to days of$tilling on fine days and reading on rainy ones.$#―――――――――――――――――――――$#【Ability】----$(+25%) Mag,  (+15%) MP, Res,  (+10%) Agil$#【Tolerance】----$(+2) Blind
+db_skill/e_skill_ls.dat:3228:0	75781ff9	Bride of Wind and Cherry Blossoms
+db_skill/e_skill_ls.dat:3231:0	ca9ac8d4	$I just can't help falling for a talented man.$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) Str, Mag, Agil$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3243:0	75781ff9	Bride of Wind and Cherry Blossoms
+db_skill/e_skill_ls.dat:3246:0	0b1d4671	$I just can't help falling for a talented man.$#―――――――――――――――――――――$#【Ability】----$(+20%) HP, Str, Def, Mag, Agil$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3258:0	a71ae4e3	Demon Trainer
+db_skill/e_skill_ls.dat:3261:0	43b40bb3	$The pinnacle of the martial arts lies at the end of$ceaseless training and cold-water ablutions.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, Str, Mag,  (+25%) Move$(-50%) HP rec, MP rec$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:3271:0	a71ae4e3	Demon Trainer
+db_skill/e_skill_ls.dat:3274:0	6ae9fa9d	$The pinnacle of the martial arts lies at the end of$ceaseless training and cold-water ablutions.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+30%) Str, Mag
+db_skill/e_skill_ls.dat:3285:0	519b6b8c	Song of Ihatov
+db_skill/e_skill_ls.dat:3288:0	73b8b04c	$Ihatov is the name of a place.$If you must locate it, it is a faraway world roamed by fairy-tale heroes...$In truth, it is one of the dreamlands that existed,$in just such scenery, within the author's heart.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Mag, MP rec, Move$#【Tolerance】----$(+2) Silence
+db_skill/e_skill_ls.dat:3298:0	519b6b8c	Song of Ihatov
+db_skill/e_skill_ls.dat:3301:0	23141344	$Ihatov is the name of a place.$If you must locate it, it is a faraway world roamed by fairy-tale heroes...$In truth, it is one of the dreamlands that existed,$in just such scenery, within the author's heart.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP, Mag, MP rec$#【Tolerance】----$(+2) Silence
+db_skill/e_skill_ls.dat:3315:0	08350d67	$To live as a human is, unknowingly,$to commit a kind of iconoclasm.$Therefore, living is blasphemy against God.$$Gentlemen, praise death.$#―――――――――――――――――――――$#【Ability】----$(+50%) Str, Move,  (+25%) HP, Res, Agil$(-25%) Def$#【Tolerance】----$(-2) Death
+db_skill/e_skill_ls.dat:3329:0	34604d34	$To live as a human is, unknowingly,$to commit a kind of iconoclasm.$Therefore, living is blasphemy against God.$$Gentlemen, praise death.$#―――――――――――――――――――――$#【Ability】----$(+50%) Str$(-25%) Def$#【Tolerance】----$(-2) Death
+db_skill/e_skill_ls.dat:3343:0	b68f15fa	$If someone says, "Why don't we blow them up tomorrow?"$I say, "Why not today?"$$If they say, "Today at five,"$I say, "Why not at one?"$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Agil, Dex,  (+25%) Move$(-50%) Mag, Res$#【Tolerance】----$(+2) Blind, Terror
+db_skill/e_skill_ls.dat:3356:0	16622270	$If someone says, "Why don't we blow them up tomorrow?"$I say, "Why not today?"$$If they say, "Today at five,"$I say, "Why not at one?"$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil, Dex,  (+5%) Move$#【Tolerance】----$(+2) Blind, Terror
+db_skill/e_skill_ls.dat:3370:0	f84b2fe6	$The other day, a Venusian was found to have a residence certificate.$This is true.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, MP rec$(-25%) Dex$#【Tolerance】----$(-2) Blind, Confusion
+db_skill/e_skill_ls.dat:3383:0	fc0f14c1	$The other day, a Venusian was found to have a residence certificate.$This is true.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP rec,  (+10%) MP, Def$(-10%) Dex
+db_skill/e_skill_ls.dat:3394:0	1bd7b6b4	Receiving the Will of the Cosmos
+db_skill/e_skill_ls.dat:3397:0	c195951f	$Bzz-bzz wub-wub beep-krrk-beep$#―――――――――――――――――――――$If national policies and cards are on and Migam is in your nation,$Card EXP +1 every 3 turns after joining.
+db_skill/e_skill_ls.dat:3410:0	47314dd4	$What we need now is a cosmopolitan,$multiethnic state purged of corruption.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3424:0	fbe5ee9f	$What we need now is a cosmopolitan,$multiethnic state purged of corruption.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Def, Dex,  (+10%) Move$#【Tolerance】----$(+2) Anti_cavalry
+db_skill/e_skill_ls.dat:3435:0	fc170efe	Rule by Council
+db_skill/e_skill_ls.dat:3438:0	5a3f475d	$From now on, politics should be run by council,$in a way that leaves every last member satisfied.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Res, Dex$(-10%) Agil$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3449:0	fc170efe	Rule by Council
+db_skill/e_skill_ls.dat:3452:0	eb921b5e	$From now on, politics should be run by council,$in a way that leaves every last member satisfied.$#―――――――――――――――――――――$#【Ability】----$(+20%) Dex,  (+10%) MP, Def, Res
+db_skill/e_skill_ls.dat:3463:0	34d1f5b3	Refugee Job Placement
+db_skill/e_skill_ls.dat:3466:0	298c4227	$Heartop is eager to employ refugees.$Some of them call him "Lord Heart" and revere him.$$"Now, keep at it. If anything troubles you, just say the word.$ You are all precious labor, after all."$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, HP rec$(+3) Summon Num$#【Tolerance】----$(+1) Terror
+db_skill/e_skill_ls.dat:3476:0	1da28a8f	Refugee Job Placement
+db_skill/e_skill_ls.dat:3479:0	54118e02	$Heartop is eager to employ refugees.$Some of them call him "Lord Heart" and revere him.$$"Now, keep at it. If anything troubles you, just say the word.$ You are all precious labor, after all."$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, MP, HP rec$(-25%) Dex$(+3) Summon Num
+db_skill/e_skill_ls.dat:3493:0	3aef083a	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move$#【Tolerance】----$(+1) Bombardment$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:3508:0	3aef083a	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move$#【Tolerance】----$(+1) Bombardment$#【Movetype changing】----$Mountain
+db_skill/e_skill_ls.dat:3510:0	dab9a6b5	$If it fits in the barrel, I can fire it, just watch!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Dex$#【Tolerance】----$(+1) Bombardment
+db_skill/e_skill_ls.dat:3521:0	52cb8103	Dancing Nembutsu
+db_skill/e_skill_ls.dat:3524:0	10bab1d4	$What a fuss! What a fuss! Yoi-yoi-yoi-yoi!$If chanting the nembutsu saves you, you're a fool not to chant!$#―――――――――――――――――――――$#【Ability】----$(+50%) MP rec,  (+30%) MP, Mag,  (+25%) Res, Agil$#【Tolerance】----$(+3) Silence
+db_skill/e_skill_ls.dat:3534:0	52cb8103	Dancing Nembutsu
+db_skill/e_skill_ls.dat:3537:0	cd0f681d	$What a fuss! What a fuss! Yoi-yoi-yoi-yoi!$If chanting the nembutsu saves you, you're a fool not to chant!$#―――――――――――――――――――――$#【Ability】----$(+30%) MP rec,  (+15%) Str, Mag, Agil$#【Tolerance】----$(+3) Silence
+db_skill/e_skill_ls.dat:3551:0	9741cf85	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:3565:0	8ad13572	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror
+db_skill/e_skill_ls.dat:3579:0	0fb722e5	$The Flying General Karl does not fly.$The earth is simply too scared of him to let him touch it.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+2) Anti_cavalry, Terror
+db_skill/e_skill_ls.dat:3590:0	b76b9984	Child of the Qilin
+db_skill/e_skill_ls.dat:3593:0	de003910	$A talent far too good to quietly rot away out in the sticks.$#―――――――――――――――――――――$#【Ability】----$(+25%) Def, Agil, Move$(+3) Summon Num$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:3604:0	b76b9984	Child of the Qilin
+db_skill/e_skill_ls.dat:3607:0	7dfca8eb	$A talent far too good to quietly rot away out in the sticks.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def, Agil$(+2) Summon Num
+db_skill/e_skill_ls.dat:3622:0	22575bf0	$Rule over Libertalia belongs to me, it does!$I ain't never handin' it over to nobody, ya hear?$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex$#【Tolerance】----$(+2) Bombardment
+db_skill/e_skill_ls.dat:3635:0	77f3644e	$Rule over Libertalia belongs to me, it does!$I ain't never handin' it over to nobody, ya hear?$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Dex,  (+10%) HP, Def$#【Tolerance】----$(+2) Bombardment
+db_skill/e_skill_ls.dat:3646:0	c0f16825	The Reality of Evolution
+db_skill/e_skill_ls.dat:3649:0	ec0200fc	$Humanity cannot live if it festers.$We must always strive to evolve, without rest.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Mag, Dex$#【Tolerance】----$(+1) All elements$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:3660:0	c0f16825	The Reality of Evolution
+db_skill/e_skill_ls.dat:3663:0	1d07d682	$Humanity cannot live if it festers.$We must always strive to evolve, without rest.$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, Dex
+db_skill/e_skill_ls.dat:3674:0	ac2efafa	Super High-Performance Painkiller
+db_skill/e_skill_ls.dat:3677:0	61d6d5f4	$Just one of these and the blues and the dull aches$go flyin', flyin' away!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, HP rec, MP rec$#【Tolerance】----$(-1) Confusion
+db_skill/e_skill_ls.dat:3687:0	ac2efafa	Super High-Performance Painkiller
+db_skill/e_skill_ls.dat:3690:0	c10c85e2	$Just one of these and the blues and the dull aches$go flyin', flyin' away!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP rec, MP rec,  (+15%) HP, Def, Dex$#【Tolerance】----$(+3) Poison, Paralyze
+db_skill/e_skill_ls.dat:3704:0	cdc43d32	$Investing in artists sometimes bears unexpected fruit.$#―――――――――――――――――――――$If national policies and cards are on and Souffleur is in your nation,$Card EXP +2 every 3 turns after joining.
+db_skill/e_skill_ls.dat:3713:0	b49c1250	The Art of Rational Weapon Use
+db_skill/e_skill_ls.dat:3717:0	b5fcbb3b	$Ya gotta use whatever's usable.$Ethics can go to hell, ya damn morons!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Agil, MP rec, Move$(-25%) Def$#【Tolerance】----$(+1) Shooting$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3728:0	b49c1250	The Art of Rational Weapon Use
+db_skill/e_skill_ls.dat:3731:0	eef5011a	$Ya gotta use whatever's usable.$Ethics can go to hell, ya damn morons!$#―――――――――――――――――――――$#【Ability】----$(+40%) Agil,  (+15%) Str$#【Tolerance】----$(+1) Shooting$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:3743:0	3309f505	Glory of the Army
+db_skill/e_skill_ls.dat:3746:0	125b38cb	$The glorious spirit of Bourbon shall surely$fill this continent once more!$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Agil$#【Tolerance】----$(+2) Anti_cavalry
+db_skill/e_skill_ls.dat:3757:0	3309f505	Glory of the Army
+db_skill/e_skill_ls.dat:3760:0	4db3dcf1	$The glorious spirit of Bourbon shall surely$fill this continent once more!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Move
+db_skill/e_skill_ls.dat:3772:0	bee7eda9	Knight of Knights
+db_skill/e_skill_ls.dat:3775:0	453a1c18	$War clouds shroud the land, our flag is threatened east and west.$Now comes the trial of our people, hand in hand, and their true strength.$$So rise up now, my people!$We seek no war, but if fight we must, we fight resolute!$$And should the world ask why, we'll proudly answer all:$$"Because we are His Majesty's knights!"$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+25%) HP, Str, Def, Agil, HP rec$#【Tolerance】----$(+2) Close_combat, Anti_cavalry
+db_skill/e_skill_ls.dat:3787:0	bee7eda9	Knight of Knights
+db_skill/e_skill_ls.dat:3790:0	a7853b60	$War clouds shroud the land, our flag is threatened east and west.$Now comes the trial of our people, hand in hand, and their true strength.$$So rise up now, my people!$We seek no war, but if fight we must, we fight resolute!$$And should the world ask why, we'll proudly answer all:$$"Because we are His Majesty's knights!"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Move$#【Tolerance】----$(+2) Close_combat, Anti_cavalry
+db_skill/e_skill_ls.dat:3802:0	638c68a5	Paragon of the Warrior
+db_skill/e_skill_ls.dat:3805:0	9d2e78b0	$A soldier's true calling is to hold fast to honor and pride.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Mag, Res, MP rec$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:3815:0	638c68a5	Paragon of the Warrior
+db_skill/e_skill_ls.dat:3818:0	3a63d44c	$A soldier's true calling is to hold fast to honor and pride.$#―――――――――――――――――――――$#【Ability】----$(+20%) HP, Def, Res$#【Tolerance】----$(+1) Confusion, Terror
+db_skill/e_skill_ls.dat:3829:0	2b67eb04	Cog of the Battlefield
+db_skill/e_skill_ls.dat:3832:0	d44e282b	$A cooog? Why, that's just fine!$Just look how many grunts can't even make it as a cog! Hah!$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Agil, Dex, Move$(-45%) Def, Res$#【Tolerance】----$(-2) Fire$(Immune) Confusion
+db_skill/e_skill_ls.dat:3842:0	2b67eb04	Cog of the Battlefield
+db_skill/e_skill_ls.dat:3845:0	98cc0ab8	$A cooog? Why, that's just fine!$Just look how many grunts can't even make it as a cog! Hah!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Dex, Move$#【Tolerance】----$(+3) Confusion
+db_skill/e_skill_ls.dat:3859:0	06cfaa55	$When the bugle calls us back, my comrades, I'll come along.$#―――――――――――――――――――――$#【Ability】----$(+100%) HP,  (+25%) Str$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:3870:0	ddcf580b	Blood Countess
+db_skill/e_skill_ls.dat:3873:0	9c0b871c	$If you would kill me, do it the old-fashioned way:$drive a sharpened stake through my heart, cut off my head and burn it.$Not that I've the slightest intention of dying even then, mind you.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Mag, MP rec$(+2) Summon Num
+db_skill/e_skill_ls.dat:3883:0	ddcf580b	Blood Countess
+db_skill/e_skill_ls.dat:3886:0	98a2493e	$If you would kill me, do it the old-fashioned way:$drive a sharpened stake through my heart, cut off my head and burn it.$Not that I've the slightest intention of dying even then, mind you.$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, MP rec$(+2) Summon Num
+db_skill/e_skill_ls.dat:3896:0	c06293ed	The Price of Sacrifice
+db_skill/e_skill_ls.dat:3899:0	637c497d	$In principle, it works rather like juice from concentrate.$#―――――――――――――――――――――$Only when Frunora is Lv 44 or below and is the master (optional):$at the start of each turn, 3 random regular units of her army die$and Frunora gains +2 Lv.
+db_skill/e_skill_ls.dat:3908:0	1b4654a5	The Book of Aiwass
+db_skill/e_skill_ls.dat:3911:0	71822baa	$Do what thou wilt,$and that shall be the Law,$and thou shalt become a being apart.$#―――――――――――――――――――――$#【Ability】----$(+50%) MP, Mag$#【Tolerance】----$(Immune) Silence
+db_skill/e_skill_ls.dat:3921:0	1b4654a5	The Book of Aiwass
+db_skill/e_skill_ls.dat:3924:0	9bb3d2aa	$Do what thou wilt,$and that shall be the Law,$and thou shalt become a being apart.$#―――――――――――――――――――――$#【Ability】----$(+50%) Mag,  (+25%) MP$#【Tolerance】----$(Immune) Silence
+db_skill/e_skill_ls.dat:3938:0	eb5e72a6	$Every last zombie gets split right down the middle, po~$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:3951:0	d3cfa5bb	$Every last zombie gets split right down the middle, po~$#―――――――――――――――――――――$#【Ability】----$(+10%) Str$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:3962:0	0af5a201	Morally Off-Kilter
+db_skill/e_skill_ls.dat:3965:0	035e1062	$It ain't me that's wrong.$It's society and the world that're wrong.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Dex, Move
+db_skill/e_skill_ls.dat:3975:0	16aed5aa	Brave Only at Home
+db_skill/e_skill_ls.dat:3978:0	48adea1d	$"Um, er... w-well... n-never mind..."$#―――――――――――――――――――――$#【Ability】----$(+1%) Str, Def, Dex, Move
+db_skill/e_skill_ls.dat:3992:0	e4899c2d	$I don't wanna work for a guy like this, I tell thee.$#―――――――――――――――――――――$#【Ability (followers) 】----$(-25%) HP, Str, Def, Res, Dex
+db_skill/e_skill_ls.dat:4004:0	ed54decf	Child Prodigy
+db_skill/e_skill_ls.dat:4007:0	973a6718	$Being born with extraordinary intellect and splendid artistry$is no guarantee of a noble spirit.$P●●p-dee-d×m, dee-d▲m~♪$#―――――――――――――――――――――$#【Ability】----$(+50%) MP, MP rec,  (+25%) HP, Mag, Res
+db_skill/e_skill_ls.dat:4017:0	ed54decf	Child Prodigy
+db_skill/e_skill_ls.dat:4020:0	2ee3b118	$Being born with extraordinary intellect and splendid artistry$is no guarantee of a noble spirit.$P●●p-dee-d×m, dee-d▲m~♪$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Res, MP rec,  (+10%) HP, MP
+db_skill/e_skill_ls.dat:4031:0	ca2e93a7	Paranoiac-Critical Method
+db_skill/e_skill_ls.dat:4034:0	37829575	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Def, Mag, Res, Dex$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:4044:0	ca2e93a7	Paranoiac-Critical Method
+db_skill/e_skill_ls.dat:4047:0	457c5dca	$Surrealism is destructive.$But it destroys only what it sees as the shackles$that limit our vision.$$In other words, it is the destruction of "preconceptions."$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Dex,  (+10%) Def, Res
+db_skill/e_skill_ls.dat:4058:0	4d5b1ce5	Follow Heaven - Forsake the Self
+db_skill/e_skill_ls.dat:4061:0	482fe582	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+25%) Mag, Res, Dex, MP rec, Move$#【Tolerance】----$(Immune) Blind, Confusion
+db_skill/e_skill_ls.dat:4071:0	4d5b1ce5	Follow Heaven - Forsake the Self
+db_skill/e_skill_ls.dat:4074:0	d9d08984	$Who decided that time moves toward the future?$How can anyone say a complex society is a happier one?$Tradition grounded in the laws of heaven, earth and nature$is not something to be ignored.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag,  (+10%) Res, Dex$#【Tolerance】----$(Immune) Blind, Confusion
+db_skill/e_skill_ls.dat:4088:0	54f8294c	$As you see, "immortality" alone can be achieved$by relying on the legacy of the past.$Sadly, though, you do have to stop being "human."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Res$(+5) Summon Num$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4101:0	7ee3a8b5	$As you see, "immortality" alone can be achieved$by relying on the legacy of the past.$Sadly, though, you do have to stop being "human."$#―――――――――――――――――――――$#【Ability】----$(+15%) MP, Mag$(+10) Summon Num$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4115:0	c9e73ded	$The Doctor stitched corpse to corpse to create a superior body.$Sadly, there was just no helping how hideous it looked.$#―――――――――――――――――――――$#【Ability】----$(+100%) HP, HP rec$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:4128:0	a0ad3b43	$The Doctor stitched corpse to corpse to create a superior body.$Sadly, there was just no helping how hideous it looked.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP,  (+15%) HP rec$#【Tolerance】----$(Immune) Silence, Terror
+db_skill/e_skill_ls.dat:4139:0	3f001e10	Thankless Worries
+db_skill/e_skill_ls.dat:4142:0	32351095	$Behind every great man's achievements$lies his capable assistant's stress-induced bald spot.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Agil$(+2) Summon Num$#【Tolerance】----$(+2) Ground$#【Movetype changing】----$Desert
+db_skill/e_skill_ls.dat:4153:0	3f001e10	Thankless Worries
+db_skill/e_skill_ls.dat:4156:0	89903906	$Behind every great man's achievements$lies his capable assistant's stress-induced bald spot.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP,  (+20%) Agil$(+4) Summon Num
+db_skill/e_skill_ls.dat:4167:0	6544d3a7	Our People
+db_skill/e_skill_ls.dat:4170:0	bab0031d	$The wind and the reindeer are gifts of nature.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Def, Dex, Move$#【Tolerance】----$(Immune) Water$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4181:0	6544d3a7	Our People
+db_skill/e_skill_ls.dat:4184:0	fd1456fa	$The wind and the reindeer are gifts of nature.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, MP, Str, Def, Dex$#【Tolerance】----$(Immune) Water$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4196:0	50890594	Cold Body - Warm Heart
+db_skill/e_skill_ls.dat:4199:0	47e2036d	$One who protects friends, justice and peace$with arms of steel.$#―――――――――――――――――――――$#【Ability】----$(+40%) Str, Agil, Move$(-20%) HP, Def$#【Tolerance】----$(+3) Confusion, Terror
+db_skill/e_skill_ls.dat:4209:0	50890594	Cold Body - Warm Heart
+db_skill/e_skill_ls.dat:4212:0	369db9f9	$One who protects friends, justice and peace$with arms of steel.$#―――――――――――――――――――――$#【Ability】----$(+20%) Agil, Move$#【Tolerance】----$(+3) Terror
+db_skill/e_skill_ls.dat:4223:0	5365e258	Honoring the Ancestors
+db_skill/e_skill_ls.dat:4226:0	87f4fb96	$The weak shall not speak the name of Gotock Temple.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Str, Def, Res, Agil, Dex$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:4236:0	5365e258	Honoring the Ancestors
+db_skill/e_skill_ls.dat:4239:0	8a556cec	$The weak shall not speak the name of Gotock Temple.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP,  (+10%) Str, Def, Res,  (+5%) MP$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:4250:0	39b91ae1	Hack Painter
+db_skill/e_skill_ls.dat:4253:0	b0eeb493	$His eye for terrain is remarkable,$but he's an amateur with cannons and needs a capable adjutant.$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil, Move$(-30%) Def, Res$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:4264:0	39b91ae1	Hack Painter
+db_skill/e_skill_ls.dat:4267:0	39000385	$His eye for terrain is remarkable,$but he's an amateur with cannons and needs a capable adjutant.$#―――――――――――――――――――――$#【Ability】----$(+10%) Dex$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:4282:0	6886de99	$Air power will one day rule the battlefield.$For its sake, I'll even fly long distances myself.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex, Move$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:4296:0	0490ac62	$Air power will one day rule the battlefield.$For its sake, I'll even fly long distances myself.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Def, Dex,  (+10%) Move$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:4308:0	dd31516e	Chemistry Man
+db_skill/e_skill_ls.dat:4311:0	4a47a9fe	$Let's mix chemicals with chemicals$and make amazing things happen!$#―――――――――――――――――――――$#【Ability】----$(+30%) Dex,  (+25%) MP, Mag$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4321:0	dd31516e	Chemistry Man
+db_skill/e_skill_ls.dat:4324:0	34f6c00b	$Let's mix chemicals with chemicals$and make amazing things happen!$#―――――――――――――――――――――$#【Ability】----$(+30%) Dex,  (+10%) MP, Mag$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4338:0	53a27ef9	$The Crutz family motto!$"If war's good for business, then that's just dandy!"$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Agil, Dex$(+3) Summon Num
+db_skill/e_skill_ls.dat:4351:0	386b0d5d	$The Crutz family motto!$"If war's good for business, then that's just dandy!"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Dex$(+3) Summon Num
+db_skill/e_skill_ls.dat:4362:0	fc23b2e6	Gears of Sorrow
+db_skill/e_skill_ls.dat:4365:0	1668f526	$Everything she touches breaks and crumbles away.$Her time has stopped, yet the world keeps turning.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, HP rec$#【Tolerance】----$(+2) Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4375:0	fc23b2e6	Gears of Sorrow
+db_skill/e_skill_ls.dat:4378:0	47ad79f3	$Everything she touches breaks and crumbles away.$Her time has stopped, yet the world keeps turning.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Agil, Dex, HP rec, Move$#【Tolerance】----$(+2) Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4389:0	0ed51610	Will of Iron
+db_skill/e_skill_ls.dat:4392:0	73d62850	$Her camera eyes gazed straight ahead.$"I will live among people, and die among people."$#―――――――――――――――――――――$#【Ability】----$(+40%) Move,  (+25%) Str, Def, Agil, HP rec$#【Tolerance】----$(+2) Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4403:0	0ed51610	Will of Iron
+db_skill/e_skill_ls.dat:4406:0	b4587f8a	$Her camera eyes gazed straight ahead.$"I will live among people, and die among people."$#―――――――――――――――――――――$#【Ability】----$(+5%) HP, Str, Def, Agil, Dex, HP rec, Move$#【Tolerance】----$(+1) Blind, Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4417:0	cd257c72	Commander of a Wavering Heart
+db_skill/e_skill_ls.dat:4420:0	d23e9ef8	$Part of her original commander equipment has been restored.$Her heart wavers between human and machine.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Def, Dex, HP rec$#【Tolerance】----$(+3) Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4430:0	cd257c72	Commander of a Wavering Heart
+db_skill/e_skill_ls.dat:4433:0	4942ae87	$Part of her original commander equipment has been restored.$Her heart wavers between human and machine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Dex, Move$#【Tolerance】----$(+1) Silence, Confusion, Terror
+db_skill/e_skill_ls.dat:4444:0	1360b107	Merciless Armored Demon Soldier
+db_skill/e_skill_ls.dat:4447:0	0443588d	$The undying soldier fights on, just as ordered.$After all, I am nothing but a killing machine.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, HP rec
+db_skill/e_skill_ls.dat:4458:0	1360b107	Merciless Armored Demon Soldier
+db_skill/e_skill_ls.dat:4461:0	b684e4bd	$The undying soldier fights on, just as ordered.$After all, I am nothing but a killing machine.$#―――――――――――――――――――――$#【Ability】----$(+5%) HP, Str, Def
+db_skill/e_skill_ls.dat:4475:0	75cbb96a	$A tactic where close-combat infantry harass the enemy$with rapid-fire weapons while cutting and striking its supply lines.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Res, Dex$(-40%) Move
+db_skill/e_skill_ls.dat:4488:0	70614a75	$A tactic where close-combat infantry harass the enemy$with rapid-fire weapons while cutting and striking its supply lines.$#―――――――――――――――――――――$#【Ability】----$(+20%) Dex,  (+10%) Str
+db_skill/e_skill_ls.dat:4499:0	40a5c73e	New Caracole Tactics
+db_skill/e_skill_ls.dat:4502:0	cf4abb12	$Cavalry with heavy weapons ride to the enemy's flank and dismount,$rake them with fire, then fall back at once.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Agil, Move$(-30%) Def, Res
+db_skill/e_skill_ls.dat:4513:0	40a5c73e	New Caracole Tactics
+db_skill/e_skill_ls.dat:4516:0	d2489a1c	$Cavalry with heavy weapons ride to the enemy's flank and dismount,$rake them with fire, then fall back at once.$#―――――――――――――――――――――$#【Ability】----$(+30%) Move,  (+10%) Str, Agil
+db_skill/e_skill_ls.dat:4527:0	9fbb5cb6	Born With Nothing
+db_skill/e_skill_ls.dat:4530:0	8e841328	$We are not born with wealth, nor can we die with it.$So what matters is not how we "have" it, but how we "use" it.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex, HP rec$#【Tolerance】----$(+2) Poison,  Paralyze$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4541:0	9fbb5cb6	Born With Nothing
+db_skill/e_skill_ls.dat:4544:0	7be99852	$We are not born with wealth, nor can we die with it.$So what matters is not how we "have" it, but how we "use" it.$#―――――――――――――――――――――$#【Ability】----$(+20%) HP, MP,  (+15%) HP rec,  MP rec$#【Tolerance】----$(+2) Poison,  Paralyze$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4556:0	249bb83a	Investment of Good Will
+db_skill/e_skill_ls.dat:4559:0	649add1f	$Better bread and a cheerful heart$than riches that bring worry.$#―――――――――――――――――――――$Each turn, the economy of Sugarbutters' province gains +30.
+db_skill/e_skill_ls.dat:4568:0	e7755265	Dead Man's Jewel Box
+db_skill/e_skill_ls.dat:4571:0	ad3b2054	$Make a contract with her and her mysterious powers,$and you can put off death or trade it for something, de-geso!$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+25%) Def, Res, Dex$#【Tolerance】----$(+3) Water, Death$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4582:0	e7755265	Dead Man's Jewel Box
+db_skill/e_skill_ls.dat:4585:0	d6d9136a	$Make a contract with her and her mysterious powers,$and you can put off death or trade it for something, de-geso!$#―――――――――――――――――――――$#【Ability】----$(+50%) HP,  (+20%) Mag, Dex$#【Tolerance】----$(Immune) Water, Death$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4597:0	0507cc8b	Mr. Backbeard
+db_skill/e_skill_ls.dat:4600:0	ec3e37c0	$As long as I'm here, nobody lays a finger on them.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def, Res$#【Tolerance】----$(+2) All elements
+db_skill/e_skill_ls.dat:4610:0	0507cc8b	Mr. Backbeard
+db_skill/e_skill_ls.dat:4613:0	bf88ed79	$As long as I'm here, nobody lays a finger on them.$#―――――――――――――――――――――$#【Ability】----$(+50%) Def, Res (+25%) HP$#【Tolerance】----$(+2) All elements
+db_skill/e_skill_ls.dat:4627:0	f7b2831d	$I'm all it takes.$Go home and get some sleep, kiddo.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, Res, Dex
+db_skill/e_skill_ls.dat:4637:0	0b95fd97	Eat Me
+db_skill/e_skill_ls.dat:4640:0	da894446	$If I die protecting you, so be it.$#―――――――――――――――――――――$#【Ability】----$(+5000) HP,  (+200) Def, Res, Dex$#【Tolerance】----$(Immune) Poison, Paralyze, Terror, Death
+db_skill/e_skill_ls.dat:4655:0	36212e6c	$I'm all it takes.$Go home and get some sleep, kiddo.$#―――――――――――――――――――――$#【Ability (followers) 】----$(-25%) HP, Def, Res, Dex
+db_skill/e_skill_ls.dat:4666:0	efcd3d2a	Fully Automatic Ice Cream Maker
+db_skill/e_skill_ls.dat:4669:0	549aca57	$To sailors, it is nothing less than a pearl.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Str, Agil, Dex$#【Tolerance】----$(+2) Water$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:4680:0	efcd3d2a	Fully Automatic Ice Cream Maker
+db_skill/e_skill_ls.dat:4683:0	4e9f09e9	$To sailors, it is nothing less than a pearl.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil, Dex$#【Tolerance】----$(+2) Water
+db_skill/e_skill_ls.dat:4697:0	18b90059	$Catch 'em off guard, then a figure-four leglock and a mount hold$and they're done for (physically)!$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Def, Agil, MP rec$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:4710:0	6a8bd682	$Catch 'em off guard, then a figure-four leglock and a mount hold$and they're done for (physically)!$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Agil$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:4721:0	e27193b5	The Braggart's Golden Legend
+db_skill/e_skill_ls.dat:4725:0	1a475a15	$They say that in the land east of here,$every single building is made of gold.$We'd be fools not to invade, right?$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Agil, Dex, Move$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:4736:0	e27193b5	The Braggart's Golden Legend
+db_skill/e_skill_ls.dat:4739:0	96b85a2d	$They say that in the land east of here,$every single building is made of gold.$We'd be fools not to invade, right?$#―――――――――――――――――――――$#【Ability】----$(+15%) MP, Agil, Dex$#【Tolerance】----$(+3) Blind, Confusion
+db_skill/e_skill_ls.dat:4753:0	13085164	$An officer who fought against her says:$"The enemy commander Hronnel is an exceedingly brave and skilled general.$ War aside, she's one of the greats... much as it galls me.$ ...That vixen! Scattering land mines in a flower field!! Who does that?!"$#―――――――――――――――――――――$#【Ability】----$(+75%) Move,  (+25%)Str, Agil, Dex$#【Movetype changing】----$Desert
+db_skill/e_skill_ls.dat:4768:0	0ba8938f	$An officer who fought against her says:$"The enemy commander Hronnel is an exceedingly brave and skilled general.$ War aside, she's one of the greats... much as it galls me.$ ...That vixen! Scattering land mines in a flower field!! Who does that?!"$#―――――――――――――――――――――$#【Ability】----$(+25%) Move,  (+15%)Str, Agil, Dex
+db_skill/e_skill_ls.dat:4782:0	239b81db	$What's right now may be wrong a few years from now,$and what's wrong now may be right a few years from now!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(-2) Confusion
+db_skill/e_skill_ls.dat:4795:0	1c5c712c	$What's right now may be wrong a few years from now,$and what's wrong now may be right a few years from now!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Dex
+db_skill/e_skill_ls.dat:4806:0	36fca9a9	The 1903 Flyer
+db_skill/e_skill_ls.dat:4809:0	2e1723b1	$We were certain the airplane would fly!$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(-2) Thunder
+db_skill/e_skill_ls.dat:4819:0	36fca9a9	The 1903 Flyer
+db_skill/e_skill_ls.dat:4822:0	b9cb58a9	$We were certain the airplane would fly!$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Dex, Move
+db_skill/e_skill_ls.dat:4836:0	ba7c9dbd	$I'm bringing in advanced artillery theory from overseas cultures, desu!$More than total firepower, how fast you can shoot is what's IMPORTANT!$Look forward to my new theory, 'kay!$#―――――――――――――――――――――$#【Ability】----$(+100%) Agil,  (+50%) Move,  (+25%) Dex$(-30%) Str$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:4850:0	0231a408	$I'm bringing in advanced artillery theory from overseas cultures, desu!$More than total firepower, how fast you can shoot is what's important!$Look forward to my new theory, 'kay!$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil,  (+15%) Dex, Move$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:4862:0	a42a4b19	Byword for Incompetence
+db_skill/e_skill_ls.dat:4865:0	fc5b0db9	$She has no proper military education, no combat experience$and no mental readiness for battle.$$"Vegetables just grow wherever, right?$ If the mountains around us are green, how could we ever run short of food?"$#―――――――――――――――――――――$#【Ability】----$(-30%) Str, Def, Mag, Res, Dex
+db_skill/e_skill_ls.dat:4875:0	a42a4b19	Byword for Incompetence
+db_skill/e_skill_ls.dat:4878:0	03af2a34	$She has no proper military education, no combat experience$and no mental readiness for battle.$$"Vegetables just grow wherever, right?$ If the mountains around us are green, how could we ever run short of food?"$#―――――――――――――――――――――$#【Ability】----$(-15%) Str, Def, Mag, Res, Dex
+db_skill/e_skill_ls.dat:4889:0	d3009cd3	Ever-Growing Incompetent
+db_skill/e_skill_ls.dat:4892:0	030f5778	$Once a byword for incompetence,$she has been growing through harsh real combat.$$"Lately I've been saying prayers for victory so we'll win.$ Izzutsa ganimoti tsugatum..."$#―――――――――――――――――――――$#【Ability】----$(-10%) Str, Def, Mag, Res, Dex
+db_skill/e_skill_ls.dat:4902:0	d3009cd3	Ever-Growing Incompetent
+db_skill/e_skill_ls.dat:4905:0	a9008fc2	$Once a byword for incompetence,$she has been growing through harsh real combat.$$"Lately I've been saying prayers for victory so we'll win.$ Izzutsa ganimoti tsugatum..."$#―――――――――――――――――――――$#【Ability】----$(-5%) Str, Def, Mag, Res, Dex
+db_skill/e_skill_ls.dat:4916:0	9dce0e78	Heir of the Great General
+db_skill/e_skill_ls.dat:4919:0	ee15cbc5	$The girl once called incompetent is nowhere to be found.$$"I am always at the head of my troops!$ You've got a firm grip on the units split off in the breakthrough, right?"$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Mag, Res, Dex$#【Tolerance】----$(+2) Bombardment, Confusion, Terror
+db_skill/e_skill_ls.dat:4929:0	9dce0e78	Heir of the Great General
+db_skill/e_skill_ls.dat:4932:0	d3df351b	$The girl once called incompetent is nowhere to be found.$$"I am always at the head of my troops!$ You've got a firm grip on the units split off in the breakthrough, right?"$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, Def, Mag, Res$#【Tolerance】----$(+2) Bombardment, Confusion, Terror
+db_skill/e_skill_ls.dat:4943:0	609ca81e	Master Castle Builder
+db_skill/e_skill_ls.dat:4946:0	d24a1830	$How happy they look,$the people protected by the walls!$#―――――――――――――――――――――$Each turn, the walls of Mobi's province gain +10.
+db_skill/e_skill_ls.dat:4955:0	f4a45ec1	Delaying Action
+db_skill/e_skill_ls.dat:4958:0	9c3b9972	$Falling back in stages while tenaciously holding the position.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Mag$(-30%) Move$(+3) Summon Num$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4968:0	f4a45ec1	Delaying Action
+db_skill/e_skill_ls.dat:4971:0	898b17f1	$Falling back in stages while tenaciously holding the position.$#―――――――――――――――――――――$#【Ability】----$(+20%) Str, Def, Mag$(+3) Summon Num$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:4982:0	5427dc49	Conscience of the Military
+db_skill/e_skill_ls.dat:4985:0	1b213be7	$The fuller the ear of rice, the lower it bows its head.$Generals, above all, should speak for the NCOs and the rank and file.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Def, Res,  (+25%) Dex, HP rec$#【Tolerance】----$(+1) Shooting, Bombardment
+db_skill/e_skill_ls.dat:4995:0	5427dc49	Conscience of the Military
+db_skill/e_skill_ls.dat:4998:0	533859f7	$The fuller the ear of rice, the lower it bows its head.$Generals, above all, should speak for the NCOs and the rank and file.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Def,  (+15%) Res, Dex, HP rec$#【Tolerance】----$(+1) Shooting, Bombardment
+db_skill/e_skill_ls.dat:5012:0	f7d86e90	$The motion of every object can be expressed through numbers.$But that alone won't do.$The workings of the heart cannot be measured by numbers.$That is why people need "God."$$...No, actually, as long as I have cats, that's enough.$#―――――――――――――――――――――$#【Ability】----$(+50%) Dex,  (+30%) MP, Mag, Move$#【Tolerance】----$(+2) Confusion
+db_skill/e_skill_ls.dat:5025:0	89f4579f	$The motion of every object can be expressed through numbers.$But that alone won't do.$The workings of the heart cannot be measured by numbers.$That is why people need "God."$$...No, actually, as long as I have cats, that's enough.$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Dex$#【Tolerance】----$(Immune) Confusion
+db_skill/e_skill_ls.dat:5039:0	cd3fd80c	$If we think of the world as a collection of monads, its smallest parts,$then since a monad is a simple substance with no parts within,$the world's phenomena must result from external interactions between monads.$$Hence every phenomenon necessarily requires the monad called "the other."$$In other words, people can't keep existing all alone, you know.$#―――――――――――――――――――――$#【Ability】----$(+50%) Dex,  (+30%) HP, Str, Res, Agil, Move$#【Tolerance】----$(+2) Bombardment
+db_skill/e_skill_ls.dat:5052:0	9b063973	$If we think of the world as a collection of monads, its smallest parts,$then since a monad is a simple substance with no parts within,$the world's phenomena must result from external interactions between monads.$$Hence every phenomenon necessarily requires the monad called "the other."$$In other words, people can't keep existing all alone, you know.$#―――――――――――――――――――――$#【Ability】----$(+30%) Dex,  (+15%) Str, Res, Agil$#【Tolerance】----$(+2) Bombardment$(Immune) Confusion
+db_skill/e_skill_ls.dat:5066:0	a45115fa	$Men, our color stands out now, so watch yourselves.$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil, Move,  (+25%) HP, Str, Dex$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:5080:0	b2d34ff7	$Men, our color stands out now, so watch yourselves.$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil,  (+15%) HP, Str, Dex
+db_skill/e_skill_ls.dat:5094:0	95b32b7e	$Strike not at the enemy's bodies but at the unity of their spirit.$What ends a war is not victory on the battlefield,$but indiscriminate attacks on enemy cities.$#―――――――――――――――――――――$#【Ability】----$(+50%) Str, Dex$(-75%) Move$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5108:0	1f7bc376	$Strike not at the enemy's bodies but at the unity of their spirit.$What ends a war is not victory on the battlefield,$but indiscriminate attacks on enemy cities.$#―――――――――――――――――――――$#【Ability】----$(+30%) Dex$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5119:0	ab40998d	Armor Made of Solid Golden Iron
+db_skill/e_skill_ls.dat:5122:0	b67229e1	$"The only jokes allowed here are your face and your pathetic defense."$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Def, Res$(-30%) Str
+db_skill/e_skill_ls.dat:5132:0	ab40998d	Armor Made of Solid Golden Iron
+db_skill/e_skill_ls.dat:5135:0	9a38abdb	$"The only jokes allowed here are your face and your pathetic defense."$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Def, Res
+db_skill/e_skill_ls.dat:5149:0	16070534	$I am Captain Luke Diaz.$If the sky and the sea are eternal,$then my vows to trusted friends and loved ones shall never die either...$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Def, Move$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:5163:0	cce09267	$I am Captain Luke Diaz.$If the sky and the sea are eternal,$then my vows to trusted friends and loved ones shall never die either...$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def
+db_skill/e_skill_ls.dat:5174:0	127c4c68	Blessing of Inari
+db_skill/e_skill_ls.dat:5177:0	17ab6d2b	$Our household Inari raises the troops' morale (as a pet, that is).$*lick lick*$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Mag,  (+25%) Def, Res$#【Tolerance】----$(+2) Shooting, Bombardment
+db_skill/e_skill_ls.dat:5187:0	127c4c68	Blessing of Inari
+db_skill/e_skill_ls.dat:5190:0	2019773a	$Our household Inari raises the troops' morale (as a pet, that is).$*lick lick*$#―――――――――――――――――――――$#【Ability】----$(+20%) MP, Mag, Res$#【Tolerance】----$(Immune) Bombardment
+db_skill/e_skill_ls.dat:5204:0	ce4fcece	$If I end up dyin' in a ditch at the edge of the wasteland,$well, that's just how it goes.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Agil, Move$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:5217:0	704932bb	$If I end up dyin' in a ditch at the edge of the wasteland,$well, that's just how it goes.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:5231:0	3a6ea3c9	$Roaring engines! Thundering exhaust!$Man, I just can't get enough of it!$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Move$#【Tolerance】----$(+1) Shooting
+db_skill/e_skill_ls.dat:5244:0	35c9c159	$Roaring engines! Thundering exhaust!$Man, I just can't get enough of it!$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Move
+db_skill/e_skill_ls.dat:5258:0	5b72b67e	$Dragoons specialized in ranged attacks.$They snipe from long range,$and if things go south, they scatter and run (bail out).$#―――――――――――――――――――――$#【Ability】----$(+50%) Str,  (+25%) Agil, Move$(-40%) Def, Res$#【Tolerance】----$(-2) Terror
+db_skill/e_skill_ls.dat:5271:0	1de00c69	$Dragoons specialized in ranged attacks.$They snipe from long range,$and if things go south, they scatter and run (bail out).$#―――――――――――――――――――――$#【Ability】----$(+5%) Str
+db_skill/e_skill_ls.dat:5282:0	f0095d36	Easily Bored
+db_skill/e_skill_ls.dat:5285:0	ada92cb8	$If it's the same job every day,$get some nobody over there to do it, not me.$#―――――――――――――――――――――$While serving a nation, Vie Cremant periodically$leaves his post and wanders off (usually every 3-6 turns).
+db_skill/e_skill_ls.dat:5297:0	1bf203e6	$Humanity, impartiality, neutrality, independence, voluntary service,$unity and universality - under these banners, let us save all who are sick.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, Def, Res, HP rec$#【Tolerance】----$(+2) Poison, Paralyze
+db_skill/e_skill_ls.dat:5310:0	497ceb18	$Humanity, impartiality, neutrality, independence, voluntary service,$unity and universality - under these banners, let us save all who are sick.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, MP, HP rec$#【Tolerance】----$(+2) Poison, Paralyze
+db_skill/e_skill_ls.dat:5320:0	249bb83a	Investment of Good Will
+db_skill/e_skill_ls.dat:5323:0	c2f0d4d1	$Better bread and a cheerful heart$than riches that bring worry.$#―――――――――――――――――――――$Each turn, the economy of Bouchee's province gains +25.
+db_skill/e_skill_ls.dat:5332:0	cd521f59	Too Damn Military
+db_skill/e_skill_ls.dat:5335:0	c4834971	$Top graduate of the Kingdom of Bourbon's Cadet School (silver watch),$and a former second lieutenant in the Royal Guard Horse Grenadiers -$hardly the usual background for a nurse.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, HP rec$#【Tolerance】----$(+2) Shooting, Bombardment
+db_skill/e_skill_ls.dat:5345:0	cd521f59	Too Damn Military
+db_skill/e_skill_ls.dat:5348:0	a705074f	$Top graduate of the Kingdom of Bourbon's Cadet School (silver watch),$and a former second lieutenant in the Royal Guard Horse Grenadiers -$hardly the usual background for a nurse.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, HP rec$#【Tolerance】----$(+2) Shooting, Bombardment
+db_skill/e_skill_ls.dat:5359:0	f162f834	Human Augmentation
+db_skill/e_skill_ls.dat:5362:0	67e9d546	$The emergence of the "Overman," the new humanity,$should not be left to the odds of nature$but achieved through an engineering approach.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Mag, Res$(-100%) HP rec$#【Tolerance】----$(+2) Poison, Confusion
+db_skill/e_skill_ls.dat:5372:0	f162f834	Human Augmentation
+db_skill/e_skill_ls.dat:5375:0	254445af	$The emergence of the "Overman," the new humanity,$should not be left to the odds of nature$but achieved through an engineering approach.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Str, Def, Mag, Res$#【Tolerance】----$(-2) Death
+db_skill/e_skill_ls.dat:5389:0	d7437738	$"An upstart crow, beautified with our feathers,$ with his tiger's heart wrapped in a player's hide" - well said indeed.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil, Dex, Move
+db_skill/e_skill_ls.dat:5402:0	300c6149	$"An upstart crow, beautified with our feathers,$ with his tiger's heart wrapped in a player's hide" - well said indeed.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil, Dex, Move
+db_skill/e_skill_ls.dat:5413:0	5e4a69f2	Cherry Blossoms of April 7th
+db_skill/e_skill_ls.dat:5416:0	03f31ecd	$There are hundreds of thousands of cherry trees in the world,$but these blossoms hold a special meaning.$$You see, they are the reborn lives of my fallen men.$Every time I see them, I renew my gratitude and my resolve.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Move$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:5427:0	5e4a69f2	Cherry Blossoms of April 7th
+db_skill/e_skill_ls.dat:5430:0	54094798	$There are hundreds of thousands of cherry trees in the world,$but these blossoms hold a special meaning.$$You see, they are the reborn lives of my fallen men.$Every time I see them, I renew my gratitude and my resolve.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Agil, Move$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5441:0	81e33093	Big Ships - Big Guns
+db_skill/e_skill_ls.dat:5444:0	1e4eb82b	$No matter how you slice it, this caliber is just plain unreasonable.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def$(-10%) Agil, Move$#【Tolerance】----$(-2) Bombardment$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:5455:0	81e33093	Big Ships - Big Guns
+db_skill/e_skill_ls.dat:5458:0	6e7498c2	$No matter how you slice it, this caliber is just plain unreasonable.$#―――――――――――――――――――――$#【Ability】----$(+15%) Def,  (+10%) Str
+db_skill/e_skill_ls.dat:5469:0	609ca81e	Master Castle Builder
+db_skill/e_skill_ls.dat:5472:0	1da34504	$How happy they look,$the people protected by the walls!$#―――――――――――――――――――――$Each turn, the walls of Doubleberry's province gain +10.
+db_skill/e_skill_ls.dat:5481:0	8a379428	Lady of Roses
+db_skill/e_skill_ls.dat:5484:0	5e46bf1b	$Tonight's main program: the Ball of the Lady of Roses.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Mag, Agil, Dex, Move$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:5494:0	8a379428	Lady of Roses
+db_skill/e_skill_ls.dat:5497:0	c2fa8e39	$Tonight's main program: the Ball of the Lady of Roses.$#―――――――――――――――――――――$#【Ability】----$(+15%) Mag, Dex$#【Tolerance】----$(+2) Blind, Confusion
+db_skill/e_skill_ls.dat:5508:0	9201defa	Strong Because Weak
+db_skill/e_skill_ls.dat:5511:0	9d301e95	$Even if knowing the brink of death makes you a coward,$the courage to overcome that cowardice is true strength.$$Cowardice and strength are not opposites.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(+2) Confusion, Terror$#【Movetype changing】----$Forest
+db_skill/e_skill_ls.dat:5522:0	9201defa	Strong Because Weak
+db_skill/e_skill_ls.dat:5525:0	18a9a3e9	$Even if knowing the brink of death makes you a coward,$the courage to overcome that cowardice is true strength.$$Cowardice and strength are not opposites.$#―――――――――――――――――――――$#【Ability】----$(+20%) Move,  (+10%) Str, Agil$#【Tolerance】----$(+2) Confusion, Terror$#【Movetype changing】----$Forest
+db_skill/e_skill_ls.dat:5537:0	41f2fcd6	The Deadly Crimson Clan
+db_skill/e_skill_ls.dat:5540:0	253283f4	$An eye for an eye, dark arts for dark arts.$The clan that has struck down great beings by any means for generations$bears a curse that lets them live only a very short time.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Mag, Move$(-10%) HP, Def, Res$#【Tolerance】----$(+2) Shooting
+db_skill/e_skill_ls.dat:5550:0	41f2fcd6	The Deadly Crimson Clan
+db_skill/e_skill_ls.dat:5553:0	499dbc27	$An eye for an eye, dark arts for dark arts.$The clan that has struck down great beings by any means for generations$bears a curse that lets them live only a very short time.$#―――――――――――――――――――――$#【Ability】----$(+20%) Str, Mag$#【Tolerance】----$(Immune) Fire$(+2) Shooting
+db_skill/e_skill_ls.dat:5567:0	74e8b6b8	$He does not speak,$for he knows all too well that words would lead to his ruin.$$His bloody twin claws are his only spokesmen,$and through them, fools will find silence.$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil, Dex, Move$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:5581:0	bb70ecd2	$He does not speak,$for he knows all too well that words would lead to his ruin.$$His bloody twin claws are his only spokesmen,$and through them, fools will find silence.$#―――――――――――――――――――――$#【Ability】----$(+30%) Agil$#【Tolerance】----$(Immune) Death
+db_skill/e_skill_ls.dat:5592:0	10197253	Assassination Contract
+db_skill/e_skill_ls.dat:5595:0	f4ba4d03	$Enemies... must... die...!$(Target cannot be chosen, though.)$#―――――――――――――――――――――$At the start of a battle B.T.D takes part in, a random enemy unit$is assassinated. Sometimes it fails and only deals heavy damage.$(When B.T.D is your enemy, one of your units is assassinated.)
+db_skill/e_skill_ls.dat:5604:0	59c84541	The Feast Comes After the Blast
+db_skill/e_skill_ls.dat:5607:0	08547498	$"Just when the drink was starting to feel good, I found myself airborne."$$――So says a minor lord who once hired Minnie$#―――――――――――――――――――――$#【Ability】----$(+50%) Move,  (+30%) Str, Agil, Dex$#【Tolerance】----$(+3) Terror$(-2) Confusion$#【Movetype changing】----$Flying
+db_skill/e_skill_ls.dat:5619:0	59c84541	The Feast Comes After the Blast
+db_skill/e_skill_ls.dat:5622:0	f29937c5	$"Just when the drink was starting to feel good, I found myself airborne."$$――So says a minor lord who once hired Minnie$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Agil, Dex$#【Tolerance】----$(+3) Terror
+db_skill/e_skill_ls.dat:5633:0	e91c3351	Nobody Expects the Inquisition
+db_skill/e_skill_ls.dat:5636:0	31d3015d	$Any apostate I set my sights on has no future, see?$#―――――――――――――――――――――$#【Ability】----$(+30%) Move,  (+25%) HP, Str, Def, Mag, Res$#【Tolerance】----$(Immune) Fire$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:5648:0	e91c3351	Nobody Expects the Inquisition
+db_skill/e_skill_ls.dat:5651:0	f84ade45	$Any apostate I set my sights on has no future, see?$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, Str, Mag$#【Tolerance】----$(+2) Fire
+db_skill/e_skill_ls.dat:5662:0	9eabb89e	Rock Fire in Heaven
+db_skill/e_skill_ls.dat:5665:0	6afcb47a	$The weak, the strong, the rich, the poor...$I don't think the world's fine as it is, but whatever - LISTEN TO MY SONG, you lot!!$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Def, Res, Dex$(-100%) Str$#【Tolerance】----$(Immune) Terror$#【Movetype changing】----$Praetorian
+db_skill/e_skill_ls.dat:5677:0	9eabb89e	Rock Fire in Heaven
+db_skill/e_skill_ls.dat:5680:0	49fbfedb	$The weak, the strong, the rich, the poor...$I don't think the world's fine as it is, but whatever - LISTEN TO MY SONG, you lot!!$#―――――――――――――――――――――$#【Ability】----$(+10%) HP, Def, Res, Dex$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5690:0	428e0cc8	On Tour
+db_skill/e_skill_ls.dat:5693:0	4f2ebb56	$Sorry, my schedule's packed.$#―――――――――――――――――――――$While in an NPC nation, RA★TA has a chance$to wander off on her own each turn.
+db_skill/e_skill_ls.dat:5705:0	37e87e0f	$All counteractions against anti-nature, anti-peace people――$like throwing rocks at corporate buildings$or roasting military police with Molotov cocktails――$all such peaceful demonstrations are based on legitimate rights.$#―――――――――――――――――――――$#【Ability】----$(+40%) HP,  (+25%) Mag, Agil, MP rec$(-25%) Dex$(+2) Summon Num$#【Tolerance】----$(+2) Ground$#【Movetype changing】----$Forest
+db_skill/e_skill_ls.dat:5720:0	50838b86	$All counteractions against anti-nature, anti-peace people――$like throwing rocks at corporate buildings$or roasting military police with Molotov cocktails――$all such peaceful demonstrations are based on legitimate rights.$#―――――――――――――――――――――$#【Ability】----$(+20%) HP,  (+10%) Mag$(-15%) Dex$(+2) Summon Num
+db_skill/e_skill_ls.dat:5731:0	c5ad3a61	Peaceful Activism
+db_skill/e_skill_ls.dat:5734:0	1b6f19ab	$We take pride in never hurting anyone.$$We do protest against nations, organizations and companies acting illegally,$but no one will ever be injured through our activities.$#―――――――――――――――――――――$At the start of each turn, there is a chance$the economy of Chirico's province drops by 50.
+db_skill/e_skill_ls.dat:5746:0	e3b88d32	$A fine man brimming with manly charm,$enough to make you blurt out "Uho!"♂$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Res, Dex$#【Tolerance】----$(+2) Anti_cavalry
+db_skill/e_skill_ls.dat:5760:0	114bb979	$A fine man brimming with manly charm,$enough to make you blurt out "Uho!"♂$#―――――――――――――――――――――$#【Ability】----$(+20%) HP, Dex$#【Tolerance】----$(+1) Anti_cavalry
+db_skill/e_skill_ls.dat:5774:0	c40f8e70	$Takes more than that to rattle me.$#―――――――――――――――――――――$#【Ability】----$(+25) HP rec$#【Tolerance】----$(Immune) Knock back
+db_skill/e_skill_ls.dat:5786:0	721d18ed	Pedigree of a Fine Horse
+db_skill/e_skill_ls.dat:5789:0	24af282f	$This fine horse isn't especially fast,$but its legs are tough and it crosses mountains with ease.$$For some reason, though, the name on its pedigree is wrong...$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Mag$#【Tolerance】----$(+1) All elements$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:5801:0	721d18ed	Pedigree of a Fine Horse
+db_skill/e_skill_ls.dat:5804:0	a7ca7a28	$This fine horse isn't especially fast,$but its legs are tough and it crosses mountains with ease.$$For some reason, though, the name on its pedigree is wrong...$#―――――――――――――――――――――$#【Tolerance】----$(+1) All elements
+db_skill/e_skill_ls.dat:5815:0	cde88431	Imperial Edict of the Empress
+db_skill/e_skill_ls.dat:5818:0	e325e2bb	$"Becauth of twickewy and cowwuption, the wegitimate will$ of the peopuh is being obstwucted!!"$$To such an adorable, lisping "person in power",$those around her grant honors and pay respect (lolicon-approved).$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Def, Mag, Res, MP rec, Move$#【Tolerance】----$(+2) Terror
+db_skill/e_skill_ls.dat:5829:0	cde88431	Imperial Edict of the Empress
+db_skill/e_skill_ls.dat:5832:0	cd220b03	$"Becauth of twickewy and cowwuption, the wegitimate will$ of the peopuh is being obstwucted!!"$$To such an adorable, lisping "person in power",$those around her grant honors and pay respect (lolicon-approved).$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Mag, Res, MP rec
+db_skill/e_skill_ls.dat:5843:0	981227c5	Spiritualist
+db_skill/e_skill_ls.dat:5846:0	dbdeee01	$Where there's a will, there's a way. Without it, nothing is achieved.$It's impossible only because you think it is.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Agil, Move$(-15%) Dex$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5857:0	981227c5	Spiritualist
+db_skill/e_skill_ls.dat:5860:0	76c3eeb4	$Where there's a will, there's a way. Without it, nothing is achieved.$It's impossible only because you think it is.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str,  (+5%) Agil$#【Tolerance】----$(Immune) Terror
+db_skill/e_skill_ls.dat:5871:0	2ded46c7	No Retreat
+db_skill/e_skill_ls.dat:5874:0	2bf8c6d5	$A son of the Empire does not know the word "retreat."$#―――――――――――――――――――――$#【Ability】----$(+25%) HP$#【Tolerance】----$(+1) Shooting, Bombardment$(Immune) Knock back$$#※ Cannot be healed by recovery magic or skills during battle.
+db_skill/e_skill_ls.dat:5888:0	b7852ace	$A gentle face and gaze that let him$see eye to eye with wild beasts.$#―――――――――――――――――――――$#【Ability】----$(+30%) MP,  (+25%) Str, Dex, MP rec$#【Tolerance】----$(+1) Death
+db_skill/e_skill_ls.dat:5902:0	7b29f0ec	$A gentle face and gaze that let him$see eye to eye with wild beasts.$#―――――――――――――――――――――$#【Ability】----$(+10%) Dex, MP rec$#【Tolerance】----$(+1) Death
+db_skill/e_skill_ls.dat:5913:0	70226061	The Shadows of History
+db_skill/e_skill_ls.dat:5916:0	83cd685e	$Human history is woven not by a single hero,$but by the collective actions of countless faceless people.$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Dex, Move$#【Movetype changing】----$Elusive
+db_skill/e_skill_ls.dat:5927:0	70226061	The Shadows of History
+db_skill/e_skill_ls.dat:5930:0	dd5a21db	$Human history is woven not by a single hero,$but by the collective actions of countless faceless people.$#―――――――――――――――――――――$#【Ability】----$(+30%) Dex
+db_skill/e_skill_ls.dat:5940:0	d516e78e	Concealment
+db_skill/e_skill_ls.dat:5944:0	eaecb5bc	$Turns himself invisible using "Ka-Kurenomi,"$an out-of-place artifact that blends into the background.$#―――――――――――――――――――――$#【Ability】----$(+25) Move,  (+10%) Agil$$#※Rarely targeted by enemy attacks (area attacks excepted)
+db_skill/e_skill_ls.dat:5956:0	3fda4382	The Virgo Man
+db_skill/e_skill_ls.dat:5959:0	7aa176da	$A romantic who treasures his hobbies and his own world.$$Fundamentally independent, a hardworking perfectionist$with great patience and a spirit of service,$he gives his all for his organization or those he respects, wherever he is.$He looks after others well and naturally earns their trust.$$In love he is shy and sensitive, bad at showing affection honestly,$and tends to act the opposite way, so he's often misunderstood.$$This side of him has even been known to give gay men the wrong idea...$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def, Dex, Move$#【Tolerance】----$(+3) Shooting
+db_skill/e_skill_ls.dat:5969:0	3fda4382	The Virgo Man
+db_skill/e_skill_ls.dat:5972:0	eafb20dc	$A romantic who treasures his hobbies and his own world.$$Fundamentally independent, a hardworking perfectionist$with great patience and a spirit of service,$he gives his all for his organization or those he respects, wherever he is.$He looks after others well and naturally earns their trust.$$In love he is shy and sensitive, bad at showing affection honestly,$and tends to act the opposite way, so he's often misunderstood.$$This side of him has even been known to give gay men the wrong idea...$#―――――――――――――――――――――$#【Ability】----$(+5%) HP, Str
+db_skill/e_skill_ls.dat:5983:0	6ecabf11	The Pinnacle
+db_skill/e_skill_ls.dat:5986:0	d4090ec8	$One who charges down the path of carnage$to reach the summit of chivalry.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP$#【Tolerance】----$(+2) Anti_cavalry$(Immune) Knock back$$#※ Friends or allies of him can't recover him by using restoration-magic.
+db_skill/e_skill_ls.dat:6001:0	8a01164c	$A fine steed named after the legendary horse$with a red coat, a heart of gold and the cunning of a fox.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP$#【Tolerance】----$(+2) Anti_cavalry$(Immune) Knock back$$#※ Friends or allies of him can't recover him by using restoration-magic.
+db_skill/e_skill_ls.dat:6015:0	b6dff2e5	$The source of his strength is a fierce hatred of horses and knights,$born when a noble's horse kicked him as a child$and left him at death's door.$#―――――――――――――――――――――$#【Ability】----$(+25%) HP, Str, Def$#【Tolerance】----$(+2) Close_combat, Cavalry_charge$(-2) Confusion
+db_skill/e_skill_ls.dat:6029:0	a8d46a63	$The source of his strength is a fierce hatred of horses and knights,$born when a noble's horse kicked him as a child$and left him at death's door.$#―――――――――――――――――――――$#【Tolerance】----$(+2) Close_combat, Cavalry_charge
+db_skill/e_skill_ls.dat:6040:0	c3e77b1f	Devil in the Trees
+db_skill/e_skill_ls.dat:6043:0	4d0c6442	$The terror of a skirted old man armed with a claymore and a bow$leaping down on you from the treetops$is beyond words.$#―――――――――――――――――――――$#【Ability】----$(+25%) Str, Res, Dex, Move$#【Tolerance】----$(+1) Bombardment$#【Movetype changing】----$Forest
+db_skill/e_skill_ls.dat:6055:0	c3e77b1f	Devil in the Trees
+db_skill/e_skill_ls.dat:6058:0	989f0e83	$The terror of a skirted old man armed with a claymore and a bow$leaping down on you from the treetops$is beyond words.$#―――――――――――――――――――――$#【Ability】----$(+20%) Dex,  (+10%) Str
+db_skill/e_skill_ls.dat:6072:0	b7d4879d	$All things in this world lie within the great flow.$#―――――――――――――――――――――$#【Ability】----$(+30%) MP, Res, MP rec$#【Tolerance】----$(Immune) Shooting, Bombardment$$#※ Wanders off automatically 3 turns after joining a nation.
+db_skill/e_skill_ls.dat:6086:0	bc5135a7	$All things in this world lie within the great flow.$#―――――――――――――――――――――$#【Ability】----$(+50%) MP rec$#【Tolerance】----$(Immune) Shooting, Bombardment
+db_skill/e_skill_ls.dat:6097:0	16486609	Fermented Woman (Thirtysomething)
+db_skill/e_skill_ls.dat:6100:0	6c3e043d	$Smells funky.$#―――――――――――――――――――――$#【Ability】----$(+40%) HP, MP, Dex, Move$(-25%) Def, Res
+db_skill/e_skill_ls.dat:6111:0	16486609	Fermented Woman (Thirtysomething)
+db_skill/e_skill_ls.dat:6114:0	4612eede	$Smells funky.$#―――――――――――――――――――――$#【Ability】----$(+40%) HP$(-25%) Def, Res
+db_skill/e_skill_ls.dat:6125:0	1ef6a915	Marine Corps "Mutual Improvement" Instruction
+db_skill/e_skill_ls.dat:6128:0	4545fb02	$The Marine Corps' proud, time-honored traditional slang$is full of phrases that "cut right to the heart."$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Str, Def, Dex$#【Movetype changing】----$Sea
+db_skill/e_skill_ls.dat:6140:0	1ef6a915	Marine Corps "Mutual Improvement" Instruction
+db_skill/e_skill_ls.dat:6143:0	8e7ad837	$The Marine Corps' proud, time-honored traditional slang$is full of phrases that "cut right to the heart."$#―――――――――――――――――――――$#【Ability】----$(+20%) Str, Dex
+db_skill/e_skill_ls.dat:6154:0	a71571c0	Checkmate by Subterfuge
+db_skill/e_skill_ls.dat:6157:0	dea88d6f	$Cases of "the ends justifying the means"$are universal and not the least bit unusual.$#―――――――――――――――――――――$#【Ability】----$(+25%) MP, Res, Dex, Move$#【Tolerance】----$(+2) Confusion, Terror
+db_skill/e_skill_ls.dat:6168:0	a71571c0	Checkmate by Subterfuge
+db_skill/e_skill_ls.dat:6171:0	a9b8ec09	$Cases of "the ends justifying the means"$are universal and not the least bit unusual.$#―――――――――――――――――――――$#【Ability】----$(+10%) MP, Dex$#【Tolerance】----$(+2) Confusion, Terror
+db_skill/e_skill_ls.dat:6182:0	e0e9aeaf	Foreign Destabilization Ops
+db_skill/e_skill_ls.dat:6185:0	4f8d21b7	$Why not just be honest and say what you really think?$"We want every nation but ours to be weak and unstable."$#―――――――――――――――――――――$At the start of each turn, relations between$two random other nations drop by 15.
+db_skill/e_skill_ls.dat:6197:0	44e67050	$A tomorrow that never comes$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, MP, Mag, Res, Dex$(+4) Summon Num$#【Tolerance】----$(Immune) Poison, Death
+db_skill/e_skill_ls.dat:6214:0	c1b83fe4	$The supreme mandate of management is the pursuit of profit,$and that demands thorough rationalization and cost-cutting.$$And the biggest cost of all is, of course, labor.$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, Str, Def, Agil, Dex$#【Tolerance】----$(Immune) Blind, Confusion, Terror
+db_skill/e_skill_ls.dat:6230:0	3350e326	$The purpose of living things is to progress.$At the end of progress, we may even reach the moon -$a great feat no other creature can achieve.$$Hence humanity is the supreme existence, and those who hinder$its progress are no longer human, but enemies of humanity -$nay, of the world - to be wiped out, dahling~$#―――――――――――――――――――――$#【Ability】----$(+50%) HP, Str, Def, Res,  (+25%) Move$#【Tolerance】----$(Immune) Poison, Confusion, Terror
+db_skill/e_skill_ls.dat:6243:0	fb894e02	Backlash Rush
+db_skill/e_skill_ls.dat:6246:0	17ba83f2	$Men and women? Gender?$Hah! What drivel!!$$The capable are strong, and those who aren't, aren't!$Anyone who explains that with sex differences simply isn't capable!!$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Agil, Dex, Move$#【Tolerance】----$(Immune) Blind, Terror
+db_skill/e_skill_ls.dat:6260:0	00b07a7f	Butcher of the Public Security Army
+db_skill/e_skill_ls.dat:6263:0	4684818e	$The basics of mopping up: avoid fighting strong enemies$and relentlessly target weak troops like supply units.$Against cowards, this is only what they deserve.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Def, Dex, HP rec$#【Tolerance】----$(Immune) Poison, Paralyze
+db_skill/e_skill_ls.dat:6276:0	4452db38	Kaleidoscope Eyes
+db_skill/e_skill_ls.dat:6279:0	4b6b0ff3	$Repeated drug doses and bio-enhancement experiments made his brain$secrete a special substance, granting him astonishing combat ability.$$His eyes can no longer focus, though.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, HP rec, Move$#【Tolerance】----$(Immune) Paralyze, Blind, Confusion, Terror
+db_skill/e_skill_ls.dat:6293:0	6459408a	Cruel and Cunning
+db_skill/e_skill_ls.dat:6296:0	4d06ee58	$A man of fine taste who, during operations, sniped unarmed civilians$and colleagues he disliked, as if it were a game.$#―――――――――――――――――――――$#【Ability】----$(+30%) Str, Dex, Move$#【Tolerance】----$(Immune) Silence, Terror
+db_skill/e_skill_ls.dat:6308:0	ee932acd	Person-Killing Contraption
+db_skill/e_skill_ls.dat:6311:0	cdeada52	$A man of fine taste who tried to rig an election with his parents' pull,$lost everything when it came to light, and in his despair started$laying land mines at random, heedless of friendly casualties.$#―――――――――――――――――――――$#【Ability】----$(+30%) Def, Dex, HP rec, Move$#【Tolerance】----$(Immune) Confusion, Terror
+db_skill/e_skill_ls.dat:6324:0	47c8b294	I Can't Take It Anymore
+db_skill/e_skill_ls.dat:6327:0	a890d03e	$A man of fine taste who has repeatedly assaulted allies and civilians alike,$and on top of that, beat a superior he disliked to death.$#―――――――――――――――――――――$#【Ability】----$(+30%) HP, Str, Def, HP rec$#【Tolerance】----$(Immune) Paralyze, Terror

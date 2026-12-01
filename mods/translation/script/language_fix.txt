@@ -1,0 +1,1238 @@
+// Engine (Vahren.exe) UI strings missing from the original language*.txt files.
+// Format: Japanese string / = / English. $$$ ### %%% &&& are filled in by the engine.
+
+$$$は友好国###の領地です
+=
+[$$$] is a province of your friend [###]
+
+攻め込むと信用度が低下します
+=
+Invading will lower your Trust
+
+よろしいですか？
+=
+Are you sure?
+
+$$$に攻め込みます
+=
+Invade [$$$]
+
+この援軍数では出し惜しみと見られて
+=
+Sending so few reinforcements will look stingy
+
+信用度が低下します
+=
+and lower your Trust
+
+援軍を派遣します
+=
+Send reinforcements
+
+援軍派遣を取り止めます
+=
+Cancel the reinforcements
+
+援軍派遣を取り止めると約定違反となり
+=
+Cancelling the reinforcements breaks your agreement and
+
+領地ウィンドウからユニットを右ドラッグで出撃させます。
+=
+Right-drag units from the province window to deploy them.
+
+出撃ユニットを右クリックするとキャンセルできます。
+=
+Right-click a deployed unit to cancel it.
+
+ウィンドウを閉じると全てキャンセルされます。
+=
+Closing the window cancels everything.
+
+恐慌治療
+=
+Cure Fear
+
+石化治療
+=
+Cure Petrify
+
+幻覚治療
+=
+Cure Illusion
+
+混乱治療
+=
+Cure Confusion
+
+沈黙治療
+=
+Cure Silence
+
+麻痺治療
+=
+Cure Paralysis
+
+毒治療
+=
+Cure Poison
+
+防御力
+=
+Defense
+
+攻撃力
+=
+Attack
+
+現在傭兵契約期間中です
+=
+You are currently under a mercenary contract
+
+戦場から%%%マス以内にいると召集されます
+=
+You will be called up when within %%% squares of the battlefield
+
+攻撃を禁止します
+=
+Forbid attacking
+
+早く移動させたい時や敵から引き離したい時に使います
+=
+Use this to move quickly or to pull away from enemies
+
+登録陣形にします。組み込まれたユニットのみ移動します。
+=
+Use the registered formation. Only assigned units move.
+
+固定モードにします。
+=
+Set to Hold mode.
+
+敵が近くにいても動きません。
+=
+They will not move even if enemies are near.
+
+自動モードにします。
+=
+Set to Auto mode.
+
+セミオートユニットを固定モードにします。
+=
+Set semi-auto units to Hold mode.
+
+セミオートユニットを待機モードにします。
+=
+Set semi-auto units to Standby mode.
+
+敵が近くにいたら動きます。
+=
+They will move if enemies come near.
+
+セミオート部隊の操作ウィンドウです。
+=
+Control window for semi-auto corps.
+
+の部隊は退却に失敗しました
+=
+'s corps failed to retreat
+
+退却出来る領地がありません
+=
+There is no province to retreat to
+
+があります。movetypeの記述を見直してください
+=
+. Check the movetype entries
+
+未設定移動タイプ
+=
+Undefined move type
+
+があります。constiの記述を見直してください
+=
+. Check the consti entries
+
+未設定属性
+=
+Undefined attribute
+
+$$$を直臣にしますか？
+=
+Contract [$$$] as a direct retainer?
+
+%%%が必要です
+=
+%%% is required
+
+部隊全員が解雇されます
+=
+The whole corps will be dismissed
+
+$$$を解雇しますか？
+=
+Dismiss [$$$]?
+
+標準召喚レベル比率%%%
+=
+Standard summon level ratio %%%
+
+ユニット特有の比率があると=の右に記されます
+=
+Unit-specific ratios are shown to the right of =
+
+$$$を直臣にしました
+=
+[$$$] is now a direct retainer
+
+###に召上げ金%%%を支払いました
+=
+Paid [###] %%% for the transfer
+
+「DirectX9」の初期化に失敗しました
+=
+Failed to initialize DirectX9
+
+ウィンドウの初期化に失敗しました
+=
+Failed to initialize the window
+
+ヴァーレントゥーガ
+=
+Vahren Tooga
+
+ヴァーレントゥーガ（標準シナリオ）
+=
+Vahren Tooga (standard scenario)
+
+選択シナリオの確認
+=
+Confirm scenario
+
+でよろしいですか？
+=
+- is this OK?
+
+COMの初期化に失敗しました
+=
+Failed to initialize COM
+
+DirectX9の初期化に失敗しました
+=
+Failed to initialize DirectX9
+
+デバイスコンテキストの初期化に失敗しました
+=
+Failed to initialize the device context
+
+シナリオフォルダが存在しません
+=
+The scenario folder does not exist
+
+ターン
+=
+Turn
+
+ストーリーイベントをプレイします。
+=
+Play the story events.
+
+題名にカーソルを当てると物語の詳細が出ます。
+=
+Hover over a title to see the story details.
+
+$$$に金%%%で
+=
+Pay [$$$] %%% gold
+
+###に対する共闘を求めます
+=
+to fight together against [###]
+
+隣接してる非同盟国のみが列挙されます。
+=
+Only neighbouring non-allied nations are listed.
+
+国名をクリックして共闘対象国を指定してください。
+=
+Click a nation name to choose the joint-war target.
+
+キャラを左クリックすると雇用ウィンドウが表示されます。
+=
+Left-click a character to open the employ window.
+
+キャラを右クリックすると削除できます。
+=
+Right-click a character to delete it.
+
+$$$が侵攻されました
+=
+[$$$] has been invaded
+
+同盟国に援軍を要請しますか？
+=
+Request reinforcements from your allies?
+
+共闘国に共同軍を要請しますか？
+=
+Request a joint army from your partners?
+
+共闘国の$$$から
+=
+From [$$$], your joint-war partner,
+
+援軍の要請が来ました
+=
+a request for reinforcements has arrived
+
+共同軍の要請が来ました
+=
+a request for a joint army has arrived
+
+同盟国の$$$が
+=
+Your ally [$$$]
+
+###への援軍を求めて来ました
+=
+asks for reinforcements for [###]
+
+周辺領地から援軍を出しますか？
+=
+Send reinforcements from nearby provinces?
+
+残り時間が%%%を切りましたので強制自動操作モードになります
+=
+Less than %%% left: switching to forced auto mode
+
+ユニットの移動指定は出来ません
+=
+Units cannot be given move orders
+
+スキル選択と退却は出来ます
+=
+You can still choose skills and retreat
+
+%%%レベル未満の兵士が訓練されました
+=
+Soldiers below level %%% have been trained
+
+合計&&&人
+=
+Total &&&
+
+援軍の求めを拒否したので
+=
+Because you refused the reinforcement request,
+
+$$$との友好度が下がりました
+=
+your Amity with [$$$] has dropped
+
+普通に放浪しますか？
+=
+Wander as usual?
+
+（傭兵隊長にならない）
+=
+(without becoming an impresario)
+
+ゲームをクリアしました
+=
+You have cleared the game
+
+右クリックすると機能ウィンドウが出ます
+=
+Right-click to open the function window
+
+$$$は友好国です
+=
+[$$$] is your friend
+
+友好国を攻撃すると信用度が低下します
+=
+Attacking a friendly nation lowers your Trust
+
+$$$へ出撃します
+=
+Sortie to [$$$]
+
+青枠の領地から編成してください
+=
+Form your forces from the provinces marked blue
+
+旗のある領地を左クリックするとプレイ勢力を選択します。
+=
+Left-click a province with a flag to choose the nation to play.
+
+領地以外を左クリックすると「放浪人材選択ウィンドウ」が出ます。
+=
+Left-click anywhere else to open the wandering-talent window.
+
+右クリックするとシナリオ選択画面に戻ります。
+=
+Right-click to return to the scenario select screen.
+
+資金と兵士を失ったので
+=
+Having lost your funds and soldiers,
+
+傭兵隊長と見なされなくなりました
+=
+you are no longer regarded as an impresario
+
+現在放浪中です
+=
+You are currently wandering
+
+右クリックした領地に移動できます
+=
+You can move to a right-clicked province
+
+この領地の太守になりました
+=
+You are now the viceroy of this province
+
+独自に出陣できます
+=
+You can now sortie on your own
+
+「重臣」なので領内移動と陪臣雇用が可能です
+=
+As a "Senior" you can move within your lands and employ followers
+
+所属勢力の部隊移動が可能です
+=
+You can move the corps of your nation
+
+「宿将」なので領内移動と陪臣雇用が可能です
+=
+As a "Retainer" you can move within your lands and employ followers
+
+$$$の人材
+=
+Talents of $$$
+
+プレイヤー勢力の全人材リストです。
+=
+List of all talents in the player's nation.
+
+カーソルを合わせた人材で雇用します。
+=
+Employ with the talent under the cursor.
+
+リセットボタンで初期リストに戻します。
+=
+Press Reset to restore the initial list.
+
+ゲームスピードを普通にします。
+=
+Set game speed to normal.
+
+ゲームスピードを高速にします。
+=
+Set game speed to fast.
+
+構造体の種類名が不正です
+=
+Invalid structure type name
+
+detail構造体（タグ不要）の書き始めが不正です。
+=
+Invalid start of a detail structure (no tag needed).
+
+{ の書き忘れかもしれません
+=
+You may have forgotten a {
+
+ユニーク構造体（タグ不要）の書き始めが不正です。
+=
+Invalid start of a unique structure (no tag needed).
+
+構造体のタグ名が重複しています
+=
+Duplicate structure tag name
+
+構造体の書き始めが不正です
+=
+Invalid start of a structure
+
+構造体の書き始めが不正です。{ の書き忘れかもしれません
+=
+Invalid start of a structure. You may have forgotten a {
+
+データ文が不正です。数値の後が改行になってません
+=
+Invalid data statement. No line break after a number
+
+データ文の区切りが不正です
+=
+Invalid data statement separator
+
+データ文が不正です。又は関数の書き方が不正です
+=
+Invalid data statement, or invalid function syntax
+
+関数の引数が不正です
+=
+Invalid function argument
+
+関数の引数が空文になってます
+=
+Empty function argument
+
+データ文で = を書き忘れてます
+=
+Missing = in a data statement
+
+数値の次に文字列は指定できません
+=
+A string cannot follow a number
+
+データ文で数値を書くべき所が数値ではありません
+=
+A data statement has a non-number where a number is required
+
+データ文が改行で区切られてません
+=
+Data statements are not separated by line breaks
+
+データ文の区切りが不正です。セミコロンを書き忘れてます
+=
+Invalid data separator. You may have forgotten a semicolon
+
+if文の条件式が不正です
+=
+Invalid if condition
+
+if文の始めで { を書き忘れてます
+=
+Missing { at the start of an if statement
+
+while文の条件式が不正です
+=
+Invalid while condition
+
+while文の始めで { を書き忘れてます
+=
+Missing { at the start of a while statement
+
+else文の次が不正です
+=
+Invalid statement after else
+
+battle文の始めで { を書き忘れてます
+=
+Missing { at the start of a battle statement
+
+スクリプトテキストに構文エラーがあります
+=
+The script text contains a syntax error
+
+ファイル名：
+=
+File name:
+
+ファイルがありません
+=
+File not found
+
+の再解析が終了しました
+=
+: re-parsing finished
+
+出口が開きました
+=
+The exit has opened
+
+宝箱の中身（スキル）は$$$
+=
+The chest contains a skill: $$$
+
+宝箱の中身（ユニット）は$$$
+=
+The chest contains a unit: $$$
+
+宝箱の中身（お金）は%%%
+=
+The chest contains money: %%%
+
+$$$を手に入れました$アイテムウィンドウにストックされます
+=
+Obtained [$$$]$It has been stored in the item window
+
+$$$が###を手に入れました
+=
+[$$$] obtained [###]
+
+メンバーが満員なので取得できません
+=
+The members are full, so it cannot be taken
+
+$$$を手に入れました
+=
+Obtained [$$$]
+
+放浪時はユニットを取得できません
+=
+Units cannot be obtained while wandering
+
+###に配置されます
+=
+It will be placed in [###]
+
+$$$が資金%%%を手に入れました
+=
+[$$$] obtained %%% gold
+
+$$$の資金が%%%増えました
+=
+[$$$]'s funds increased by %%%
+
+$$$は戦場から離脱しました
+=
+[$$$] has left the battlefield
+
+経験値が%%%%に減らされ&&&の治療費が引かれます
+=
+EXP is reduced to %%%% and &&&'s medical fee is deducted
+
+左クリックした所に画面が移動します。
+=
+The view moves to where you left-click.
+
+右クリックした所に選択部隊が移動します。
+=
+The selected corps moves to where you right-click.
+
+このユニットはこの勢力ではリーダーになれません
+=
+This unit cannot be a leader in this nation
+
+雇用したユニットは
+=
+Employed units are assigned
+
+の順で配属されます。
+=
+in this order.
+
+$$$との相性は%%%です
+=
+Closeness with [$$$] is %%%
+
+ユニットにカーソルを当てるとステータスが表示されます。
+=
+Hover over a unit to see its status.
+
+ウィンドウ内を右クリックするとウィンドウを閉じます。
+=
+Right-click inside the window to close it.
+
+プレイヤー本人は雇用範囲が一致するか
+=
+The player can employ if their employ ranges match, or if
+
+同じ種族で相性が最悪で無ければ雇用できます。
+=
+they are of the same race and their closeness is not the worst.
+
+プレイヤーの陪臣は雇用範囲が一致する時のみ雇用可能。
+=
+The player's followers can only employ when employ ranges match.
+
+左クリックすると一人雇います
+=
+Left-click to employ one
+
+右クリックすると一部隊単位でまとめて雇えます
+=
+Right-click to employ a whole corps at once
+
+$$$のマスターとの相性は%%%です
+=
+Closeness with the master of [$$$] is %%%
+
+がクリアするとエンディングが見れます
+=
+- you can see the ending when they clear the game
+
+の今後を見守りますか？
+=
+Will you watch over their future?
+
+静観して
+=
+Observe and
+
+に探索箇所はありません
+=
+- there is nothing to explore here
+
+プレイヤーユニットが所在地を探索します
+=
+The player unit explores its location
+
+町やダンジョンに入れる事があります
+=
+You may be able to enter towns and dungeons
+
+（戦争する時は敵領地を右クリックしてください）
+=
+(To make war, right-click an enemy province)
+
+この領地では旗上げできません
+=
+You cannot raise your banner in this province
+
+（中立領地のみ可）
+=
+(Neutral provinces only)
+
+静観して$$$の今後を見守りますか？
+=
+Observe and watch over the future of [$$$]?
+
+クリアするとエンディングが見れます
+=
+Clear the game to see the ending
+
+この地を探索します
+=
+Explore this place
+
+（ただし自分と同じ身分以上の太守の領地は不可）
+=
+(Except provinces of viceroys of your rank or higher)
+
+キャラを左クリックするとステータスが表示されます。
+=
+Left-click a character to see its status.
+
+メンバーの位置は右ドラッグで変更できます。
+=
+Right-drag to change the members' positions.
+
+右クリックすると選択部隊を登録します。
+=
+Right-click to register the selected corps.
+
+左クリックすると登録部隊を選択できます。
+=
+Left-click to select a registered corps.
+
+ポーズしました
+=
+Paused
+
+スペースキーか中央クリックで解除できます
+=
+Press Space or middle-click to resume
+
+###陣営で戦闘に参加しました
+=
+Joined the battle on the side of [###]
+
+###から
+=
+From [###]
+
+$$$の援軍が到着しました
+=
+Reinforcements from [$$$] have arrived
+
+$$$の共同軍が到着しました
+=
+The joint army of [$$$] has arrived
+
+：関数でエラーが発生しました
+=
+: an error occurred in a function
+
+引数の個数が間違ってます
+=
+Wrong number of arguments
+
+引数の指定が間違ってます
+=
+Wrong argument type
+
+（数値と文字列の指定違い）
+=
+(number and string mixed up)
+
+：関数名が間違ってます
+=
+: wrong function name
+
+break文の使い方が間違ってます。while内でしか使えません
+=
+break can only be used inside while
+
+continue文の使い方が間違ってます。while内でしか使えません
+=
+continue can only be used inside while
+
+全ユニットが撤収しました
+=
+All units have withdrawn
+
+$$$をクリアしました
+=
+Cleared [$$$]
+
+探索に失敗しました
+=
+Exploration failed
+
+$$$から脱出します
+=
+Escape from [$$$]
+
+次のフロアへ進みます
+=
+Proceed to the next floor
+
+$$$の全フロアを踏破しました
+=
+You have conquered every floor of [$$$]
+
+帰還します
+=
+Return home
+
+###で軍勢を興しました
+=
+Raised an army in [###]
+
+$$$から出陣指示が来ました
+=
+[$$$] has ordered you to sortie
+
+主君の$$$から出陣命令が出ました
+=
+Your lord [$$$] has ordered you to sortie
+
+###への共同軍に参加します
+=
+Join the joint army against [###]
+
+###の攻略に参加します
+=
+Join the attack on [###]
+
+###への援軍に参加します
+=
+Join the reinforcements for [###]
+
+###に侵攻されました
+=
+[###] has been invaded
+
+###の防衛に参加します
+=
+Join the defense of [###]
+
+###へ援軍を出しました
+=
+Sent reinforcements to [###]
+
+###へ共同軍を出しました
+=
+Sent a joint army to [###]
+
+###陣営で参戦しました
+=
+Joined the war on the side of [###]
+
+戦場の領地に守備兵がいないので戦闘を省略します
+=
+No garrison in the battle province - battle skipped
+
+静観中の$$$が参加してるこの戦闘を見ますか？
+=
+Watch this battle, in which the observed [$$$] takes part?
+
+「自国の戦闘を見る」だとこの選択が出ます
+=
+This choice appears with "Watch own nation's battles"
+
+$$$のマスターが失われたので
+=
+Since the master of [$$$] has been lost,
+
+全ての領地は消滅します
+=
+all of its provinces vanish
+
+プレイヤーの勢力を選択してください
+=
+Choose the player's nation
+
+画面を右クリックするとマップファイル選択ダイアログが出ます。
+=
+Right-click the screen to open the map file dialog.
+
+左ダブルクリックで今のマップを再読み込みします。
+=
+Double left-click to reload the current map.
+
+金%%%で同盟を求めて来ました
+=
+offers %%% gold for an alliance
+
+承諾しますか？
+=
+Do you accept?
+
+同盟したようです
+=
+It seems they have allied
+
+金%%%で親睦を求めて来ました
+=
+offers %%% gold for friendship
+
+友好を深めているようです
+=
+It seems their friendship is deepening
+
+$$$が金%%%で
+=
+[$$$] pays %%% gold
+
+###に対して共闘する事を求めて来ました
+=
+and asks you to fight together against [###]
+
+$$$は###に対して
+=
+[$$$] against [###]
+
+共闘する事を承諾しました
+=
+agreed to fight together
+
+共闘を結びました
+=
+The joint war has been agreed
+
+$$$に対して
+=
+Against [$$$]
+
+共闘するようです
+=
+they seem to fight together
+
+$$$との共闘を受諾しました
+=
+Accepted the joint war with [$$$]
+
+###に対して当たります
+=
+They will fight [###]
+
+期間は%%%ターンです
+=
+The term is %%% turns
+
+（ただし同盟解消で自動消滅）
+=
+(ends automatically if the alliance is dissolved)
+
+仲間にしました
+=
+has joined you
+
+$$$が離反して
+=
+[$$$] betrayed and
+
+###に与しました
+=
+sided with [###]
+
+出奔しました
+=
+left their post
+
+$$$から傭兵契約を求められました
+=
+[$$$] offers you a mercenary contract
+
+応じますか？
+=
+Will you accept?
+
+$$$から仕官を求められました
+=
+[$$$] offers you a post
+
+傭兵契約を結びました
+=
+Signed a mercenary contract
+
+登用しました
+=
+Recruited
+
+$$$と傭兵契約を結びました
+=
+Signed a mercenary contract with [$$$]
+
+契約金%%%を受け取りました
+=
+Received a contract fee of %%%
+
+$$$に仕官しました
+=
+Entered the service of [$$$]
+
+支度金%%%を受け取りました
+=
+Received %%% for preparations
+
+同盟期限が切れました
+=
+The alliance has expired
+
+プレイヤーの担当ユニットが死亡しました
+=
+The player's unit has died
+
+ゲームオーバーです
+=
+Game over
+
+大陸の戦乱が終わりました
+=
+The wars of the continent have ended
+
+しかし$$$は浪人身分のまま終わりました
+=
+But [$$$] ended up a masterless ronin
+
+所属勢力の$$$は大陸の戦乱を勝利しました
+=
+[$$$], your nation, won the wars of the continent
+
+しかし$$$は###の名も無き家臣のまま終りました
+=
+But [$$$] ended up a nameless vassal of [###]
+
+$$$は###の功臣として称えられました！
+=
+[$$$] is honoured as a hero of [###]!
+
+$$$は大陸の戦乱を勝利しました
+=
+[$$$] won the wars of the continent
+
+$$$は大陸の覇者として歴史に名を残しました！
+=
+[$$$] left its name in history as ruler of the continent!
+
+が記されてます。ユニットのskill欄の記述を見直してください
+=
+is listed. Check the unit's skill entries
+
+未設定スキル
+=
+Undefined skill
+
+不正スキル
+=
+Invalid skill
+
+デモ中はスペースキーか中央クリックを押し続ける事で
+=
+During demos, hold Space or the middle button
+
+ポーズできます
+=
+to pause
+
+：条件式関数でエラーが発生しました
+=
+: an error occurred in a condition function
+
+$$$に金%%%で親睦を求めます
+=
+Offer [$$$] %%% gold for friendship
+
+$$$に金%%%で&&&ターンの同盟延長を求めます
+=
+Offer [$$$] %%% gold to extend the alliance by &&& turns
+
+$$$に金%%%で&&&ターンの同盟を求めます
+=
+Offer [$$$] %%% gold for a &&&-turn alliance
+
+###で新勢力を興しました
+=
+Founded a new nation in [###]
+
+スキル
+=
+Skill
+
+ユニット
+=
+Unit
+
+のキャラチップ量が規定サイズを越えました。
+=
+: character chip data exceeds the allowed size.
+
+一部削除して切り詰められます。
+=
+Some of it will be cut.
+
+左クリックで全部隊を選択します。
+=
+Left-click to select all corps.
+
+左クリックで各部隊を選択します。
+=
+Left-click to select each corps.
+
+再度左クリックでその部隊の位置に画面が移動します。
+=
+Left-click again to move the view to that corps.
+
+右クリックで選択状態を反転します。
+=
+Right-click to invert the selection.
+
+行動済みユニットのいる部隊はゾーン外へ移動できません
+=
+Corps with units that have already acted cannot leave the zone
+
+行動済みユニットはゾーン外へ移動できません
+=
+Units that have already acted cannot leave the zone
+
+所属可能条件に適合しないので$この入れ替えは出来ません
+=
+Does not meet the affiliation conditions$so this swap is not possible
+
+陪臣持ちの人材は部隊メンバーに出来ません
+=
+Talents with followers cannot be corps members
+
+重臣によるメンバー配属変更は出来ません
+=
+Seniors cannot change member assignments
+
+全部隊の移動ができませんでした
+=
+Not all corps could be moved
+
+重臣は領地直接ドロップを使用できません
+=
+Seniors cannot drop directly onto provinces
+
+この領地は出撃不可です
+=
+This province cannot sortie
+
+青枠の領地を選択してください
+=
+Select a province marked blue
+
+キャラを右ドラッグすると配置位置を変更できます。
+=
+Right-drag a character to change its position.
+
+右ドラッグ中のキャラは他のウィンドウにも移動できます。
+=
+A character being right-dragged can be moved to other windows.
+
+ワールドマップの領地に直接ドロップする事も出来ます。
+=
+You can also drop directly onto a province on the world map.
+
+「F」はその部隊を前衛に「B」は後衛にします。
+=
+"F" puts the corps in the vanguard, "B" in the rear.
+
+ユニットを出撃ウィンドウに右ドラッグする事で出撃要員に加えます。
+=
+Right-drag units to the sortie window to add them to the sortie.
+
+ユニットは部隊単位で移動されます。
+=
+Units are moved by corps.
+
+装備できるユニット
+=
+Units that can equip
+
+このユニットは装備できません
+=
+This unit cannot equip it
+
+全ユニット可能
+=
+All units can equip
+
+アイテム名
+=
+Item name
+
+売却物
+=
+For sale
+
+このアイテムは売却できません
+=
+This item cannot be sold
+
+$$$を外しますか？
+=
+Remove [$$$]?
+
+$$$系アイテムは装備済みです
+=
+A [$$$]-type item is already equipped
+
+最大装備可能数%%%
+=
+Max equippable: %%%
+
+お金が足りません
+=
+Not enough money
+
+残り販売数
+=
+Remaining stock
+
+左クリックで最後尾に
+=
+Left-click: add to the end
+
+右クリックで先頭に選択スキルが装着されます。
+=
+Right-click: the selected skill is equipped first.
+
+召喚残
+=
+Summons left
+
+回復残量 
+=
+HP left 
+
+ライフバーを左クリックでユニット一人を選択します。
+=
+Left-click a life bar to select a single unit.
+
+右クリックでユニットを追加選択（反転解除）していきます。
+=
+Right-click to add units to the selection (or deselect).
+
+リーダー顔をクリックすると一列全部を選択します。
+=
+Click a leader's face to select the whole row.

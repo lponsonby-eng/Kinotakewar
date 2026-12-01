@@ -1,0 +1,1190 @@
+# e_ev_n.dat units 1203..2405 - main story events. Translated from the Japanese source (see docs/TRANSLATION.md).
+e_ev_n.dat:7568:0	dcffe423	I was told the Orange Pekoe earlier was too weak.$So I added about 75% more tea leaves.
+e_ev_n.dat:7571:0	9be0256a	That's obviously way too strong...$Cut it back by fifty-five percent.
+e_ev_n.dat:7572:0	f74117fa	You're capable at almost everything,$but your sense of taste is truly hopeless...
+e_ev_n.dat:7575:0	a262b0dc	Ufufu, you flatter me.
+e_ev_n.dat:7578:0	d30ae28a	That wasn't a compliment!
+e_ev_n.dat:7583:0	0bfc8fbc	Pardon the intrusion, my lady.
+e_ev_n.dat:7586:0	ba0a455b	Oh, there's more...?$I told you I rejected that deal earlier.
+e_ev_n.dat:7587:0	ffb9286c	It's hard enough exporting arms to our neighbors as it is,$and at a price that low there's nothing to negotiate...
+e_ev_n.dat:7590:0	67a52f7b	No...$It is not about that matter.
+e_ev_n.dat:7591:0	7048cdec	This is breaking news...$One of the survey team's frigates, belonging to EO Corp.,$has been heavily damaged and sunk...
+e_ev_n.dat:7594:0	1b1817c4	...!?$An attack? By whom? Surely not the Empire?
+e_ev_n.dat:7595:0	22f61f9c	We may even need to plan a retaliatory strike...$But would that tyrant really attack without declaring war...?
+e_ev_n.dat:7596:0	5ab7b965	Ugh, what a headache.
+e_ev_n.dat:7599:0	b205f01a	The thing is...$It does not appear to have been an attack by a neighboring navy.
+e_ev_n.dat:7600:0	fb129115	We are questioning the sailors of the escort ships,$but all they say is that "monsters attacked" - we can make no sense of it.
+e_ev_n.dat:7603:0	2bb44dc0	Don't tell me...$this has something to do with that third-rate gossip rag...
+e_ev_n.dat:7604:0	8d2c1303	Come to think of it, a geological survey ship$set out for Traum Island the day before yesterday.
+e_ev_n.dat:7607:0	e8d734d3	Lately there have apparently been$lots of sightings of unidentified creatures around those waters.
+e_ev_n.dat:7608:0	5b7acc3d	There was a special feature on it in this week's magazine, you know?
+e_ev_n.dat:7609:0	d1ff6486	Apparently it's covered in hair from head to toe,$with big red eyes, huge fangs,$and something like spikes on its back.
+e_ev_n.dat:7610:0	950ed8d4	If we catch one, I'd simply love to add it$to my lady's collection of pets!
+e_ev_n.dat:7613:0	feac6f7b	That magazine is "Monthly Moo", isn't it...
+e_ev_n.dat:7614:0	26a1b5a8	Skyfish, SCP-173, whatever it is,$I don't really care...
+e_ev_n.dat:7615:0	c029d5f0	They can run dubious stories a hundred times over, but...
+e_ev_n.dat:7616:0	1e3d64ba	Well, it's the old "three men make a tiger" thing.$Hear something often enough and you start to think it might be true.
+e_ev_n.dat:7617:0	065574e9	But if creatures that weird really existed,$wouldn't we have heard about them ages ago?
+e_ev_n.dat:7620:0	8912484f	The thing is...$The sailors we questioned gave testimony very close to that.
+e_ev_n.dat:7623:0	3409e329	Whaaat!?$Were the crew attacked by a time-stopping vampire or something!?
+e_ev_n.dat:7629:0	29cf3604	No...
+e_ev_n.dat:7630:0	728c009c	They were too far away$to make out exactly what it looked like.
+e_ev_n.dat:7631:0	8efcac4f	However...
+e_ev_n.dat:7632:0	b4056295	Countless black creatures the size of dogs crawled out of the sea,$clung all over the frigate's hull and tore it apart.
+e_ev_n.dat:7633:0	5d351723	Between the flooding and the weight of the creatures,$the ship went down.
+e_ev_n.dat:7636:0	2df40de5	Wow, that's scary.
+e_ev_n.dat:7637:0	adf3f3b7	Sounds like the kind of story where the gossip rags rush in first$and pester the locals with their pushy interviews...
+e_ev_n.dat:7640:0	7356b08b	Many of the sunken ship's sailors were apparently$dragged into the sea by the creatures and vanished...
+e_ev_n.dat:7641:0	f67b897c	Some of the survivors have even lost their minds$from the sheer horror of the shrill cry$the creatures are said to have made: "Ha-ha!"
+e_ev_n.dat:7642:0	68600ce2	The escort ships that rushed to the rescue could not get close$for fear of being attacked by the creatures themselves,$and could only manage to save a handful of men.
+e_ev_n.dat:7643:0	a0c0b9bb	Dear me...
+e_ev_n.dat:7646:0	168be465	What a creepy story...
+e_ev_n.dat:7647:0	ee4a6b46	I'd like to stamp out uncertainties wherever I can,$but what should I do about this...
+e_ev_n.dat:7650:0	3fae1c10	If we catch one and put it on display,$collectors might pay us a fortune, you know?
+e_ev_n.dat:7653:0	cb76639d	If there are countless of them, they won't stay rare for long.$Not much market value there.
+e_ev_n.dat:7654:0	ebe683d7	Well, old man Nobel or some backwater out in the northeast$might marvel at it as an incarnation of a god, I suppose.
+e_ev_n.dat:7655:0	a2fb6738	Not the Empire, though.$That tyrant might turn it into a weapon.
+e_ev_n.dat:7656:0	8a55e5e7	Either way, I don't smell much money in this.
+e_ev_n.dat:7659:0	9de17b68	Damage may well spread through the surrounding waters.$That would be a nuisance for merchant shipping.
+e_ev_n.dat:7660:0	6cfe2394	I propose we conduct research whal-... ahem,$a forced investigation.
+e_ev_n.dat:7663:0	8fb69512	In that case, the sooner we act the better.
+e_ev_n.dat:7664:0	8bc5a0b5	Fett. Have a suitable unit patrol the area.$Exterminate the creatures on sight. Capture one if you can.
+e_ev_n.dat:7665:0	d6abe6ea	Firearms are authorized, ship-mounted rifled cannon included.
+e_ev_n.dat:7666:0	8d958eba	And if you take one alive,$examine it thoroughly, dissection included.
+e_ev_n.dat:7669:0	063f29a0	I want to be dissected by my lady too!$Waffle waffle!
+e_ev_n.dat:7672:0	a17ada28	Good grief...
+e_ev_n.dat:7695:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
+e_ev_n.dat:7799:0	1f98e9e1	A biohazard has broken out in the waters off Traum Island to the south!
+e_ev_n.dat:7893:0	9982d7ed	Event: Trend Is Surrendered
+e_ev_n.dat:7899:0	af4233af	View the event?
+e_ev_n.dat:7928:0	9cbf8976	Tulip derivatives are HOT right now!!
+e_ev_n.dat:7929:0	a650cabb	Safe derivative investing for the ultra-mega-boom era!$Totally secure! The never-lose hyper asset strategy!
+e_ev_n.dat:7930:0	f89b18aa	List price: 250 Yenten, tax included! Get it at a bookstore near you!
+e_ev_n.dat:7941:0	dedb8f37	――8 AM, Alfort Family, Executive Office
+e_ev_n.dat:7944:0	6e21fd27	Good morning, my lady.
+e_ev_n.dat:7945:0	c65f0657	Here are yesterday's market tables$and a summary of overnight trading.
+e_ev_n.dat:7948:0	ca198241	Good morning. Trading opens soon again today.
+e_ev_n.dat:7949:0	a4d43ab6	Ah... it's gone up again...
+e_ev_n.dat:7952:0	772e9e26	The bulbs?$They closed about 5% up on the day yesterday.
+e_ev_n.dat:7953:0	038dffe2	They've been rising like this every single day lately.
+e_ev_n.dat:7963:0	6b93ced6	Within the Alliance, which had succeeded in stabilizing$the southern islands, the merchant class had grown far richer.
+e_ev_n.dat:7964:0	c71a0fb8	Safe sea lanes meant booming trade, and merchants$who threw themselves into triangular trade along the central$and eastern coasts grew rich before everyone's eyes.
+e_ev_n.dat:7965:0	7ebbb3a9	A sailor who had scraped together enough for a beat-up old hulk$might show up at the market months later in a coach with a driver$- hardly a rare sight.
+e_ev_n.dat:7968:0	17babc73	On the other hand, prices too had climbed above other regions.
+e_ev_n.dat:7969:0	58495f9b	Food was not so much of a problem, but the prices of housing,$mainly furniture and building materials, rose with demand$to levels that were very hard on "hired hands".
+e_ev_n.dat:7970:0	fef46b37	Meanwhile, among the common folk - housewives in particular -$one thing had become a huge craze$as "a way to earn extra income on the side of housework".
+e_ev_n.dat:7971:0	fa07712c	Namely: futures.
+e_ev_n.dat:7980:0	e440da05	――Aruake, in the city
+e_ev_n.dat:7983:0	a17cf5d1	Captaaain, captaaain!$Listen to thiiis!
+e_ev_n.dat:7986:0	5879bdfb	What? Out of nowhere.
+e_ev_n.dat:7989:0	dd077244	Eheheh. Look!$This! The tulip price table!!
+e_ev_n.dat:7990:0	0182250d	When I bought in it was at 121!$Now it's 487!!!!
+e_ev_n.dat:7991:0	31a07929	I invested half a year's salary,$so by simple math that's two years' worth of pay!! Ufufu!!
+e_ev_n.dat:7994:0	14efea5f	Ah, I hear that's all the rage.$Even the boss stares at the price tables every morning these days.
+e_ev_n.dat:7995:0	2f4ff254	Still, it's rare to see someone like you, who'd never gamble,$getting this worked up over something.
+e_ev_n.dat:7998:0	a0850384	It's not gambling! It's an investment in the future!$Get that right! I won't stand for insults!
+e_ev_n.dat:7999:0	d0926907	Well, I'm in a good mood today, so I'll let it slide.$Oh, and lunch can be my treat, you know?
+e_ev_n.dat:8002:0	52778ee2	Huh? Don't patronize me. I'm not hurting for money.$I can pay for my own lunch.
+e_ev_n.dat:8005:0	f3993bb7	Oh, stop acting tough!$You're not in on tulips, are you, Captain!
+e_ev_n.dat:8006:0	1e41c733	It's amazing right now!$Housewives earning pocket money and enjoying fancy lunches♪$That kind of thing is all the rage, you know?
+e_ev_n.dat:8007:0	fee2ff53	You've gotta ride it, right? This big wave!
+e_ev_n.dat:8010:0	2baa429f	I'm not really into futures...$I can't make heads or tails of the new rules and derivatives.
+e_ev_n.dat:8011:0	603d3d50	Leverage, options and all that derivative stuff...$it's not like stocks or real estate, it's too complicated to follow.
+e_ev_n.dat:8014:0	f41d24c5	Huh? Huh...?$Deriva-tives...? Op-tions...? Huh...?
+e_ev_n.dat:8017:0	5d65440b	You're doing this without even studying up...?
+e_ev_n.dat:8020:0	795e77f1	...But Chairwoman Roanne said...
+e_ev_n.dat:8021:0	21ec9ee1	"Buy now and you're sure to profit!$　But please make the decision yourself★"$That's what she said...
+e_ev_n.dat:8025:0	dff2c109	Well, I guess it's fine? You are making money.
+e_ev_n.dat:8026:0	0044ae35	Just make sure you think hard about when to sell.
+e_ev_n.dat:8027:0	f14a36c3	I'm a real-estate guy,$so I'm happy just slowly growing my rental income.
+e_ev_n.dat:8030:0	38d5851b	Huh... Captain, you're that loaded...?$Whoa... is my salary... way too low...?
+e_ev_n.dat:8031:0	68588676	H-hmph! But it's fine!!$Tulips are gonna keep on rising!
+e_ev_n.dat:8032:0	a9692485	Don't come crying to me later, Captain,$when you regret not buying any!!
+e_ev_n.dat:8065:0	81c96260	The tulip market at this point had become somewhat insane.
+e_ev_n.dat:8066:0	04015be9	Some say the price surge began when bulbs bred for beautiful$patterns sold for high prices among enthusiasts...
+e_ev_n.dat:8067:0	c31ec2ea	...others that speculators who spotted the craze cornered$the market expecting a rise - nobody knows for sure...
+e_ev_n.dat:8068:0	2c503385	Either way, it is a fact that a rumor spread among the common folk$that tulip trading could make you a fortune overnight...
+e_ev_n.dat:8069:0	bc801ad7	...and it is said there is no doubt that this created a huge demand$for tulip bulbs, sending prices through the roof.
+e_ev_n.dat:8073:0	5c1c360c	Pay next year, have a dealer hand over the bulbs for you,$trade the right to buy bulbs at 400 apiece three months from now...
+e_ev_n.dat:8074:0	1bac69f4	Even the payments were secured on furniture or land,$or on the right to collect debts from so-and-so...
+e_ev_n.dat:8075:0	8f05c36b	As these paper notes passed through hand after hand,$nobody could tell anymore who was creditor and who was debtor,$or how anything would actually be paid.
+e_ev_n.dat:8079:0	0e4edbb8	The real demand had vanished where the common folk could not see.
+e_ev_n.dat:8080:0	4e9d0a18	At the same time, the Alliance leadership, taking the situation seriously,$finally stepped into the market to bring prices down and cool things off.
+e_ev_n.dat:8089:0	8f0607fd	Now that it's come this far, we really have to rein it in...
+e_ev_n.dat:8092:0	e7d4a91e	Our head office has already sold off nearly all of its holdings.
+e_ev_n.dat:8093:0	717b77f5	Not that the margins from tulips were ever$more than pocket change next to our core business profits.
+e_ev_n.dat:8096:0	69ea504c	Oh, really?$Then let's bring it to an end.
+e_ev_n.dat:8097:0	f15e92f9	But some economic turmoil seems unavoidable...$I'd like to settle this as gently as possible. What a pain.
+e_ev_n.dat:8100:0	3a1bdf91	Then let's make a huge bulk purchase at 200,$calling it a public works project to beautify and green the city.
+e_ev_n.dat:8101:0	13c76ea5	It's less than half the going rate,$but those lucky enough to realize it's their$last chance to sell out will be very happy indeed.
+e_ev_n.dat:8102:0	69a30251	After that, demand will collapse on its own,$and prices will follow and settle at a normal rate.
+e_ev_n.dat:8103:0	198937f5	Just in case, I'll suspend trading for a while after the crash.
+e_ev_n.dat:8106:0	6adac66b	We'll need to prepare relief insurance for debtors too...
+e_ev_n.dat:8107:0	3527cd0e	The invisible hand of God is a mixed blessing.$Judging by market forces, God has a nasty streak.
+e_ev_n.dat:8108:0	2925c419	Honestly...$Markets are fun, but this is exactly why I hate them.
+e_ev_n.dat:8117:0	8698a00e	What happened next hardly needs telling.
+e_ev_n.dat:8118:0	79f5638d	When a bulk purchase at 200 was announced as a public works project,$most common folk sneered: who would sell at that price?
+e_ev_n.dat:8119:0	1f028ee8	The tulip price was about to hit 519 at the time,$so selling at less than half wasn't even worth calling a stop-loss.
+e_ev_n.dat:8122:0	f11914ac	But those who coolly reacted and grabbed this spider's thread$were, of all people, the cunning speculators who had stirred up the public in the first place.
+e_ev_n.dat:8123:0	9c00bc04	Once the speculators had nearly filled the purchase, the price crashed.$Or rather, no buyers could be found at all.
+e_ev_n.dat:8124:0	c540f507	Notes and bonds became worthless paper, and those$with debts they could not pay vanished or went bankrupt.
+e_ev_n.dat:8125:0	66af3aa5	Housewives who had invested behind their husbands' backs got divorced,$or ended up working in shops for eccentric tastes to pay off their debts.
+e_ev_n.dat:8128:0	973eb652	What made matters even more complicated$was the recently introduced "telegraph".
+e_ev_n.dat:8129:0	4fdde0c1	Installed at the exchanges within the Alliance, this device$could send text to distant places hundreds of times faster than a carrier pigeon...
+e_ev_n.dat:8130:0	2e30d936	...and had made trade within the Alliance far faster and larger than before.
+e_ev_n.dat:8131:0	71437a2d	Hence the victims of the tulip bubble were not confined$to a single city, but spread across the entire Alliance.
+e_ev_n.dat:8134:0	53c1a63b	With the economy in chaos, the Alliance suspended tulip trading$to calm things down until its investigation of the debts was complete.
+e_ev_n.dat:8135:0	c90faffe	At the same time, it warned creditors not to collect more than necessary,$and urged debtors to repay through long-term loans provided by the Alliance.
+e_ev_n.dat:8136:0	c96423b4	Thanks to these measures, despite the economic turmoil,$the situation just barely moved toward a resolution.
+e_ev_n.dat:8172:0	e440da05	――Aruake, in the city
+e_ev_n.dat:8175:0	c31dd6e2	*sob* *sob* *sob*...$My salary...
+e_ev_n.dat:8178:0	d595e255	Didn't I tell you?$Futures aren't for amateurs.
+e_ev_n.dat:8179:0	bcb19389	Even the boss, normally big and greasy,$had wasted away into a withered old tree.
+e_ev_n.dat:8180:0	f2992237	Well, good thing you weren't leveraged.
+e_ev_n.dat:8181:0	b3338b73	Only losing half a year's salary$is a blessing in disguise, I'd say.
+e_ev_n.dat:8184:0	5fd0bca4	*sniffle*...$How am I supposed to get by until next payday...
+e_ev_n.dat:8187:0	ac89d56d	Surely you can manage for a month or so.
+e_ev_n.dat:8190:0	1783f98b	Waaaaah!$Captain, please marry meee!!
+e_ev_n.dat:8193:0	d139d7cc	Knock it off, you idiot!!
+e_ev_n.dat:8194:0	6dfd78f4	Fine... I'll buy you lunch, so hurry up!
+e_ev_n.dat:8195:0	023c9af2	Jeez, investing is way too scary. I surrender, I surrender!
+e_ev_n.dat:8217:0	05d7bd94	Prices have crashed after the tulip speculation boom,$throwing the Alliance's economy into chaos!
+e_ev_n.dat:8218:0	2a04a65a	The Economy of provinces within the Alliance has dropped by 400
+e_ev_n.dat:8244:0	fbf0e93e	The tulip speculation boom and soaring prices$seem to have thrown the Alliance's economy into chaos!
+e_ev_n.dat:8274:0	e10a7530	Event: Return of the Crown Prince
+e_ev_n.dat:8280:0	af4233af	View the event?
+e_ev_n.dat:8305:0	af270a00	With the return of Crown Prince Rumand,$a Royal Thanksgiving Festival is being held in Licht Hugel.
+e_ev_n.dat:8321:0	bb612f9d	――Licht Hugel, Royal Palace
+e_ev_n.dat:8324:0	650128a5	Oh, Your Highness!$Thank heavens you are safe!!
+e_ev_n.dat:8325:0	33c9afaf	When I heard His Majesty had passed away,$I thought all was lost...!
+e_ev_n.dat:8328:0	be7ff44d	Indeed. I am sorry to have worried you.
+e_ev_n.dat:8329:0	356cf4de	Evading the rebels' pursuit$delayed my return to the capital...
+e_ev_n.dat:8330:0	31718660	In any case, I am glad above all to see you well.
+e_ev_n.dat:8331:0	cdf2d4f4	I hope you will continue to serve the dynasty with all your strength.
+e_ev_n.dat:8334:0	ed89c84f	Yes, sire!$I am honored beyond words!
+e_ev_n.dat:8337:0	528eda67	*whisper*$(I had personally pegged the great nobles$ of Licht Hugel as likely turncoats...)
+e_ev_n.dat:8338:0	2fe83d3c	(But lo and behold, loyal to a man.)
+e_ev_n.dat:8341:0	63452144	So even your predictions can miss.
+e_ev_n.dat:8342:0	492ae490	Still, isn't that rather rude to them?
+e_ev_n.dat:8345:0	1a0c3540	Well, that's what the great Machiavelli Taro meant by$"A ruler must be cunning", you see.
+e_ev_n.dat:8346:0	1c187ad2	Crack open any history book and you'll see -$folk like Duke Merimar are the minority.
+e_ev_n.dat:8347:0	38f4d4b3	Old hereditary nobles of a kingdom$usually don't think one jot of the royal family.$Better safe than sorry.
+e_ev_n.dat:8348:0	3a852b49	Though this time my worry was for naught~
+e_ev_n.dat:8351:0	bae21a50	Hmm... is that how it is?
+e_ev_n.dat:8354:0	313e75d1	Your Highness, the few royal guards and the townsfolk$worked together to protect the palace treasury.
+e_ev_n.dat:8355:0	b876d091	It was firmly sealed, and the state coffers are entirely safe.
+e_ev_n.dat:8358:0	ecde6405	I can never thank the people of this city enough...
+e_ev_n.dat:8361:0	5fbb9632	You've been blessed with good retainers and good people.
+e_ev_n.dat:8362:0	94d1e904	At this rate the rebuilding will go faster than planned.
+e_ev_n.dat:8365:0	dd1506f6	Indeed.$But there is something to do before that.
+e_ev_n.dat:8366:0	0efc7775	To reward their loyalty, I want a thanksgiving festival held.$Arrange it so that anyone may take part.
+e_ev_n.dat:8369:0	5a5bcdcb	As you wish.
+e_ev_n.dat:8392:0	bd599fd6	His Highness the Crown Prince$has safely returned to Licht Hugel!
+e_ev_n.dat:8393:0	62d4e5cd	The townsfolk resisted the rebel nobles and protected the palace treasury!
+e_ev_n.dat:8394:0	dcaf728a	Funds +50000 from the treasury!
+e_ev_n.dat:8419:0	40195ca4	Event: The White Lance
+e_ev_n.dat:8425:0	af4233af	View the event?
+e_ev_n.dat:8446:0	23142b52	The Crown Prince's army has disarmed the Bishopric's forces.
+e_ev_n.dat:8447:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8448:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8450:0	dd68a25c	We have also concluded a neutrality treaty with the Hawnmer Parliament.
+e_ev_n.dat:8453:0	23ba5fb3	The Kingdom of Bourbon has accepted a neutrality treaty with us.$That buys us some time. Let's build up our strength meanwhile.
+e_ev_n.dat:8507:0	6c7fd834	Persuaded by the Crown Prince, the Bishopric's forces have disarmed.
+e_ev_n.dat:8508:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8509:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8511:0	dd68a25c	We have also concluded a neutrality treaty with the Hawnmer Parliament.
+e_ev_n.dat:8514:0	23ba5fb3	The Kingdom of Bourbon has accepted a neutrality treaty with us.$That buys us some time. Let's build up our strength meanwhile.
+e_ev_n.dat:8571:0	d5c3cc53	Despite a slightly unfortunate misunderstanding,$the Crown Prince's army successfully entered Plank Bridge.
+e_ev_n.dat:8572:0	519638e8	Cardinal Vichy of Nobel, his weaknesses now in their grip,$apologized for his insolence and pledged full support to the Crown Prince.
+e_ev_n.dat:8573:0	c2d9cf79	Now firmly backed in his claim to the throne,$the Crown Prince resolved to ascend as the 62nd King...
+e_ev_n.dat:8574:0	7529d074	...and, following ancient custom, held his coronation at Plank Bridge...
+e_ev_n.dat:8583:0	61100044	...By the sacred glory and virtue thou hast shown this world,$all creation shall permit thee to receive the crown...
+e_ev_n.dat:8584:0	6542539b	Thou art defender of happiness and faith, one who swears the oath,$one who saves the many lost and innocent from the shadow of death...
+e_ev_n.dat:8585:0	a24a0ea9	And so we, children of men entrusted with the world by the gods,$entrust unto thee our will, our souls, and our reason...
+e_ev_n.dat:8586:0	0bf24bfa	By the grace of the eight million gods,$receive from the hands of the innocent the crown to be set upon thy head...
+e_ev_n.dat:8592:0	c3b2d88d	Ugoaaaoh...! Uguaooh...!!
+e_ev_n.dat:8595:0	99c669fd	Mmh...
+e_ev_n.dat:8598:0	047de696	I have now received the most exalted crown, which since the reign$of our divine ancestor Rumand I has symbolized heaven's work$of making the grace of the gods manifest in this world.
+e_ev_n.dat:8599:0	4a35065a	This crown holds not only the blessing of the gods,$but the protection of the many noble spirits$who have appeared in our nation's eleven hundred years of history.
+e_ev_n.dat:8600:0	3a60d5e9	Taking to heart their wishes for the people's peace and the nation's prosperity,$I hereby swear ever to uphold the happiness and order of the people.
+e_ev_n.dat:8601:0	b18b9a84	And I pray that through the wisdom and tireless effort of my people,$our nation will flourish further and its honor be preserved.
+e_ev_n.dat:8602:0	5060dcf3	Glory to our Millennial Kingdom!
+e_ev_n.dat:8617:0	0240cbab	Ahem, my heartfelt congratulations on your coronation.
+e_ev_n.dat:8618:0	1731ac59	We of the Hawnmer Parliament$sincerely celebrate Your Majesty's accession$and the dawn of a new reign.
+e_ev_n.dat:8621:0	b3ea75a1	Indeed. It has been a long time, General.$I am grateful you came all this way to attend.
+e_ev_n.dat:8622:0	a39407d2	Things are rather hectic at the moment, you see.
+e_ev_n.dat:8623:0	80a676c7	We may not be able to offer much hospitality,$but please, make yourself at home.
+e_ev_n.dat:8626:0	2057fb96	Hahaha! Think nothing of it.
+e_ev_n.dat:8627:0	db142d4e	It has been a long while since I visited your kingdom.$I am looking forward to seeing old friends again.
+e_ev_n.dat:8630:0	0a423898	I see. Good, then.
+e_ev_n.dat:8631:0	6a4670d2	That said, I can't believe the General came$all this way just for the coronation.
+e_ev_n.dat:8632:0	fb5aebe1	What is Parliament's real business here?$That, I cannot work out.
+e_ev_n.dat:8635:0	835da4e9	...You have grown wise, Your Majesty.$Then I shall speak plainly and honestly.
+e_ev_n.dat:8636:0	0df33809	The Hawnmer Parliament desires$friendship with your nation, the Kingdom of Bourbon.
+e_ev_n.dat:8637:0	53ac9b50	Here is a letter from our new leader, Corum.
+e_ev_n.dat:8640:0	8f6b71e8	Oh?$So Parliament has a new leader as well.
+e_ev_n.dat:8641:0	e0bb53c9	Given the circumstances, I was unable$even to send my congratulations. Forgive me.
+e_ev_n.dat:8642:0	b282670d	In any case, I will discuss this letter with my ministers$and send you a formal reply.
+e_ev_n.dat:8645:0	9174496c	We would be most grateful.
+e_ev_n.dat:8654:0	d0593c98	With this coronation, a new king was born on the continent.
+e_ev_n.dat:8655:0	29a3e83d	His name was Rumand VII,$62nd King of the Bourbon Dynasty.
+e_ev_n.dat:8656:0	4408508a	By his coronation he was formally recognized as wielder of royal authority,$and earned the title of rightful ruler of this continent.
+e_ev_n.dat:8659:0	ce2c9df4	In reality, however, the kingdom was still only a minor power in the northwest,$and many hardships remained to be overcome before it could$win true hegemony over the continent and build an orderly society.
+e_ev_n.dat:8660:0	6cb3988d	Chief among them was crushing the rebel nobles...
+e_ev_n.dat:8669:0	c72ebaaf	Well, congrats on the coronation.
+e_ev_n.dat:8670:0	7f717a3f	That's the first hurdle safely cleared.
+e_ev_n.dat:8673:0	eac83bb5	Yes, thanks to you.$I can never thank you enough.
+e_ev_n.dat:8676:0	fad92c12	Mind you, there's still a long road ahead.
+e_ev_n.dat:8677:0	b660bc56	The rebel nobles around the old capital are still alive and kicking.
+e_ev_n.dat:8680:0	022a8632	About that...$Why don't we halt the army for a while to regroup?
+e_ev_n.dat:8681:0	281c145e	The officers and men have served well since we raised our banner.$They must be getting exhausted by now.
+e_ev_n.dat:8684:0	ebbefd52	I'm against it.
+e_ev_n.dat:8685:0	0150937b	I won't say vassals are only worth what you get out of 'em$like carthorses... but in war, momentum is everything.
+e_ev_n.dat:8686:0	1f038cee	With your coronation, the rebel nobles have lost$what little just cause they had to begin with.
+e_ev_n.dat:8687:0	dae95a1a	The small fry who ran wild because there was no king$aren't the type to defy a king to his face.
+e_ev_n.dat:8688:0	ff30573d	Cowardice is contagious.$Especially among small fry like that.
+e_ev_n.dat:8689:0	03680f0a	I've also had my "grass" spies spread a few rumors.$Never underestimate the damage of a bad reputation...
+e_ev_n.dat:8690:0	8025cace	Right now, if you threaten 'em even a little,$they'll be cowering and shaking in the corner.
+e_ev_n.dat:8691:0	a02517fc	That's exactly why we should strike in one go.
+e_ev_n.dat:8694:0	088a8bad	...I see, you have a point.
+e_ev_n.dat:8697:0	4b8ebcd3	But it's also true that reassuring our lands and army is urgent.
+e_ev_n.dat:8698:0	17af1c59	Personally, I'd like to reward their loyalty...
+e_ev_n.dat:8722:0	c0e52a58	Your High-... no, Your Majesty!
+e_ev_n.dat:8723:0	81c6cbab	This is an emergency!!
+e_ev_n.dat:8726:0	af39782a	What is it!?
+e_ev_n.dat:8731:0	5ef94107	A messenger has arrived...!
+e_ev_n.dat:8732:0	15a5ec99	This way...
+e_ev_n.dat:8735:0	abdcef36	Your Majesty! Thank heavens you're safe...!!
+e_ev_n.dat:8736:0	63188fa8	Congratulations... on your coronation...!!
+e_ev_n.dat:8739:0	6b472543	Envoy, never mind the formalities.$What on earth happened?
+e_ev_n.dat:8740:0	680bf900	Wait... that insignia...$You served under my father!?
+e_ev_n.dat:8744:0	4d2a6709	Major General Gatoz's force is now besieged$by rebels led by Count Decious and others,$and fighting in the old capital, Sin Kujun...!
+e_ev_n.dat:8745:0	ff4469cd	We fight with all our might, but we are few and outmatched!
+e_ev_n.dat:8746:0	55a9ebdf	I beg you to send relief at once!!
+e_ev_n.dat:8747:0	0e715cd5	Guhh!
+e_ev_n.dat:8750:0	ab783e03	Quickly, tend to this man's wounds!
+e_ev_n.dat:8751:0	9e8d3570	I'm afraid there's no time left to hesitate!
+e_ev_n.dat:8754:0	5f7a4498	That settles it.$You don't intend to abandon them, do you?
+e_ev_n.dat:8757:0	507d84b3	Of course not!$Assemble the key ministers at once!!
+e_ev_n.dat:8758:0	78d77f4f	We will free the old capital from the rebels!!
+e_ev_n.dat:8786:0	f8033ec3	Besides, I hear the rebels have seized the old capital$and are running riot in the surrounding cities.
+e_ev_n.dat:8787:0	3251f1bc	There's no reason to leave them be, eh?
+e_ev_n.dat:8790:0	655833b9	Indeed. My strategist speaks true.
+e_ev_n.dat:8791:0	b3f9b0ff	Then assemble the key ministers at once.
+e_ev_n.dat:8792:0	d5853306	We will free the old capital from the rebels!
+e_ev_n.dat:8816:0	23142b52	The Crown Prince's army has disarmed the Bishopric's forces.
+e_ev_n.dat:8817:0	3a0fda37	The Bishopric of Nobel apologized for its insolence and declared full support for the Crown Prince.$He was crowned here and formally ascended the throne as the 62nd King.
+e_ev_n.dat:8818:0	1f9a7548	The Bishopric of Nobel is now within our sphere of influence!
+e_ev_n.dat:8819:0	33e06837	Received a donation from the State Church.$Funds +150000!
+e_ev_n.dat:8820:0	97294449	The rebel noble armies of the former kingdom have fallen into paranoia,$their alliances are collapsing and war-weariness is spreading.$(War-weariness affects all units for 5 turns)
+e_ev_n.dat:8821:0	f84b54ce	The letter from Parliament was a proposal for a neutrality treaty.
+e_ev_n.dat:8822:0	511d3b28	Fighting on multiple fronts against them now would be difficult.$For now it's wiser to tolerate them and avoid wasting our strength.
+e_ev_n.dat:8824:0	566fd0f7	Sign a 7-turn neutrality treaty with Parliament?
+e_ev_n.dat:8826:0	d9408a42	Concluded a neutrality treaty (alliance) with Parliament!
+e_ev_n.dat:8929:0	454fdc87	Event: Distant Licht Hugel
+e_ev_n.dat:8935:0	af4233af	View the event?
+e_ev_n.dat:8959:0	be382eb1	The Kingdom of Bourbon has joined up with the royalists$holding out in the old capital.
+e_ev_n.dat:9000:0	26c709b3	The royal army led by Rumand VII broke the rebel coalition's$siege of the old capital,$and at last succeeded in liberating it.
+e_ev_n.dat:9001:0	4581f782	The old retainers holding out in the old capital, members of the Gatoz Fleet,$were roused by news that "the royal army approaches"$and struck the besiegers hard from within.
+e_ev_n.dat:9002:0	f2d75aab	Caught between front and rear,$the rebel coalition collapsed without any semblance of order.
+e_ev_n.dat:9005:0	f91f9f1d	Rather than pursue the fleeing enemy, the royal army$prioritized joining up with the loyalists in the old capital.
+e_ev_n.dat:9006:0	76b216ac	When a rider who broke through the siege reported where Gatoz was,$Rumand VII rode ahead with only a handful of men$to greet his loyal retainers.
+e_ev_n.dat:9015:0	9f13c881	I'm so glad you're safe, Gatoz!
+e_ev_n.dat:9016:0	9037fd68	You did well to retake the old capital$and hold it in such difficult circumstances!
+e_ev_n.dat:9017:0	4d88d59d	Let me thank you on behalf of everyone.
+e_ev_n.dat:9020:0	a416d17d	Sire...!
+e_ev_n.dat:9021:0	4e87836b	But, to my shame...$I failed to protect His Majesty Roal VI...
+e_ev_n.dat:9022:0	c079f973	By rights I should have taken my own life in apology,$yet I have shamelessly lived on in disgrace...!
+e_ev_n.dat:9025:0	30879db2	It's all right... It was not your fault.
+e_ev_n.dat:9026:0	c15e8bb4	As for my father, it may simply have been fate...
+e_ev_n.dat:9027:0	23e6e0c5	Besides, some aims can only be fulfilled by living.$For now, rest your weary body.
+e_ev_n.dat:9030:0	5ea301f0	You are too kind!$But I am quite fit to serve!
+e_ev_n.dat:9031:0	278f6761	Before I take my rest,$let me exterminate the vermin within our own ranks!
+e_ev_n.dat:9034:0	20f8d835	Reassuring. I'll be counting on you.$Continue to be a pillar of the royal army.
+e_ev_n.dat:9035:0	9d90a9de	In any case, let us regroup first.$You may be fine, but your men need rest.
+e_ev_n.dat:9036:0	452f9592	Looking after the men who fought so hard is also a commander's duty.
+e_ev_n.dat:9039:0	e2302d85	Yes, sire!
+e_ev_n.dat:9040:0	d70ee99f	But you have grown rather more dashing, sire!
+e_ev_n.dat:9043:0	1dd32ffa	Hahaha!$We have much to catch up on - let's talk at the banquet.
+e_ev_n.dat:9044:0	8bf4ec0b	Strategist, I'll leave the arrangements to you.
+e_ev_n.dat:9047:0	b5a0a7db	Aye, leave it to me~
+e_ev_n.dat:9050:0	8c035e8f	Good. I'm counting on you.
+e_ev_n.dat:9053:0	10bc71eb	Your Majesty...? And who is this?
+e_ev_n.dat:9056:0	6fce004a	The one who saved my life.$And the savior of our nation as well.
+e_ev_n.dat:9057:0	387bff60	Without her help,$our kingdom would never have been restored.
+e_ev_n.dat:9060:0	1bea811a	What...! Is that so...!!
+e_ev_n.dat:9061:0	1acb6a35	You have my thanks for protecting His Majesty!
+e_ev_n.dat:9064:0	3aaf68e5	Oh, think nothing of it.
+e_ev_n.dat:9065:0	95624ee5	Getting praised like that tickles me,$so I'll throw a little extra into the feast.
+e_ev_n.dat:9066:0	ac1cab71	Right then, off I go to work my magic~
+e_ev_n.dat:9069:0	fe7c88c4	Now then, first let me thank the other officers and men.
+e_ev_n.dat:9070:0	5b05ec89	Gatoz, lead the way.
+e_ev_n.dat:9073:0	ae961fc6	At once, sire!
+e_ev_n.dat:9096:0	9113be5f	Rejoice, Your Majesty!
+e_ev_n.dat:9097:0	9a29d6f5	We have retaken the old capital,$a long-cherished wish since the reign of the late King!
+e_ev_n.dat:9098:0	21dc34b6	General Gatoz's forces have begun joining our army!
+e_ev_n.dat:9100:0	9dff8437	The old capital has been retaken!
+e_ev_n.dat:9101:0	e6982650	A Royal Thanksgiving Festival was held!$Funds +200000!
+e_ev_n.dat:9130:0	25d76a50	Event: March to the Guillotine
+e_ev_n.dat:9136:0	af4233af	View the event?
+e_ev_n.dat:9161:0	29382f39	The National Convention has been destroyed and its chief agitators executed,$while its remnants seem to have been absorbed into the royal army.
+e_ev_n.dat:9174:0	c4d58601	Qubie, whom we had planted in the revolutionary government, has returned.
+e_ev_n.dat:9195:0	4dcba6b9	The revolutionary government led by Pakila, Magistrate of Giminas$and foremost of the rebel nobles, collapsed under the royal counterattack.
+e_ev_n.dat:9196:0	fc5ca48b	Built on ideology and fervor with little substance behind it,$the government had no strength to stand up to a royal army$that regrouped swiftly and launched a lightning offensive.
+e_ev_n.dat:9197:0	178c295b	Indeed, had it not been helped by the chance of the King's sudden death,$it would never have stood a chance in the first place.
+e_ev_n.dat:9198:0	0e0458d7	And so, its defeat was inevitable...
+e_ev_n.dat:9207:0	167e4d16	Have the chief agitators of the revolutionary government been captured?
+e_ev_n.dat:9210:0	e2302d85	Yes, sire!
+e_ev_n.dat:9211:0	579ced51	They have no will left to resist,$and are meekly obeying us.
+e_ev_n.dat:9212:0	1b477429	But we cannot let the late King's enemies live!$Let us cut them down at once!
+e_ev_n.dat:9215:0	5adf2643	No.$That would be nothing but a lynching.
+e_ev_n.dat:9216:0	a5766d6d	To bring order and peace to the world,$the strict application of the law is essential.
+e_ev_n.dat:9217:0	82f4911c	Punish them strictly in accordance with the law.
+e_ev_n.dat:9218:0	718df574	Hated foes or not, spare those whose crimes don't merit death.$Understood?
+e_ev_n.dat:9222:0	0d55715e	Will you attend the trial of that wretch Pakila?
+e_ev_n.dat:9225:0	24bcdf45	...No, there's no need.
+e_ev_n.dat:9226:0	511ffdaa	The magistrates might try too hard to please me$and make his sentence heavier.
+e_ev_n.dat:9227:0	d84241c0	There is no need to degrade him any further.
+e_ev_n.dat:9230:0	40b506dc	...Understood.
+e_ev_n.dat:9239:0	0eda1cad	The members of the revolutionary government were judged under a largely fair application of the law.
+e_ev_n.dat:9240:0	01b6137e	As a result, few were actually sentenced to death,$most received prison terms or penalties fit for minor offenses.
+e_ev_n.dat:9241:0	b9b18661	Many of them also took plea deals$and chose reduced sentences through military service, so the matter ended quietly.
+e_ev_n.dat:9242:0	01b98613	And then――
+e_ev_n.dat:9251:0	3ac59029	――Geeokubo, Central Square
+e_ev_n.dat:9254:0	dfc169c2	You lying swindler bastard!
+e_ev_n.dat:9257:0	ae299c35	Freedom and revolution, my foot! You villain!!
+e_ev_n.dat:9261:0	dc08c36f	Death to the criminal!!
+e_ev_n.dat:9272:0	555d862f	Gugh!
+e_ev_n.dat:9275:0	902788f9	Stop that!$Anyone throwing stones will be arrested for assault!
+e_ev_n.dat:9278:0	35f63581	...Ku ku ku ku...
+e_ev_n.dat:9279:0	2eaa05ae	I see. So this is what the masses are...
+e_ev_n.dat:9280:0	208c1148	Indeed, thinking I could ever control such a thing$was my mistake from the very start.
+e_ev_n.dat:9283:0	70a58212	What are you talking about?$You're the one who stirred up innocent people.
+e_ev_n.dat:9286:0	7304684c	...Heh, haha, never mind.$You'll all understand one day...
+e_ev_n.dat:9287:0	bea4a9c0	Defender of the people... how long will that last, I wonder?
+e_ev_n.dat:9290:0	fd46ed3a	Keep walking!
+e_ev_n.dat:9293:0	248abf6b	O Freedom and Rights...
+e_ev_n.dat:9294:0	de67d729	How many crimes will now be committed$in thy name...
+e_ev_n.dat:9303:0	f6dacd83	...Well, I'd say he did pretty well?
+e_ev_n.dat:9304:0	b96daa38	Quite a rise in the world for a coward.$You really can't underestimate kids like that.
+e_ev_n.dat:9307:0	d4e0a9ec	So it was you after all.
+e_ev_n.dat:9308:0	acca3fcc	Your shape has changed, but you haven't.
+e_ev_n.dat:9311:0	b0504d8c	And you never change either.
+e_ev_n.dat:9312:0	a9625897	Same as a thousand years ago.
+e_ev_n.dat:9315:0	86fad465	What are you plotting this time?$No - this revolution business was your doing, wasn't it.
+e_ev_n.dat:9318:0	dabd7e9e	Hehehe, bingo.$A peaceful, uneventful world is boring, right?
+e_ev_n.dat:9319:0	7f7081fc	Tragedy speeds up the world's evolution more efficiently.$I told you that long ago, didn't I?
+e_ev_n.dat:9320:0	bde25cb8	I'm just staying true to my own style.
+e_ev_n.dat:9323:0	b11dce88	Don't screw with me.
+e_ev_n.dat:9324:0	86476571	How many lives have been thrown away for your "hobby"?
+e_ev_n.dat:9327:0	95cbfecc	Who knows?
+e_ev_n.dat:9328:0	11acf275	I'm not interested in whether weak individuals live or die.
+e_ev_n.dat:9329:0	dd2a9551	Isn't the evolution of the world more important than that?
+e_ev_n.dat:9332:0	82612978	Silence.$I won't let you lay another finger on this country.
+e_ev_n.dat:9335:0	47e1f1a3	I know. I'm leaving now.
+e_ev_n.dat:9336:0	8b5faf55	Well, I don't plan on staying home for long, though.
+e_ev_n.dat:9337:0	4eb90f6c	More importantly, shouldn't you be$tracking down where "they" are?
+e_ev_n.dat:9340:0	62e8ea2a	I don't need you to tell me.
+e_ev_n.dat:9341:0	c6f2fce7	Keep buzzing in my ear and I'll kill you.
+e_ev_n.dat:9344:0	5180c0de	Even though you know you can't.
+e_ev_n.dat:9345:0	5ec28bb7	Well, see you around.
+e_ev_n.dat:9346:0	361df5ab	Love you, best friend.
+e_ev_n.dat:9387:0	d67ff68c	We destroyed the National Convention and meted out rewards and punishments under the law.
+e_ev_n.dat:9388:0	fa1c6f6a	With this, the unrest in the northwest should subside!
+e_ev_n.dat:9431:0	1c5dfbba	Event: Seeking the Worthy
+e_ev_n.dat:9437:0	af4233af	View the event?
+e_ev_n.dat:9463:0	b6923ce4	――Empire of Toheart
+e_ev_n.dat:9466:0	8f8d47e4	There are two main reasons why the Emperor$of this upstart military state is nicknamed "the Tyrant".
+e_ev_n.dat:9467:0	9dd5d71d	One is that he uses military might and intrigue$to forcibly conquer the surrounding regions――
+e_ev_n.dat:9468:0	32a0979d	And the other is that he uses internal purges "effectively"$as a means of controlling people's hearts...
+e_ev_n.dat:9477:0	ba592cbb	――Empire of Toheart, Capital Saikah, Imperial Castle
+e_ev_n.dat:9480:0	7036a015	...Report the misconduct during this latest "pacification".
+e_ev_n.dat:9483:0	0b32bafe	Yes.
+e_ev_n.dat:9484:0	53acd1b3	The vast majority of officers and men kept discipline,$and there is nothing like the killing of civilians.
+e_ev_n.dat:9485:0	1ce37185	However, during the anti-guerrilla sweep around Edogan,$one company has been reported$for killing more guerrillas than necessary.
+e_ev_n.dat:9486:0	5a547727	There seems to have been no looting,$but they fought with a brutality meant$as a kind of "example".
+e_ev_n.dat:9489:0	55c5a71a	Hmm...$In every age, "foolish allies" are worse than "clever enemies"...
+e_ev_n.dat:9490:0	cabd38df	Who is the officer in charge?
+e_ev_n.dat:9493:0	b6cfd771	The Special Higher Police... Harvest.
+e_ev_n.dat:9496:0	dc844658	Heh... What a hopeless fellow.
+e_ev_n.dat:9497:0	40e445e4	He knows full well that such methods$are the most effective way to cow dissidents.
+e_ev_n.dat:9498:0	1669eea5	He truly is capable in this field.$I can hardly punish him.
+e_ev_n.dat:9499:0	6fd6020d	Settle it with some ill-behaved officer under his command.$Make it as much of a "lesson" as you can.
+e_ev_n.dat:9502:0	e0949d0b	As you command. At once.
+e_ev_n.dat:9511:0	d63719ef	A small country is an inconvenient thing.
+e_ev_n.dat:9512:0	4817ef4f	Not that I mean to follow the old tale, but at times$one must make heavy use even of scoundrels$who carry on with their brother's wife.
+e_ev_n.dat:9515:0	17cc2564	Precisely so.
+e_ev_n.dat:9516:0	711ffe1f	As the ancients said――What Your Majesty asks about is conduct.$But in times like these, what use is a moralist in deciding victory?
+e_ev_n.dat:9517:0	b4ca0c78	And does Your Majesty have the luxury$to be heeding such words?――so they said.
+e_ev_n.dat:9520:0	e6dbfe62	Heh...
+e_ev_n.dat:9521:0	b60af9c7	Tinpei and Gimchi, is it? You know your history well.
+e_ev_n.dat:9522:0	abaf4fa9	...I do not think my own talents are anything special.
+e_ev_n.dat:9523:0	a1848ffa	If my abilities were truly great,$would I need to fret over problems like these?
+e_ev_n.dat:9529:0	9cac2883	Hence the talents I lack$must be supplied by wise men.
+e_ev_n.dat:9530:0	59a5ee3b	Merely changing this country's institutions took twenty years.$There is not much time left...
+e_ev_n.dat:9536:0	2c11a08a	Seeking out the worthy is ever our nation's policy.
+e_ev_n.dat:9537:0	da985bde	Recommendations based on the old class system and bloodlines$will never find the wise men buried among the common folk.
+e_ev_n.dat:9538:0	c0c28fcb	Even a criminal, if he has talent, I shall use.$Morals can be taught afterwards...
+e_ev_n.dat:9539:0	7b3c6a68	After all, the old tale goes on――$"Those who have yet to meet their Gimchi, serve under me"$――does it not?
+e_ev_n.dat:9548:0	4b4be4ce	Soon after, an officer who had taken part in the killings was executed.
+e_ev_n.dat:9549:0	5022827e	His corpse was put on display in the marketplace,$so horribly tortured that most of his legs had rotted away...
+e_ev_n.dat:9550:0	1cad3b13	All who passed by were struck with terror,$and learned at once how deep the Emperor's wrath ran.
+e_ev_n.dat:9553:0	fcd76a51	The notice board read: "Grave is the crime of this man,$who needlessly terrorized our imperial subjects$ and nipped precious future talent in the bud." That line...
+e_ev_n.dat:9554:0	8478d8dd	...was taken to mean that the Emperor and the imperial leadership$did not see the anti-government guerrillas merely as reactionaries to be purged...
+e_ev_n.dat:9555:0	5eccf5ea	...but as imperial subjects too,$whose actions were also to be respected...
+e_ev_n.dat:9556:0	eb2f4458	...and even intellectuals sympathetic to the rebel landlords$largely viewed it favorably.
+e_ev_n.dat:9557:0	25f08704	For what they truly feared was the "injustice of violence"$that the conflict had made commonplace.
+e_ev_n.dat:9566:0	d2b10bcc	After this incident, guerrilla activity died down at once,$while more and more clans pledged submission to the Empire, and volunteers increased.
+e_ev_n.dat:9567:0	0cbc82ba	Rather than executing the rebels, the Empire judged its own people$for the atrocities they committed while crushing the rebellion...
+e_ev_n.dat:9568:0	c811e112	...and in doing so displayed the Emperor's stern "fairness":$"I will not forgive wrongdoers, even among my own."
+e_ev_n.dat:9589:0	29a5f085	Local landlords and rebel nobles have pledged their submission$and are offering to join the Imperial Army as volunteers.
+e_ev_n.dat:9592:0	84c5bb6d	Young officer Kuiropa has been promoted to general
+e_ev_n.dat:9593:0	0b4439ef	Two units each of Mechanized Infantry and Weapon Coad.M have been assigned
+e_ev_n.dat:9629:0	633a6e09	Event: Fair and Square
+e_ev_n.dat:9635:0	af4233af	View the event?
+e_ev_n.dat:9652:0	6d06d8b4	An internal purge seems to have taken place within the Empire.
+e_ev_n.dat:9653:0	ac5a6ef0	Surveillance of the imperial bureaucracy has been tightened.
+e_ev_n.dat:9687:0	633a6e09	Event: Fair and Square
+e_ev_n.dat:9693:0	af4233af	View the event?
+e_ev_n.dat:9710:0	6d06d8b4	An internal purge seems to have taken place within the Empire.
+e_ev_n.dat:9711:0	ac5a6ef0	Surveillance of the imperial bureaucracy has been tightened.
+e_ev_n.dat:9737:0	dd4054cc	The military state in the east, the Empire of Toheart, was growing rapidly.
+e_ev_n.dat:9738:0	05c2664f	Under Emperor Ha-Banero's leadership, rationalism took root,$and rational approaches were eagerly adopted in governing the nation.
+e_ev_n.dat:9739:0	1d604471	The unscientific "traditions" of the theocratic era were largely being swept away,$and enlightenment from "mystery" to "science" was progressing smoothly.
+e_ev_n.dat:9740:0	16ad3655	This was entirely the fruit of the Emperor's tireless efforts.
+e_ev_n.dat:9743:0	59a342dd	There was, however, one exception to these rationalist policies.
+e_ev_n.dat:9744:0	609bae2a	The Empire's ruling class was made up$almost entirely of the same old local power brokers.
+e_ev_n.dat:9745:0	4c866190	On this point even the "Tyrant" could not force through reform,$his base of support being too fragile.
+e_ev_n.dat:9754:0	aee1a3ac	...The ultimate ideal form of government is surely direct democracy.$Ideally, that is.
+e_ev_n.dat:9755:0	167105b9	In reality, however, it is obvious$that decision-making by direct democracy is extremely difficult.
+e_ev_n.dat:9756:0	0252db9c	Some nations have tried direct democracy in the past,$and every one of them failed.
+e_ev_n.dat:9757:0	20fee419	But the "wireless" developed of late$may have the power to overturn that historical failure.
+e_ev_n.dat:9758:0	79899964	It lets people far apart speak to one another -$truly an invention from another age.
+e_ev_n.dat:9761:0	471bc9c8	Since we began trialing it for orders to the mechanized infantry,$it has proven far faster and more accurate than bugle calls,$improving communication efficiency roughly sevenfold.
+e_ev_n.dat:9762:0	ebddb46e	Though it looks like it will take time, both industrially$and culturally, before it becomes widespread.
+e_ev_n.dat:9765:0	7a12ca4f	I do not speak only of its military advantages...
+e_ev_n.dat:9766:0	73522a5f	Two hundred years... perhaps three hundred from now...
+e_ev_n.dat:9767:0	c7b0dfde	Suppose an age comes when this "wireless", as a means and a concept,$has become universal and inseparable from the body.
+e_ev_n.dat:9768:0	70bad72a	Suppose that with it, one could sit still and see sights$and hear sounds from somewhere else entirely.
+e_ev_n.dat:9769:0	7dfe8878	When that day comes, a multitude of political actors in distant places,$free of physical constraints such as rank, location and time...
+e_ev_n.dat:9770:0	de9f952a	...could vote on a single political issue$at the very same moment.
+e_ev_n.dat:9771:0	a44f43e9	Then the iron law of oligarchy, ever latent in aristocracy,$dictatorship and representative democracy, would at last cease to function...
+e_ev_n.dat:9772:0	06671ba4	...and direct democracy, where all matters are decided$by public discussion, might become reality...
+e_ev_n.dat:9775:0	bc037cdc	...A wonderful thing.
+e_ev_n.dat:9776:0	39469ea4	But isn't it rather cruel to expect$that much wisdom and conviction from the common folk?
+e_ev_n.dat:9777:0	2838082f	As a Machiavellian, I find it hard to understand.
+e_ev_n.dat:9780:0	c5b85e52	I know that...$That is precisely why we need "education"!
+e_ev_n.dat:9781:0	bc0b5a93	To forge their own future! By their own strength!$We must create a people with wisdom and conviction!!
+e_ev_n.dat:9782:0	766d44be	Guhh...!!
+e_ev_n.dat:9785:0	a304ddad	It is bad for your health... Please take care of yourself.
+e_ev_n.dat:9797:0	7c2837f4	...I will continue.
+e_ev_n.dat:9800:0	4b812441	But that would mean the rulers being driven from their seats.$Toppled by the very people they created and raised...
+e_ev_n.dat:9801:0	787fc7ac	For the sake of that "seed" of future politics,$we need rulers who will renounce their own rights and die for the future.
+e_ev_n.dat:9802:0	393b7814	A ruler must not claim "rights".$A ruler must be "the one who guarantees rights"...
+e_ev_n.dat:9803:0	42c46634	The rights of man as man――$that no one shall be held in bondage――$this idea has been proclaimed for ages...
+e_ev_n.dat:9804:0	19067ea9	Many believe these rights are unchanging$and promised from birth...
+e_ev_n.dat:9805:0	e7c9a27f	...without realizing they can easily be overturned$on a ruler's whim.
+e_ev_n.dat:9808:0	23edaf68	One "martial law" and that would be the end of it.
+e_ev_n.dat:9817:0	8e531a92	The Alliance's form of government is the typical example...
+e_ev_n.dat:9818:0	8ac1724a	They "nominally" proclaim freedom and equality,$but in practice it is an oligarchy of capitalists.
+e_ev_n.dat:9819:0	ba1fa753	Depending on how their leader "exercises his rights",$it would be no surprise for the people's rights to vanish overnight...
+e_ev_n.dat:9820:0	5da71fae	Abstract concepts like "business custom"$bow easily before hard numbers and violence.
+e_ev_n.dat:9821:0	d802ec3b	The future they seek is a hellish world where the strong devour the weak.$Such a world must not be allowed to come about.
+e_ev_n.dat:9830:0	df5f1425	The overwhelming majority are ruled by a tiny minority,$whether they are aware of it or not...
+e_ev_n.dat:9831:0	edf14bfd	That situation must be changed little by little,$through governance, science and culture...
+e_ev_n.dat:9832:0	9f66a5d6	Thus the ruler, of all people, must stand farthest from the rights of man,$cast away his own humanity and become a slave to nation and people$- he must have that political self-sacrifice.
+e_ev_n.dat:9833:0	497db907	He must not simply cling to the people...
+e_ev_n.dat:9865:0	49159d92	As you command.
+e_ev_n.dat:9868:0	d3e5df9c	Those without such resolve...
+e_ev_n.dat:9872:0	f88cd6b2	...the time has come to purge them from the ranks of power!
+e_ev_n.dat:9873:0	c4d5ebef	Education in our nation has progressed considerably.$An organization that is a mere extension of the old order$can no longer carry our will down to the lowest ranks.
+e_ev_n.dat:9876:0	2f1da414	I will make the arrangements.
+e_ev_n.dat:9877:0	4fdde67b	Those who put their own profit above all,$who obstruct or hinder the realization of ideal democracy...
+e_ev_n.dat:9878:0	c798d62f	...should commit seppuku and die, yes?
+e_ev_n.dat:9881:0	95634403	Hmph... Enough jokes.
+e_ev_n.dat:9882:0	9bbef867	Cast them into the fires of hell.
+e_ev_n.dat:9891:0	110e4994	――Saikah, Execution Grounds
+e_ev_n.dat:9894:0	f24d2827	Thy sins shall be atoned for by death, and thy soul purified...
+e_ev_n.dat:9898:0	626a91b2	Stoooop! Let me goooo!
+e_ev_n.dat:9900:0	b1a9ee2a	Pleeease, don't kill meee!!
+e_ev_n.dat:9903:0	bd604b3f	Pray.
+e_ev_n.dat:9904:0	3f4e6939	And kneel before the god Kukatachi...
+e_ev_n.dat:9908:0	b04cca6e	Ugugh!! Waaah!!
+e_ev_n.dat:9909:0	91a1e986	N-no! Somebody help me!!
+e_ev_n.dat:9910:0	ce980763	Wh-why is this happening to me!!
+e_ev_n.dat:9911:0	3acdce82	Me, a genius!
+e_ev_n.dat:9913:0	2e5f4c3c	Whyyyy~!!
+e_ev_n.dat:9916:0	f4adaa04	O great god Kukatachi...$forgive this man his sins...
+e_ev_n.dat:9919:0	cc8b64ab	Heeelp meee!!!
+e_ev_n.dat:9921:0	0e14b29b	Waah! Waaaah! Uwaraba!!!!
+e_ev_n.dat:9936:0	c560449b	From this day on, a large-scale purge of bureaucrats began within the Empire.
+e_ev_n.dat:9938:0	41776248	...particularly those who blatantly mixed public and private affairs$and abused their power most corruptly.
+e_ev_n.dat:9942:0	93acce1f	...and, as a demonstration of the Emperor's convictions,$terrified serving officers and bureaucrats and tightened discipline greatly.
+e_ev_n.dat:9944:0	3e2927e8	After this incident, not a single notable case$of corruption among senior officials or officers in the Empire$was recorded for decades...
+e_ev_n.dat:9947:0	ab615133	――Sadly, nobody felt sorry for the poor Minister of Welfare.
+e_ev_n.dat:9948:0	4c0d2852	It cannot be helped...
+e_ev_n.dat:9971:0	672c03c3	We have punished the corrupt bureaucrats in our nation.
+e_ev_n.dat:9972:0	d1927ebd	This should allow fairer, more rational government!
+e_ev_n.dat:9975:0	0d97394c	The Ministry of the Interior has been reinforced.$Three units of Special Police have been assigned
+e_ev_n.dat:10010:0	6f8ce905	Event: Dreams, Illusions, Bubbles and Shadows
+e_ev_n.dat:10016:0	af4233af	View the event?
+e_ev_n.dat:10038:0	1858af06	The great power of the east, the Empire of Toheart, after driving out$the defiant landlords, rapidly expanded its territory and sphere of influence.
+e_ev_n.dat:10039:0	b9b6cd50	It also succeeded in domestic affairs, with industrialization and$rationalization advancing at home and spectacular economic growth.
+e_ev_n.dat:10040:0	88828866	It was――truly rising like the sun――
+e_ev_n.dat:10041:0	546e5c90	The imperial subjects never doubted that the Empire would lead the world,$and they were brimming with confidence and joy.
+e_ev_n.dat:10050:0	76212d75	Around that time, a strange song like the following caught on among the people.
+e_ev_n.dat:10051:0	345acc47	――Upon the rock a little monkey roasts its barley,$ let him at least eat his barley, old man of the crimson eagle――
+e_ev_n.dat:10054:0	9fbefd67	The song's author was unknown.$Nor was it known where the rumor started.
+e_ev_n.dat:10055:0	487a8d1c	All that was known was that it had the flavor$of an old song long since forgotten in this land.
+e_ev_n.dat:10056:0	3b3b414b	And yet everyone found themselves humming it.
+e_ev_n.dat:10057:0	003e18d7	In an Empire steeped in enlightenment and rationalism,$it was, in a sense, an eerie phenomenon...
+e_ev_n.dat:10066:0	b1de6863	...How unusual for an old song to catch on in times like these.$I thought that sort of spirit had died out.
+e_ev_n.dat:10067:0	529f7be1	Still, it doesn't seem to mean much,$so I suppose we can just leave it be.
+e_ev_n.dat:10068:0	74354183	And that concludes today's report――
+e_ev_n.dat:10071:0	b9fc01d1	...Wait, Commissioner.
+e_ev_n.dat:10072:0	c3c021b6	Do you understand what it means?
+e_ev_n.dat:10076:0	1f5c529d	(Eeeek! An unexpected question from His Majesty!)
+e_ev_n.dat:10077:0	4880c5b1	(If I answer wrong, my head will fly...!)
+e_ev_n.dat:10078:0	76ee5b0f	N-no, with all due respect,$I'm not at all versed in such matters... (*thump thump*)
+e_ev_n.dat:10081:0	a031883f	...I see. Very well.
+e_ev_n.dat:10084:0	752a2c51	...(*sweating buckets*)
+e_ev_n.dat:10085:0	906285b8	P-pardon me.$S-so we need not crack down on it?
+e_ev_n.dat:10088:0	a69df701	No need.
+e_ev_n.dat:10089:0	fd060ebe	But report every detail about that old song to me daily.$Do not miss any suspicious movement.
+e_ev_n.dat:10090:0	4d75f54f	You have done well.
+e_ev_n.dat:10093:0	c3f9c185	Y-... Yes, sire!
+e_ev_n.dat:10124:0	21712212	――Several days later, Saikah, Imperial Castle, Office
+e_ev_n.dat:10127:0	93ad8f77	...Who goes there?
+e_ev_n.dat:10132:0	10548e2e	Well, well...
+e_ev_n.dat:10133:0	0d584460	I had meant to pay my respects in your dreams,$but if I have disturbed your work, I am most humbly sorry.
+e_ev_n.dat:10136:0	6c6f93d0	...No matter.$I grew used to intruders like you long ago.
+e_ev_n.dat:10138:0	7593043d	Now, are you the one behind that song... no, that prophecy?
+e_ev_n.dat:10141:0	a0bf81b7	Just so, just so.
+e_ev_n.dat:10142:0	7744c6d2	Was it to your liking?
+e_ev_n.dat:10145:0	8ae715f6	――"Your life is nearly at its end"――$No one would be glad to hear that...
+e_ev_n.dat:10146:0	7fdb14b9	Surely you did not come merely to tell me that.$What is your business?
+e_ev_n.dat:10149:0	0172a1a9	Hohoho.$Your keen eye puts me to shame.
+e_ev_n.dat:10152:0	ea1508be	Afraid of punishment? I do not act on personal grudges.
+e_ev_n.dat:10156:0	36a2efee	When men must weigh name against substance,$they tend to choose the name.
+e_ev_n.dat:10157:0	d74b1113	But a name once won is hard to keep,$and many a man has died for the sake of his name.
+e_ev_n.dat:10160:0	f2b835c4	Nonsense. A name is but an empty shell.
+e_ev_n.dat:10161:0	5df84675	When names, forms and dogma come to be valued above facts,$distortions detached from reality are born.
+e_ev_n.dat:10162:0	02390168	Those distortions rot the understanding of nation and people,$and set them on the road to ruin.
+e_ev_n.dat:10163:0	2ac79030	Since the day I was born to rule,$I have long since cast away any name of my own.
+e_ev_n.dat:10166:0	1831f272	...Splendid, splendid.$No wonder that one keeps such an eye on you.
+e_ev_n.dat:10167:0	e987aeb8	You truly are a hero without equal in this age.
+e_ev_n.dat:10170:0	d9dd195c	Oh...$I see, so you serve that one. How nostalgic.
+e_ev_n.dat:10171:0	43e9ab13	Is that one well?
+e_ev_n.dat:10174:0	6e150208	Oh, very much so.
+e_ev_n.dat:10175:0	63d36f62	So very well, in fact, that the noise$is as bothersome as ever.
+e_ev_n.dat:10178:0	7cc1e33c	Heh... Good, then.
+e_ev_n.dat:10181:0	6a5ebb8e	...I was told to teach you a way to prolong your life.
+e_ev_n.dat:10184:0	0d907ad3	...So that is your business. I have no need of it.
+e_ev_n.dat:10185:0	9ddcee77	The world to come must be built on human reason.$Achieving it by arts beyond human reason would be meaningless.
+e_ev_n.dat:10188:0	99261db8	Even if your early death means$a longer age of suffering for the people?
+e_ev_n.dat:10191:0	c66f7446	Unless those who make up the world grasp their own responsibility,$no world, however good, will last.
+e_ev_n.dat:10192:0	13d9f254	They must learn foresight for themselves$and have the will to shape the world on their own.
+e_ev_n.dat:10193:0	8a0784f5	If they merely follow my ramblings without question,$they have no future.
+e_ev_n.dat:10194:0	4b17b850	This is the karma that will make them see it.
+e_ev_n.dat:10195:0	89414691	Being ignorant and innocent does not free one from karma.
+e_ev_n.dat:10198:0	0f45797b	Hohoho.$How strict, how strict.
+e_ev_n.dat:10199:0	ac8c98bf	Your people are both unfortunate and fortunate.
+e_ev_n.dat:10200:0	2ffb31e6	In that case, my task here is done.$And not in irony - I pray for Your Majesty's good health.
+e_ev_n.dat:10201:0	2856438c	Do take good care of yourself.
+e_ev_n.dat:10204:0	000f7784	Indeed. You have done well.
+e_ev_n.dat:10205:0	d4bcb2fa	Now then...
+e_ev_n.dat:10214:0	82208e26	――The next day
+e_ev_n.dat:10217:0	9a463efb	...And with that,$I conclude today's report.
+e_ev_n.dat:10220:0	1abfde96	...Wait. You left something out.
+e_ev_n.dat:10224:0	e2c6bab9	Hyeh!?
+e_ev_n.dat:10225:0	624e3d4e	(Oh no oh no oh no oh nooooo!$ I've incurred His Majesty's wraaaath!!!!)
+e_ev_n.dat:10228:0	6313e5c4	I am asking about the old song$spreading among the townsfolk.
+e_ev_n.dat:10232:0	40b318b2	Th-there's no such thing$I-I-I've reported to you, sire...?
+e_ev_n.dat:10235:0	08e2221c	What?
+e_ev_n.dat:10239:0	81d72e3c	I-I swear it's the truth!!$What old song among the townsfolk could you mean!?
+e_ev_n.dat:10240:0	e73c422e	No such report has ever reached m-me, I mean, my office...
+e_ev_n.dat:10241:0	7f63bb97	Ah...
+e_ev_n.dat:10242:0	28088522	If you mean "Who disturbs the peace$ gets a five-inch nail", I believe that one's going around!
+e_ev_n.dat:10246:0	efe6f963	...Hehehe. A butterfly's dream, one might say...$As stylish as ever.
+e_ev_n.dat:10249:0	0453e1f7	Y-Your Majesty...?
+e_ev_n.dat:10252:0	73603b39	Forgive me. I misremembered.
+e_ev_n.dat:10253:0	ad8ddc17	You have done well. You may go.
+e_ev_n.dat:10256:0	c90cfc44	...Y-yes, sire!
+e_ev_n.dat:10259:0	ce4a9efc	"If this world is but a dream, then whether one dies$for a foolish dream or not makes little difference."
+e_ev_n.dat:10260:0	bf738baa	That is what you mean to say, I suppose...
+e_ev_n.dat:10261:0	f3328038	Worry not.$I am enjoying this world quite enough.
+e_ev_n.dat:10262:0	97d7dcdf	I have duly received your gift.
+e_ev_n.dat:10263:0	e8a712c0	I thank you for an old friend's kindness.
+e_ev_n.dat:10285:0	3a44a18a	Tanya's Resolve
+e_ev_n.dat:10288:0	af4233af	View the event?
+e_ev_n.dat:10311:0	e55df141	――Az Gooza, the Ancient Capital
+e_ev_n.dat:10314:0	dabba211	This city, which had overseen the state religion for a thousand years$under the Kingdom of Bourbon, fell into the hands of$a new religious group, the Happiness Association.
+e_ev_n.dat:10315:0	71c0dbda	The aloof warrior monks, devoted to an extreme elite-few doctrine,$had succumbed to a tide of violence from the weak$that swarmed over them like ants.
+e_ev_n.dat:10316:0	b2689a46	It is the way of the world that no hero,$however brave, can withstand many foes united.
+e_ev_n.dat:10319:0	ee13db90	Inside the rapidly expanded Association, however, there was turmoil.
+e_ev_n.dat:10320:0	49f8252d	The founder Tanya, with merciful goodwill like a Misericordia,$was building social infrastructure by scientific methods$in the name of faith...
+e_ev_n.dat:10321:0	877b2040	Besides those who served the Association out of pure goodwill,$intellectuals and local notables who benefited from higher productivity$supported Tanya despite their distaste for religious fervor...
+e_ev_n.dat:10322:0	38d7c7db	But if this group, later lumped together by historians$as the "Universalists", was the Association's light,$there was also a deep darkness.
+e_ev_n.dat:10325:0	bd22c1a0	They were called the "Unionists"――$ambitious men swarming over the Association's vested interests...
+e_ev_n.dat:10326:0	16be8561	The Unionists pursued a policy of keeping the masses ignorant,$sucking the life out of them and reveling in their heyday.
+e_ev_n.dat:10329:0	fe3a2596	At the center of this problem was the very medicine that had led$the Living Goddess, back when she was a doctor, to found the poorhouse.
+e_ev_n.dat:10330:0	43e0b39c	The Association's greatest Achilles' heel: Happinetare.
+e_ev_n.dat:10331:0	c76f3129	It had dramatically lowered mortality in the northeast, infant mortality above all,$but the euphoria it brought made it extremely addictive,$and an overdose could be fatal.
+e_ev_n.dat:10333:0	12bc1f9a	...and their weakness, their longing to be happy, was easily exploited.
+e_ev_n.dat:10334:0	601d32a5	Through the schemes of the Unionists, who monopolized the rights to make Happinetare,$the number of drug addicts under the Association's rule kept growing.
+e_ev_n.dat:10337:0	713739ae	――Archiepiscopal See of Az Gooza, Guest of Honor's Room
+e_ev_n.dat:10340:0	574c9ab8	In a room once built to entertain royalty,$the defeated Pope Evisen was held captive.
+e_ev_n.dat:10341:0	56bb87b8	He had not been executed by a populace that hated the State Church$because the Living Goddess wished it so, and because it suited the Unionists,$who wanted to avoid other nations' condemnation and declarations of war.
+e_ev_n.dat:10342:0	9b085f78	Why the Living Goddess chose to spare him in the first place is unclear...
+e_ev_n.dat:10343:0	acdb0cda	But Tanya and Evisen, both bearing the heavy burden of their followers' hopes,$came to sympathize with each other through the war,$and now met in secret almost like grandchild and grandfather.
+e_ev_n.dat:10347:0	fc7c2007	Haine, wait here, okay?
+e_ev_n.dat:10350:0	adbefee8	As you wish.
+e_ev_n.dat:10355:0	ee5b8bf2	Excuse me.
+e_ev_n.dat:10356:0	460a70d8	I got some good medicinal tea from Enouh.$Would you like some with me, Your Holiness?
+e_ev_n.dat:10359:0	3c58bc99	Hmm. Most kind.$I shall have a cup, then...
+e_ev_n.dat:10360:0	d636596f	How goes it, Living Goddess?$Is the plan to turn this place into a poorhouse going well?
+e_ev_n.dat:10364:0	805de0d4	Honestly, I used to hate the Calbenist doctrine.$I thought the struggle for survival and meritocracy$oppressed the weak and weren't good things.
+e_ev_n.dat:10365:0	5b95e5f9	But I was wrong.$When I kept helping people in need, they got spoiled,$and turned into people who make trouble for others.
+e_ev_n.dat:10366:0	ad3832de	And I never really felt like I was the one leading everyone.$It was like watching myself from somewhere far away...
+e_ev_n.dat:10367:0	535648e9	...I'm hopeless.$I really am weak and tiny.
+e_ev_n.dat:10370:0	f8413df5	...If you had a weak heart,$I would not be sitting here drinking this tea like this.
+e_ev_n.dat:10371:0	b5d8f815	Few can gain power without being corrupted$and devote themselves selflessly to others.
+e_ev_n.dat:10372:0	468600db	One who can recognize one's own weakness is not weak.
+e_ev_n.dat:10375:0	1b723ec2	I just wanted to help people in trouble,$and I've been charging ahead blindly, that's all.
+e_ev_n.dat:10378:0	1fe88ec5	The "success" our Lord speaks of means "achieving good works",$not merely social status or the size of one's purse.
+e_ev_n.dat:10379:0	b4cdc116	We would never scorn one$who fights on alone for her goal.
+e_ev_n.dat:10380:0	48638e3c	I think no one would blame you for being proud of yourself.
+e_ev_n.dat:10385:0	a1cba550	But that's not good enough!!
+e_ev_n.dat:10386:0	4d128efa	I've been passing off what I learned at university as "miracles"...
+e_ev_n.dat:10387:0	a65e396f	...but they just treat it as some mysterious power and aren't interested,$and now everyone just prays to god and has become sickly apathetic.
+e_ev_n.dat:10388:0	1ee7cb46	Kakino and the rest of the leadership have turned into a mafia,$and even if I wanted to fix it, I have no money and no allies...
+e_ev_n.dat:10389:0	8d8c1086	The better a person I try to be, the more unhappy people there are...$I'm scared, I want to run away somewhere...
+e_ev_n.dat:10393:0	83dc156a	Everyone depends on you because you did not use your own words,$but built a fiction in the name of a god you do not believe in.
+e_ev_n.dat:10394:0	b0a62a2f	You lack political power because you took no measures against evil$and have looked the other way until now.
+e_ev_n.dat:10395:0	35df5ad6	Your anguish is proof that deep down you know this...
+e_ev_n.dat:10401:0	41e54f10	You must know what you truly want to achieve.$If you know what must be done, you should not waver.
+e_ev_n.dat:10404:0	677b1f0f	...I...
+e_ev_n.dat:10457:0	65dba915	Father. Tanya's been acting strange lately.$She vanishes now and then and seems to be sneaking around.
+e_ev_n.dat:10460:0	f0ef48e5	What!? Can't you even keep watch on her, you bunch of incompetents!
+e_ev_n.dat:10463:0	178f33e0	Don't say that. That dog Haine is a nuisance...
+e_ev_n.dat:10464:0	c792e5a4	We might be better off inventing some pretext$to get rid of that man.
+e_ev_n.dat:10467:0	61ea5e40	If you know that, then act on it, will you?
+e_ev_n.dat:10468:0	3fc0a2a3	Still, what can one little girl do by trying hard?$Our power already controls most of this organization.
+e_ev_n.dat:10469:0	ba9db9de	Well, if she means to defy us, perhaps it's time to reap.$We always planned to have her "martyred" sooner or later.
+e_ev_n.dat:10472:0	cf005407	Puppet or not, can we control the believers if we remove the founder?
+e_ev_n.dat:10475:0	77d5a870	Divinity is decided not by how one lives, but how one dies.$People love a tragedy.
+e_ev_n.dat:10476:0	9ce4d2dc	The rabble are cattle who just want something simple to depend on.$Cattle have no god!
+e_ev_n.dat:10477:0	13a0fa07	The Living Goddess shall return to heaven, and the oracles shall begin.
+e_ev_n.dat:10482:0	13de997a	What do you want, shadow ruler?
+e_ev_n.dat:10485:0	264b9a65	Ku ku ku...
+e_ev_n.dat:10486:0	e3803312	Lend me a few of your hitmen.$I'll start one of those "revolutions" you love so much.
+e_ev_n.dat:10489:0	2e4fbe33	If it means rest and eternal light shining upon fools, gladly.
+e_ev_n.dat:10490:0	7e9c2f37	Revolution, in the end, is nothing but killing.$To start one, you must be quite the mass murderer...?
+e_ev_n.dat:10493:0	14df5454	Hahaha! What a slander.
+e_ev_n.dat:10524:0	9bbd7fed	――Several months later
+e_ev_n.dat:10527:0	27b5eebe	――Happiness Association, Grand Assembly
+e_ev_n.dat:10530:0	6e9591d3	The Grand Assembly, held in the great hall at the heart of Peace Hogima,$is the highest decision-making body of the Happiness Association.
+e_ev_n.dat:10531:0	dafe6933	Believers gathered from all over, those who couldn't get in loitered in town,$and the whole city was in a tremendous uproar.
+e_ev_n.dat:10532:0	b2ee6024	But as the huge crowd of believers listened to Tanya's speech, microphone in hand,$every one of them froze――
+e_ev_n.dat:10554:0	e8117123	I am not some special god.
+e_ev_n.dat:10555:0	6ab133ba	You must not depend on something great.$God is in the heart of each and every one of you.
+e_ev_n.dat:10556:0	aafdf1c1	God is equal to all people.$All the wealth we have built belongs to us all.
+e_ev_n.dat:10557:0	8895263a	Water, pasture, fire and salt all belong to those who own them.
+e_ev_n.dat:10558:0	c6a73bfe	I want to build a world where each person has their own work in the nation,$and their own rights, place and duties.
+e_ev_n.dat:10561:0	0fcb8d87	Nonsense!? She means to turn everything upside down!!
+e_ev_n.dat:10562:0	a58500d2	Father... it's no good, we have no choice but to remove her.
+e_ev_n.dat:10565:0	c1f78cd1	Lady Tanya has been possessed by a devil.$She is no longer the leader of the Association.
+e_ev_n.dat:10566:0	93aa11fb	True believers, rise up! Drive out the devil$and protect the true faith!!
+e_ev_n.dat:10569:0	7ca546fa	Tanya has declared herself human,$and proclaimed the founding of a democratic state of independent people.
+e_ev_n.dat:10570:0	f8836675	The faction opposing her has risen in revolt,$and a large-scale civil war has broken out within the Association!
+e_ev_n.dat:10657:0	5c3d44ad	The Hawnmer Parliament has declared its support for Tanya.
+e_ev_n.dat:10662:0	4eb9d194	The Empire of Toheart has declared its support for Kakino.
+e_ev_n.dat:10678:0	6fcd6aae	The Empire has announced it is cutting off support for the Unionists!
+e_ev_n.dat:10679:0	a38c6351	An envoy from the Empire has arrived.$We have our reservations, but let's accept their offer of cooperation for now.
+e_ev_n.dat:10680:0	7360f8f9	The alliance between the Empire and the Unionists has been dissolved
+e_ev_n.dat:10681:0	d80b2a16	Formed a 10-turn alliance with the Empire
+e_ev_n.dat:10688:0	6fcd6aae	The Empire has announced it is cutting off support for the Unionists!
+e_ev_n.dat:10689:0	73999a13	We've been thrown away like a sacrificial pawn!!$We must strike back at them no matter what!!
+e_ev_n.dat:10690:0	7360f8f9	The alliance between the Empire and the Unionists has been dissolved
+e_ev_n.dat:10691:0	d6802913	The Empire and the Republic of Mekada have formed a 10-turn alliance
+e_ev_n.dat:10698:0	6eacfb0a	The Empire has announced it is cutting off support for the Unionists.
+e_ev_n.dat:10699:0	7360f8f9	The alliance between the Empire and the Unionists has been dissolved
+e_ev_n.dat:10700:0	d6802913	The Empire and the Republic of Mekada have formed a 10-turn alliance
+e_ev_n.dat:10718:0	e6c6cfe5	The Unionists have been destroyed, and the northeast is stable once more!
+e_ev_n.dat:10720:0	142685bc	The Association's Unionists have been abolished
+e_ev_n.dat:10730:0	c3abf533	The civil war in the northeast has ended with the destruction of the Unionists.
+e_ev_n.dat:10732:0	d9625b68	The Association's Unionists have been destroyed
+e_ev_n.dat:10784:0	ed2702e0	Event: [Breaking] Mr. Fuerem Announces Run for Senate
+e_ev_n.dat:10790:0	af4233af	View the event?
+e_ev_n.dat:10806:0	b0ee4c4b	The Gov't of Kanugauer has requested protection from the Principality of Guric,$which has accepted and made it a protectorate.
+e_ev_n.dat:10826:0	5ca276d8	――Kanugauer Island, south of the continent
+e_ev_n.dat:10836:0	69523cdf	――Side Coast City Hall, Mayor's Office
+e_ev_n.dat:10839:0	c4fe7af9	Hmmm.$What should we do...
+e_ev_n.dat:10842:0	442770ad	What should we do...?$Ah, this tea? I'm planning to put in seventeen sugar cubes, why?
+e_ev_n.dat:10845:0	7046a166	No no no no! I'm not talking about sugar, OK!$I mean the arrangements for surrendering to the Principality of Guric!
+e_ev_n.dat:10846:0	155025a8	Besides, I take mine straight!
+e_ev_n.dat:10849:0	b5439068	Now, now.$It's nice to choose something different once in a while.
+e_ev_n.dat:10850:0	a57bf169	Same with art.$Stimulating encounters spark new imagination.
+e_ev_n.dat:10853:0	522fa2fc	Hmmm...$It's stimulating, sure, but a close encounter with the unknown is a bit...
+e_ev_n.dat:10854:0	d7902ce1	Hey, you there! Don't change the subject!
+e_ev_n.dat:10857:0	08cee1cf	You mean the surrender to the Principality of Guric?
+e_ev_n.dat:10858:0	9239cb42	When you, the highest authority on this island,$are this indecisive, everyone gets uneasy, you know.
+e_ev_n.dat:10868:0	3ff3ea1e	By this time, as far as the situation around Kanugauer Island went,$the Principality of Guric's annexation of small neighbors and growing sphere$of influence had reached a scale that could not be ignored.
+e_ev_n.dat:10869:0	eb2c364e	The Principality was expanding at a frightening pace,$and even the southern plains, its old territory, were coming within range.
+e_ev_n.dat:10872:0	0c4f5b22	Under such circumstances, Kanugauer Island had,$of course, been invited to join its sphere of influence.
+e_ev_n.dat:10873:0	bfc30e5e	The offer centered on economic agreements and technical partnerships,$and did, nominally, respect the island government's pacifist stance.
+e_ev_n.dat:10874:0	00a0447b	But the island government's leadership - the mayor's aides in particular -$sensed that this situation would never last long.
+e_ev_n.dat:10884:0	d090399b	No, I put that badly.$I just wonder if it'll really go the way we're planning, y'know.
+e_ev_n.dat:10887:0	eb6b09de	Didn't we go over that until we were sick of it?
+e_ev_n.dat:10888:0	08c4e655	All those talks have worn me out,$and my heartburn has been terrible lately.
+e_ev_n.dat:10891:0	dd4b92ee	Do you remember how many sugar cubes you used during those meetings...?
+e_ev_n.dat:10892:0	b3ba595d	Your left hand, your dominant one, held a pen,$but your right hand was always stirring that sugar sludge with a spoon.
+e_ev_n.dat:10893:0	13d0817d	Isn't drinking that stuff nonstop$instead of water the real problem...
+e_ev_n.dat:10896:0	9ed6f110	Sweets are the best thing for getting the brain going.
+e_ev_n.dat:10897:0	ae1248c7	And when stress piles up,$doing what you love is the best remedy, as they say.
+e_ev_n.dat:10898:0	3c5ab6c1	But back to the subject.
+e_ev_n.dat:10899:0	86348781	Now that the Principality of Guric is about to put the southern plains in check,$it's only natural they'd want this island early,$so as not to stretch their front line more than necessary.
+e_ev_n.dat:10900:0	3b6b3665	Diplomacy is a weathervane.$They're showing us understanding now,$but they could change course at any time.
+e_ev_n.dat:10903:0	e5317869	...Which is why the plan is to submit while they're in a good mood,$so we can negotiate on better terms, right.
+e_ev_n.dat:10904:0	7b14da1e	Still, becoming a vassal state to keep the island at peace...$The independence crowd's egg-throwing will only get worse, yeah...$I don't want a face full of scrambled eggs.
+e_ev_n.dat:10907:0	96a055ef	The independence crowd stepping up their egg-throwing can't be helped, my friend.
+e_ev_n.dat:10908:0	9ad1a237	For now, whether your judgment was right$is for later historians to decide. No use fretting over it.
+e_ev_n.dat:10909:0	fd3a07e9	Personally, I'd call your decision not to make$this island a battlefield a wise one.
+e_ev_n.dat:10915:0	6d1fd8af	This island's five hundred years are a history of mixed peoples and cultures.$No place beats it for tolerance of the unfamiliar.
+e_ev_n.dat:10916:0	edd3f0f9	Religion too.
+e_ev_n.dat:10917:0	528d5a14	Conservative churches, reformed churches and folk religion$living together in peace - you won't find that in many places, will you?
+e_ev_n.dat:10918:0	de888a91	Isn't that precious proof$that we respect each other's differences$and have fertile ground for mutual understanding?
+e_ev_n.dat:10919:0	74b4d92f	Culture is born when different things collide$and then come to understand each other.
+e_ev_n.dat:10920:0	82579899	That's why I think we have a duty to protect$this precious climate and pass it on to future generations.
+e_ev_n.dat:10923:0	f4e2fb70	Quite right.
+e_ev_n.dat:10926:0	41cc1276	Say, do you kids like sweets?
+e_ev_n.dat:10929:0	75cdd15f	Yeah, I love 'em!
+e_ev_n.dat:10930:0	7e2a9ad6	My favorite sweet is...$the dorayaki from Nekodora-ya, that three-hundred-year-old shop, OK!
+e_ev_n.dat:10933:0	bdc216dc	Surprisingly old-school taste.
+e_ev_n.dat:10934:0	9847a5bd	For me it's the homemade chocolate parfait$the master makes at my usual café.
+e_ev_n.dat:10937:0	993438f2	Now think about it.$What if there were no one left who could make those sweets?
+e_ev_n.dat:10938:0	d96dd246	What if they became a "lost culture",$only turning up now and then in ancient ruins?
+e_ev_n.dat:10941:0	60c5ba7c	That's unthinkable!
+e_ev_n.dat:10944:0	914a8a42	Is the moon out tonight? (furious)
+e_ev_n.dat:10947:0	1c2dd462	Exactly. Sweets... are a part of culture too.
+e_ev_n.dat:10948:0	40c4b1e4	Once the soil and the accumulated tradition that create culture are gone,$culture is lost, and nothing new is born either.
+e_ev_n.dat:10949:0	991ff7e4	That would make this world a dull place indeed.
+e_ev_n.dat:10955:0	4cc60033	Isn't that why so little remains$of the ancient civilizations that fell before the magic age?
+e_ev_n.dat:10956:0	c8ad5a28	In that light, I can understand why the Folk of Sin-Ei$shut themselves away from the bustle of the center.
+e_ev_n.dat:10957:0	a5aeb1c3	After all, their culture survives safe and sound to this day.
+e_ev_n.dat:10958:0	e795c317	So your decision to protect our culture as it is now$must surely be the right one.
+e_ev_n.dat:10961:0	1e3cc8d1	*sniff* *sniff*...$Thank you...
+e_ev_n.dat:10962:0	c738e3b3	But what about our positions from now on...
+e_ev_n.dat:10965:0	38a373c0	Ah. Rest easy on that score.
+e_ev_n.dat:10971:0	4fe3abbd	Duke Beith sent a letter saying he'd prepare$three Senate seats in the Principality's parliament for us.
+e_ev_n.dat:10972:0	d29db8fc	So our talks were an open book to him.$My, my, we were right not to make an enemy of him...
+e_ev_n.dat:10975:0	cb576734	...Haaah~
+e_ev_n.dat:10976:0	4f00e2f4	Not bankruptcy, but game over for me as mayor.$I'm so sorry, Dr. Lighteee...
+e_ev_n.dat:10998:0	d652f3d0	The Gov't of Kanugauer has asked our nation for protection.
+e_ev_n.dat:10999:0	6d02519b	The island government offers us troops,$on condition that it keeps self-rule in domestic affairs.
+e_ev_n.dat:11000:0	7d914070	This is a godsend! There's no reason to refuse.
+e_ev_n.dat:11001:0	9483c51a	The Gov't of Kanugauer is now our protectorate!
+e_ev_n.dat:11034:0	b4d83e98	Event: My Philosophy
+e_ev_n.dat:11040:0	af4233af	View the event?
+e_ev_n.dat:11065:0	9b29a333	The Principality of Guric has taken the SWEETs Fortress in Libertalia.$With their headquarters lost, the Gardes SWEETs surrendered to the Principality.
+e_ev_n.dat:11109:0	05958000	Libertalia fell to an ingenious stratagem by the Principality of Guric.
+e_ev_n.dat:11110:0	5322b10e	The SWEETs Fortress was world-famous for its impregnability...
+e_ev_n.dat:11111:0	742a955c	...but with its prized defensive weapons destroyed with a traitor's help,$its vaunted double walls were nothing but targets for shells.
+e_ev_n.dat:11112:0	3703741b	Once a single section crumbled under a reckless hail of explosive shells,$the outnumbered Gardes never stood a chance.
+e_ev_n.dat:11115:0	8e5723fe	Once the garrison left behind during the expedition was disarmed,$the Reconquest Army called on the Gardes' expeditionary force to surrender.
+e_ev_n.dat:11116:0	16e00673	The news reached Biscotti by fast horse$while she was excavating ruins at Osung Hill...
+e_ev_n.dat:11125:0	8e531f7c	Whaddaya say!?
+e_ev_n.dat:11126:0	3660ffdc	You mean to tell me$our fortress has fallen!?
+e_ev_n.dat:11129:0	e7b3f6dc	Yes, ma'am...
+e_ev_n.dat:11130:0	c2f99730	Lord Dazsdarva's betrayal...
+e_ev_n.dat:11131:0	75753ae2	No, with the city council's help,$the batteries were destroyed and couldn't defend the walls,$and the garrison seems to have been captured.
+e_ev_n.dat:11135:0	19aabce4	Blast it!$Round up every soldier and scrap of supplies we got left!
+e_ev_n.dat:11136:0	77a8961c	We're takin' Libertalia back!!
+e_ev_n.dat:11139:0	c5560dfa	Please wait, Commander...!! *cough cough*!
+e_ev_n.dat:11140:0	bcc5a904	There's just no way we can$besiege a fortress with our supplies cut off...!!
+e_ev_n.dat:11143:0	19ac7f5b	Gngh...
+e_ev_n.dat:11146:0	cb8a7b41	Who'd have thought the city council was plotting against us...
+e_ev_n.dat:11147:0	321dca69	...Wait, does that mean the town itself has been damaged?
+e_ev_n.dat:11150:0	9f86c7b3	No... apart from the walls and batteries, it seems nearly unscathed.
+e_ev_n.dat:11153:0	7e3d9d83	I see...$So there was a secret deal from the start...
+e_ev_n.dat:11154:0	2e694d3c	Commander, we've been had...
+e_ev_n.dat:11155:0	828a7170	If we fight on like this, we'll be ruined just as they planned.$Let's surrender.
+e_ev_n.dat:11159:0	851de308	Don't gimme that crap! Ya blockhead!
+e_ev_n.dat:11160:0	3e4a9c68	Like hell I'm givin' up just like that!
+e_ev_n.dat:11163:0	1b939adf	Please calm down!
+e_ev_n.dat:11164:0	d01e31a4	If we're careless, there's even a risk$of Rottergum's army hitting us from behind!
+e_ev_n.dat:11165:0	034e030b	Then let's side with the ones we can still reason with,$and plan our comeback...!
+e_ev_n.dat:11168:0	b6a773ec	Grrrr...
+e_ev_n.dat:11170:0	06539625	Dammit aaall!!
+e_ev_n.dat:11179:0	7f37349e	――Libertalia
+e_ev_n.dat:11182:0	ab6f5585	Are you well, Lady Biscotti?
+e_ev_n.dat:11185:0	19ac7f5b	Gngh...
+e_ev_n.dat:11186:0	9e0ce555	So you ain't a senile old geezer after all,$and you had the city council in your pocket...
+e_ev_n.dat:11187:0	cb4025ca	I let my guard down...
+e_ev_n.dat:11190:0	1dc1ecb8	Well, that's how it is.
+e_ev_n.dat:11191:0	82e16bd3	Sooner or later, with you people running the city,$Libertalia's finances would have collapsed.
+e_ev_n.dat:11192:0	860eb25e	The city council is sensitive to profit and loss,$so they weren't hard to persuade.
+e_ev_n.dat:11193:0	c0a81988	It seems they'd rather have a seat in a great power's Senate, even a token one,$than be big fish in a small town.
+e_ev_n.dat:11196:0	12ba027b	You're one helluva piece of work.$I'm so sore my tears have dried up.
+e_ev_n.dat:11199:0	ff233931	I'd hope so.
+e_ev_n.dat:11200:0	11bffc2a	I turned traitor this time because I had another purpose,$but to be honest, I don't dislike you.
+e_ev_n.dat:11201:0	4dfb98c3	Duke Beith will be coming to see you soon...$Do your best, such as it is.
+e_ev_n.dat:11204:0	0516c04f	Heh!$I'm so happy I could cry!
+e_ev_n.dat:11213:0	4786eeb5	Hello!
+e_ev_n.dat:11220:0	fd1304a1	Speak up properly!!
+e_ev_n.dat:11223:0	dd189d0e	Wh-what?
+e_ev_n.dat:11226:0	ee5b8bf2	Pardon me.
+e_ev_n.dat:11227:0	23f40111	Forgive my late introduction. I am Papi of Foreign Affairs.$Thank you for your offer of surrender.
+e_ev_n.dat:11228:0	39ce6d74	The Duke of Meyglon would like$to speak with you directly about this matter.
+e_ev_n.dat:11231:0	8df5e90b	Nice to meet you!
+e_ev_n.dat:11256:0	306f7444	This surrender...$You think you've failed, don't you?
+e_ev_n.dat:11257:0	a13ad3c5	Being absorbed into the Principality's organization...$you find it frustrating, don't you?
+e_ev_n.dat:11263:0	2cd3c7b7	But failing, and feeling frustrated,$are proof that you took on a challenge.
+e_ev_n.dat:11264:0	907e7f6e	Give yourself praise for taking that challenge.
+e_ev_n.dat:11267:0	5dcb9073	Gngh...!
+e_ev_n.dat:11270:0	a48582d1	From now on, the Gardes SWEETs$will be incorporated into the Reconquest Army...
+e_ev_n.dat:11271:0	2419e324	...and you'll play a part in it too.
+e_ev_n.dat:11272:0	dfd6f6ce	You won't be lord of your own castle anymore,$so you may not like it.
+e_ev_n.dat:11295:0	6e68e15a	But keeping yourself at the center of how you live,$while understanding your position in the organization and acting on it――
+e_ev_n.dat:11296:0	453db38e	I believe that's the most important thing$for doing good work.
+e_ev_n.dat:11297:0	bacb9e60	People who do their jobs as one cog in an organization$while making their presence felt$don't stand out, precisely because they're cogs.
+e_ev_n.dat:11298:0	87cc2292	But the more cogs like that there are,$the stronger the organization becomes.
+e_ev_n.dat:11300:0	ccc0660d	it will never work out...)
+e_ev_n.dat:11301:0	26d4063a	That's what an organization is.
+e_ev_n.dat:11304:0	c29b07bc	...You ain't nothin' like$what folks say about you.
+e_ev_n.dat:11307:0	4db9f2df	It often happens that when you actually talk to someone,$they're quite different from your first impression.
+e_ev_n.dat:11308:0	bc0cb346	The information that's easy to see$is only ever a tiny part of the whole.
+e_ev_n.dat:11309:0	b0e6ee19	It's dangerous to judge everything$by demagoguery or some small unpleasant incident.
+e_ev_n.dat:11312:0	3e8902ce	Can't argue with that...
+e_ev_n.dat:11315:0	ccea38ef	If you step back and look at what you ultimately want to do,$even the things that make you go "Ugh, I hate this"$start to feel like steps toward your goal, and it gets easier.
+e_ev_n.dat:11316:0	9b308641	Say you're told to go and bow your head$to achieve your goal...
+e_ev_n.dat:11317:0	8c30431f	If you think it brings you closer to the goal,$you'll be able to bow.
+e_ev_n.dat:11323:0	238f0d47	In a long life, I think you'll run into$the kind of worst-case situation you just went through$once or twice.
+e_ev_n.dat:11324:0	de4dc6ff	When that happens, try daring to see$that big failure in a positive light.
+e_ev_n.dat:11325:0	8707a3e2	That, too, is how you turn failure into a treasure.
+e_ev_n.dat:11328:0	d3528537	...When ya put it like that, I got no choice...
+e_ev_n.dat:11329:0	b97b3430	You're ready for me to overthrow ya someday, I take it?
+e_ev_n.dat:11349:0	8c0f525c	We have taken the SWEETs Fortress in Libertalia!$The Gardes SWEETs have lost the will to fight and offer to surrender!
+e_ev_n.dat:11350:0	f97eff22	The Gardes SWEETs have joined us!
+e_ev_n.dat:11402:0	edeba72e	Event: Rightful or Usurper
+e_ev_n.dat:11408:0	af4233af	View the event?
+e_ev_n.dat:11433:0	704f70b9	The ethnic conflict among the Werther$appears to have been crushed by the Furstentum Rottergum.
+e_ev_n.dat:11490:0	11d10c55	The bitter family feud on the border between the continent's southern plains$and the desert ended under the hooves of Rottergum's mighty cavalry.
+e_ev_n.dat:11491:0	cc018e3d	Dual, who had led South Werther,$abandoned Kamdah, fled into the desert and died in despair.
+e_ev_n.dat:11492:0	3bd622c1	The sporadic resistance in the surrounding lands lost heart at news$that its spiritual pillar was gone, and died down.
+e_ev_n.dat:11493:0	c2bc06a4	Barely a year after its founding,$South Werther vanished from history like a fleeting dream...
+e_ev_n.dat:11502:0	101f66de	...Word has come that the area around Kamdah has been pacified.
+e_ev_n.dat:11503:0	5fcfb3db	They say they are ready to receive Your Excellency.
+e_ev_n.dat:11506:0	82c86d5b	...Phew.
+e_ev_n.dat:11507:0	51d7c4d4	That took a surprisingly pointless amount of time.
+e_ev_n.dat:11508:0	dbe6c834	Though I suppose it was wrapped up sooner than expected.$In the end, my foolish sister hastened the collapse for us.
+e_ev_n.dat:11511:0	77d0c6d0	...About your sister,$our army has not yet taken her into custody.
+e_ev_n.dat:11512:0	606278d5	Nor have we any word that she has died...$It is highly likely she is in hiding somewhere.
+e_ev_n.dat:11515:0	8068a906	Good grief... always making trouble.
+e_ev_n.dat:11516:0	3e66ed26	Well, she'll turn up sooner or later even if we leave her be.
+e_ev_n.dat:11517:0	9e8c6383	That lump of vanity could hardly choose$to quietly retire and live among$the common folk.
+e_ev_n.dat:11518:0	7aca2c92	For now, give priority to setting up the administration.$I will follow shortly.
+e_ev_n.dat:11521:0	28af200b	As you wish.
+e_ev_n.dat:11530:0	dc91948d	Upon hearing that South Werther's army had been disarmed,$Margrave Acuon of Rottergum decided to inspect Kamdah.
+e_ev_n.dat:11531:0	9b712b23	This carried a strong flavor of a show of force$toward the conquered region.
+e_ev_n.dat:11562:0	e44d7d57	...How reliable is this inspection schedule?
+e_ev_n.dat:11565:0	0ce27b89	Ma'am!$It was obtained through our agents and is certain.
+e_ev_n.dat:11568:0	d3473586	Hmm... how bold.$Does he think there's no resistance left?
+e_ev_n.dat:11569:0	4de45d8d	They certainly take us lightly.
+e_ev_n.dat:11572:0	9010cb16	...But Comrade Dual is already dead,$and our lines of resistance are collapsing...
+e_ev_n.dat:11575:0	02dae51a	You!$Have you turned coward!?
+e_ev_n.dat:11576:0	c0185c0c	Anyone not ready to die for our brethren, get out!!
+e_ev_n.dat:11577:0	c84beeb1	I'll fight on even if I'm the last one left!!
+e_ev_n.dat:11589:0	edc193d3	――Furstentum Rottergum, Kamdah
+e_ev_n.dat:11592:0	1a530441	...How unlike me,$to get lost in thought in the middle of a mission.
+e_ev_n.dat:11593:0	76f5c1ab	This won't do.$Am I... getting jittery...?
+e_ev_n.dat:11595:0	03c62143	Here he comes...!
+e_ev_n.dat:11596:0	2c65d080	For the independence of my homeland and my brethren...
+e_ev_n.dat:11597:0	a93b3c09	Die!! You sworn enemy!!
+e_ev_n.dat:11604:0	fb116a7f	Agghh!?
+e_ev_n.dat:11607:0	9af1c483	...Who authorized an assassination!
+e_ev_n.dat:11610:0	378c755d	Y... you!? You vixen...!!
+e_ev_n.dat:11619:0	494f2ac3	Lower life form...$Know your place...!
+e_ev_n.dat:11622:0	20742f44	...I'll... curse you... for all... gener...ations...$...curse...
+e_ev_n.dat:11634:0	e3f5f621	...Lady Pacrunky, I presume?
+e_ev_n.dat:11635:0	4f7a2fa0	The Margrave has issued an order to take you into protection.$Would you come with us?
+e_ev_n.dat:11638:0	c17888f4	...Very well.
+e_ev_n.dat:11639:0	cca9daa4	Take me.
+e_ev_n.dat:11648:0	0f38b2c3	...In the end, your actions$hastened the ruin of Dual and his rebels.
+e_ev_n.dat:11649:0	3f0ad88a	I had been thinking that if I ever saw you again,$I would have to thank you.
+e_ev_n.dat:11650:0	b3a794d8	You played the traitor within splendidly.$Thank you for your cooperation.
+e_ev_n.dat:11653:0	3ad8a064	*trembling trembling*――――*grind grind*!!
+e_ev_n.dat:11654:0	0c82942d	I-I'm honored... to have been of use...$to you, dear brother...! (*snap snap*!)
+e_ev_n.dat:11657:0	8f77d299	...If you say so, then let me put you to use.
+e_ev_n.dat:11658:0	aa3e277b	Officially, you will be treated as our sleeper agent,$and having foiled my assassination will offset your crimes.
+e_ev_n.dat:11659:0	8ec12620	You'll be watched, but to make it easy for you to earn glory,$I'll give you command of a force on the most dangerous front line.
+e_ev_n.dat:11660:0	2a379f0d	Prove this superiority of yours from that position.
+e_ev_n.dat:11663:0	8e167b3a	How discerning of you, dear brother... (*twitch twitch*!)
+e_ev_n.dat:11664:0	a9728442	I shall certainly live up to your expectations!!
+e_ev_n.dat:11673:0	1346a2e9	Silence. You disgrace to our family...$Don't get cocky.
+e_ev_n.dat:11674:0	669ee6a5	What you did was a pointless waste of national resources.$Acting on emotion - are you an animal!?
+e_ev_n.dat:11675:0	fee6e538	Don't think your betrayal of our people will be easily forgiven...!
+e_ev_n.dat:11676:0	3c668ca7	The rest of your life...$I will use every bit of it for our people. Be ready.
+e_ev_n.dat:11718:0	91b15a28	The anti-national forces in the south have been crushed by Your Excellency's merciless blow!
+e_ev_n.dat:11719:0	d364526a	Some of the remnants are offering to submit.$Well, let's make slaves of them and work them like carthorses!
+e_ev_n.dat:11720:0	41aa6e32	We have enslaved part of the southern rebel forces!
+e_ev_n.dat:11782:0	0ccb27ba	Event: Stakes Holder
+e_ev_n.dat:11788:0	af4233af	View the event?
+e_ev_n.dat:11821:0	0ccb27ba	Event: Stakes Holder
+e_ev_n.dat:11827:0	af4233af	View the event?
+e_ev_n.dat:11855:0	324134f0	――Furstentum Rottergum, Owee
+e_ev_n.dat:11858:0	982182e1	The Werther had a pastime handed down from their forefathers.
+e_ev_n.dat:11859:0	996c60fc	Horse racing.
+e_ev_n.dat:11862:0	3ab47491	Ever since they invaded this continent - going so far as to ship horses by sea -$horses had been the Werther's companions in life.
+e_ev_n.dat:11863:0	d7b0bc04	The same went for warfare. Even in this age, when the guns they had brought$had developed in their own way on this continent$and come to outweigh cavalry militarily...
+e_ev_n.dat:11864:0	da050f24	...the Furstentum Rottergum still built its army$mainly around mounted shooting.
+e_ev_n.dat:11867:0	0921a849	Even setting that aside,$the Werther's love of horses was extraordinary...
+e_ev_n.dat:11869:0	9d19eb35	Namely, horse racing.
+e_ev_n.dat:11878:0	881b2018	Hm...?
+e_ev_n.dat:11881:0	8a613d46	Oh, General Zeus, you're here too?
+e_ev_n.dat:11884:0	d15673f0	What a coincidence.
+e_ev_n.dat:11887:0	14865848	You chieftains are quite the fans too.
+e_ev_n.dat:11890:0	9b455a8e	Our tribes' prestige is at stake, after all.
+e_ev_n.dat:11893:0	76f01b50	Just so, just so.
+e_ev_n.dat:11894:0	05d93756	Show you can breed good horses,$and it brings honor to your tribe, y'see.
+e_ev_n.dat:11897:0	e0265eb2	These races were not merely entertainment,$but served another important purpose.
+e_ev_n.dat:11898:0	13eb5af5	They fostered friendship among the tribes scattered across the southern plains.
+e_ev_n.dat:11899:0	a7924820	Though the Rottergum army had brought a measure of stability,$old hatreds and feuds over land still lingered$between the tribes of the plains.
+e_ev_n.dat:11900:0	55188c53	It was this legal competition that resolved them.
+e_ev_n.dat:11903:0	b49259f0	The previous Margrave of Rottergum exploited the Werther's love of horses,$making the quality of the warhorses they bred a matter of tribal honor...
+e_ev_n.dat:11904:0	c01119a3	...and then had them compete in public.
+e_ev_n.dat:11905:0	76dd15a8	Armed clashes between the tribes dropped dramatically.
+e_ev_n.dat:11907:0	80e57459	...which encouraged contact between soldiers and tribesmen who had disliked the army.
+e_ev_n.dat:11908:0	050b826c	On top of that, as always with gambling, the house always won,$so it had become an indispensable institution for the Furstentum.
+e_ev_n.dat:11917:0	1b43a8c2	Well, the entries are all in.$Splendid, splendid.
+e_ev_n.dat:11918:0	083a7157	Which horse will you bet on, General?
+e_ev_n.dat:11921:1	ee312703	Yabukarabo
+e_ev_n.dat:11921:3	51a51282	Taijin-O
+e_ev_n.dat:11925:0	8c7e45aa	Oho...
+e_ev_n.dat:11926:0	daca72f4	The dark bay famous for its insane front-running escapes, eh?
+e_ev_n.dat:11931:0	8c7e45aa	Oho...
+e_ev_n.dat:11932:0	44cd2cd0	The tough bay that leads early and keeps the advantage, eh?
+e_ev_n.dat:11937:0	8c7e45aa	Oho...
+e_ev_n.dat:11938:0	c480473d	The gray famous for storming from behind and passing the whole field, eh?
+e_ev_n.dat:11943:0	8c7e45aa	Oho...
+e_ev_n.dat:11944:0	f83fab19	The chestnut that dazzles the crowd with its cool late kick, eh?
+e_ev_n.dat:11948:0	7729d138	Well then, shall we go?
+e_ev_n.dat:11962:0	45586a84	And the Carmine Cup is underway.
+e_ev_n.dat:11963:0	241aaafa	They'll race for speed on this vivid green turf.
+e_ev_n.dat:11965:0	e7694571	All in the gate...
+e_ev_n.dat:11968:0	35cbdd45	And they're off!
+e_ev_n.dat:11973:0	957b924a	First to break well is Yabukarabo.$Opening up a big lead.
+e_ev_n.dat:11974:0	a8aa37e9	Taijin-O is a bit slow to get going.
+e_ev_n.dat:11975:0	e5950aa6	About four lengths off the leader$sits Symbol Adolf.
+e_ev_n.dat:11977:0	cba123b9	The field is strung out long. The Carmine Cup.
+e_ev_n.dat:11978:0	d8bf4246	Still Yabukarabo in front,$well clear of the pack.
+e_ev_n.dat:11979:0	128f3084	A little gap, then Symbol Adolf,$followed by Lefevre.
+e_ev_n.dat:11980:0	439bf8b8	The much-watched Taijin-O is dead last,$biding its time from back there.
+e_ev_n.dat:11982:0	95d04787	Oh, Yabukarabo is fading a bit.$Symbol Adolf is moving up.
+e_ev_n.dat:11983:0	072afa84	Past the 800 marker.$Lefevre is making its move around here.
+e_ev_n.dat:11984:0	a3a29d94	Under 600 to go.$Symbol Adolf in a great spot.
+e_ev_n.dat:11985:0	08c6d94f	And here comes Taijin-O from the very back!$A ferocious finish down the far outside!
+e_ev_n.dat:11986:0	a6bd9330	Now it's anybody's race!
+e_ev_n.dat:11987:0	9c823464	Around the final turn$and into the home stretch――
+e_ev_n.dat:11999:0	f2dad2f7	...Hmm.
+e_ev_n.dat:12002:0	5d4e075f	Splendid, General Zeus.
+e_ev_n.dat:12003:0	b060a792	Even luck sides with the great Thunder General, it seems.
+e_ev_n.dat:12006:0	a453ea31	Just so, just so!
+e_ev_n.dat:12007:0	7e7cac48	If so, entrusting our tribe to you$may well turn out for the best.
+e_ev_n.dat:12010:0	3043ad63	Indeed...$In war, the iron rule is to follow the lucky.
+e_ev_n.dat:12011:0	fde1abc7	Our tribe's men and horses shall serve under you, General.
+e_ev_n.dat:12014:0	30001a89	Are you sure...?
+e_ev_n.dat:12017:0	9bbad04c	Submission needs a reason, you see.$A convenient one, that is.
+e_ev_n.dat:12018:0	37bb2ddc	After all, more folk accept the will of heaven than accept force of arms.
+e_ev_n.dat:12021:0	23317ef4	Crafty lot. Very well.
+e_ev_n.dat:12022:0	cf5c31f7	I'll put your lives to good use.
+e_ev_n.dat:12027:0	f2dad2f7	...Hmm.
+e_ev_n.dat:12030:0	5d4e075f	Splendid, General Zeus.
+e_ev_n.dat:12031:0	b060a792	Even luck sides with the great Thunder General, it seems.
+e_ev_n.dat:12034:0	a453ea31	Just so, just so!
+e_ev_n.dat:12035:0	7e7cac48	If so, entrusting our tribe to you$may well turn out for the best.
+e_ev_n.dat:12038:0	3043ad63	Indeed...$In war, the iron rule is to follow the lucky.
+e_ev_n.dat:12039:0	fde1abc7	Our tribe's men and horses shall serve under you, General.
+e_ev_n.dat:12042:0	30001a89	Are you sure...?
+e_ev_n.dat:12045:0	9bbad04c	Submission needs a reason, you see.$A convenient one, that is.
+e_ev_n.dat:12046:0	37bb2ddc	After all, more folk accept the will of heaven than accept force of arms.
+e_ev_n.dat:12049:0	23317ef4	Crafty lot. Very well.
+e_ev_n.dat:12050:0	cf5c31f7	I'll put your lives to good use.
+e_ev_n.dat:12055:0	f2dad2f7	...Hmm.
+e_ev_n.dat:12058:0	5d4e075f	Splendid, General Zeus.
+e_ev_n.dat:12059:0	b060a792	Even luck sides with the great Thunder General, it seems.
+e_ev_n.dat:12062:0	a453ea31	Just so, just so!
+e_ev_n.dat:12063:0	7e7cac48	If so, entrusting our tribe to you$may well turn out for the best.
+e_ev_n.dat:12066:0	3043ad63	Indeed...$In war, the iron rule is to follow the lucky.
+e_ev_n.dat:12067:0	fde1abc7	Our tribe's men and horses shall serve under you, General.
+e_ev_n.dat:12070:0	30001a89	Are you sure...?
+e_ev_n.dat:12073:0	9bbad04c	Submission needs a reason, you see.$A convenient one, that is.
+e_ev_n.dat:12074:0	37bb2ddc	After all, more folk accept the will of heaven than accept force of arms.
+e_ev_n.dat:12077:0	23317ef4	Crafty lot. Very well.
+e_ev_n.dat:12078:0	cf5c31f7	I'll put your lives to good use.
+e_ev_n.dat:12083:0	f2dad2f7	...Hmm.
+e_ev_n.dat:12086:0	5d4e075f	Splendid, General Zeus.
+e_ev_n.dat:12087:0	b060a792	Even luck sides with the great Thunder General, it seems.
+e_ev_n.dat:12090:0	a453ea31	Just so, just so!
+e_ev_n.dat:12091:0	7e7cac48	If so, entrusting our tribe to you$may well turn out for the best.
+e_ev_n.dat:12094:0	3043ad63	Indeed...$In war, the iron rule is to follow the lucky.
+e_ev_n.dat:12095:0	fde1abc7	Our tribe's men and horses shall serve under you, General.
+e_ev_n.dat:12098:0	30001a89	Are you sure...?
+e_ev_n.dat:12101:0	9bbad04c	Submission needs a reason, you see.$A convenient one, that is.
+e_ev_n.dat:12102:0	37bb2ddc	After all, more folk accept the will of heaven than accept force of arms.
+e_ev_n.dat:12105:0	23317ef4	Crafty lot. Very well.
+e_ev_n.dat:12106:0	cf5c31f7	I'll put your lives to good use.
+e_ev_n.dat:12112:0	bbb7717f	Mmmm...
+e_ev_n.dat:12115:0	c5ff18f1	General Zeus. What a shame.
+e_ev_n.dat:12116:0	4998b138	Well, some days are like that.
+e_ev_n.dat:12119:0	76f01b50	Just so, just so.
+e_ev_n.dat:12122:0	0dda6cae	General! Look!$Mine won!
+e_ev_n.dat:12125:0	9b7e46d9	Oh, wonderful!$Just what we'd expect of Lady Fitz.
+e_ev_n.dat:12128:0	0ee1b866	The fruit of your intelligence-gathering, perhaps?
+e_ev_n.dat:12131:0	1f2958dd	Oh, and General, don't be discouraged.$I'll donate my winnings to the treasury!
+e_ev_n.dat:12132:0	e12affb6	Please use them for your equipment and to reward the troops!
+e_ev_n.dat:12135:0	30001a89	Are you sure...?
+e_ev_n.dat:12138:0	d3f85056	Of course I am!
+e_ev_n.dat:12141:0	8ca65d42	You adorable thing...
+e_ev_n.dat:12144:0	d8f58a8c	Eheheh~ hanya~~
+e_ev_n.dat:12147:0	5770ccb2	Wh-why, this is...!
+e_ev_n.dat:12148:0	c40b6850	A beautiful superior-subordinate romance...?
+e_ev_n.dat:12151:0	e6e01cf6	(^o^) Homooo...
+e_ev_n.dat:12175:0	3382cc9c	The chieftains of the Reezoo and Glamat tribes offer to submit to our army.
+e_ev_n.dat:12176:0	39a87bf2	The Head of Reezoo Family and Head of Glamat Family have joined us
+e_ev_n.dat:12177:0	c99872c2	Thanks to the winning betting ticket,$our funds +70000
+e_ev_n.dat:12183:0	180d709b	Fitz's winnings from her betting ticket have been added to the treasury.
+e_ev_n.dat:12184:0	02621717	Thanks to the winning betting ticket,$our funds +40000
+e_ev_n.dat:12216:0	f9ea5a27	Event: The Taean Venture
+e_ev_n.dat:12222:0	af4233af	View the event?
+e_ev_n.dat:12245:0	53ee5bac	What matters most in the advancement of science and technology――
+e_ev_n.dat:12247:0	eb29a304	It is that, through accumulated objective, empirical knowledge,$the essence of things is correctly analyzed, understood and judged.
+e_ev_n.dat:12248:0	56dd835b	In other words, judging by facts and data.
+e_ev_n.dat:12251:0	9be6f202	It is not unusual for scientists or those involved to grow so attached$to a theory that they cannot accept its error even when$real evidence shows their favorite theory is wrong...
+e_ev_n.dat:12252:0	37381fa3	...but when the will of the state is tied up in that attachment,$things get extremely troublesome――
+e_ev_n.dat:12253:0	d100351b	This is the story of just such an episode...
+e_ev_n.dat:12262:0	f5730916	At its founding, South Werther's factories and enterprises$were run by their respective managers.
+e_ev_n.dat:12263:0	416d6b50	In other words, despite some pressure from the military government,$experts in economics and science ran things at their own discretion.
+e_ev_n.dat:12266:0	8f96079c	But once the nation's territory began to expand,$the Dear General Dual and the military leadership founded$the National Socialist Party "to realize the socialist revolution".
+e_ev_n.dat:12267:0	90ce8635	The Party held political authority over every organization,$and put forward the idea that Party rules and Party decisions were absolute.
+e_ev_n.dat:12268:0	fc1e9b47	With this, every factory and enterprise$was placed under the control of a Party committee.
+e_ev_n.dat:12277:0	1b351c36	This system had a major flaw.
+e_ev_n.dat:12278:0	0b82a5eb	When a party devoted to politics runs the economy and science directly,$political theory takes precedence over economic and scientific theory.
+e_ev_n.dat:12279:0	f653b38e	If resources that should go to science are spent on political ends,$they only hinder scientific progress...
+e_ev_n.dat:12280:0	5e88e3eb	Most politicians are not scientific experts.
+e_ev_n.dat:12281:0	fd24cfb1	What's more, proletarians and socialists dislike elite experts$and tend to treat their opinions with needless hostility.
+e_ev_n.dat:12282:0	48fd99cb	So they fail to grasp principles correctly (or get no proper advice)$and easily make mistakes in policy.
+e_ev_n.dat:12285:0	ea616222	Not enough money, ya say~?
+e_ev_n.dat:12286:0	d1ec14bc	Then just print it like crazy, why don'tcha!
+e_ev_n.dat:12289:0	9aa1c75e	Comrade sir, stop it pleeease~!
+e_ev_n.dat:12292:0	b7f47f9f	Comrade! Are you saying the Party is wrong!$You elitist counter-revolutionary!!
+e_ev_n.dat:12298:0	c1fdd2b7	Execute the purge! Evil! Swift! Slash!
+e_ev_n.dat:12307:0	2b1058c9	As a result, investment went first and foremost to policies that ignored rationality.
+e_ev_n.dat:12308:0	82788ae2	However sound a theory, anything against Party thought was shunned,$and intellectuals fearing ideological checks avoided pointing out problems.
+e_ev_n.dat:12309:0	b48bbcf2	But such policies are bound to fail eventually.
+e_ev_n.dat:12310:0	5111d1c1	The prime example was the Bichicron plant at Rockgone.
+e_ev_n.dat:12319:0	c484e1f7	The National Socialist Party loudly trumpeted the development$of the new fiber Bichicron as a model of Party-led scientific revolution.
+e_ev_n.dat:12320:0	a82b85e3	It used the abundant crude oil from the Haniuda Desert$to extract the synthetic fiber Bichicron,$and was hailed as a revolution in clothing production.
+e_ev_n.dat:12321:0	81be72ab	The project came about through the Dear General's "special interest",$and a ten-thousand-ton Bichicron plant was built at Rockgone.
+e_ev_n.dat:12322:0	a25a3b8a	However, the Bichicron process had a serious problem...
+e_ev_n.dat:12332:0	693a1248	Waaaagh!!
+e_ev_n.dat:12335:0	7418fab1	Damn it! Another fire!!
+e_ev_n.dat:12336:0	7070c338	I told you, the electrical work during fiber synthesis$will catch fire if the adjustment is off even a little!
+e_ev_n.dat:12337:0	0df35204	Forget production efficiency, this is hopeless.$I have to report to the Science Department that the process needs revising...
+e_ev_n.dat:12340:0	0361b175	Comrade Plant Manager!!$Are you dissatisfied with the Dear General's instructions!?
+e_ev_n.dat:12343:0	cef96450	N-not at all!
+e_ev_n.dat:12346:0	e946cf83	The Bichicron project has been praised by the Dear General$and is a revolutionary undertaking under his direct guidance!!
+e_ev_n.dat:12347:0	fa8b2571	Accidents happen because you lot lack revolutionary spirit!
+e_ev_n.dat:12350:0	e7b3f6dc	Yes, sir...
+e_ev_n.dat:12353:0	4bd28278	And what's this!$Productivity has dropped for the past three months!!
+e_ev_n.dat:12354:0	4c04f619	Wage a speed battle and an offensive battle!!$Raise efficiency and cut production time to the absolute minimum!
+e_ev_n.dat:12355:0	900f262d	But you will always maintain the highest quality$demanded by the Party and the Dear General!!!
+e_ev_n.dat:12358:0	fff6a1a2	(Like that's even possible!!)
+e_ev_n.dat:12367:0	972656b7	In short, the process was clearly questionable in cost and efficiency -$a defective method that consumed more capital than it produced.
+e_ev_n.dat:12368:0	6093c9f1	But raising this problem meant pointing out the Party's faults――$saying that Dual's judgment was wrong.
+e_ev_n.dat:12369:0	f7f4a926	In other words, treason.
+e_ev_n.dat:12370:0	c107bef4	Under Party rules, treason against the Dear General meant death.
+e_ev_n.dat:12371:0	f90b00b3	No one could point it out, and the years simply went by.
+e_ev_n.dat:12372:0	962a5ec7	Then one day――
+e_ev_n.dat:12381:0	11d5400f	――South Werther, National Socialist Party Leadership, Director's Office
+e_ev_n.dat:12386:0	c6ade927	Enter.
+e_ev_n.dat:12389:0	68eaad17	Pardon the intrusion, Madam Director.$It is an honor to meet you.
+e_ev_n.dat:12392:0	61d6ff1a	So you are the scientist who sent word.
+e_ev_n.dat:12393:0	44e1bd17	I hear you've made some innovative invention?
+e_ev_n.dat:12396:0	f71647ee	Yes, ma'am!
+e_ev_n.dat:12397:0	1f926585	I have discovered a new process that can produce$Bichicron with even greater efficiency!
+e_ev_n.dat:12400:0	eb9eb88c	Splendid...!
+e_ev_n.dat:12401:0	d9c997c4	I shall inform the Dear General at once$and recommend making it a national project.
+e_ev_n.dat:12402:0	d7070f43	I shall have the First Class Order of the National Flag prepared for you.$With it, most facilities will be at your disposal.
+e_ev_n.dat:12405:0	309fe712	I am unworthy of such kindness!
+e_ev_n.dat:12408:0	0479fa1b	Fufu...$The Party and the Dear General expect great results from you.
+e_ev_n.dat:12409:0	aeaeef5f	Oh...?
+e_ev_n.dat:12410:0	bb04e5a1	Come to think of it,$weren't you a botanist?
+e_ev_n.dat:12413:0	63f00282	Before burning revolutionary zeal, one's field is a trifle!
+e_ev_n.dat:12414:0	d39577c1	Nothing is impossible for socialist thought!
+e_ev_n.dat:12423:0	70d3c1d8	Dr. Kafka's discovery was again trumpeted as a masterpiece of "Party science".
+e_ev_n.dat:12424:0	ef06a4cc	But many scientists knew the process was flawed.$Naturally, not a single criticism or review of the problems was made.
+e_ev_n.dat:12425:0	55f8c114	Pouring in vast resources, construction began on the coast of Peace Island$on a new industrial zone the size of a city.
+e_ev_n.dat:12426:0	1d440dc9	Its capacity: fifty thousand tons.$This plant was meant to be the symbol of national self-reliance and economic revolution...
+e_ev_n.dat:12427:0	e7446e58	However, it never once operated normally.
+e_ev_n.dat:12428:0	36023c54	For Dr. Kafka's process, it turned out,$only worked inside a laboratory flask.
+e_ev_n.dat:12429:0	03dd107d	The equipment ran only during trial production, then gathered dust.
+e_ev_n.dat:12430:0	e9c410b3	The Party leadership desperately covered up this fiasco, proclaiming that$"the plant will begin operating upon completion of the revolutionary project".
+e_ev_n.dat:12431:0	6800e42d	Incidentally, Dr. Kafka died of illness within a few months$and was honored with a state funeral - probably just a coincidence.
+e_ev_n.dat:12440:0	58bab7b6	The Party leadership called these Party-led state projects "Taean Ventures",$and hailed them as monuments to the success of the planned economy and socialist revolution...
+e_ev_n.dat:12441:0	737a705b	In the end, most of the projects failed and exhausted the economy,$and bribery ran rampant among Party members trying to dodge blame for the failures.
+e_ev_n.dat:12442:0	6ce096f1	The Party's influence declined, and the military's grew in relative terms.
+e_ev_n.dat:12443:0	48a92088	In later ages, this series of incidents became a classic example of ideology$squandering the people's blood and sweat - perfect ammunition against socialism and communism.
+e_ev_n.dat:12444:0	dcd907db	At the same time, it would decide the nation's fate a few years later...
+e_ev_n.dat:12445:0	d8cf4f91	...but at this point, no one could foresee that future...
+e_ev_n.dat:12465:0	18b9f076	Thanks to the Taean Venture plan, communization of the nation is advancing!
+e_ev_n.dat:12466:0	b511f894	We have come one step closer to the peak of our hopes - a Strong and Prosperous Nation!!$Our great Dear General! Hurrah!!!
+e_ev_n.dat:12469:0	20f036af	The Economy of provinces in our nation -50
+e_ev_n.dat:12470:0	83f06dc8	Bribes have brought in funds +120000
+e_ev_n.dat:12500:0	9e68e1f1	Event: The True Sin-Ei Myth
+e_ev_n.dat:12506:0	af4233af	View the event?
+e_ev_n.dat:12552:0	f85338fc	The Folk of Sin-Ei had joined the war purely in self-defense,$to protect themselves from its flames...
+e_ev_n.dat:12553:0	5916b4e1	...but the ancient magic they had kept secret proved terribly destructive$once turned to military use...
+e_ev_n.dat:12554:0	61818c28	...and before anyone knew it, their sphere of influence$had grown to cover the north-central continent――even the old capital.
+e_ev_n.dat:12556:0	c1dd5b7c	The Kingdom of Bourbon therefore hastily made peace with the Folk of Sin-Ei,$granting them formal autonomy and seeking to bring them into the fold.
+e_ev_n.dat:12559:0	5712db18	They went on to swallow even the northwest held by the royal army,$going so far as to take King Rumand VII under their protection.
+e_ev_n.dat:12561:0	451e2e8f	In any case, thanks to the Folk of Sin-Ei,$a temporary peace came to the northwest of the continent.
+e_ev_n.dat:12570:0	1f969233	White Lolita, the Kingdom's strategist, played an important role$in bringing about this peaceful compromise between the two.
+e_ev_n.dat:12571:0	d9679976	She went alone to negotiate with Kobor, chief of the Folk of Sin-Ei$and an old acquaintance of hers, and sealed the deal.
+e_ev_n.dat:12572:0	97a7a13e	In these talks, the two agreed that all territory gained$by the Folk of Sin-Ei would be returned$to the Kingdom of Bourbon when the war ended.
+e_ev_n.dat:12573:0	4650b778	And White Lolita, who had served as go-between,$asked to join the Folk of Sin-Ei as a kind of observer.
+e_ev_n.dat:12574:0	d20e6688	This "contract" was generally well received by the leaders of both sides.
+e_ev_n.dat:12577:0	14f7a958	But behind these talks lay a hidden truth$that would never be recorded in any history book.
+e_ev_n.dat:12578:0	cda06981	Our story goes back to the day before the talks...
+e_ev_n.dat:12608:0	73501ce8	――The Former Sin Kujun, Abandoned Tower in the Castle
+e_ev_n.dat:12611:0	e05fe1a2	...And so,$sorry for making you sneak out like this.
+e_ev_n.dat:12614:0	29cf3604	Not at all...
+e_ev_n.dat:12617:0	b9445338	Well... to be blunt,$I wasn't expecting a thing from you lot...
+e_ev_n.dat:12618:0	7aa550c5	...so I'm glad you've found your motivation like this.
+e_ev_n.dat:12619:0	b7309d63	As pure fighting power goes,$there's no bigger powder keg of talent than your folk.
+e_ev_n.dat:12622:0	ce0a2711	Though it's against our wishes...
+e_ev_n.dat:12625:0	ed0f316a	Well, I'd imagine so.
+e_ev_n.dat:12626:0	8447bd62	For my purposes, sweet-talking you lot$would've been the quickest way...
+e_ev_n.dat:12627:0	7f1a1774	...but ever since I had a big fight with your chief way back when,$I've been treated as "No contact" and "Danger, do not touch", it seems.
+e_ev_n.dat:12630:0	34d3f9eb	...And when was that, exactly...?
+e_ev_n.dat:12633:0	3bbe6054	Hmm, three hundred years ago or so?
+e_ev_n.dat:12639:0	9dde36c3	Well, there was a talented oddball among you recently,$so I recruited them.
+e_ev_n.dat:12640:0	00363b11	They've been doing all sorts of good work for me behind the scenes.
+e_ev_n.dat:12641:0	3d303e95	...And here we are.
+e_ev_n.dat:12642:0	d4bcb2fa	Now then...
+e_ev_n.dat:12643:0	4ddd170b	I'm about to show you the truth of this world.
+e_ev_n.dat:12646:0	6c8b580b	The truth...?
+e_ev_n.dat:12649:0	208e5664	That's right.
+e_ev_n.dat:12650:0	381f7178	The usual stuff - conspiracies surrounding this continent...$the real history hidden in history's shadow...
+e_ev_n.dat:12651:0	779470ae	...the real reason why your folk$ended up shutting yourselves away... that sort of thing.
+e_ev_n.dat:12654:0	dc198106	...It seems I have no right to refuse.
+e_ev_n.dat:12657:0	f2c554d1	Well, that's about the size of it.
+e_ev_n.dat:12658:0	ba6dd5bf	Come on, let's go.
+e_ev_n.dat:12689:0	f463a40b	...To think such a place lay beneath the old capital...
+e_ev_n.dat:12692:0	b0a37ff8	You know there are ruins from the ancient civilization$scattered all over, don't you?
+e_ev_n.dat:12693:0	97ae5820	And that from such ruins, super-technology$beyond this generation's imagination gets dug up now and then.
+e_ev_n.dat:12696:0	5e9f349d	Of course, but...
+e_ev_n.dat:12697:0	adad8598	...this is the first time I've seen one on this scale...
+e_ev_n.dat:12700:0	86cd2f88	Well, I'd imagine so.
+e_ev_n.dat:12701:0	baba12f6	After all, this place is about the size of an entire city.
+e_ev_n.dat:12702:0	ee2f64aa	What's more, what sets it apart from other ruins$is that its role is that of a "storehouse".

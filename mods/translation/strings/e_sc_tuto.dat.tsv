@@ -1,0 +1,221 @@
+# e_sc_tuto.dat - tutorial. Translated from the Japanese source.
+e_sc_tuto.dat:4:0	0dec0cc3	A scenario for learning the basic controls of this game.$Please select Easy mode to play.
+e_sc_tuto.dat:16:0	8e878113	Starting the tutorial.$Click the flashing icon on the left of the screen$and then press the OK button.
+e_sc_tuto.dat:235:0	740a8614	The tutorial is a scenario for Easy difficulty only.
+e_sc_tuto.dat:236:0	d417d7f2	Please return to the title screen and select Easy.$(Press Esc to return to the title quickly.)
+e_sc_tuto.dat:241:0	98134760	The tutorial can only be played as a faction.
+e_sc_tuto.dat:242:0	6f8cf533	Please return to the title screen$and play as Rumand VII.
+e_sc_tuto.dat:251:0	43f9de9d	Tutorial Event: I Don't Get It
+e_sc_tuto.dat:274:0	1b62ae76	――Hoyah, the Lord's Manor
+e_sc_tuto.dat:275:0	89f3fd20	While putting down the rebel nobles, the late King Roal VI$met an untimely death. The royal army was routed, and the$Crown Prince who rode with him was ready to die as well...
+e_sc_tuto.dat:276:0	b749941c	...but amid the chaos, he barely made it back alive$along with a few of his attendants.
+e_sc_tuto.dat:277:0	39e50d0d	Yet now he was holed up in a remote fishing village,$while the treacherous rebel nobles ran rampant.
+e_sc_tuto.dat:278:0	1abf46d6	With only a handful of loyal retainers at his side,$he could not make a single move.
+e_sc_tuto.dat:279:0	a8b4275f	For the last of a line that once ruled the whole continent$and basked in prosperity, it was a rather pitiful state...
+e_sc_tuto.dat:280:0	06c2abee	Rumand VII, last prince of the realm.$His story begins here...
+e_sc_tuto.dat:283:0	ecc89c0d	It seems we've escaped with our lives, for now...
+e_sc_tuto.dat:286:0	e3b59d0f	Every nation's on the move in this chaos, it seems.$Well, we can't be dawdlin' either.
+e_sc_tuto.dat:287:0	ff8e3a2b	A journey of a thousand miles starts with one step.$So, where shall we begin?
+e_sc_tuto.dat:290:0	7b1a568f	Now, don't rush me.
+e_sc_tuto.dat:291:0	429d2f97	Thanks to you, we escaped from certain death.$First, allow me to reward you.
+e_sc_tuto.dat:292:0	a433f6fa	Name whatever you wish.
+e_sc_tuto.dat:295:0	4d340151	A reward? In this mess? Bah!$First we'd best take stock of where we stand!
+e_sc_tuto.dat:298:0	90ddf48c	About the Province Window and Units
+e_sc_tuto.dat:299:0	1dc94fe5	This game's controls are basically similar to$handling files on a computer.
+e_sc_tuto.dat:300:0	8461ba3c	Left-click a province on the map$to open its province window.
+e_sc_tuto.dat:301:0	22dcdc24	To close a province window, right-click its top tab$or left-click the X in the upper right.
+e_sc_tuto.dat:302:0	1cb38765	The province window shows the units$stationed in that province.
+e_sc_tuto.dat:303:0	3a1f89ef	Left-click a unit to view its status,$and right-click and drag it to move it.$(See the play guide for details on each status item.)
+e_sc_tuto.dat:304:0	3e00e0b2	On the unit status screen, hover over a character's name$for character details, or over the class name for class details.
+e_sc_tuto.dat:305:0	b4a0c20c	Once you've checked your provinces and units,$click "Turn end" in the lower right to end the turn.
+e_sc_tuto.dat:314:0	2cd006da	Well?
+e_sc_tuto.dat:317:0	620c0b06	The hero.@The childhood friend.
+e_sc_tuto.dat:318:0	88a51c15	And li'l ol' me★ (age 17)
+e_sc_tuto.dat:319:0	ef284ec7	See? Three Talent units, just as I said.
+e_sc_tuto.dat:322:0	f4ecf7a0	...Hmm. We are magnificently broke, it seems.
+e_sc_tuto.dat:323:0	1cde02f4	Forgive me, but the only reward I can offer you now$is Lierre here.
+e_sc_tuto.dat:326:0	dcc5f441	Your Highness, that's...!
+e_sc_tuto.dat:329:0	4d905fbc	Yuri yuri, la la la♪$Oh, don't fret, that gift suits me just fine...
+e_sc_tuto.dat:330:0	ae61ac44	Anyway, we need more troops. I could fire off$mass-destruction magic all day long, but...
+e_sc_tuto.dat:331:0	7e3e318f	Three people running the world hits a wall of genre$conventions. So we fill the ranks with grunts!
+e_sc_tuto.dat:332:0	0d15cd70	There should still be royal army stragglers hiding$hereabouts. Call 'em in your name,$and they'll all come running.
+e_sc_tuto.dat:335:0	a0696c74	About Expanding Your Army
+e_sc_tuto.dat:336:0	a99e8bbe	Left-click a unit to open its unit window.
+e_sc_tuto.dat:337:0	65177537	There is an [Employ] button in the lower left.$Left-click it to see a list of the units$that unit can employ.
+e_sc_tuto.dat:338:0	010865aa	Left-click a unit in the list to employ it.$The new unit joins the corps of the unit that employed it.
+e_sc_tuto.dat:339:0	79cfe9b3	Hover the cursor over a corps leader in the province window$to see, in the upper left of the screen,$which units can join that leader's corps.
+e_sc_tuto.dat:340:0	28d04519	If the corps is full, the new unit joins the next corps below.$If there is no leader below, it forms a new corps.
+e_sc_tuto.dat:341:0	bb27b28e	Only units shown in the upper right when you hover over$the Master's portrait in the lower right of the screen$can lead a new corps.
+e_sc_tuto.dat:342:0	fb924cf5	Talent units are not bound by this rule.
+e_sc_tuto.dat:343:0	8355f789	Right-click when employing to employ a whole corps at once.
+e_sc_tuto.dat:344:0	cc2d14b4	The F and B to the left of a corps icon mean$F: placed in the vanguard, B: placed in the rearguard.$In battle, F is shown as a red arrow and B as a blue one.
+e_sc_tuto.dat:345:0	1b1573be	Click this button to switch vanguard and rearguard,$but the default set for each unit type is usually safest.
+e_sc_tuto.dat:346:0	ac84811a	In battle, corps deploy vanguard first, then rearguard,$in order from the top of the province window.
+e_sc_tuto.dat:347:0	de5eeb37	Most factions have their own unique classes.
+e_sc_tuto.dat:348:0	1aec627f	It's best to give each Talent units of the same type so$they're easy to handle, and to field a good balance$of different unit types overall.
+e_sc_tuto.dat:349:0	8e784b09	Some unique classes outperform the regular ones.$Finding good combinations for them will lead you to victory.
+e_sc_tuto.dat:352:0	d5949551	Employ units until the province is full (12 corps),$then end your turn.
+e_sc_tuto.dat:354:0	37ce16ff	100,000 funds added!
+e_sc_tuto.dat:359:0	db6a10a4	Wait, listen.$Tell me specifically what I should employ.
+e_sc_tuto.dat:363:0	056c0e95	Just employ whatever you like. Do as you please.)
+e_sc_tuto.dat:366:0	92763b8b	Isn't this supposed to be a tutorial?!$You've given yourself away with your own words...
+e_sc_tuto.dat:369:0	8ab8d61c	Fine, fine, all right already!
+e_sc_tuto.dat:370:0	6a6210cd	[Pegasus Knight] under you and Lierre,$[Vates] under me.
+e_sc_tuto.dat:371:0	e118e6ee	Then a few corps each of [Pegasus Knight], [Candy Pikeman],$[Freikorps], [Summon Duelist] and [Medic]$oughta do it.
+e_sc_tuto.dat:372:0	d988a349	Well, organize 'em however you like.
+e_sc_tuto.dat:373:0	d5900fbf	For how to read each window,$check the play guide on the official site.
+e_sc_tuto.dat:376:0	ea8295fa	I see. Understood.
+e_sc_tuto.dat:387:0	f6691329	The corps have been trained.
+e_sc_tuto.dat:390:0	c361e632	Your Highness, we have succeeded in gathering$a battalion's worth of royalists.
+e_sc_tuto.dat:391:0	8212a714	Also, according to a returning soldier, a unit led by$Lord Boulanchul is gathering survivors$near Mushisekisa.
+e_sc_tuto.dat:397:0	f53dc36a	Ahh, so that stubborn old general survived too.
+e_sc_tuto.dat:398:0	f6454ce7	There goes our fun picnic. Now it's a training camp...
+e_sc_tuto.dat:401:0	d018362f	Don't say that. I need his strength.
+e_sc_tuto.dat:402:0	5b621ffc	Let us send a messenger at once.
+e_sc_tuto.dat:405:0	af95d8f8	About Moving Units
+e_sc_tuto.dat:406:0	649adf18	Right-click and drag a unit to pick it up$so it can be moved.
+e_sc_tuto.dat:407:0	03e01bf1	Then drag it onto a province window or a province$on the map to move it there.
+e_sc_tuto.dat:408:0	ec0637eb	Drag a corps leader to move the whole corps.$Drag the "All" button in the upper right of the province window$to move the province's entire army.
+e_sc_tuto.dat:409:0	bc2afab8	Move all units in Mushisekisa to Hoyah,$then end your turn.
+e_sc_tuto.dat:425:0	3cb95700	Your Highness... oh, Your Highness!
+e_sc_tuto.dat:426:0	190ab703	What a fool of a general I am! His late Majesty$entrusted me with your safety, and look at this...
+e_sc_tuto.dat:427:0	c830e92c	I have lived on in shame, only hoping to strike$one last blow against the rebel lords...
+e_sc_tuto.dat:430:0	87e56435	Enough, enough. Father was unlucky.$There was more to it than that, surely,$but in any case, he was unlucky.
+e_sc_tuto.dat:431:0	2fb6897f	You will lend me your strength from now on as well, won't you?
+e_sc_tuto.dat:434:0	1a1c1b6c	Such words... I am unworthy...
+e_sc_tuto.dat:437:0	3aa0dc4e	(Sheesh... all this stiffness is suffocating.)
+e_sc_tuto.dat:440:0	9c00bccc	(It is the formal etiquette for an audience, after all.)
+e_sc_tuto.dat:443:0	9a6a8b1b	By the way, Your Highness,$what is this little runt?
+e_sc_tuto.dat:446:0	39c045a9	She saved my life. She is knowledgeable in many fields,$so I keep her at my side as a staff officer.
+e_sc_tuto.dat:449:0	c0c05922	Hmm.$You there. What house were you born to?
+e_sc_tuto.dat:452:0	8e9b3601	Huhhh?$That's long gone, sonny.
+e_sc_tuto.dat:455:0	b975f019	Your Highness, this will not do!$She's a nobody from who knows where...!
+e_sc_tuto.dat:456:0	19446e8f	I see it now - she must be a spy for the rebel lords!$She should be executed at once!
+e_sc_tuto.dat:459:0	53e51945	Ka-ka-ka! Swift and decisive action is the mark$of a great general, they say. Whether it's right or not!)
+e_sc_tuto.dat:462:0	df5a1a43	...And this, at their very first meeting.
+e_sc_tuto.dat:463:0	6d2269da	You may have your grudges with each other, but$for now, spend that energy competing for merit.
+e_sc_tuto.dat:466:0	d906c2ad	Right then, let's all go grab us some glory!
+e_sc_tuto.dat:467:0	4b200939	I've a report from the spy I planted in Licht Hugel.
+e_sc_tuto.dat:468:0	3361a10a	Hearing rumors that the royal army is rising again,$the townsfolk are secretly preparing$to welcome the Crown Prince.
+e_sc_tuto.dat:469:0	a2e55229	Side with the stronger one!$The motto of every good citizen.
+e_sc_tuto.dat:475:0	269ea14a	Licht Hugel, our second capital!
+e_sc_tuto.dat:476:0	555e0ddf	Answering the people's hopes is a king's duty.$Let us advance.
+e_sc_tuto.dat:479:0	2ebd776d	About Sallying Forth
+e_sc_tuto.dat:480:0	5c1fa89d	Right-click an enemy or neutral province$to open the sally window.
+e_sc_tuto.dat:481:0	f954b02d	You can attack it with any corps that haven't acted yet$from your adjacent provinces.
+e_sc_tuto.dat:482:0	3eea6b42	Drag units from adjacent friendly provinces into the window$and click the "Sally" button in the upper right$to begin the battle.
+e_sc_tuto.dat:483:0	5d8fbeb2	Wipe out the enemy units in battle$to take control of the province.
+e_sc_tuto.dat:485:0	b16ece5b	Gather your whole army in Hoyah$and sally forth against Licht Hugel.
+e_sc_tuto.dat:486:0	0a581a69	After capturing Licht Hugel, end your turn.
+e_sc_tuto.dat:503:0	f9efd44b	At last, we have returned to Licht Hugel.
+e_sc_tuto.dat:504:0	ec76a29e	I can never thank you all enough. But this is no end -$it is only the start of rebuilding the kingdom.
+e_sc_tuto.dat:507:0	3edec5c1	Even so, the rebel lords are still going strong.
+e_sc_tuto.dat:537:0	73d8ab3e	Cardinal Nobel Vichy of Plank Bridge.
+e_sc_tuto.dat:541:0	d84bc8ff	Frunora, Countess of Decious, of Myslo.
+e_sc_tuto.dat:545:0	abefdac3	Pakila, President of the Giminas People's Convention,$of Geeokubo.
+e_sc_tuto.dat:548:0	67337fda	For now, we must make our moves$toward defeating these three.
+e_sc_tuto.dat:551:0	9324b1e1	Pakila is a traitor who slew my father, the late king.
+e_sc_tuto.dat:552:0	6326f641	And Frunora is a witch who answered his call$and commits atrocities.
+e_sc_tuto.dat:553:0	442e07e6	I will not claim it is for the sake of royal authority.$As a son, I simply cannot forgive them.
+e_sc_tuto.dat:556:0	94248575	The rebel lords are enemies of the crown$whom neither heaven nor earth will abide.
+e_sc_tuto.dat:557:0	700b7c2a	Never in all of history has a traitor prospered for long...
+e_sc_tuto.dat:558:0	2c8f9440	Even should we of the royal army scatter like dew$in a wild storm, we will have no regrets$if we die on the path of loyalty.
+e_sc_tuto.dat:561:0	9eff9be6	I too must become a man worthy of such resolve.
+e_sc_tuto.dat:564:0	638f3c86	Truth be told, everything so far was just$the basic controls of Vahren Tuuga.$Bored ye stiff, didn't it?
+e_sc_tuto.dat:565:0	0b0992c8	Now we'll drill ye hard, live-fire style!$The goal: thrash every enemy lord till they do as they're told!
+e_sc_tuto.dat:566:0	ff8f3af5	But mind ye, if ye lose control of Licht Hugel,$it's Game Over, tutorial or no.
+e_sc_tuto.dat:569:0	2fc8cedf	?? "Gaem Ovah"?$I'm not sure what that means, but...
+e_sc_tuto.dat:570:0	212bb8e8	For a tutorial meant for new players,$isn't a three-on-one situation a bit much?
+e_sc_tuto.dat:573:0	394d9ec4	Ye've got saving and loading. You'll be fine.
+e_sc_tuto.dat:574:0	6ea4a0a7	Now, let me explain this game's own special features.
+e_sc_tuto.dat:577:0	53bb6a73	Doctrines
+e_sc_tuto.dat:578:0	5609ff0d	Click the [Doctrine] button in the Doctrine and Card window$to choose Doctrines that strengthen your nation.
+e_sc_tuto.dat:579:0	ed3206c1	Hover the cursor over a Doctrine to see its description.
+e_sc_tuto.dat:580:0	68f6ebb9	You can choose 2 Doctrines from the start,$and more as your territory grows.
+e_sc_tuto.dat:581:0	e6a3113a	One more is added at 10, 20 and 30 provinces,$for a final total of 5.
+e_sc_tuto.dat:584:0	d2d6a199	Doctrines work over the long haul, but ye can't pick many,$and once chosen, there's no changin' 'em.
+e_sc_tuto.dat:585:0	b2f84c12	Best decide on a course - strengthen$the economy, or strengthen the military.
+e_sc_tuto.dat:586:0	09a63601	They tie into the victory conditions too, so on high$difficulty ye'll need to think strategically.
+e_sc_tuto.dat:589:0	b0680d14	Cards
+e_sc_tuto.dat:590:0	f215517a	Click the [Card] button in the Doctrine and Card window$to choose useful Cards.
+e_sc_tuto.dat:591:0	e14cd239	You can use as many Cards as you like,$but each one costs Card EXP.
+e_sc_tuto.dat:592:0	62a43ebe	You gain 1 Card EXP at the start of each turn,$and can gain more from random events, Doctrines and more.
+e_sc_tuto.dat:595:0	aa3a8766	Cards have temporary effects, like adding certain corps,$adding funds, or cutting the enemy's income.
+e_sc_tuto.dat:596:0	13e64efd	Make full use of Doctrines and Cards$to strengthen your nation and crush your enemies.
+e_sc_tuto.dat:597:0	e23055a9	As a special treat this time, I've opened all five$Doctrine slots and thrown in 10 Card EXP, too.
+e_sc_tuto.dat:600:0	cbcbbb57	How generous, right off the bat.$So, which Doctrines and Cards should I choose this time?
+e_sc_tuto.dat:603:0	7b5f11d3	Hm? Whatever ye like.$Hover the cursor and it'll show ye the details.
+e_sc_tuto.dat:609:0	27174bd9	A man needs guts! Try anything once, I say.
+e_sc_tuto.dat:610:0	28a18a8d	If I had to pick, I'd recommend National Bank for income.$After that, maybe Centralization or Offensivism.
+e_sc_tuto.dat:613:0	b9b58c31	Hmmm...
+e_sc_tuto.dat:616:0	f12fedf6	Lastly, a few hints for takin' down the rebel lords.
+e_sc_tuto.dat:617:0	fc102b6d	First, mind the matchups between unit types.
+e_sc_tuto.dat:618:0	b0d2a2f5	Against a type ye're weak to, ye'll struggle$even with a level advantage.
+e_sc_tuto.dat:619:0	d57e4e9b	For a unit type's description, click the unit$and hover the cursor over its class name.
+e_sc_tuto.dat:620:0	8c6e9b35	For the detailed matchups, check the class descriptions$or the matchup chart in the game folder.
+e_sc_tuto.dat:622:0	415631a0	Next, pick on weak enemies and absorb 'em.
+e_sc_tuto.dat:623:0	dd51c7a6	Strictly speaking, Cardinal Nobel ain't a rebel.$He just hasn't grasped our true intentions.$He should be easier to absorb than the others.
+e_sc_tuto.dat:624:0	3f9a7caf	For now, save your game and try as many times as ye like.
+e_sc_tuto.dat:627:0	aeabb466	Training under live fire, then...$Very well, I'll show you what I can do.
+e_sc_tuto.dat:628:0	e66b65e8	Doctrines and Cards are now available!
+e_sc_tuto.dat:633:0	7505031e	Licht Hugel has been lost. You are defeated.
+e_sc_tuto.dat:636:0	ec9f19a7	Defeat
+e_sc_tuto.dat:654:0	52c3a44c	The enemy lords have been defeated. Victory!
+e_sc_tuto.dat:658:0	55752980	Father, are you watching from the other side?
+e_sc_tuto.dat:659:0	3ee9bd46	Unworthy son that I am, I will restore$the authority of the kingdom...
+e_sc_tuto.dat:662:0	4aec8978	Sorry to interrupt the moment,$but there's one more thing to explain.
+e_sc_tuto.dat:664:0	ae17287d	In this tutorial, ye won by wiping out$every enemy faction, but...
+e_sc_tuto.dat:666:0	3825e0ee	In the main game there are several ways to win.$Ye needn't destroy everyone - pick what suits the situation.
+e_sc_tuto.dat:669:0	cf245115	Yes, that certainly makes sense.
+e_sc_tuto.dat:672:0	748e7869	Right?$This game has four main ways to win.
+e_sc_tuto.dat:673:0	69de812a	Strategic Victory: hold 50 provinces.
+e_sc_tuto.dat:674:0	1a93f271	Economic Victory: raise your income$to 240,000 or more per turn.
+e_sc_tuto.dat:675:0	ca5317e7	Diplomatic Victory: once ye hold 30 provinces, bring in$factions with high Amity and fight it out$as one of two great blocs, Sekigahara-style.
+e_sc_tuto.dat:676:0	be0fbc83	And Scientific Victory: spend 300,000 funds to develop$a weapon of mass destruction, and hold your base$for the 7 turns until it's finished.
+e_sc_tuto.dat:677:0	ac159114	Basically, the aim of this game is to pick one of$these four victory conditions and reach it$by the shortest route.
+e_sc_tuto.dat:678:0	a21c9ba4	And on high difficulty,$the NPCs go after these conditions too.
+e_sc_tuto.dat:679:0	f3f0199f	Dawdle, and an NPC'll win before ye.$That's another way it differs a bit from other scenarios.
+e_sc_tuto.dat:680:0	0fd50cec	For details, see the play guide on the official site.
+e_sc_tuto.dat:683:0	4994d6fa	I see. The best Doctrines and strategy$seem to change depending on the victory you aim for.
+e_sc_tuto.dat:686:0	2631ddf4	Just so.$For now, try playing the main game on Normal to get used to it.
+e_sc_tuto.dat:687:0	b8937f9a	Oh, and I forgot to mention - this is all a dream.
+e_sc_tuto.dat:691:0	4d7ec51c	A-a dream...?!
+e_sc_tuto.dat:694:0	5f93826a	The main game is packed with factions$and events that don't appear here.
+e_sc_tuto.dat:695:0	66e983e9	Having cleared all this, ye should fight splendidly.
+e_sc_tuto.dat:696:0	2a1983a5	Well then, I'll be waitin' for ye in the main game!
+e_sc_tuto.dat:699:0	d9edf8ba	W-wait!
+e_sc_tuto.dat:723:0	8fd48ee6	*chirp chirp*......
+e_sc_tuto.dat:804:0	305948cb	Victory!$Plundering here would cover the pay for our officers and troops!
+e_sc_tuto.dat:813:0	b2c9ae6d	When ye take a province, ye can plunder it.
+e_sc_tuto.dat:814:0	67f8fdb9	Plundering gets ye money,$but your "Trust" drops by that much.
+e_sc_tuto.dat:815:0	6522e002	Low Trust has downsides: units may flee mid-battle$on their own, and Talents cost more to employ.
+e_sc_tuto.dat:816:0	0455aa10	Trust recovers by 5 each turn, and can also go up or down$from Doctrines, Cards, random events and such.
+e_sc_tuto.dat:839:0	7d9a8646	When a battle occurs, on attack or defense,$the game switches to the battle screen.
+e_sc_tuto.dat:840:0	ee4ee23c	Your goal is to command your units and wipe out the enemy.$(Reduce the enemy strength in the upper left to 0.)
+e_sc_tuto.dat:841:0	c3de3d12	The corps list is in the bottom left of the screen.$Left-click a leader's icon to select that corps,$or the blue icon at the far left to select all corps.
+e_sc_tuto.dat:842:0	24ff8ecd	After selecting corps, right-click where you want them to go$and drag in the direction you want them to face.
+e_sc_tuto.dat:843:0	08fe5b3f	Basically, "selecting corps" and "giving move orders"$are all you need to command a battle.
+e_sc_tuto.dat:844:0	977659c1	Formations, skill selection, fixing corps in place and more$can be set in the lower left of the screen.
+e_sc_tuto.dat:845:0	0b38b864	Hover over each icon for details.$Try them out bit by bit as you go.
+e_sc_tuto.dat:851:0	1b122f69	Wait, wait, wait!
+e_sc_tuto.dat:852:0	033aa1fd	I can't just nod along to instructions like "respond flexibly$to the situation while maintaining a high degree of adaptability"!
+e_sc_tuto.dat:855:0	e2bf67b5	The world ain't your mommy, sonny.
+e_sc_tuto.dat:858:0	8abe3f78	In the thousand-year history of the divinely ordained$royal house, you must be the first and last to speak$to a royal of Bourbon like that.
+e_sc_tuto.dat:861:0	b6594736	How lamentable...
+e_sc_tuto.dat:862:0	2c12ec85	Learnin' by gettin' chewed out for punchin' the castle keep,$or by starvin' to death from an unknown cursed ring...$the common sense of my day don't fly with the young'uns.
+e_sc_tuto.dat:868:0	052b5015	*Ahem*
+e_sc_tuto.dat:869:0	dca536e0	See the "Book icon" button above the skill list?
+e_sc_tuto.dat:870:0	0b6ef497	Press it and units will use summoning skills.$Press the "Green light icon" to its left$and they'll use healing skills.
+e_sc_tuto.dat:871:0	9fb1fc5a	Those two are all ye need for skill orders for now.$Beyond that, just press the "Spcl" button and you're set.
+e_sc_tuto.dat:873:0	8155b70d	The trick is to have the whole army use up its summons,$then advance the main force bit by bit$while healing to avoid losses.
+e_sc_tuto.dat:874:0	c180a890	Licht Hugel's defenses are fixed [Pai Catapult]s$and [Candy Pikeman] in the plaza.
+e_sc_tuto.dat:875:0	ec6199c6	Cavalry resist artillery well, and against pikemen,$light infantry sniping and artillery work best.
+e_sc_tuto.dat:876:0	1875ba5f	Best to have cavalry alone go round smashing the cannons,$and send the rest of your infantry and artillery to the plaza.
+e_sc_tuto.dat:877:0	d6edae3b	Mind ye, Ceble's lot - [Pegasus Cannon] - count as artillery.
+e_sc_tuto.dat:878:0	227aa2b5	Oh, and "Line", "Close" and "Square"$are the formation buttons, but for now,$"Square" does it all.
+e_sc_tuto.dat:879:0	27917df9	Pair it with the "Fix" button and you'll manage somehow.$If ye get flustered, press Space to pause and think.
+e_sc_tuto.dat:882:0	8f4072b7	Hmm. Lierre's corps and mine$should be enough to crush the cannons.
+e_sc_tuto.dat:883:0	b2771bb3	All forces, commence operations!$Retake the second capital!
+e_sc_tuto.dat:908:0	206bc269	Crown Prince
+e_sc_tuto.dat:909:0	0dec0cc3	A scenario for learning the basic controls of this game.$Please select Easy mode to play.
+e_sc_tuto.dat:362:0	6a5d6530	Are ye one of those folks who only moves when told?$Ugh, what a bother. I'm not doin' all that.$

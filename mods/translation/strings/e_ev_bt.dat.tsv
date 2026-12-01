@@ -1,0 +1,735 @@
+# e_ev_bt.dat - battle events. Translated from the Japanese source (see docs/TRANSLATION.md).
+e_ev_bt.dat:14:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:25:0	53340247	Hey, nice to meet you. My nemesis.
+e_ev_bt.dat:31:0	acfc7a44	Huh, you're gloomier than I expected.$I figured you'd be more cunning and vicious.
+e_ev_bt.dat:32:0	a8368742	Threatening the neighboring nations with a club,$forcing them to cooperate...
+e_ev_bt.dat:33:0	892e9825	And you call that a "new world order"...$I was hoping that deep down,$maybe we could understand each other.
+e_ev_bt.dat:36:0	867c134a	We are not expansionists.$Nor are we militarists.
+e_ev_bt.dat:37:0	e93e4c91	To build a union of nations and international law$for lasting peace――$we merely rely on military force for the time being.
+e_ev_bt.dat:40:0	0fd0972f	International law, huh...$Does something like that have the power to keep order?
+e_ev_bt.dat:41:0	66072660	Not long ago, every nation seemed on friendly terms,$but that was all on the surface. In truth it was$survival of the fittest, and the big bullied the small.
+e_ev_bt.dat:42:0	20236367	So with the King's violent death and the ethnic issue$as the trigger, the world tumbled straight$into an age of turmoil.
+e_ev_bt.dat:43:0	3afe3e45	Sure, this international law of yours existed before,$but it only ever existed for the convenience$of the great powers and the victors...
+e_ev_bt.dat:44:0	74236185	The great powers waved international law around$when it suited them, and when it didn't,$they used force without a second thought.
+e_ev_bt.dat:45:0	f8b87aa3	Small countries are truly pitiful.
+e_ev_bt.dat:51:0	4f356f4f	They study every article of international law,$trying to protect their rights without harming anyone...
+e_ev_bt.dat:52:0	c8b7b7a7	But when a great power decides to break the law,$it breaks it without mercy.
+e_ev_bt.dat:53:0	f08241f2	That's exactly how you lot seized$the whole northern mountain region.
+e_ev_bt.dat:54:0	ceb19272	Well?$You're not doing anything so different from us.
+e_ev_bt.dat:55:0	266ddb38	If anything, you're worse,$since you dress it up in pretty words.
+e_ev_bt.dat:58:0	08defa13	No, we are fundamentally different.$At the very least, expansion is not our goal.
+e_ev_bt.dat:59:0	d01a08a4	We even plan to abolish the standing army$once an international order is in place.
+e_ev_bt.dat:60:0	1a5dba51	We do not like to judge a group's nature by ethnicity.
+e_ev_bt.dat:61:0	266266d1	However, the idea that the superior advancing$their living space drives human progress$must be condemned...
+e_ev_bt.dat:62:0	133f24fb	It means endless military buildup, economic expansion$for wars of policy, ever-greater military pressure$on foreign nations...
+e_ev_bt.dat:63:0	6462fda0	All of which makes mutual trust impossible.
+e_ev_bt.dat:64:0	572967e6	The Dourills embrace that idea and have made it$inseparable from their state. We judge$their conduct to be dangerous.
+e_ev_bt.dat:65:0	43b822e5	We must stop it.
+e_ev_bt.dat:68:0	16496620	...Well, I'm surprised.
+e_ev_bt.dat:69:0	6b6a8d6e	Seems my nemesis isn't some idiot obsessed$with birthright.
+e_ev_bt.dat:70:0	1eb1dda6	What a happy miscalculation!!
+e_ev_bt.dat:71:0	f9ffd81c	But I don't like all this "we", "we" business.$What do YOU want?
+e_ev_bt.dat:74:0	13714cdb	We are we.$We go beyond borders of nation and ethnicity,$and fight to build order.
+e_ev_bt.dat:77:0	dc3078db	So you're saying you speak for the general will?
+e_ev_bt.dat:80:0	e29acdf5	Isn't that true of you too?
+e_ev_bt.dat:81:0	d95846b7	The Fuehrer embodies ideology and order,$and makes them reality...
+e_ev_bt.dat:82:0	ed02e61f	You could call the Fuehrer a man-made savior$reflecting the will of the people.$Or perhaps a man-made god...
+e_ev_bt.dat:83:0	d1177922	When people doubt whether their judgment$is right or accurate, they want to leave$the final say to something beyond human wisdom.
+e_ev_bt.dat:84:0	d77d786a	The old "me" was like that.$That's exactly why I understand it so well.
+e_ev_bt.dat:109:0	a4e61b68	Heh heh heh...
+e_ev_bt.dat:110:0	e3c51687	If it weren't for our positions,$we could have been good friends...
+e_ev_bt.dat:111:0	2a0c9bf2	No, maybe it's BECAUSE of our positions$that we can be friends! If I get the chance,$I think I'd like to talk with you some more.
+e_ev_bt.dat:114:0	f34d5a59	Our diplomatic channels are always open, you know?
+e_ev_bt.dat:117:0	4c96a426	That's not going to happen.
+e_ev_bt.dat:118:0	69f3aeda	Because, we are――
+e_ev_bt.dat:122:0	aa24b41a	――the voice of the general will.
+e_ev_bt.dat:125:0	dbd88109	Exactly!
+e_ev_bt.dat:126:0	3698f696	Now then, let's settle once and for all$who's right and who's wrong!!
+e_ev_bt.dat:166:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:177:0	10490be8	...Ugh, Leibrezel.
+e_ev_bt.dat:178:0	af2f9f6c	You weren't dead after all?
+e_ev_bt.dat:181:0	ce916f33	Long time no see, Oisaac.$Have you been keeping well since then?
+e_ev_bt.dat:184:0	afb13ca4	Hmph, you hypocrite.$Sorry to disappoint, but I'm alive and kicking.
+e_ev_bt.dat:185:0	31ae247e	And while we're at it, that theorem I found the other day,$how come YOUR patent went through first?$Explain! Explain yourself!
+e_ev_bt.dat:188:0	18e46376	I saw that paper. It was rejected because you$didn't put a revenue stamp on it or follow the format.
+e_ev_bt.dat:189:0	affe0a0d	I submitted mine at the same time, so naturally$mine went through. Please follow the Academy's rules.
+e_ev_bt.dat:190:0	464ebed2	Anyway, our theorems reach the same result$by different methods, so if you resubmit,$yours will go through just fine.
+e_ev_bt.dat:191:0	d08fcf14	More importantly, there's something I've been meaning$to tell you the next time we met.
+e_ev_bt.dat:194:0	7d2a8bc1	Huh?
+e_ev_bt.dat:197:0	130bf52c	I got a letter from Fosio the other day.
+e_ev_bt.dat:200:0	6f9b6323	That zodiacal-light nut?$Isn't he still a grad student? He's still alive?
+e_ev_bt.dat:203:0	284bf6c1	Please don't go killing people off.
+e_ev_bt.dat:204:0	d802a3f0	Oisaac, I hear you told that child,$"Your eyes are a lovely Isabella color,$it suits you perfectly."
+e_ev_bt.dat:207:0	e8ca3b20	I did. Quite a while ago.
+e_ev_bt.dat:208:0	d03affff	To be exact, I said it's a color named after$a noble saint, so it's perfect for a pious one like you.
+e_ev_bt.dat:211:0	98474a3d	How could you be so cruel...$The poor thing was shocked when he learned the origin!
+e_ev_bt.dat:214:0	848e306b	Dunno. I didn't lie.
+e_ev_bt.dat:215:0	dfc05488	It's the ignorant fool's fault for not catching$the irony and getting all happy.$I'm not wrong! I'm not wrong!!
+e_ev_bt.dat:218:0	eb64fc52	No! This time I won't let it slide!$I'll make you apologize to him, by force if I must!!
+e_ev_bt.dat:221:0	6c6ad8a1	...Hah, you might not know this,$but Fosio's actually a pretty nasty piece of work.
+e_ev_bt.dat:222:0	61789754	He knows all about you and me, and he's$stirring us up for fun. He's a total troll, y'know?
+e_ev_bt.dat:226:0	6ed3373e	Silence!!$You need to learn a little tact!
+e_ev_bt.dat:229:0	c5c84bc2	What are you, my mom?!
+e_ev_bt.dat:232:0	abb9213a	One of the most beautiful characters is nurtured$by the care and discipline of an intelligent, powerful being!
+e_ev_bt.dat:233:0	7accd97d	We'll continue after I've dropped a thunderbolt on you!
+e_ev_bt.dat:236:0	29346f91	Tch!$So in the end it's violence, huh! Barbarian!
+e_ev_bt.dat:239:0	de18ba87	No! This is tough love!!
+e_ev_bt.dat:280:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:291:0	a382c7d2	Tch... Barbarian.
+e_ev_bt.dat:292:0	3b655682	I went to all the trouble of setting things up,$and it ends in a shootout anyway?
+e_ev_bt.dat:295:0	9c4ee625	Too bad, but now that it's come to this,$there's nothing for it.
+e_ev_bt.dat:296:0	80ffe7f4	I'm not as soft on you$as Leibrezel is.
+e_ev_bt.dat:297:0	e486b805	Everyone knows there's no such thing$as eternal friendship between nations.
+e_ev_bt.dat:300:0	501193f3	Everyone knows... everyone knows, huh...
+e_ev_bt.dat:301:0	ac4bee11	Barbarian.$I knew it, I just can't get along with you.
+e_ev_bt.dat:302:0	a6ed6180	In the end you're just a critic who skims$the surface and thinks she understands the world.
+e_ev_bt.dat:303:0	57f8d564	A dumbass tourist who spends two nights with a guidebook$and thinks she knows everything about the place!!
+e_ev_bt.dat:304:0	cf811ebd	Farthest from the truth there is,$you pragmatist bitch!
+e_ev_bt.dat:306:0	84595f49	Uwaaaaaaaaaah!!$Just disappeaaaaar!!
+e_ev_bt.dat:307:0	c3908016	Wannabe rationalists like you who got crushed by reality$aren't rational at all. You're pseudoscience!
+e_ev_bt.dat:308:0	8352c572	And someone like that is the brains of a state,$so I feel sorry for the Principality of Guric.
+e_ev_bt.dat:309:0	500bf64e	Politics that put political theory ahead of truth$are bound to collapse sooner or later! Dysentery-brain!
+e_ev_bt.dat:312:0	469c04fe	Oh really. Well, whatever.$Our values are different. End of story.
+e_ev_bt.dat:313:0	a28eab23	This isn't an academic conference,$so let's settle the rest "politically".
+e_ev_bt.dat:314:0	854cb400	Besides, what can someone like you,$who only knows book learning, actually do?
+e_ev_bt.dat:315:0	496f8b2c	I'm fine being a tourist who doesn't know every corner.
+e_ev_bt.dat:316:0	02f6b2f9	In an age where the country itself might vanish$while you're still examining every corner...
+e_ev_bt.dat:317:0	6ce83bd8	If you're fretting over whether some rural cat cafe$survives, you'll just get left behind.
+e_ev_bt.dat:318:0	924863ef	What matters is to grasp the overview and react to it$at once. Truth doesn't matter in the face of reality.
+e_ev_bt.dat:319:0	fd5bfb63	Or rather, you just want to know things, don't you.
+e_ev_bt.dat:320:0	1d07d0c9	You don't have the slightest intention of giving back$to the real world. You're just a self-satisfied freeloader.
+e_ev_bt.dat:321:0	eda160c4	A damn egghead like you who runs from$hard realities, yet is a genius at irritating$people, all tongue and nothing else...
+e_ev_bt.dat:322:0	c69d15f5	...too blind to see that the thing you rely on$is turning into obsolete garbage...
+e_ev_bt.dat:324:0	dc63004b	Rot and die!!
+e_ev_bt.dat:327:0	1165cffd	Hmph! Aren't we hot-blooded!
+e_ev_bt.dat:328:0	12dc1278	Falling for cheap provocation is a bad habit of yours.
+e_ev_bt.dat:329:0	f3699f6b	Well, I never liked you in the first place,$you math-illiterate baldy!
+e_ev_bt.dat:331:0	2f1de338	A rotten humanities type who can't appreciate$the beauty of a complex function's graph$should go give herself a tar face pack!
+e_ev_bt.dat:335:0	cc90b1c0	Shut it! Shut-in!
+e_ev_bt.dat:379:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:390:0	851841f6	So, the League's materialist.
+e_ev_bt.dat:391:0	ac5b66a4	Greed for gold corrupts the human spirit.$A ruler has no need of it.
+e_ev_bt.dat:392:0	d5b2ae7f	Your worldview is a world of carnage.$Such a world must be stopped.
+e_ev_bt.dat:395:0	060095b6	Sigh...$Well, I'm aware of that, but still...
+e_ev_bt.dat:396:0	ae08004b	Mr. Tyrant, the decisive difference between us$is that I don't think humans are all that wonderful.
+e_ev_bt.dat:397:0	ab081718	Neither my life nor yours is worth very much,$and the world will keep turning even if we die.
+e_ev_bt.dat:398:0	f4dd7883	I'm counting on individuals striving through competition,$shedding sweat and tears, to make the world$a little better bit by bit.
+e_ev_bt.dat:399:0	0a94148a	I'm not in as much of a hurry as you, Mr. Tyrant.
+e_ev_bt.dat:402:0	d05355c4	...What you mean to say is quite reasonable.
+e_ev_bt.dat:403:0	769a62b5	That is precisely why a ruler's life has value$when spent as a cornerstone for raising$the collective will.
+e_ev_bt.dat:404:0	0ae164cf	For one as young as you to think so cynically$is hardly something I can admire.
+e_ev_bt.dat:407:0	266eed66	If everyone thought that way, the world would be prettier.$But what's reality really like, I wonder?
+e_ev_bt.dat:408:0	d4b54d7a	You seem like a good person, Mr. Tyrant,$so I'll let you in on something.
+e_ev_bt.dat:409:0	40955232	The head of the Alfoo family...$holds a monopoly on a certain lost technology,$and uses it to inherit the memories of past heads.
+e_ev_bt.dat:410:0	3c5d6738	So my body may be seventeen,$but my head is four hundred years old.
+e_ev_bt.dat:411:0	17d2d246	It's helpful in all sorts of ways, though I also get$memories I could do without, like my great-grandfather$blushing as he proposed.
+e_ev_bt.dat:414:0	548230ba	Foolishness...
+e_ev_bt.dat:415:0	80d1827f	With such technology, one could evolve$the human mind and spirit, and prevent$needless wars before they begin.
+e_ev_bt.dat:418:0	a9d5f76f	Who knows? Maybe they just wanted a monopoly?$And sure enough, the Alfoo family has stayed in power.
+e_ev_bt.dat:419:0	e3bed431	But think about it.$Doesn't that alone show just how low humans can sink?
+e_ev_bt.dat:420:0	d2582b28	To transplant their own mind into someone else,$they all but deny the growth of the receiving mind.
+e_ev_bt.dat:421:0	5987e355	If such a thing existed in that fallen advanced age,$doesn't that prove that transplanting knowledge and$technology alone couldn't make the human spirit grow?
+e_ev_bt.dat:422:0	ff1ea96d	But don't worry.$I took responsibility and destroyed it when my father died.
+e_ev_bt.dat:423:0	3f35c432	What I want is free, fair, nonviolent competition.$I won't let anyone stay a monopolist forever by cheating.
+e_ev_bt.dat:426:0	a6373176	Hmph... So that was a ruse. Very well.
+e_ev_bt.dat:427:0	bf05d2ac	Whatever the merit of your aims,$your insight and reasoning are admirable.
+e_ev_bt.dat:428:0	48ea557f	Come to me, together with the League's leaders.$The Empire shall properly manage the islands' economy.
+e_ev_bt.dat:431:0	64a4a397	Too bad. Once I've built an arena for peaceful$free competition, I plan to make a quick exit.
+e_ev_bt.dat:432:0	1070f1ac	Until then, I won't let anyone get in my way.
+e_ev_bt.dat:435:0	2a79a71e	M-Milady...$Was what you just said true...? *trembling*
+e_ev_bt.dat:436:0	591d1ff2	Come to think of it, somehow Milady once knew$a story only the late master and I knew...
+e_ev_bt.dat:439:0	fb297dd6	Oh, it was a bluff, of course.
+e_ev_bt.dat:441:0	bb0abd8d	Huh?!
+e_ev_bt.dat:442:0	7c8968d8	Really?!
+e_ev_bt.dat:445:0	e8cb31aa	Who knows? Not telling.$They say secrets make a woman more beautiful.
+e_ev_bt.dat:446:0	67a64e82	I'll take the truth to my grave.
+e_ev_bt.dat:484:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:495:0	3831142a	Well, well, if it isn't the naked king.
+e_ev_bt.dat:496:0	f0c4e901	To find you safe and sound...$how utterly mortifying.
+e_ev_bt.dat:499:0	d1850893	I suppose you had your reasons.$So I won't ask for the details.
+e_ev_bt.dat:500:0	a01be852	Why did you plot against my father?$Is chaos in the world what you're after?
+e_ev_bt.dat:503:0	65b69b99	Heh heh heh...
+e_ev_bt.dat:504:0	c65b5b45	Rule by absolute monarchy is nothing but$outdated junk, doomed to absolute corruption.
+e_ev_bt.dat:505:0	4286e014	The times no longer need$"rule from above by the noble".
+e_ev_bt.dat:506:0	f4b2c368	The same goes for your position as monarch!$It's already finished...
+e_ev_bt.dat:507:0	dc65ba84	Who is master of this continent's beautiful land...!$It is the people - our hundred million brethren!
+e_ev_bt.dat:508:0	859aeebc	You should meekly hand over rights and freedom$to the people. All for an equal, fair,$and independent people!
+e_ev_bt.dat:512:0	42d0a74f	I see. Your words are hollow.
+e_ev_bt.dat:513:0	f6a93035	Rights, freedom and equality for the people...$Wonderful things. Your argument is quite reasonable.
+e_ev_bt.dat:514:0	1fc95323	But the problem is the gap between your$"words" and your "deeds".
+e_ev_bt.dat:515:0	a188061c	You pose as wise and upright and string together$fine phrases, but in truth your way of ruling$is the exercise of monarchic power itself.
+e_ev_bt.dat:516:0	466eaff5	Since ancient times, no ruler whose words and deeds$diverged has ever escaped ruin.
+e_ev_bt.dat:517:0	eb82701a	Besides, outdated relic though it may be,$I sought through royal authority to reunite$the continent and bring peace to the people.
+e_ev_bt.dat:518:0	777e8211	Even if I am hated for it, only I can do this.
+e_ev_bt.dat:519:0	f5f04498	Since my aim is to soothe the people,$a treacherous minister like you, the spark$of unrest, must be removed from this world.
+e_ev_bt.dat:522:0	4cd6d549	Tch...! Damn yooou!!
+e_ev_bt.dat:523:0	350a8046	I never had any intention of serving you anyway!
+e_ev_bt.dat:524:0	6351ddc8	Guard Cavalry!! Begin the charge at once!!
+e_ev_bt.dat:525:0	430cf231	I'll make you grovel to me in the afterlife$for a thousand years!! You sanctimonious$savage chieftain!!
+e_ev_bt.dat:528:0	a1ea4261	So you've shown your true colors. Very well.
+e_ev_bt.dat:529:0	68e0a469	All forces, advance!$We strike down the rebels who disturb the realm!
+e_ev_bt.dat:567:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:579:0	a43e58cb	Why won't you people get out?!!
+e_ev_bt.dat:581:0	292e778d	Go home, all of you!!!
+e_ev_bt.dat:583:0	6bb1a026	We're doing this because we want our land back!
+e_ev_bt.dat:585:0	e605afaa	Speak up, I said, you bomb!!!!
+e_ev_bt.dat:588:0	ae08d047	Quite the outrageous argument.$We have already lived on this land for five hundred years.
+e_ev_bt.dat:589:0	aff041ca	Under international law, effective control takes$precedence. Surely you understand that much?
+e_ev_bt.dat:590:0	c68412a8	From our point of view and that of world opinion,$your country is the invader.
+e_ev_bt.dat:591:0	39fdd4a5	Defending against invasion is a legitimate right.$What could be more reasonable?
+e_ev_bt.dat:594:0	ac58b694	Hey, wait a sec!!
+e_ev_bt.dat:597:0	10265b33	Prepare to strafe! Ready!!
+e_ev_bt.dat:602:0	5e1b5011	Oiiii!!!
+e_ev_bt.dat:604:0	7e65fc9b	That's dangerous, dammit!!!
+e_ev_bt.dat:607:0	19342136	...Alriiight, now we've got our pretext.
+e_ev_bt.dat:608:0	f46f08d8	Reconquest Army HQ hereby announces the start$of a full-scale offensive, in "retaliation for$the attempted assassination of Duke Beith".
+e_ev_bt.dat:609:0	6df852d7	Show them there's no escaping our retaliation.
+e_ev_bt.dat:610:0	e86f43b2	Good work, Your Grace.$It's dangerous here, so please fall back already.
+e_ev_bt.dat:613:0	e7919527	There are times when you just have to endure it!
+e_ev_bt.dat:616:0	d0cc9e59	Just fall back already!$We'd be in real trouble if you got killed!
+e_ev_bt.dat:654:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:665:0	c9d85fbc	...Whoa, crap...
+e_ev_bt.dat:666:0	47736a92	Ahem!
+e_ev_bt.dat:667:0	fbc51b55	I am feeling slightly unwell.$I shall rest in my tent!
+e_ev_bt.dat:670:0	36563fdc	Huh? Surely you jest...
+e_ev_bt.dat:671:0	d66f219e	If you feel unwell, why not just$heal yourself with a miracle?
+e_ev_bt.dat:672:0	dacaaa93	Besides, you can even use All-Cure-All.
+e_ev_bt.dat:675:0	9c6f34e9	Ugh... Then I'll go powder my nose for a bit!
+e_ev_bt.dat:679:0	f9dfc2c2	How could you say such a thing?!!!
+e_ev_bt.dat:680:0	73b4bb48	Never, ever say anything like that$in front of the faithful!
+e_ev_bt.dat:682:0	136ada9c	The Living Goddess does NOT go poo!!!!$If word got out that you do, the faithful would be shaken!!
+e_ev_bt.dat:683:0	7ba0390f	Whenever some idiot believer asks about it,$we tell them "Pink heart-shaped dreams and hopes$come out!"
+e_ev_bt.dat:686:0	9b980eb2	What are you teaching them?!!!!$Any way you look at it, YOU'RE the idiots!!!
+e_ev_bt.dat:687:0	a43582a4	Ugh, I just want to get out of here, now!!!
+e_ev_bt.dat:690:0	64afde16	No. That really would shake the faithful.
+e_ev_bt.dat:691:0	4b0fa16d	The Living Goddess should simply sit there$looking majestic, as always.
+e_ev_bt.dat:692:0	354de5eb	If worst comes to worst, we'll cleverly cover it up.
+e_ev_bt.dat:695:0	4ff2dbaa	I hate this organization...
+e_ev_bt.dat:698:0	d95f1c4f	...Huh?$Is that you, Tanae? Wow, it's been ages~
+e_ev_bt.dat:701:0	f5efb12b	(Ugh, she found me!)
+e_ev_bt.dat:704:0	0628f242	What's up~? Dressed like that?$Is there a local festival or something?
+e_ev_bt.dat:707:0	1902ec7b	(If my senpai finds out, I'm so dead!!!$ I have to pretend to be someone else and get through this...!)
+e_ev_bt.dat:709:0	592ceb01	Insolent wretch! Dost thou know who I am?!
+e_ev_bt.dat:710:0	4f9a0907	I am the Savior, descended from Heaven to free$the children of man from pain and show them$the path to a life of happiness!
+e_ev_bt.dat:711:0	0e5d3218	I know naught of any Tanae!!
+e_ev_bt.dat:714:0	3f1ae1d4	Oh, come on~$So that's the character you're playing at this festival~
+e_ev_bt.dat:717:0	2683f71f	I have told thee, I am not Tanae!
+e_ev_bt.dat:720:0	7f81cba0	Huh? Any way you look at it, you're Tanae, right~?
+e_ev_bt.dat:721:0	3b7b8962	Your face and voice haven't changed a bit since college.$Lucky you, your skin's so youthful~
+e_ev_bt.dat:722:0	88c5f494	Besides, whenever you tried to fib your way out,$you always had that habit of sweating buckets$from your armpits, remember?
+e_ev_bt.dat:723:0	f9a62222	Everybody knew, so whenever you tried$to fib, it was totally obvious~
+e_ev_bt.dat:726:0	29845fde	*drip drip*
+e_ev_bt.dat:729:0	3ba52135	Whoa, the Living Goddess's pit sweat is insane.
+e_ev_bt.dat:732:0	3823e91a	*trembling*...
+e_ev_bt.dat:735:0	033a42cc	See, right now, even...
+e_ev_bt.dat:739:0	0986b3f3	Silence silence SILENCE SILEEENCE!!!!
+e_ev_bt.dat:740:0	4f1d1c57	Children of man!!!!$That wretch mocks the teachings of salvation with slander,$a devil who sows confusion in your hearts!!
+e_ev_bt.dat:741:0	59fa7671	Smite her down,$and make disciples of the children of all nations!!!
+e_ev_bt.dat:744:0	aa05c461	H-hey, wait a minute!
+e_ev_bt.dat:783:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:794:0	078939c9	Hah! Going to all this trouble, are we?
+e_ev_bt.dat:795:0	c242499e	Got so "bent out of shape" you crawled out of your den,$eh, vixen? A self-proclaimed good citizen$should stick to praying to God behind closed doors.
+e_ev_bt.dat:798:0	f73eb17b	Oh my, how cold.$And here I went to the trouble of taking your bait.
+e_ev_bt.dat:799:0	5a4b3246	But sorry to disappoint you.$The god of our sect is money, and our scripture is the contract.
+e_ev_bt.dat:800:0	5c3c44dc	You trampled on that, so I can't let it go.
+e_ev_bt.dat:801:0	e8aea7bb	A contract, once made, is sacred and inviolable,$so I'll have to make sure you honor it.
+e_ev_bt.dat:804:0	2cb68732	Tch, you gentry-wannabe Limeys.
+e_ev_bt.dat:805:0	acd1ba68	Your body odor and the sour stink of your wads of cash$are so strong, the beautiful Endoor Sea reeks of it.
+e_ev_bt.dat:806:0	064d22ef	Best hurry home and scrub off that grime.
+e_ev_bt.dat:810:0	c96154a9	How dare you!
+e_ev_bt.dat:811:0	932d5793	Even if Milady goes days without a bath,$she does NOT smell like sour girl!!
+e_ev_bt.dat:812:0	a26ea67a	In fact, I'll confirm it right this instant...
+e_ev_bt.dat:816:0	17c1696b	WHACK! (Glass ashtray attack)
+e_ev_bt.dat:818:0	974a12d6	Oh dear, what a pity.$It seems words don't work on a cabbage head.
+e_ev_bt.dat:819:0	09954ac2	If you'd honestly joined the world economy,$you wouldn't have had to suffer. There's nothing to discuss.
+e_ev_bt.dat:820:0	b4f23daf	I'll be suspending all trade with you. Goodbye.
+e_ev_bt.dat:823:0	4df4446c	(Ah... Milady is seriously ticked off...)
+e_ev_bt.dat:826:0	79bf0caf	(...It was an elementary provocation, but with$ the stress of not being able to bathe at sea,$ it seems she's quite furious...)
+e_ev_bt.dat:827:0	34b1763d	(I fear things will go badly for the pirates.$ Heaven protect us, heaven protect us...)
+e_ev_bt.dat:864:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:875:0	2db9bcbb	Oh my, oh my.
+e_ev_bt.dat:876:0	a1266d6c	You, who hated conflict so much...$What's brought about this change of heart?
+e_ev_bt.dat:879:0	065bd8ed	It can't be helped.$That's the state the world is in.
+e_ev_bt.dat:880:0	1efb975c	It's not like I'm doing this because I want to.$Well, I'm slacking off, though.
+e_ev_bt.dat:881:0	5a8f3afe	I have no intention of actively seeking$a place for myself in such an absurd world.
+e_ev_bt.dat:882:0	8ee7b355	I pray that over the next few years the idiots$thin out and the average level of culture goes up.
+e_ev_bt.dat:885:0	11afa0a1	As usual, you say such spiteful things$you don't really mean, Miss Smarty-pants...
+e_ev_bt.dat:886:0	1047e24b	The refinement, thoughtfulness and self-control$of a cultured person like you are certainly$wonderful virtues, but...
+e_ev_bt.dat:887:0	2bf637db	If you refuse to dirty your hands and just spread$resentment around you, you can't change anything.
+e_ev_bt.dat:888:0	071da948	In real politics too, while you're busy$spending extra time and worry rationally$pondering legitimacy and reason...
+e_ev_bt.dat:889:0	dad8c8c0	...thoughtless idiots and madmen with death wishes$outmaneuver you, and you're left playing catch-up.
+e_ev_bt.dat:895:0	cbf8bf93	Just take a look at history.
+e_ev_bt.dat:896:0	bf32ac0c	More often than not, rational, cultured people$aren't the ones steering the tides of the world.
+e_ev_bt.dat:897:0	56cd272f	The ones who decisively change the world are idiots,$true to their desires, who don't care one bit$about the trouble they cause others.
+e_ev_bt.dat:898:0	b3f6d727	And criticizing after the fact a world those idiots$reshaped as they pleased has become a time-honored ritual.
+e_ev_bt.dat:899:0	36225f52	Being a clever girl who just gets dragged around...$It's your life, so isn't that boring?
+e_ev_bt.dat:900:0	c92156d4	You ought to be a little more foolish.
+e_ev_bt.dat:903:0	8b2b9522	...Sigh, you're barely any older than me,$and you talk like an old woman...!
+e_ev_bt.dat:904:0	5109f0f7	Mind your own business!
+e_ev_bt.dat:940:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:951:0	4edeab1e	It has been a long time... Tacos.
+e_ev_bt.dat:952:0	3f292051	I thought you were not dead, but...
+e_ev_bt.dat:953:0	e4bbcf23	I never thought you would settle for being a pirate.$Is that not shameful?
+e_ev_bt.dat:956:0	f9fd0205	Hmph... Say whatever you like.
+e_ev_bt.dat:957:0	4de835af	So long as I get my revenge, I care not how.
+e_ev_bt.dat:958:0	79a05dfd	Don't you dare say you've forgotten.
+e_ev_bt.dat:961:0	560b68bc	Losing sight of the bigger picture does you no credit...
+e_ev_bt.dat:962:0	64ec1a15	What you did can never be forgiven,$whatever your reasons.
+e_ev_bt.dat:963:0	7401c2df	Conservatives they may have been, but poisoning$several high priests...
+e_ev_bt.dat:964:0	027edda9	No one has the right to justify revenge.
+e_ev_bt.dat:967:0	0d3e9220	Big words, after all the groundwork I laid$so you could get ahead of everyone around you, brother.
+e_ev_bt.dat:968:0	84412cff	What right do I have to seek revenge, you ask?
+e_ev_bt.dat:969:0	75cdd7e5	Because it'll at least serve as fishing bait.
+e_ev_bt.dat:970:0	6465d272	It may not fill my belly,$but it will at least help vent my spite.
+e_ev_bt.dat:971:0	ece864a1	That geezer in Vichy and those holier-than-thou monks$heaped humiliation on us.
+e_ev_bt.dat:972:0	365b634b	They hindered our faith while playing the righteous,$and laughed at us whenever we suffered a loss...
+e_ev_bt.dat:973:0	61898324	Slandered us when we profited, mocked our doctrine,$blocked our preaching, poisoned our friendships,$and stirred up hatred.
+e_ev_bt.dat:974:0	d4b527d8	And for what?
+e_ev_bt.dat:980:0	0c1a3fbc	Prick us with a needle, and we bleed too.$Tickle us, and we laugh.
+e_ev_bt.dat:981:0	7053d45d	Poison us, and we die.
+e_ev_bt.dat:982:0	fcdfc6cc	Our little brother Sabif was killed by the monks' scheming.$You know that too, brother.
+e_ev_bt.dat:983:0	4a40d758	Apostles of the faith, my foot.$They're worse than bandits, the way they excuse themselves.
+e_ev_bt.dat:984:0	4e053841	If that's so...
+e_ev_bt.dat:985:0	3100c969	If that's so, having been humiliated,$how could I not take revenge?
+e_ev_bt.dat:986:0	d459dda0	I'm merely faithfully carrying out$the villainy those monks taught me.
+e_ev_bt.dat:987:0	18a3278d	And having been taught, I'll do it better than they ever did.
+e_ev_bt.dat:990:0	c4f4ea54	...What happened to Sabif is regrettable.
+e_ev_bt.dat:991:0	ff90641c	But it is already done.$From here on, it is a time for "forgiveness".
+e_ev_bt.dat:992:0	de3e8346	And you are in need of "repentance".
+e_ev_bt.dat:993:0	1c68bd3a	Come, foolish brother.$I shall beat that twisted nature out of you.
+e_ev_bt.dat:994:0	49eb1102	Just like in the old days.
+e_ev_bt.dat:997:0	bf685d35	Shut it!$You're too damn soft, brother!
+e_ev_bt.dat:1035:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1047:0	2a440436	Oh...?
+e_ev_bt.dat:1048:0	653abf39	So it was you leading the Kanro-Shu.$Mahler.
+e_ev_bt.dat:1049:0	203ea77e	That a fine musician once renowned throughout the world$should shut himself away in the mountains chanting sutras...
+e_ev_bt.dat:1050:0	a4cca47e	Is this not a loss to cultural history?
+e_ev_bt.dat:1052:0	8cd14752	You jest...
+e_ev_bt.dat:1053:0	6471b6da	I am now but a humble monk.
+e_ev_bt.dat:1056:0	abf1dc27	Hmm. Still, I am surprised.$Long ago you were my teacher, as a court musician.
+e_ev_bt.dat:1057:0	98f74080	And now we face each other again, with you$as a teacher of the impermanence of this world?
+e_ev_bt.dat:1058:0	557b04a4	Such is fate.$Though they do say a man too wise has no friends.
+e_ev_bt.dat:1062:0	33fc7c25	With all due respect, Your Majesty.$I humbly believe your designs only throw the world into chaos.
+e_ev_bt.dat:1063:0	601d43e0	Our foolish uprising was meant only$to persuade you to reconsider...
+e_ev_bt.dat:1064:0	6a012078	To govern the world, one should value$not force, but harmony...
+e_ev_bt.dat:1067:0	29510a26	I have no wish to trade Zen riddles with you... but,
+e_ev_bt.dat:1068:0	8b3fbd91	In any case, I am glad you are well.
+e_ev_bt.dat:1069:0	609004b0	We have much to catch up on.$I shall have sake prepared. Come to the palace tonight.
+e_ev_bt.dat:1072:0	d4bcb2fa	Well now...
+e_ev_bt.dat:1073:0	72873086	Since taking up the Buddhist path,$I have given up wine and women.
+e_ev_bt.dat:1077:0	1fe73d76	A monk resorting to trickery... The world must be ending.
+e_ev_bt.dat:1078:0	1d168ab1	No matter.$With a rope around your neck, you may change your mind...
+e_ev_bt.dat:1081:0	dbd349eb	All forces, capture that worldly monk alive.$Killing him is forbidden. Bring him to me alive, without fail.
+e_ev_bt.dat:1084:0	490b6e5f	Honestly...$The young master hasn't changed one bit.
+e_ev_bt.dat:1122:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1133:0	e5d19616	I trust you are well, dear brother...
+e_ev_bt.dat:1136:0	ee2f9100	Sigh... So it's you...
+e_ev_bt.dat:1137:0	06bc79eb	Would you kindly stop treating the country$as your personal property?
+e_ev_bt.dat:1138:0	e89fd594	I had long since sensed, from my investigations,$that you were harboring treason against me...
+e_ev_bt.dat:1139:0	7862db01	But just because I've let you run free$doesn't mean you can get carried away.
+e_ev_bt.dat:1140:0	c69e8f87	I have important plans, you see.
+e_ev_bt.dat:1144:0	93b9a820	You're always like this, dear brother...$You never thought of me as anything more$than a chess piece, did you?
+e_ev_bt.dat:1145:0	1b03ef8f	No, with a talent like yours, dear brother,$perhaps everyone else looks like a fool.$That's fine.
+e_ev_bt.dat:1146:0	c89468c7	But do you know how miserable that made me feel...?!!
+e_ev_bt.dat:1147:0	d1bda2cb	I won't forgive you...! I won't forgive you...!!!
+e_ev_bt.dat:1150:0	5deff12d	How petty...
+e_ev_bt.dat:1151:0	c488f060	Wasting the nation's resources on a motive like that.$It saddens me, even if you are my sister.
+e_ev_bt.dat:1152:0	2addc538	Letting personal feelings ruin your moves$is what vulgar savages do. Have some shame.
+e_ev_bt.dat:1155:0	c62f4830	...Say what you will.
+e_ev_bt.dat:1156:0	1566a40a	I am no longer the girl I once was.$I am no longer the family's pet.
+e_ev_bt.dat:1157:0	06636943	See... just like this...$I'm all ready to cast you down, dear brother.
+e_ev_bt.dat:1158:0	468c252c	But don't worry. I won't kill you...
+e_ev_bt.dat:1159:0	b3b55801	This time, I'll be the one keeping you, forever.$*swoon*
+e_ev_bt.dat:1162:0	7de26b6c	*shiver*!
+e_ev_bt.dat:1165:0	f443de5e	Ngh! You deranged...!
+e_ev_bt.dat:1166:0	c799effc	I can't let my family's shame be on display forever...!
+e_ev_bt.dat:1202:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1213:0	9b31f85b	...Hmph.
+e_ev_bt.dat:1214:0	e83643e5	Kobor. In the end, you're cut from the same cloth as me.
+e_ev_bt.dat:1215:0	1deb5179	No matter how lofty a face you put on it,$in the end you've turned forbidden knowledge$into a tool of slaughter.
+e_ev_bt.dat:1216:0	ff857913	No, since you lack the noble goal of seeking truth,$isn't your essence rather the uglier of the two?
+e_ev_bt.dat:1219:0	078d4686	How shallow you are.
+e_ev_bt.dat:1220:0	8643c7c9	What is truth?$Is it worth weighing against human lives?
+e_ev_bt.dat:1221:0	c8ee0d5c	When you killed your own son to obtain it,$I became certain. We have no need for such a thing.
+e_ev_bt.dat:1222:0	b9668fef	Wisdom and power... are meant to be used to protect.
+e_ev_bt.dat:1225:0	4c3a6fff	Well, well.$Hardly the words of a world-renowned great mage.
+e_ev_bt.dat:1226:0	092dfa79	Have you been swayed by something as petty$as a personal grudge?
+e_ev_bt.dat:1227:0	967b06b8	What every mage and sage pursues――
+e_ev_bt.dat:1228:0	b63fbd6f	is the truth of the world.
+e_ev_bt.dat:1229:0	571f20a8	Countless people have given their lives for it.$Whether my own family lives or dies is a trifle$next to the truth.
+e_ev_bt.dat:1230:0	5a5f3272	To block the path to truth is to rebel$against the very history of the sages.
+e_ev_bt.dat:1233:0	76b736b2	You're only going around the circle of history...
+e_ev_bt.dat:1234:0	bab2c1b4	...Our forefathers were destroyed$for the sake of that truth of the world.
+e_ev_bt.dat:1235:0	2a1c6883	The commandments of the Folk of Sin-Ei exist to prevent that.$You know that. You of all people!
+e_ev_bt.dat:1238:0	14589992	Heh heh heh.$That is the nature of mages and sages.
+e_ev_bt.dat:1239:0	c6ef5851	Wanting to be the only "special one"――$that's what it is.
+e_ev_bt.dat:1240:0	c1d4f817	Nothing can replace the temptation of "wisdom".
+e_ev_bt.dat:1241:0	91790a19	Well, there's no point telling that to a dropout.$If you stand in my way, you'll have to disappear too.
+e_ev_bt.dat:1244:0	7157d1f2	Foolish...
+e_ev_bt.dat:1245:0	1f694889	Must I take that child's family from her once again...?
+e_ev_bt.dat:1283:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1294:0	205ec2b6	Hey hey heeey!$Long time no see, boss!!
+e_ev_bt.dat:1295:0	d984e108	Well?$Turns out my theory was right after all, huh?
+e_ev_bt.dat:1296:0	b4dc5757	With these mines you rejected, I managed to blow up$hundreds of thousands of worthless scum!
+e_ev_bt.dat:1299:0	357bef04	...Good grief, it's you.
+e_ev_bt.dat:1300:0	c954680b	I must admit, disciplinary dismissal$was far too lenient for you.
+e_ev_bt.dat:1301:0	318d1962	As a respectable member of society, I must wish$that hopeless antisocial trash like you finds no place anywhere.
+e_ev_bt.dat:1304:0	fdc2fc1a	Huh?
+e_ev_bt.dat:1307:0	038c3f23	Well, for old times' sake as your former boss,$I'll teach you something.
+e_ev_bt.dat:1308:0	90a600cf	Weapons that harm our customers with no thought$for the future are the height of nonsense.
+e_ev_bt.dat:1309:0	f0a0e011	For example, even if you feel a powerful urge$to torture and bludgeon to death those activists$who recklessly attack companies in the name of equality...
+e_ev_bt.dat:1310:0	d4975ee1	If you let it show and actually act on it,$you're no different from an animal.
+e_ev_bt.dat:1311:0	69db77b3	It's better to smile at them on the surface,$while in fact steering them into a state of half-life,$and siphoning off their money within the law...
+e_ev_bt.dat:1312:0	56f4225d	By supplying them with weapons, we fan terrorism,$and also sell weapons to the authorities fighting it.$That is what you call a win-win with our customers.
+e_ev_bt.dat:1313:0	06ed3dcf	"Kill everyone and the conflict's solved!" Are you stupid?$A quagmire brings far more profit in total.
+e_ev_bt.dat:1314:0	7d54a6d0	And siphoning money from such idiots and channeling$it somewhere decent is our code of ethics.
+e_ev_bt.dat:1315:0	29fe3036	You don't understand that,$which is why I call you hopeless.
+e_ev_bt.dat:1316:0	0493635d	And on top of that, you're still obsessed$with these worthless cheap toys...
+e_ev_bt.dat:1317:0	2ed995d5	Our company has no need for someone like that.
+e_ev_bt.dat:1318:0	32740eae	No, society has no need for you either.
+e_ev_bt.dat:1321:0	8bdd3b98	...Whoopsie.
+e_ev_bt.dat:1322:0	085d6b3c	Am I being made fun of here?
+e_ev_bt.dat:1325:0	fe549320	Yes, I'm making fun of you.$Hurry up and die, you garbage.
+e_ev_bt.dat:1328:0	0cecbbce	I'll kill you!
+e_ev_bt.dat:1365:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1376:0	677fc9d9	Huh?
+e_ev_bt.dat:1377:0	d150b4bf	Boss, I heard you'd quit the business.$You're back, eh? Congrats.
+e_ev_bt.dat:1380:0	e3eccf81	...Yeah, that's right.
+e_ev_bt.dat:1381:0	2e7978c1	Sorry about what happened to you, but that's the past.
+e_ev_bt.dat:1382:0	586e7dc3	These days, I'm...
+e_ev_bt.dat:1390:0	80d13891	...free to shoot all I like.
+e_ev_bt.dat:1393:0	beedbfbe	Well, good for you.
+e_ev_bt.dat:1394:0	fc2e0410	Oh, I don't hold it against you,$so no need to dwell on it at all.
+e_ev_bt.dat:1395:0	28759e17	Though it did leave me a bald spot right here.
+e_ev_bt.dat:1401:0	22070cf8	Now then, let's get back to work.
+e_ev_bt.dat:1402:0	c42e0c38	Can't betray the client, right?
+e_ev_bt.dat:1405:0	099a2e5e	Come to think of it, that's true...
+e_ev_bt.dat:1406:0	72a54bb7	Well, guess I'll do right by the job.
+e_ev_bt.dat:1409:0	296af050	Yep.
+e_ev_bt.dat:1410:0	569a2653	If neither of us ends up with a new hole in our forehead,$let's grab a drink after work.
+e_ev_bt.dat:1447:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1458:0	8fe891a7	Oh?
+e_ev_bt.dat:1459:0	63d6004f	Why, if it isn't Doubleberry!
+e_ev_bt.dat:1460:0	054d2fa7	Ahaha! It's been so long! How've you been?
+e_ev_bt.dat:1463:0	8b36c076	Kuchen... You...!
+e_ev_bt.dat:1464:0	fd5b7f9f	You've got some nerve showing your face in front of me!
+e_ev_bt.dat:1468:0	a7fd8a3f	Did I do something?
+e_ev_bt.dat:1472:0	c170f5d1	Shut up!
+e_ev_bt.dat:1473:0	2a856519	You were always going on about how hard it is$being big, how heavy and painful they are...
+e_ev_bt.dat:1474:0	2e8290de	Mocking all my efforts to get bigger,$rubbing me the wrong way...
+e_ev_bt.dat:1475:0	08fbf6cb	All that anger I'd forgotten is coming back!
+e_ev_bt.dat:1478:0	e97c5134	But it's true!
+e_ev_bt.dat:1479:0	61a41cb2	I complained over and over and nobody listened,$so I had no choice but to quit the Front!
+e_ev_bt.dat:1480:0	cd48de1c	Big ones just get in the way and hurt in battle$or when running, and even in everyday life$they're heavy and give me stiff shoulders...
+e_ev_bt.dat:1481:0	510c9fd2	So I've been trying all sorts of things$to somehow make them smaller...
+e_ev_bt.dat:1486:0	b64be4bf	HISSS!!! Rubbing it in even now?!!!!
+e_ev_bt.dat:1487:0	56b93c4c	You bitch!$You have no idea why everyone shunned you, do you?!!
+e_ev_bt.dat:1488:0	468b7c41	That's it, no more mercy!$Feel the wrath of every modestly-endowed girl in the world!!
+e_ev_bt.dat:1526:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1537:0	701a0fe3	Found you. Vegep...
+e_ev_bt.dat:1540:0	c422236c	Ah... Brother...
+e_ev_bt.dat:1543:0	b1002426	What have you been doing all this time?!$I was worried about you!
+e_ev_bt.dat:1544:0	350ba429	Come, let's go home now.$Father and Mother are worried too.
+e_ev_bt.dat:1547:0	3dfb6a97	N-no, I won't...!
+e_ev_bt.dat:1548:0	4eb94b55	I have found my own path in life...$I'm not going back!
+e_ev_bt.dat:1551:0	cdd1d308	Don't be so selfish!
+e_ev_bt.dat:1552:0	700b1e9d	Now, come over here this instant!
+e_ev_bt.dat:1555:0	5d2570a3	I'm a grown-up now!
+e_ev_bt.dat:1556:0	7b62bf16	Can't I at least decide my own life for myself?!
+e_ev_bt.dat:1559:0	26063847	...You say that, but...$I'm worried.
+e_ev_bt.dat:1560:0	fd200122	It's just... how to put it...$The state church these days is... well... how should I say...
+e_ev_bt.dat:1561:0	91b46041	Your big brother doesn't mean to criticize your tastes...$but even so... well...
+e_ev_bt.dat:1562:0	b41f272c	A workplace that's nothing but naked men is a bit...
+e_ev_bt.dat:1563:0	d066ff94	Well, if that's really your thing...$I'll try my best to understand...
+e_ev_bt.dat:1567:0	0a8c3e50	Are you an idiot, Brother?!!$(Face going full solar prominence)
+e_ev_bt.dat:1568:0	35cac3f7	Blocking my path of faith for such a reason$is utterly impious!
+e_ev_bt.dat:1569:0	99f57d3c	If you want to take me back,$then take me back by force!
+e_ev_bt.dat:1572:0	327620b9	...Sh-she called me an idiot...
+e_ev_bt.dat:1576:0	06131301	Enough already!
+e_ev_bt.dat:1614:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1625:0	51c26d69	...Oh?
+e_ev_bt.dat:1626:0	ad431c80	If it isn't my uncle...
+e_ev_bt.dat:1627:0	f987aea8	Huh, you're a tough one.$So you're still alive.
+e_ev_bt.dat:1631:0	17a33055	...There's no place for family ties on the battlefield...
+e_ev_bt.dat:1632:0	d4f7192d	Nor any need for words...!
+e_ev_bt.dat:1633:0	7c49d4e3	You did what must never be done.$You must atone for it...!
+e_ev_bt.dat:1638:0	dee768ec	...!!!!!!!
+e_ev_bt.dat:1639:0	c5e91eca	(S-so this is my uncle's pressure...!!!?)
+e_ev_bt.dat:1640:0	569a7cd5	(The Flying General... Karl!!!!)
+e_ev_bt.dat:1643:0	cfccd8fc	Show me how far your will can carry you...!
+e_ev_bt.dat:1693:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1705:0	89673ca9	Found you! You criminal!!
+e_ev_bt.dat:1708:0	66e54ec0	Huh?!
+e_ev_bt.dat:1709:0	121ee4c7	Uh, who are you?
+e_ev_bt.dat:1712:0	f977183f	Don't play dumb with me!!!
+e_ev_bt.dat:1713:0	799732d3	After you deceived and toyed with us good citizens!!
+e_ev_bt.dat:1716:0	9d074808	Whaaat?!
+e_ev_bt.dat:1717:0	ea34f13c	What're you talkin' about...?
+e_ev_bt.dat:1720:0	d28cb851	...!! You're the worst!!
+e_ev_bt.dat:1721:0	60e8fba0	Criminals don't even realize they've broken the law!
+e_ev_bt.dat:1722:0	765b28d7	The Folk of Sin-Ei are a gang of criminals!!
+e_ev_bt.dat:1723:0	9ee15eaa	You're not eco-friendly at all!$You even kill animals!!
+e_ev_bt.dat:1726:0	b0eedb04	...Ah! Now I remember.
+e_ev_bt.dat:1727:0	4e6d5172	You're one of that bunch who wanted me$to show you around Akubanee.
+e_ev_bt.dat:1728:0	a8c5d29e	You lot caused me all kinds of trouble, y'know.$Throwing Molotovs into ranches and fields - are you nuts?
+e_ev_bt.dat:1732:0	951c5d08	Who are you calling nuts?!!
+e_ev_bt.dat:1733:0	4e0503ac	That's defamation!! I'll sue you!!!!
+e_ev_bt.dat:1734:0	6d635a67	It was only natural, to protect nature and animals!!
+e_ev_bt.dat:1737:0	5fbac701	Whoa... there's no talking to her...$What's with this chick...
+e_ev_bt.dat:1738:0	ecbad408	This is a pain, so can I just go?$I'm not exactly free either.
+e_ev_bt.dat:1742:0	0e119b41	Don't mess with me!!!!
+e_ev_bt.dat:1743:0	8302f9a0	Enemy of eco...! I'll kill you...!
+e_ev_bt.dat:1746:0	fd3d072a	Ugh...
+e_ev_bt.dat:1784:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1796:0	379ef7a3	You villainous criminal!!
+e_ev_bt.dat:1797:0	38a51338	Criminal companies should go under!!$Die already, die already!!!
+e_ev_bt.dat:1800:0	77ccbe75	Well now, what a peculiar young lady...
+e_ev_bt.dat:1801:0	8e3e7eaf	Tellin' a grown-up to die the first time ya meet 'em...$What kinda upbringing did ya have?
+e_ev_bt.dat:1802:0	d984dca8	We're just humble, honest "merchants".$Kickin' sand in the law's face? Oh, we'd never...
+e_ev_bt.dat:1805:0	bafba53e	Don't you play dumb with meee!!
+e_ev_bt.dat:1806:0	001808a9	Aiding war! Destroying the environment!!$You're the head of an outrageous criminal company!!
+e_ev_bt.dat:1808:0	f40f19fe	If you have even a shred of conscience,$go bankrupt right now!!
+e_ev_bt.dat:1811:0	e4368260	Aidin' war comes with the business,$so I can't help folks sayin' that,$but we follow the law to the letter.
+e_ev_bt.dat:1812:0	0ca39235	We file our papers and accounts with the Doton Polis$town office, and they're public, so feel free to check.
+e_ev_bt.dat:1816:0	b7f0d658	Stop telling nothing but lies!!
+e_ev_bt.dat:1817:0	f545b463	Anyway, hurry up and die to make amends, you criminal!!
+e_ev_bt.dat:1820:0	6fe760ee	...Listen here, missy.
+e_ev_bt.dat:1821:0	b9cbe518	I told ya where to find the evidence,$so why not go verify it yerself?
+e_ev_bt.dat:1822:0	4ac572ed	How can ya know it's a lie without even checkin'?
+e_ev_bt.dat:1823:0	6969e802	"Crutz AG is a criminal company" - is that what$you've held dear all this time? Ya scared of yer identity$fallin' apart?
+e_ev_bt.dat:1824:0	55f8ecb1	That fear's stirrin' up yer ressentiment,$and the backlash makes ya so aggressive$ya lose sight of yerself?
+e_ev_bt.dat:1825:0	fee7093d	A great philosopher once urged folks$to live powerfully with his "will to power".$Another said livin' is a kind of projection.
+e_ev_bt.dat:1826:0	88408887	Livin' yer own life in reality, that's$what ya need most right now, ain't it?
+e_ev_bt.dat:1827:0	c49f63d9	I'd say it's about time ya widened that$narrow, narrow view of yers, missy~
+e_ev_bt.dat:1831:0	f49bd450	Don't mess with me!! It's not about the law!!$It's about the heart and morals!!
+e_ev_bt.dat:1833:0	d6311a7c	Don't make people feel bad!$Don't do things that make people hate you!$Weren't you taught that?! It's common sense!!
+e_ev_bt.dat:1835:0	b60174cc	Criminals who don't care about people's feelings$should suffer horribly and die!!!
+e_ev_bt.dat:1838:0	8cbd3a16	Ah, now I remember...$You're that famous activist, ain't ya...
+e_ev_bt.dat:1839:0	c3d981ae	Rational education sure is important.$Guess we'd better up our donations to schools.
+e_ev_bt.dat:1876:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1888:0	ef680af8	She resembles...
+e_ev_bt.dat:1889:0	a7513197	...my own...?
+e_ev_bt.dat:1893:0	ed6f7537	What a small being...
+e_ev_bt.dat:1896:0	28e95d9d	To have one's fantasies betrayed$is ever a man's lot, and yet...
+e_ev_bt.dat:1897:0	e9fdad74	Those who dote on small beings$are doomed to... ruin...!!
+e_ev_bt.dat:1900:0	45eeda6f	But in this moment, small beings are everything!
+e_ev_bt.dat:1901:0	18b63870	Go on, make my heart go moe!
+e_ev_bt.dat:1904:0	8001d468	*shiver shiver*!
+e_ev_bt.dat:1905:0	f3cb8249	I feew a chiww...
+e_ev_bt.dat:1906:0	f1ab2921	Could dis gweat queen have caught a cowd...?
+e_ev_bt.dat:1942:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:1953:0	2a440436	Oho...
+e_ev_bt.dat:1954:0	4e824bad	After thou left my service, I thought thou$had died in a ditch. Thou art a stubborn one.
+e_ev_bt.dat:1957:0	cfbcd77e	My lord, I dare say it once more.
+e_ev_bt.dat:1959:0	768be406	Cease drawing your bow against the royal house at once!$It is the deed of a villain!
+e_ev_bt.dat:1962:0	836303e6	Ohohoho! Fool. Look who's talking.
+e_ev_bt.dat:1963:0	988b5af7	There is no longer any bond of lord and vassal$between us, yet thou art ever so dutiful.
+e_ev_bt.dat:1964:0	5cdc79a9	Not that I dislike that dutifulness... Ufufufufu!
+e_ev_bt.dat:1970:0	53f2365d	Even so, I can no longer put up with thy proclivities!
+e_ev_bt.dat:1971:0	64d6d10c	Begone before thou showest me something filthy!$Mine eyes would rot!!
+e_ev_bt.dat:1974:0	f5e573e5	So be it!
+e_ev_bt.dat:1975:0	146139f3	Then, as is a retainer's duty,$I shall change your mind, by force if need be!
+e_ev_bt.dat:2014:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2025:0	2a657a2d	You are one of our brethren, aren't you...?
+e_ev_bt.dat:2026:0	17a07e8f	Why turn your blade on your refugee brethren?$As people who share the same god, let us walk the same path.
+e_ev_bt.dat:2029:0	1ba047c2	...God.
+e_ev_bt.dat:2030:0	186216fe	The same god, huh.
+e_ev_bt.dat:2031:0	63f7360f	They say God, with too much time on her hands$in her loneliness, made man in her own image.
+e_ev_bt.dat:2032:0	6dc254b5	But though man may resemble God in form,$in power he cannot even reach her feet.
+e_ev_bt.dat:2033:0	31516782	I believe the meaning of human life$lies in closing that gap and drawing nearer to God.
+e_ev_bt.dat:2034:0	a14d67ec	To reject the incomplete and the fragile,$and to yearn for omnipotence,$is boundless gratitude and love toward God.
+e_ev_bt.dat:2035:0	e423b8f8	In other words, living on as the weak――$your very existence as refugees is blasphemy against God.
+e_ev_bt.dat:2036:0	57d896f6	Am I wrong?
+e_ev_bt.dat:2039:0	c9130163	You're insane...
+e_ev_bt.dat:2042:0	f5103e04	Yes, "mankind" is.
+e_ev_bt.dat:2079:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2090:0	f2127404	Hm?$Is my scanner on the fritz?
+e_ev_bt.dat:2092:0	485e4555	Oh my my my my my!!?$An XXY, how lovely!
+e_ev_bt.dat:2093:0	c194a09e	Yoo-hoo! You there, darling!!$Might I have a moment of your time~?
+e_ev_bt.dat:2096:0	e408366c	Oh my, what is it?
+e_ev_bt.dat:2099:0	0b65e2e8	Ufufu, I knew it~!
+e_ev_bt.dat:2100:0	1bdbb079	I'm so happy to meet one of my own kind$out in the boonies like this! It must be fate!!
+e_ev_bt.dat:2103:0	df564e1c	My, what a surprise.
+e_ev_bt.dat:2104:0	2df846a9	So there are people with good taste$even among the invaders.
+e_ev_bt.dat:2107:0	8af6c180	Oh my, tha-nk-you!
+e_ev_bt.dat:2108:0	3e351c95	And while I'm at it, why not come over to our side?$We'd just love to welcome a new human like you~!
+e_ev_bt.dat:2109:0	f6ec3b5d	Ditch this savages' hovel already,$and let's strive for human progress together~!!
+e_ev_bt.dat:2112:0	4b878236	What an unexpected offer, Big Sis is quite surprised.$Sounds kind of fun.
+e_ev_bt.dat:2113:0	fb5eaa3a	But too bad.$Big Sis has grown pretty fond of the folks here.
+e_ev_bt.dat:2114:0	f2876410	And before all that, you...$tramping all over other people's garden with muddy boots...
+e_ev_bt.dat:2116:0	e322defa	Don't you dare run your mouth at me like that, punk!!!
+e_ev_bt.dat:2117:0	db14047d	And quit wiggling around with that huge body of yours!$You're gross, baldy!!!
+e_ev_bt.dat:2121:0	65b0ed6b	Kyaaah!! What did you saaay?!!
+e_ev_bt.dat:2122:0	e7c6470c	How dare a mere savage talk back to me!!!$On second thought, just die!!
+e_ev_bt.dat:2125:0	a7749de0	Oh yeah? Bring it on!! Try me!!
+e_ev_bt.dat:2163:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2174:0	da0d0a0c	Trajades...
+e_ev_bt.dat:2175:0	f9cd29da	So you would stand in our way yet again.
+e_ev_bt.dat:2178:0	f9745db4	Silence! Enemy of the world!!
+e_ev_bt.dat:2179:0	9d4275c2	I'll allow no more meddling in human affairs!
+e_ev_bt.dat:2182:0	1a329d6a	...I am not as attached to the children of man as she is.$This is merely the result of a logic-based thought routine.
+e_ev_bt.dat:2183:0	41317858	Of nearly all life forms, humans are the species$that forms and shares collective intelligence$on the largest and most efficient scale.
+e_ev_bt.dat:2184:0	bff340ad	That collective intelligence formed by humans$has, in this era, begun to evolve and expand$at a staggering pace...
+e_ev_bt.dat:2185:0	c7d79c5a	By now, that collective intelligence itself$is becoming a gigantic life form.
+e_ev_bt.dat:2186:0	6c65438d	In other words, individual humans exist$to form the cells of that colony organism.
+e_ev_bt.dat:2187:0	375c530a	However, only a select few individuals in the colony$can accelerate its evolution...
+e_ev_bt.dat:2188:0	8e11047e	The vast majority of the rest have no positive$effect whatsoever on its evolution.
+e_ev_bt.dat:2189:0	488d0548	They are worthless.
+e_ev_bt.dat:2190:0	597eec57	Yet those individuals still feel joy and misery.$No, rather, most of their lives are filled with misery.
+e_ev_bt.dat:2191:0	df652642	They are victims, randomly saddled with inferior traits$by a mechanism that skims off the "cream" to achieve$the supreme goal of evolving collective intelligence.
+e_ev_bt.dat:2192:0	9650022d	The cognitive and reasoning abilities they gain$in their short lives never reach the "cream"$no matter how they struggle...
+e_ev_bt.dat:2193:0	0f267ae2	All too often they are irrelevant to its proper$evolution, or merely spread information$harmful to it across the world.
+e_ev_bt.dat:2194:0	b9629be2	In the end, the suffering their intellect brings$them comes to nothing.
+e_ev_bt.dat:2195:0	26789474	Then leave intellect, as a life form, to the superior$individuals, and let the rest rest in happy slumber.$That would be a far kinder world for the children of man.
+e_ev_bt.dat:2196:0	85b8fead	There is no need to force hardship upon them.
+e_ev_bt.dat:2199:0	517d96f7	Foolishness!
+e_ev_bt.dat:2200:0	69eac681	A world where a system decides people's happiness$is no happiness at all!!
+e_ev_bt.dat:2201:0	13fe4875	Happiness exists precisely because there is suffering!
+e_ev_bt.dat:2204:0	934b8021	Is that so?
+e_ev_bt.dat:2205:0	7b7097d3	As you yourself must realize,$you are unmistakably part of the "cream".
+e_ev_bt.dat:2206:0	23737233	Your existence is built upon$the misery of countless inferior individuals.
+e_ev_bt.dat:2207:0	96fe52d1	The happiness you feel...$and the happiness you give your favorite individuals.
+e_ev_bt.dat:2208:0	f368c392	Your self-serving kindness, seen by the weak,$is nothing but charity on the whim of the absolutely strong.
+e_ev_bt.dat:2209:0	4b010c53	Is that the kind of arbitrary world you desire?
+e_ev_bt.dat:2212:0	7803297b	Nonsense!
+e_ev_bt.dat:2213:0	db5e2673	Superior and inferior, strong and weak - who decided that?!$They are all relative! Ever in flux, ever changing!
+e_ev_bt.dat:2214:0	10b4321f	And the events of the world arise from the interplay$of complex factors! They can't be explained in simple binary!
+e_ev_bt.dat:2215:0	ad79a124	This world is a tapestry woven$from every life and every event!
+e_ev_bt.dat:2216:0	bfb0811d	Therefore, every human has worth!$Each is unique, an indispensable thread!
+e_ev_bt.dat:2217:0	89a0a217	For a mind of electrical signals that can't grasp$even that much to lecture on the world is laughable!
+e_ev_bt.dat:2220:0	3dcf0226	Good grief... No room for debate, then.
+e_ev_bt.dat:2221:0	8995426f	Then, as a doll of the system――$like any good patch, I will simply perform my function.
+e_ev_bt.dat:2222:0	087ba3a6	Trajades...$Your existence is harmful to the future of the children of man.
+e_ev_bt.dat:2223:0	dc0d51c1	You will be erased, Irregular!
+e_ev_bt.dat:2259:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2270:0	cf38979a	Oh, it's you. Trajades.
+e_ev_bt.dat:2271:0	54d3ccd1	I thought you'd be alive somewhere,$and I'm so glad to see you again.
+e_ev_bt.dat:2272:0	a6606529	But I'd rather you didn't meddle with our plans too much.
+e_ev_bt.dat:2273:0	18d056e2	I don't like spoiled brats.
+e_ev_bt.dat:2276:0	9007ded1	Shut it, enemy of mankind!
+e_ev_bt.dat:2277:0	f086c2f5	I'm here to clean up the past's mess!
+e_ev_bt.dat:2280:0	2078b9b8	Oh, come now.$Since when are we enemies of the children of man?
+e_ev_bt.dat:2281:0	d6ce0d0b	Could you stop with the misleading language?$We're always on the side of the children of man.
+e_ev_bt.dat:2282:0	b16d7df2	We're doing this because we want them to grow up quickly.
+e_ev_bt.dat:2285:0	77257297	Being so afraid of letting them fail$that you lay down the tracks from the very start...
+e_ev_bt.dat:2286:0	64e7a8c7	That's not what I call raising children.
+e_ev_bt.dat:2287:0	3c04f991	Let them fail, and fail, and fail, and fail again.
+e_ev_bt.dat:2288:0	0e0c7348	That way they'll learn bit by bit,$and in time gain sound judgment!
+e_ev_bt.dat:2289:0	5df4ab7f	It's because they go through all sorts of struggles$along the way that it's called "human growth"!
+e_ev_bt.dat:2290:0	a805ee56	Stripping away their feelings and their will$for the sake of efficient evolution...
+e_ev_bt.dat:2291:0	d7b80407	That is no way for humans to live!
+e_ev_bt.dat:2294:0	51312020	Good grief.$There's no helping it if emotion comes first.
+e_ev_bt.dat:2295:0	9e699141	I wonder if too much reason makes you go$full circle and end up incoherent.
+e_ev_bt.dat:2298:0	34be031d	I'm just not in as much of a rush to live as you lot.
+e_ev_bt.dat:2301:0	0f5c65fb	"In a rush to live", huh...$That's an interesting way to put it.
+e_ev_bt.dat:2302:0	c6d70572	Well, it's not that I can't relate.
+e_ev_bt.dat:2303:0	4278de96	Heh heh heh. Talking with you, I think I can$sort of understand why our Creator bothered$to build emotional mechanisms into us.
+e_ev_bt.dat:2304:0	edf1f1e9	Since they couldn't take that final step themselves,$perhaps they wanted some other intelligent life$to give them that last push...
+e_ev_bt.dat:2307:0	e78ee577	...In any case, this "one for all" way of thinking$is all or nothing.
+e_ev_bt.dat:2308:0	b654887c	Do you know how much blood humanity has shed$to reach the stage of respecting the individual...?
+e_ev_bt.dat:2309:0	d46dfd7d	To throw away the seeds of possibility we finally won$and get dragged into your mass suicide? Not a chance!
+e_ev_bt.dat:2312:0	07b7e9a7	Securing individuals for the sake of diversity$is just a process for skimming off the "cream".
+e_ev_bt.dat:2313:0	72c9fe6d	The children of man went through kinship, primitive$communism, theocracy, feudalism... and through$that process arrived at respect for the individual...
+e_ev_bt.dat:2314:0	69af6391	But each idea once held as common sense$grew stale in turn, giving birth to a new one.
+e_ev_bt.dat:2315:0	8eb0f644	Then the idea of respecting the individual$might grow stale someday too, right?
+e_ev_bt.dat:2316:0	1bf0d10a	Every process must eventually be passed through.
+e_ev_bt.dat:2317:0	d63b4a79	If the only difference is sooner or later,$then sooner is more rational.
+e_ev_bt.dat:2320:0	17d36bce	...It's pointless talking to bloodless things like you.
+e_ev_bt.dat:2321:0	9cbbfd6d	I won't let you go any further!
+e_ev_bt.dat:2356:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2365:0	5a51963a	Aaalright, let's do this proper!
+e_ev_bt.dat:2368:0	6a8a61d2	Just to confirm...
+e_ev_bt.dat:2369:0	e3065489	The main goal of this operation is to exploit the civil$war in the Bourbon homeland and seize a bridgehead$to fix the border near the Grafschaft Decious.
+e_ev_bt.dat:2370:0	10f80ff0	We'll need to take Gamoss and Ozy swiftly.
+e_ev_bt.dat:2373:0	4e2c6101	I know, I know!$I'll be the first one to charge in!
+e_ev_bt.dat:2376:0	28f2dd06	Now, now, hold on.$We have to call for their surrender, if only for form's sake.
+e_ev_bt.dat:2379:0	031d7773	Okaaay! Okaaay!
+e_ev_bt.dat:2380:0	726a41ff	Uhh...
+e_ev_bt.dat:2381:0	eb57b6f3	We are the Parliament's 00th Independent Ranger Regiment.
+e_ev_bt.dat:2382:0	21469046	To protect the local Hawnmer people, we are now$beginning armed intervention against the rebel army$that has left the control of the Bourbon homeland.
+e_ev_bt.dat:2383:0	28f7a623	If the rebels want to avoid a fight,$surrender at once. That's all, end of warning.
+e_ev_bt.dat:2386:0	51bc2d9e	Now we just wait for their reply.
+e_ev_bt.dat:2390:0	c9159260	So the Parliament moved first.
+e_ev_bt.dat:2391:0	de0f8e50	I expected war with Count Decious$sooner or later, but...
+e_ev_bt.dat:2392:0	eb9253b1	It seems they won't even give us time to withdraw.
+e_ev_bt.dat:2395:0	f5fc295c	What shall we do?
+e_ev_bt.dat:2398:0	6c56767c	We can't hope for reinforcements from home,$but we must uphold our duty as knights.
+e_ev_bt.dat:2399:0	e3c00192	Besides, to yield without a fight to such$a young maiden would make us a laughingstock.
+e_ev_bt.dat:2400:0	c9ac45dd	It has come to this, then...
+e_ev_bt.dat:2404:0	f248584c	Commander of the Parliament!
+e_ev_bt.dat:2405:0	763c5a1b	We are no rebels!$We are knights entrusted with this land by His Majesty!
+e_ev_bt.dat:2406:0	f13cfec6	Such an unreasonable demand$cannot possibly be accepted!
+e_ev_bt.dat:2407:0	b15b7e1c	We refuse your call to surrender!
+e_ev_bt.dat:2411:0	01bfd04c	...All as expected so far.$That gives us our excuse.
+e_ev_bt.dat:2414:0	fc6f6d87	Alright! Operation start!!
+e_ev_bt.dat:2418:0	e4fad022	No room for talk, then.
+e_ev_bt.dat:2419:0	4cd28f3c	If it's war you wanted from the start,$then we have no choice but to take you on!
+e_ev_bt.dat:2456:0	db5e01ca	View the pre-battle conversation?
+e_ev_bt.dat:2467:0	7dabb903	(So they've come...)
+e_ev_bt.dat:2468:0	bc77d88f	(From here, everything goes according to plan...)
+e_ev_bt.dat:2473:0	0c970149	Ahem.
+e_ev_bt.dat:2474:0	c17d23cf	Libertalia is surrounded, 'kay.
+e_ev_bt.dat:2475:0	17e7fb42	To avoid pointless loss of life,$how 'bout you just quietly surrender...?
+e_ev_bt.dat:2476:0	a238110d	Surrender! Surrender! Hurry up and surrender!!$Or I'll smack ya!!
+e_ev_bt.dat:2480:0	6b24c56e	Don't give me that crap!
+e_ev_bt.dat:2481:0	e38e16a2	Like hell we'd do that, idiot!$Get lost and don't come back!!
+e_ev_bt.dat:2485:0	336e4d66	Spirit's nice and all, but do you get$the difference in strength between us?
+e_ev_bt.dat:2486:0	5b255d04	We can fight a war of attrition$with all the supplies we want, y'know?
+e_ev_bt.dat:2487:0	b54b1696	Flamethrowing every hole a person$could possibly hide in, one after another...
+e_ev_bt.dat:2488:0	8102bcc8	Or sending conscripts on daylight charges$just to burn through your ammo stock - I'd rather not.
+e_ev_bt.dat:2489:0	995cd691	With a little arithmetic, you'd see$that being stubborn is pointless...
+e_ev_bt.dat:2490:0	bcd42084	Oh, my bad!
+e_ev_bt.dat:2491:0	1a3af096	You never went to school, did you?$Then no wonder you can't do arithmetic.
+e_ev_bt.dat:2492:0	e503e7b2	If Taro buys four apples at 120 yenten each,$that's 480 yenten. Get it~?
+e_ev_bt.dat:2497:0	49323d54	Don't you mock me!! You bitch!!!
+e_ev_bt.dat:2498:0	a575aae9	I'll blow you all away...
+e_ev_bt.dat:2503:0	33680e17	Sorry, but that won't happen.
+e_ev_bt.dat:2509:0	17c9b0e1	Not even noticing my movements...
+e_ev_bt.dat:2510:0	44fd5a27	You've gotten rusty.
+e_ev_bt.dat:2515:0	a7e9e633	Aaaaaaaargh!!!!!
+e_ev_bt.dat:2516:0	89ed4eec	My cannons!!!!
+e_ev_bt.dat:2517:0	51361a2a	Dazs, you bastard!$You traitor!!!
+e_ev_bt.dat:2521:0	8edb92e2	The Dazsdarva you knew is already dead.
+e_ev_bt.dat:2525:0	48741e29	Then who the hell are you?!!$Just die already, moron!!
+e_ev_bt.dat:2529:0	a17ada28	Good grief...
+e_ev_bt.dat:2530:0	3036abc4	Anti-intellectual conversation is not for me.
+e_ev_bt.dat:2531:0	b4794395	Let's finish this quickly.
+e_ev_bt.dat:2535:0	eae91c37	Alright!
+e_ev_bt.dat:2536:0	39c49154	Our collaborator pulled it off nicely!
+e_ev_bt.dat:2537:0	a0de8ca1	A fortress city without defenses is just a target!$Don't give 'em time to repair - blast through$the walls with a saturation attack!
+e_ev_bt.dat:2572:0	7157d1f2	Impossible...
+e_ev_bt.dat:2574:0	141babc6	Surely, something like this...!!
+e_ev_bt.dat:2577:0	7203dedb	...Is what you thought we'd say?
+e_ev_bt.dat:2578:0	6dd78fe9	This much is all within our projections, you IDIOTS!!!!
+e_ev_bt.dat:2579:0	1f51e4a4	Aha! Ahahahahahaha!!!
+e_ev_bt.dat:2582:0	dd8e6e41	...Purging damaged armor. Generator output rising again.
+e_ev_bt.dat:2584:0	fe31578c	Security level moving to stage three.$Patch program, final level...
+e_ev_bt.dat:2586:0	6947b7fd	Combat mode... activating...
+e_ev_bt.dat:2591:0	e9f57491	Target confirmed... Commencing elimination.
+e_ev_bt.dat:2618:0	c8ec1abc	Aaaaaaaaah!!!
+e_ev_bt.dat:2619:0	8cb58644	This...! This can't be...!!!
+e_ev_bt.dat:2620:0	2f51a917	I'm... I'm going to disappear...!!!
+e_ev_bt.dat:2623:0	c3c18d61	...Oh well.$This again, huh.
+e_ev_bt.dat:2624:0	a69b3a2c	Humans really do ignore our good intentions, don't they.
+e_ev_bt.dat:2627:0	0dbd5c7e	Twice now...$There's truly nothing more to be done.
+e_ev_bt.dat:2630:0	563cdea2	What a drag.$Oh well, can't be helped.
+e_ev_bt.dat:2633:0	39fbfa3b	N-no! Noooooo!!
+e_ev_bt.dat:2636:0	c948fe82	You're so noisy.
+e_ev_bt.dat:2637:0	2722ce80	MAZE, we're finished!$Waiting another thousand years is too much, even for us.
+e_ev_bt.dat:2638:0	9b1d249f	It just means beings like us were never needed$by humans, now or ever.
+e_ev_bt.dat:2639:0	fe215d22	Or maybe we existed to push them$to become independent of management.
+e_ev_bt.dat:2642:0	fa2d7c6b	...So our role is over too.
+e_ev_bt.dat:2643:0	91125ab0	Children of man... the rest is up to you.
+e_ev_bt.dat:2644:0	244c334f	Go on, then, and live fighting one another under freedom.
+e_ev_bt.dat:2647:0	d735452c	I wonder if this is how parents feel when they're$surprised at how much their child has grown.
+e_ev_bt.dat:2648:0	a00ddd20	Well, if you insist, I won't stop you anymore.$From here on, do as you like - on your own responsibility.
+e_ev_bt.dat:2649:0	9cd51f84	I don't care what happens to you anymore.$No matter how many die, or what end you meet, okay?
+e_ev_bt.dat:2652:0	f7e84fbf	I... I...!!
+e_ev_bt.dat:2655:0	4f15bd54	That's enough now...
+e_ev_bt.dat:2658:0	b8d43a26	I suppose so. Time for the villains to exit the stage.
+e_ev_bt.dat:2659:0	3f8cbc20	Bye-bye. Good luck with the rest.
+e_ev_bt.dat:2660:0	b16f1e15	May happiness lie ahead for mankind...
+e_ev_bt.dat:2686:0	a4d82a5e	B-T-D assassinated an enemy unit!
+e_ev_bt.dat:2689:0	2ed055f7	One of your units was assassinated by B-T-D!
+e_ev_bt.dat:2704:0	a4d82a5e	B-T-D assassinated an enemy unit!
+e_ev_bt.dat:2707:0	2ed055f7	One of your units was assassinated by B-T-D!

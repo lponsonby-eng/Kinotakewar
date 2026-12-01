@@ -1,0 +1,16 @@
+# db_skill/e_skill_eff.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_eff.dat:286:0	62a2bccb	Magic Circle
+db_skill/e_skill_eff.dat:331:0	47020388	Magic Effect
+db_skill/e_skill_eff.dat:353:0	b17c0284	Magic Effect (with sound)
+db_skill/e_skill_eff.dat:360:0	8debc868	SS-Class Magic Effect
+db_skill/e_skill_eff.dat:414:0	d1bf5fa1	S-Class Magic Effect
+db_skill/e_skill_eff.dat:426:0	0e9d7b84	Occupation Effect
+db_skill/e_skill_eff.dat:455:0	6a5ffa4d	Charge Smoke
+db_skill/e_skill_eff.dat:483:0	7b683aae	Gate Destruction Effect
+db_skill/e_skill_eff.dat:491:0	781639c5	Rock Destruction Effect
+db_skill/e_skill_eff.dat:502:0	12b98ce4	Generic Explosion Effect
+db_skill/e_skill_eff.dat:960:0	49f413aa	Javelin Impact Effect
+db_skill/e_skill_eff.dat:1375:0	41b1d5c0	Defense Structure Destruction Effect
+db_skill/e_skill_eff.dat:1441:0	cc3f2694	$A flash flood unleashed by the destruction of the dam.$#―――――――――――――――――――――$#【Ability】----$・ Power : 500 (fixed)$・ Attribute : Water$・ Range : 1 - 1000 (radiate)$・ Combo : 90$#【Additional effect】----$・ Penetration$・ AoE (huge radius)$・ (30%) chance of Terror$・ (90%) slowdown of user
+db_skill/e_skill_eff.dat:1495:0	b4b0a467	Generic Explosion Effect II
+db_skill/e_skill_eff.dat:1506:0	2dec263e	Generic Explosion Effect III

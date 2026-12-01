@@ -1,0 +1,113 @@
+# sys_act/e_act_sc_db.dat - Talent Play camp actions. Translated from the Japanese source.
+sys_act/e_act_sc_db.dat:3:0	9e31cc19	Pay funds to learn abilities or strengthen your faction.$#(Talent Play mode only)
+sys_act/e_act_sc_db.dat:5:0	bd47e4bd	Learn personal abilities.
+sys_act/e_act_sc_db.dat:7:0	a1277275	Learn abilities for unit commanders.
+sys_act/e_act_sc_db.dat:9:0	59fcb2a3	Strengthen your faction.
+sys_act/e_act_sc_db.dat:11:0	5ee3cdb1	Personal bonus:$#【Ability】----$(+25%) HP
+sys_act/e_act_sc_db.dat:13:0	c27ee213	Personal bonus:$#【Ability】----$(+45%) HP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:15:0	4bd63317	Personal bonus:$#【Ability】----$(+70%) HP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:17:0	a97b1068	Personal bonus:$#【Ability】----$(+25%) MP
+sys_act/e_act_sc_db.dat:19:0	f682ad16	Personal bonus:$#【Ability】----$(+45%) MP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:21:0	31fb2abd	Personal bonus:$#【Ability】----$(+70%) MP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:23:0	869d442a	Personal bonus:$#【Ability】----$(+25%) Str
+sys_act/e_act_sc_db.dat:25:0	5186b64e	Personal bonus:$#【Ability】----$(+45%) Str$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:27:0	187b16eb	Personal bonus:$#【Ability】----$(+70%) Str$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:29:0	7316bb9e	Personal bonus:$#【Ability】----$(+25%) Def
+sys_act/e_act_sc_db.dat:31:0	1f9efe66	Personal bonus:$#【Ability】----$(+45%) Def$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:33:0	396c553e	Personal bonus:$#【Ability】----$(+70%) Def$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:35:0	7da6e822	Personal bonus:$#【Ability】----$(+25%) Mag
+sys_act/e_act_sc_db.dat:37:0	3d969bb4	Personal bonus:$#【Ability】----$(+45%) Mag$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:39:0	c97e8549	Personal bonus:$#【Ability】----$(+70%) Mag$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:41:0	5e6e43af	Personal bonus:$#【Ability】----$(+25%) Res
+sys_act/e_act_sc_db.dat:43:0	9e7f391e	Personal bonus:$#【Ability】----$(+45%) Res$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:45:0	dda0ba8c	Personal bonus:$#【Ability】----$(+70%) Res$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:47:0	3ec7923d	Personal bonus:$#【Ability】----$(+25%) Dex
+sys_act/e_act_sc_db.dat:49:0	527d497f	Personal bonus:$#【Ability】----$(+45%) Dex$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:51:0	b582636c	Personal bonus:$#【Ability】----$(+70%) Dex$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:53:0	691426eb	Personal bonus:$#【Ability】----$(+25%) Agil
+sys_act/e_act_sc_db.dat:55:0	d8dfa791	Personal bonus:$#【Ability】----$(+45%) Agil$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:57:0	acaf1fc9	Personal bonus:$#【Ability】----$(+70%) Agil$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:60:0	8300fd83	Bonus for all troops in your unit:$#【Ability】----$(+10%) HP
+sys_act/e_act_sc_db.dat:62:0	2c584ece	Bonus for all troops in your unit:$#【Ability】----$(+25%) HP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:64:0	df9dc81f	Bonus for all troops in your unit:$#【Ability】----$(+40%) HP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:66:0	297432f2	Bonus for all troops in your unit:$#【Ability】----$(+10%) MP
+sys_act/e_act_sc_db.dat:68:0	221dc7a5	Bonus for all troops in your unit:$#【Ability】----$(+25%) MP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:70:0	979915db	Bonus for all troops in your unit:$#【Ability】----$(+40%) MP$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:72:0	985d4ce0	Bonus for all troops in your unit:$#【Ability】----$(+10%) Str
+sys_act/e_act_sc_db.dat:74:0	60586bad	Bonus for all troops in your unit:$#【Ability】----$(+25%) Str$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:76:0	813a11f1	Bonus for all troops in your unit:$#【Ability】----$(+40%) Str$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:78:0	2dc43ffc	Bonus for all troops in your unit:$#【Ability】----$(+10%) Def
+sys_act/e_act_sc_db.dat:80:0	04b18dd7	Bonus for all troops in your unit:$#【Ability】----$(+25%) Def$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:82:0	f774196c	Bonus for all troops in your unit:$#【Ability】----$(+40%) Def$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:84:0	343eda2d	Bonus for all troops in your unit:$#【Ability】----$(+10%) Mag
+sys_act/e_act_sc_db.dat:86:0	ab085304	Bonus for all troops in your unit:$#【Ability】----$(+25%) Mag$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:88:0	4c7c717f	Bonus for all troops in your unit:$#【Ability】----$(+40%) Mag$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:90:0	15afe26e	Bonus for all troops in your unit:$#【Ability】----$(+10%) Res
+sys_act/e_act_sc_db.dat:92:0	a16afc67	Bonus for all troops in your unit:$#【Ability】----$(+25%) Res$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:94:0	3bc716b0	Bonus for all troops in your unit:$#【Ability】----$(+40%) Res$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:96:0	e183a2fc	Bonus for all troops in your unit:$#【Ability】----$(+10%) Dex
+sys_act/e_act_sc_db.dat:98:0	a72a8cc1	Bonus for all troops in your unit:$#【Ability】----$(+25%) Dex$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:100:0	94959a95	Bonus for all troops in your unit:$#【Ability】----$(+40%) Dex$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:102:0	21e190f6	Bonus for all troops in your unit:$#【Ability】----$(+10%) Agil
+sys_act/e_act_sc_db.dat:104:0	45bcea95	Bonus for all troops in your unit:$#【Ability】----$(+25%) Agil$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:106:0	ebe308be	Bonus for all troops in your unit:$#【Ability】----$(+40%) Agil$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:108:0	0df0c5dc	Bonus for all troops in your unit:$#【Ability】----$(+30) Move
+sys_act/e_act_sc_db.dat:110:0	bc61af6c	Bonus for all troops in your unit:$#【Ability】----$(+60) Move$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:112:0	75702cf9	Bonus for all troops in your unit:$#【Ability】----$(+90) Move$#※ Replaces the lower-rank skill.
+sys_act/e_act_sc_db.dat:114:0	595ca5f9	Adds 50000 funds to your faction.$#※ Can be repeated.
+sys_act/e_act_sc_db.dat:116:0	0b959076	Raises the Econ. of your faction's territories.$[ (+50) Econ. ]$#※ Can be repeated.
+sys_act/e_act_sc_db.dat:118:0	380c8b4e	All units of LV30 or lower in your faction gain 1 level.$#※ Can be repeated.
+sys_act/e_act_sc_db.dat:280:0	d524cecf	Knight Ⅰ(Personal Def)
+sys_act/e_act_sc_db.dat:289:0	95cd0d16	Knight Ⅱ(Personal Def)
+sys_act/e_act_sc_db.dat:299:0	7f2d1570	Knight Ⅲ(Personal Def)
+sys_act/e_act_sc_db.dat:310:0	809ee3fc	Sorcerer Ⅰ(Personal Mag)
+sys_act/e_act_sc_db.dat:319:0	501b6291	Sorcerer Ⅱ(Personal Mag)
+sys_act/e_act_sc_db.dat:329:0	47b6051b	Sorcerer Ⅲ(Personal Mag)
+sys_act/e_act_sc_db.dat:430:0	748993c9	Elastic Defense Ⅰ(Corp HP)
+sys_act/e_act_sc_db.dat:439:0	00ea47f1	Elastic Defense Ⅱ(Corp HP)
+sys_act/e_act_sc_db.dat:449:0	9b785341	Elastic Defense Ⅲ(Corp HP)
+sys_act/e_act_sc_db.dat:490:0	e083ce9e	Deep Operation Ⅰ(Corp Str)
+sys_act/e_act_sc_db.dat:499:0	c3693dba	Deep Operation Ⅱ(Corp Str)
+sys_act/e_act_sc_db.dat:509:0	59c6c493	Deep Operation Ⅲ(Corp Str)
+sys_act/e_act_sc_db.dat:520:0	1572b764	Backhand Blow Ⅰ(Corp Def)
+sys_act/e_act_sc_db.dat:529:0	7d5e5224	Backhand Blow Ⅱ(Corp Def)
+sys_act/e_act_sc_db.dat:539:0	48d57468	Backhand Blow Ⅲ(Corp Def)
+sys_act/e_act_sc_db.dat:550:0	6f562937	Agartha Worship Ⅰ(Corp Mag)
+sys_act/e_act_sc_db.dat:559:0	fa984c9e	Agartha Worship Ⅱ(Corp Mag)
+sys_act/e_act_sc_db.dat:569:0	6b89e268	Agartha Worship Ⅲ(Corp Mag)
+sys_act/e_act_sc_db.dat:580:0	b44de63b	Ancient Heritage Society Ⅰ(Corp Res)
+sys_act/e_act_sc_db.dat:589:0	a0dff632	Ancient Heritage Society Ⅱ(Corp Res)
+sys_act/e_act_sc_db.dat:599:0	8934b64d	Ancient Heritage Society Ⅲ(Corp Res)
+sys_act/e_act_sc_db.dat:640:0	7363357e	Vanguard Charge Ⅰ(Corp Agil)
+sys_act/e_act_sc_db.dat:649:0	364b7f38	Vanguard Charge Ⅱ(Corp Agil)
+sys_act/e_act_sc_db.dat:659:0	56985816	Vanguard Charge Ⅲ(Corp Agil)
+sys_act/e_act_sc_db.dat:670:0	8418f083	Forced March Ⅰ(Corp Move)
+sys_act/e_act_sc_db.dat:679:0	414c7b8e	Forced March Ⅱ(Corp Move)
+sys_act/e_act_sc_db.dat:689:0	547fedef	Forced March Ⅲ(Corp Move)
+sys_act/e_act_sc_db.dat:808:0	d524cecf	Knight Ⅰ(Personal Def)
+sys_act/e_act_sc_db.dat:818:0	95cd0d16	Knight Ⅱ(Personal Def)
+sys_act/e_act_sc_db.dat:825:0	7f2d1570	Knight Ⅲ(Personal Def)
+sys_act/e_act_sc_db.dat:834:0	809ee3fc	Sorcerer Ⅰ(Personal Mag)
+sys_act/e_act_sc_db.dat:844:0	501b6291	Sorcerer Ⅱ(Personal Mag)
+sys_act/e_act_sc_db.dat:851:0	47b6051b	Sorcerer Ⅲ(Personal Mag)
+sys_act/e_act_sc_db.dat:937:0	748993c9	Elastic Defense Ⅰ(Corp HP)
+sys_act/e_act_sc_db.dat:947:0	00ea47f1	Elastic Defense Ⅱ(Corp HP)
+sys_act/e_act_sc_db.dat:954:0	9b785341	Elastic Defense Ⅲ(Corp HP)
+sys_act/e_act_sc_db.dat:989:0	e083ce9e	Deep Operation Ⅰ(Corp Str)
+sys_act/e_act_sc_db.dat:999:0	c3693dba	Deep Operation Ⅱ(Corp Str)
+sys_act/e_act_sc_db.dat:1006:0	59c6c493	Deep Operation Ⅲ(Corp Str)
+sys_act/e_act_sc_db.dat:1015:0	1572b764	Backhand Blow Ⅰ(Corp Def)
+sys_act/e_act_sc_db.dat:1025:0	7d5e5224	Backhand Blow Ⅱ(Corp Def)
+sys_act/e_act_sc_db.dat:1032:0	48d57468	Backhand Blow Ⅲ(Corp Def)
+sys_act/e_act_sc_db.dat:1041:0	6f562937	Agartha Worship Ⅰ(Corp Mag)
+sys_act/e_act_sc_db.dat:1051:0	fa984c9e	Agartha Worship Ⅱ(Corp Mag)
+sys_act/e_act_sc_db.dat:1058:0	6b89e268	Agartha Worship Ⅲ(Corp Mag)
+sys_act/e_act_sc_db.dat:1067:0	b44de63b	Ancient Heritage Society Ⅰ(Corp Res)
+sys_act/e_act_sc_db.dat:1077:0	a0dff632	Ancient Heritage Society Ⅱ(Corp Res)
+sys_act/e_act_sc_db.dat:1084:0	8934b64d	Ancient Heritage Society Ⅲ(Corp Res)
+sys_act/e_act_sc_db.dat:1119:0	7363357e	Vanguard Charge Ⅰ(Corp Agil)
+sys_act/e_act_sc_db.dat:1129:0	364b7f38	Vanguard Charge Ⅱ(Corp Agil)
+sys_act/e_act_sc_db.dat:1136:0	56985816	Vanguard Charge Ⅲ(Corp Agil)
+sys_act/e_act_sc_db.dat:1145:0	8418f083	Forced March Ⅰ(Corp Move)
+sys_act/e_act_sc_db.dat:1156:0	414c7b8e	Forced March Ⅱ(Corp Move)
+sys_act/e_act_sc_db.dat:1163:0	547fedef	Forced March Ⅲ(Corp Move)

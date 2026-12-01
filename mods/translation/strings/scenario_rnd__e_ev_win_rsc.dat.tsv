@@ -1,0 +1,344 @@
+# scenario_rnd/e_ev_win_rsc.dat - random-scenario victory events. Translated from the Japanese source.
+scenario_rnd/e_ev_win_rsc.dat:11:0	071e576d	The world was shaken by war,$and countless nations and factions have vanished.
+scenario_rnd/e_ev_win_rsc.dat:12:0	115b9f76	But our faction survived and seized victory!!
+scenario_rnd/e_ev_win_rsc.dat:13:0	c0021c83	This glorious victory will be told for all eternity.$May fortune smile upon you!!
+scenario_rnd/e_ev_win_rsc.dat:15:0	e1835b54	Congratulations! You are victorious!!
+scenario_rnd/e_ev_win_rsc.dat:23:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+scenario_rnd/e_ev_win_rsc.dat:24:0	79c42a21	Thank you for playing!
+scenario_rnd/e_ev_win_rsc.dat:33:0	9f1113a1	Our faction already holds unrivaled territory and military might,$and can steer the world through dialogue and pressure.
+scenario_rnd/e_ev_win_rsc.dat:35:0	99449464	Will you choose to reign as the world's police?$（This clears the game with a Strategic Victory.）
+scenario_rnd/e_ev_win_rsc.dat:40:0	6d6e32b5	Congratulations! You are victorious!!
+scenario_rnd/e_ev_win_rsc.dat:48:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+scenario_rnd/e_ev_win_rsc.dat:49:0	79c42a21	Thank you for playing!
+scenario_rnd/e_ev_win_rsc.dat:59:0	c7037b7e	Then, please - take the world as your own.
+scenario_rnd/e_ev_win_rsc.dat:68:0	5045b48f	Our faction already holds unrivaled economic power,$and can steer the world through finance and logistics alone.
+scenario_rnd/e_ev_win_rsc.dat:69:0	09c79336	Will you choose to rule the world as the god of economy?$（This clears the game with an Economic Victory.）
+scenario_rnd/e_ev_win_rsc.dat:74:0	6d6e32b5	Congratulations! You are victorious!!
+scenario_rnd/e_ev_win_rsc.dat:82:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+scenario_rnd/e_ev_win_rsc.dat:83:0	79c42a21	Thank you for playing!
+scenario_rnd/e_ev_win_rsc.dat:95:0	c7037b7e	Then, please - take the world as your own.
+scenario_rnd/e_ev_win_rsc.dat:109:0	5ac38db5	&@rndm1& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:115:0	ce5281a2	&@rndm1& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:119:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:127:0	a9dabe6b	&@rndm2& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:133:0	be2c9944	&@rndm2& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:137:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:145:0	47dfa339	&@rndm3& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:151:0	228fcae1	&@rndm3& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:155:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:163:0	dd556661	&@rndm4& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:169:0	aa1f556b	&@rndm4& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:173:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:181:0	90ce387a	&@rndm5& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:187:0	b9281858	&@rndm5& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:191:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:199:0	a3b45ae2	&@rndm6& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:203:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:210:0	9d632a61	&@rndm6& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:217:0	2d85673e	&@rndm7& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:223:0	2d9f2bd1	&@rndm7& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:227:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:235:0	33fedd6c	&@rndm8& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:241:0	5323d668	&@rndm8& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:245:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:253:0	395571b5	&@rndm9& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:259:0	c8b2d38d	&@rndm9& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:263:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:271:0	4a44527e	&@rndm10& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:277:0	27717836	&@rndm10& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:281:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:289:0	371a0264	&@rndm11& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:295:0	186b6a37	&@rndm11& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:299:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:307:0	a8860a2e	&@rndm12& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:313:0	eadc0a12	&@rndm12& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:317:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:325:0	2787a5fe	&@rndm13& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:331:0	86a1eaa6	&@rndm13& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:335:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:343:0	ea623bdb	&@rndm14& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:349:0	7b186558	&@rndm14& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:353:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:361:0	3d6bbfbe	&@rndm15& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:367:0	ca85c492	&@rndm15& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:371:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:379:0	3634e84f	&@rndm16& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:385:0	bbee5214	&@rndm16& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:389:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:397:0	c1b34bc3	&@rndm17& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:403:0	0f26333d	&@rndm17& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:407:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:415:0	c2c210ee	&@rndm18& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:421:0	730fba4a	&@rndm18& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:425:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:433:0	3561c39d	&@rndm19& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:439:0	b6cc8bc7	&@rndm19& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:443:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:451:0	c7354ce2	&@rndm20& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:457:0	5703f5f2	&@rndm20& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:461:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:469:0	a9171443	&@rndm21& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:475:0	126863ee	&@rndm21& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:479:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:487:0	d6ade272	&@rndm22& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:493:0	e258584d	&@rndm22& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:497:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:505:0	63c5daaf	&@rndm23& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:511:0	353a15f1	&@rndm23& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:515:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:523:0	f7d6f187	&@rndm24& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:529:0	29d814a5	&@rndm24& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:533:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:541:0	9e13ed1e	&@rndm25& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:547:0	8219654b	&@rndm25& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:551:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:559:0	67a1a964	&@rndm26& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:565:0	6d09bbf1	&@rndm26& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:569:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:577:0	341c9538	&@rndm27& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:583:0	3256c8ad	&@rndm27& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:587:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:595:0	9d166bff	&@rndm28& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:601:0	526bb826	&@rndm28& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:605:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:613:0	70908db5	&@rndm29& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:619:0	c3dba6e8	&@rndm29& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:623:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:631:0	ff98938b	&@rndm30& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:637:0	22c57f4b	&@rndm30& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:641:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:649:0	163a9f5e	&@rndm31& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:655:0	d886edcb	&@rndm31& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:659:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:667:0	b18d45e7	&@rndm32& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:673:0	c69041fc	&@rndm32& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:677:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:685:0	777a248b	&@rndm33& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:691:0	d2f8c47b	&@rndm33& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:695:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:703:0	22847ef0	&@rndm34& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:709:0	24278473	&@rndm34& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:713:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:721:0	d6c017f6	&@rndm35& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:727:0	eb3e156e	&@rndm35& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:731:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:739:0	228f9e73	&@rndm36& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:745:0	7a52f03b	&@rndm36& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:749:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:757:0	8971bdcf	&@rndm37& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:763:0	6898a9dc	&@rndm37& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:767:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:775:0	1abde3b7	&@rndm38& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:781:0	e3963742	&@rndm38& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:785:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:793:0	732d294e	&@rndm39& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:799:0	1822cf7b	&@rndm39& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:803:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:811:0	0322f650	&@rndm40& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:817:0	753fe3bb	&@rndm40& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:821:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:829:0	310f7e23	&@rndm41& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:835:0	95767713	&@rndm41& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:839:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:847:0	c6cf713d	&@rndm42& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:853:0	d8d3e8db	&@rndm42& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:857:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:865:0	3841da5a	&@rndm43& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:871:0	185df5a4	&@rndm43& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:875:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:883:0	fef4ee8e	&@rndm44& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:889:0	e6d37cc8	&@rndm44& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:893:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:901:0	5134b31c	&@rndm45& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:907:0	df2a27f1	&@rndm45& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:911:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:919:0	0bf7a140	&@rndm46& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:925:0	24b8cb12	&@rndm46& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:929:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:937:0	a7147e17	&@rndm47& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:943:0	97fa8493	&@rndm47& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:947:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:955:0	23e16b3a	&@rndm48& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:961:0	d253eee3	&@rndm48& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:965:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:973:0	194ff99d	&@rndm49& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:979:0	068274fa	&@rndm49& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:983:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:991:0	b5ca111f	&@rndm50& is close to the 50-territory victory condition!
+scenario_rnd/e_ev_win_rsc.dat:997:0	2bd6e72f	&@rndm50& has met the 50-territory victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1001:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1064:0	dc1c5e25	&@rndm1& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1070:0	b8d485a6	&@rndm1& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1074:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1082:0	44fff22a	&@rndm2& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1088:0	6657713a	&@rndm2& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1092:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1100:0	aa958bb6	&@rndm3& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1106:0	50aeb8eb	&@rndm3& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1110:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1118:0	de1494ad	&@rndm4& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1124:0	72223e19	&@rndm4& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1128:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1136:0	402804c8	&@rndm5& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1142:0	e1ac04f8	&@rndm5& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1146:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1154:0	1168d41a	&@rndm6& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1160:0	455cdbfc	&@rndm6& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1164:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1172:0	98390a08	&@rndm7& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1178:0	88633b0a	&@rndm7& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1182:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1190:0	992b5319	&@rndm8& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1196:0	6175d281	&@rndm8& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1200:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1208:0	f64ce9d3	&@rndm9& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1214:0	e5f21cee	&@rndm9& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1218:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1226:0	979547be	&@rndm10& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1232:0	9a0a4b22	&@rndm10& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1236:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1244:0	19b36e00	&@rndm11& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1250:0	3e085ded	&@rndm11& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1254:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1262:0	a993bf4e	&@rndm12& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1268:0	b7687026	&@rndm12& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1272:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1280:0	45f3943e	&@rndm13& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1286:0	db3860ab	&@rndm13& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1290:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1298:0	2fc4491c	&@rndm14& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1304:0	bb894797	&@rndm14& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1308:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1316:0	adfcdd12	&@rndm15& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1322:0	59f22fa5	&@rndm15& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1326:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1334:0	523010d9	&@rndm16& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1340:0	04f76ba9	&@rndm16& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1344:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1352:0	0f349ec2	&@rndm17& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1358:0	32adcb96	&@rndm17& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1362:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1370:0	fafee48c	&@rndm18& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1376:0	95513514	&@rndm18& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1380:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1388:0	4e4e018a	&@rndm19& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1394:0	fc303d05	&@rndm19& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1398:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1406:0	7dc1788f	&@rndm20& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1412:0	fca73f2d	&@rndm20& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1416:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1424:0	a72a3d0e	&@rndm21& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1430:0	5fc1ddef	&@rndm21& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1434:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1442:0	8d027aa3	&@rndm22& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1448:0	2342bf0a	&@rndm22& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1452:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1460:0	880913b6	&@rndm23& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1466:0	27ed817f	&@rndm23& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1470:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1478:0	291ed644	&@rndm24& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1484:0	65deced1	&@rndm24& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1488:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1496:0	4c225c37	&@rndm25& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1502:0	6c36911c	&@rndm25& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1506:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1514:0	a3657de9	&@rndm26& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1520:0	4b10407c	&@rndm26& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1524:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1532:0	58611c41	&@rndm27& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1538:0	f83fa35d	&@rndm27& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1542:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1550:0	8325f285	&@rndm28& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1556:0	c8fa85e1	&@rndm28& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1560:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1568:0	dc1690d5	&@rndm29& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1574:0	6967c74d	&@rndm29& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1578:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1586:0	2466373f	&@rndm30& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1592:0	abb17995	&@rndm30& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1596:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1604:0	5f70c8b5	&@rndm31& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1610:0	31875cc7	&@rndm31& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1614:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1622:0	b4e35eeb	&@rndm32& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1628:0	6abddf47	&@rndm32& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1632:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1640:0	c7fb9a6b	&@rndm33& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1646:0	23b50ae1	&@rndm33& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1650:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1658:0	5d7cd62c	&@rndm34& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1664:0	0fdb701f	&@rndm34& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1668:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1676:0	771f2ef3	&@rndm35& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1682:0	426aa8df	&@rndm35& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1686:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1694:0	8bc22dde	&@rndm36& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1700:0	6bdcbfe2	&@rndm36& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1704:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1712:0	94f27554	&@rndm37& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1718:0	61a3b372	&@rndm37& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1722:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1730:0	f90aa957	&@rndm38& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1736:0	fb7555bc	&@rndm38& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1740:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1748:0	83bdb2a0	&@rndm39& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1754:0	34cfd124	&@rndm39& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1758:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1766:0	b39c3ceb	&@rndm40& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1772:0	480e0376	&@rndm40& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1776:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1784:0	589fe501	&@rndm41& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1790:0	90497fd0	&@rndm41& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1794:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1802:0	72e1b5c4	&@rndm42& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1808:0	08792e46	&@rndm42& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1812:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1820:0	1f2d90b0	&@rndm43& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1826:0	56f283dc	&@rndm43& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1830:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1838:0	2e2a50cc	&@rndm44& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1844:0	346f419a	&@rndm44& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1848:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1856:0	c1a998d7	&@rndm45& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1862:0	2b448ae4	&@rndm45& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1866:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1874:0	81fc47e5	&@rndm46& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1880:0	6c473a30	&@rndm46& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1884:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1892:0	66dc975f	&@rndm47& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1898:0	5cf2f2dd	&@rndm47& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1902:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1910:0	c871ab17	&@rndm48& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1916:0	2c84d4d1	&@rndm48& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1920:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1928:0	5635826d	&@rndm49& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1934:0	e0aabf25	&@rndm49& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1938:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1946:0	572dd738	&@rndm50& is close to the 240000-income victory condition!
+scenario_rnd/e_ev_win_rsc.dat:1952:0	58c43f97	&@rndm50& has met the 240000-income victory condition.$The enemy has won.
+scenario_rnd/e_ev_win_rsc.dat:1956:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:1967:0	3d806c56	We have secured enormous influence, and can now$rally the friendly factions through diplomacy.
+scenario_rnd/e_ev_win_rsc.dat:1968:0	647d8583	But our remaining enemies will not stand idly by...
+scenario_rnd/e_ev_win_rsc.dat:1969:0	a48b0300	Rally the friendly factions?$Doing so turns off all other victory conditions.
+scenario_rnd/e_ev_win_rsc.dat:2470:0	e3fbee93	Through our diplomatic efforts,$we have succeeded in rallying the friendly factions.
+scenario_rnd/e_ev_win_rsc.dat:2471:0	afe5bb7c	But the hostile factions have formed a coalition$around &@enemyleader& to oppose us.
+scenario_rnd/e_ev_win_rsc.dat:2472:0	b96e06b1	The hour of the decisive battle is here!$Gain 10 more territories than them first to win!!
+scenario_rnd/e_ev_win_rsc.dat:2496:0	52e32eb7	$Victory is ours!!)
+scenario_rnd/e_ev_win_rsc.dat:2499:0	6d6e32b5	Congratulations! You are victorious!!
+scenario_rnd/e_ev_win_rsc.dat:2507:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+scenario_rnd/e_ev_win_rsc.dat:2508:0	79c42a21	Thank you for playing!
+scenario_rnd/e_ev_win_rsc.dat:2518:0	5559c208	The enemy coalition has expanded by 10 or more territories$and seized the initiative. We have been defeated.
+scenario_rnd/e_ev_win_rsc.dat:2522:0	f9488135	Strategic Defeat
+scenario_rnd/e_ev_win_rsc.dat:2534:0	a6e6e020	We have lost &@maihome&,$and our technology has been destroyed.
+scenario_rnd/e_ev_win_rsc.dat:2535:0	008f692a	Victory has slipped further away,$but the enemy alliance has also disbanded.
+scenario_rnd/e_ev_win_rsc.dat:2545:0	c70650fe	We have perfected a revolutionary technology$and seized the initiative. Victory is ours!
+scenario_rnd/e_ev_win_rsc.dat:2546:0	78881ca9	This technology promises us a world at peace!
+scenario_rnd/e_ev_win_rsc.dat:2549:0	6d6e32b5	Congratulations! You are victorious!!
+scenario_rnd/e_ev_win_rsc.dat:2557:0	b5b5a2f6	There is no ending in Talent Play mode$or the Random Scenario!
+scenario_rnd/e_ev_win_rsc.dat:2558:0	79c42a21	Thank you for playing!
+scenario_rnd/e_ev_win_rsc.dat:2568:0	25716bc9	Victory will be ours next turn.
+scenario_rnd/e_ev_win_rsc.dat:2572:0	a07a0084	2 more turns until development is complete.
+scenario_rnd/e_ev_win_rsc.dat:2576:0	9a9ce8be	3 more turns until development is complete.
+scenario_rnd/e_ev_win_rsc.dat:2580:0	9d289252	4 more turns until development is complete.
+scenario_rnd/e_ev_win_rsc.dat:2584:0	39c8d17f	5 more turns until development is complete.
+scenario_rnd/e_ev_win_rsc.dat:2588:0	b4de6b8a	6 more turns until development is complete.

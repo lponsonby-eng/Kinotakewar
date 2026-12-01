@@ -1,0 +1,60 @@
+# scenario_bt/ev_uha_ed.dat - U.H.A battle-scenario ending. Translated from the Japanese source.
+scenario_bt/ev_uha_ed.dat:3:0	6332df15	Ecstasy
+scenario_bt/ev_uha_ed.dat:6:0	3223b6fa	$Kill to the very last breath$#―――――――――――――――――――――$#【Ability】----$(+10%) Move$#【Tolerance】----$(Immune) Death$(+1) Close_combat, Shooting, Bombardment$#【Movetype changing】----$Elusive
+scenario_bt/ev_uha_ed.dat:292:0	676c9370	Cradle
+scenario_bt/ev_uha_ed.dat:303:0	102024bd	Carpalace
+scenario_bt/ev_uha_ed.dat:551:0	e098013a	Comrade No.6 has fallen in battle.$We can no longer keep fighting...!
+scenario_bt/ev_uha_ed.dat:581:0	edd13455	The Multinational Anti-Terror Force has been wiped out!
+scenario_bt/ev_uha_ed.dat:611:0	3217d143	More Multinational Force reinforcements have arrived!
+scenario_bt/ev_uha_ed.dat:612:0	e5196794	Our army has been defeated...!
+scenario_bt/ev_uha_ed.dat:644:0	f47dd63b	Aww, man...$Oh well.
+scenario_bt/ev_uha_ed.dat:645:0	7ae6a595	Bo-o-oss, I'll buy two tickets to hell, okay?
+scenario_bt/ev_uha_ed.dat:646:0	5470c800	Don't keep me waiting too long!
+scenario_bt/ev_uha_ed.dat:647:0	2bbba041	Comrade Emma has fallen in battle!
+scenario_bt/ev_uha_ed.dat:651:0	2fbe37bc	O-ogoh, gohhh, gwaaah...
+scenario_bt/ev_uha_ed.dat:652:0	530bd7bd	Mister Martian! You came to pick me up-p-p-p!!!
+scenario_bt/ev_uha_ed.dat:653:0	8d9b27a2	Comrade Migam has fallen in battle!
+scenario_bt/ev_uha_ed.dat:659:0	6d18d718	Wipe out the entire Multinational Anti-Terror Force$within the time limit. You must not lose No.6 in this battle.
+scenario_bt/ev_uha_ed.dat:661:0	89d57a43	View the pre-battle conversation?
+scenario_bt/ev_uha_ed.dat:667:0	f7eab276	Ready to die?
+scenario_bt/ev_uha_ed.dat:676:0	522cd8d7	So this is all that's left.
+scenario_bt/ev_uha_ed.dat:680:0	5a2a91d6	Hey hey heeey!
+scenario_bt/ev_uha_ed.dat:684:0	40ad2684	Guhh! Guhuhuh!!
+scenario_bt/ev_uha_ed.dat:689:0	c3dbfe8c	Well, I shall keep recording to the very end, de gozaru.
+scenario_bt/ev_uha_ed.dat:695:0	5b0e612f	D-damn it!
+scenario_bt/ev_uha_ed.dat:696:0	7452af96	Fine, then I'll go down swinging!!
+scenario_bt/ev_uha_ed.dat:702:0	eae73519	...So the bill's finally come due.
+scenario_bt/ev_uha_ed.dat:708:0	6fe103ff	There's no way love and peace can ever be denied!!
+scenario_bt/ev_uha_ed.dat:714:0	9cc89a36	Hmph... This is my project.$Allow me to see it through to completion.
+scenario_bt/ev_uha_ed.dat:719:0	932aaea5	Lost your nerve, you mediocrities...?
+scenario_bt/ev_uha_ed.dat:720:0	c0afc312	We live in different worlds, after all.
+scenario_bt/ev_uha_ed.dat:725:0	e33df61b	We are the Multinational Anti-Terror Force,$formed by the UN Security Council.
+scenario_bt/ev_uha_ed.dat:726:0	1e997533	You are a dangerous armed group that has taken countless$lives in indiscriminate terror and disrupted world order.
+scenario_bt/ev_uha_ed.dat:727:0	bd518b9d	If you have even a shred of conscience left,$disarm and surrender at once.
+scenario_bt/ev_uha_ed.dat:731:0	45753c8d	Such airs, from a mere politician.
+scenario_bt/ev_uha_ed.dat:732:0	38262897	Is choosing whom you kill really so much nobler?
+scenario_bt/ev_uha_ed.dat:736:0	6cefecad	Of course it is.
+scenario_bt/ev_uha_ed.dat:737:0	1cc74d0a	Don't tell me you're going to spout some smart-aleck$intellectual line like "all killers are equally scum"?
+scenario_bt/ev_uha_ed.dat:738:0	06b8828f	At least we have an end we're aiming for.
+scenario_bt/ev_uha_ed.dat:739:0	d6d38289	Sorry, but that makes us completely different from$you lot, who make "killing" itself the goal.
+scenario_bt/ev_uha_ed.dat:743:0	7b7a64f4	Hurting people for no reason is the most disappointing thing there is!
+scenario_bt/ev_uha_ed.dat:745:0	e8ce12ef	Hey, you!!
+scenario_bt/ev_uha_ed.dat:749:0	dc8b973c	They're beasts, in the end.$They wouldn't understand.
+scenario_bt/ev_uha_ed.dat:750:0	3f4d3d4a	For the sake of the innocent,$we cannot leave them running loose.
+scenario_bt/ev_uha_ed.dat:754:0	f4f154ec	Exactly...
+scenario_bt/ev_uha_ed.dat:755:0	cc6bd18c	Stealing what others made by the sweat of their brow,$by sheer violence? That's beyond outrageous.
+scenario_bt/ev_uha_ed.dat:756:0	4052d36f	I won't forgive anyone who tramples on honest effort.
+scenario_bt/ev_uha_ed.dat:760:0	83729227	Enemies of the world.
+scenario_bt/ev_uha_ed.dat:761:0	f272e69a	However you try to justify yourselves,$you have no reason to exist.
+scenario_bt/ev_uha_ed.dat:765:0	57af6d5d	It is my responsibility that you were left unchecked...
+scenario_bt/ev_uha_ed.dat:766:0	561196b4	Allow me to settle that account...!
+scenario_bt/ev_uha_ed.dat:770:0	dd8a1a58	...Too boring to even bother with.
+scenario_bt/ev_uha_ed.dat:771:0	8468852b	If you want to deny me, try slitting my throat.
+scenario_bt/ev_uha_ed.dat:775:0	89fb3d18	So they are not ones to listen to reason...
+scenario_bt/ev_uha_ed.dat:776:0	cb056a74	Then there is nothing more to discuss...!
+scenario_bt/ev_uha_ed.dat:777:0	1b4f273b	All forces! Begin the attack!
+scenario_bt/ev_uha_ed.dat:781:0	89b80f12	That's it. You should've done that from the start.
+scenario_bt/ev_uha_ed.dat:782:0	fbc0ff6e	All who take the sword shall perish by the sword...
+scenario_bt/ev_uha_ed.dat:783:0	cd0ee8de	Now then, hello. A bloody new century...!
+scenario_bt/ev_uha_ed.dat:786:0	f7eab276	Ready to die?
+scenario_bt/ev_uha_ed.dat:424:0	9e035db1	Tanae

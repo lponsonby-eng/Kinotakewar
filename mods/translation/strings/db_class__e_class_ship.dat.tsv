@@ -1,0 +1,25 @@
+# db_class/e_class_ship.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_class/e_class_ship.dat:4:0	deda87fc	[Rascal-class Ironclad]
+db_class/e_class_ship.dat:66:0	228e2d62	Queen's Lance
+db_class/e_class_ship.dat:67:0	cd62ea98	Flagship of the 1st Fleet
+db_class/e_class_ship.dat:79:0	f89f387a	Spirit of Madam Will
+db_class/e_class_ship.dat:80:0	2f1c008b	Flagship of the 2nd Fleet
+db_class/e_class_ship.dat:93:0	e8c531e8	Flagship of the 3rd Fleet
+db_class/e_class_ship.dat:105:0	fbe00af2	St. Elmo
+db_class/e_class_ship.dat:128:0	6859ab78	[Shiranami-class Escort Ship]
+db_class/e_class_ship.dat:137:0	8c61c856	Toheart Coast Guard Escort Ship
+db_class/e_class_ship.dat:177:0	2c2502d1	NACJA Twin Gun
+db_class/e_class_ship.dat:179:0	7a46779a	$Bombards the enemy with the main battery.$$※ NACJA's official name is the$"Neo Armstrong Cyclone Jet Armstrong Twin Gun."$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 150%$・ Attribute : Bombardment$・ Range : 450 - 1200 (arc)$・ Combo : 2$#【Additional effect】----$・ AoE (large radius)$・ (50%) chance of Terror$・ Knock back (large)$・ (40%) slowdown of user
+db_class/e_class_ship.dat:270:0	da2cfdc7	Broadside Gun
+db_class/e_class_ship.dat:272:0	ae121c5e	$Bombards the enemy with the broadside secondary guns.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 150%$・ Attribute : Bombardment$・ Range : 300 - 800 (arc)$・ Decay distance : 600$#【Additional effect】----$・ AoE (small radius)$・ Knock back (medium)$・ (40%) slowdown of user
+db_class/e_class_ship.dat:402:0	6d817304	$Fires the rapid-fire gun mounted on the open deck.$Its shells are fast and land with very little delay.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 200%$・ Attribute : Bombardment$・ Range : 200 - 900$・ Decay distance : 700$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (medium radius)$・ Knock back (medium)$・ (40%) slowdown of user
+db_class/e_class_ship.dat:484:0	fa93ef52	11mm Six-Barrel Machine Gun
+db_class/e_class_ship.dat:486:0	7be5e24e	$Sweeps the enemy with machine guns mounted on deck.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 100 - 520$・ Decay distance : 300$・ Combo : 24$#【Additional effect】----$・ (20%) chance of Terror$・ Knock back (medium)$・ (20%) slowdown of user
+db_class/e_class_ship.dat:519:0	09f7096f	$Sweeps the enemy with machine guns mounted on deck.$Originally meant for anti-air defense.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 75%$・ Attribute : Shooting$・ Range : 100 - 620$・ Decay distance : 420$・ Combo : 36$#【Additional effect】----$・ (20%) chance of Terror$・ Knock back (medium)$・ (20%) slowdown of user
+db_class/e_class_ship.dat:549:0	4902dfdb	$Rams the enemy with the hull and smashes them to bits.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 200% → Str * 100%$・ Attribute : Close_combat$・ Range : Contiguous (Must run up)$#【Additional effect】----$・ AoE (medium radius)$・ (50%) chance of Terror$・ Knock back (large)$・ (40%) slowdown of user
+db_class/e_class_ship.dat:568:0	b7571c4d	Kai Ni Remodel
+db_class/e_class_ship.dat:569:0	a4f094c1	$The exterior looks the same, but the interior$has been thoroughly refitted.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, Def, Res, Dex, Move
+db_class/e_class_ship.dat:583:0	48dfa63f	$"Anti Soldier ROCket" - ASROC.$Launched from the deck VLS, these self-propelled$rockets slowly home in on the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Bombardment$・ Range : 300 - 1000 (homing, fires at 1200)$・ Combo : 4$#【Additional effect】----$・ 2 Second skill recharge$・ AoE (medium radius)$・ (50%) slowdown of user
+db_class/e_class_ship.dat:649:0	8e3664f9	VLS-Tomahawk-Nuclear Warhead
+db_class/e_class_ship.dat:652:0	f0ba0622	$A doomsday weapon that sets off a colossal blast$at the point of impact. Gravely harms victims' health.$#―――――――――――――――――――――$#【Ability】----$・ Power : Str * 1000%$・ Attribute : None$・ Range : 3000 (ballistic)$#【Additional effect】----$・ AoE (very large radius)$・ HP rec, MP rec -100 (fixed)$・ Cannot act after use$・ (100%) slowdown of user
+db_class/e_class_ship.dat:654:0	f5aa9111	Do you really...$want to see our power that badly...?$It's your own fault for attacking us...

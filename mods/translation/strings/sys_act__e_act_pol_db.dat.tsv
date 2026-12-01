@@ -1,0 +1,161 @@
+# sys_act/e_act_pol_db.dat - doctrines. Translated from the Japanese source.
+sys_act/e_act_pol_db.dat:23:0	e599747e	Unique
+sys_act/e_act_pol_db.dat:36:0	188a8842	Erase This Doctrine
+sys_act/e_act_pol_db.dat:44:0	f0576c5a	Found a General Staff
+sys_act/e_act_pol_db.dat:990:0	72252aee	The number of doctrines you can adopt.$If a slot is empty, you can choose a new doctrine$at the start of the next turn.$Doctrines normally take effect from the following turn.
+sys_act/e_act_pol_db.dat:992:0	600db9d8	Doctrines for the military.$If the doctrine window in the upper left has an empty slot,$you can choose a new doctrine.$$#※ Doctrines normally take effect from the following turn.
+sys_act/e_act_pol_db.dat:994:0	a41723d3	Doctrines for domestic affairs.$If the doctrine window in the upper left has an empty slot,$you can choose a new doctrine.$$#※ Doctrines normally take effect from the following turn.
+sys_act/e_act_pol_db.dat:996:0	753fa4e0	Doctrines unique to your faction.$If the doctrine window in the upper left has an empty slot,$you can choose a new doctrine.$$#※ Doctrines normally take effect from the following turn.
+sys_act/e_act_pol_db.dat:998:0	d078a746	"Doctrine"$A domestic action with a major effect on your faction's$overall income and the abilities of its troops.$As a rule, a doctrine cannot be changed once chosen.
+sys_act/e_act_pol_db.dat:1000:0	502441a8	All units:$#【Ability】----$(+15%) Str$#【Tolerance】----$(+1) Shooting, (+1) Bombardment
+sys_act/e_act_pol_db.dat:1002:0	bd897a6a	All units:$#【Ability】----$(+25) Agil, (+30) Move
+sys_act/e_act_pol_db.dat:1004:0	c55a7d03	Unlocks the Ironclad, a powerful combat unit.$Each costs 3 Card EXP and 30000 funds.$(You can own up to 3.)
+sys_act/e_act_pol_db.dat:1006:0	fc3ef989	All unit leaders:$#【Movetype changing】----$Flying$$Pegasus Knights and Pegasus Cannons gain (+500) HP, (+10) Agil,$and flying cavalry and artillery officers join you.$$In the Random Scenario, only the movement type$and stat bonuses apply.
+sys_act/e_act_pol_db.dat:1008:0	ee68d9ad	All units:$#【Ability】----$(+80) Str, (+80) Mag$$Unique talents of the Empire gain the special skill$"Call Up Suicide Squads (Summon : [Kamikaze] * 8)".$$In the Random Scenario, only the first effect applies.
+sys_act/e_act_pol_db.dat:1010:0	e258f415	All units:$#【Ability】----$(+30) MP, (+2) Summon Num
+sys_act/e_act_pol_db.dat:1012:0	3399af1a	Each turn: (+5) Trust and (+5) Amity with all factions.$$Player only: newly recruited troops start 3 levels higher.
+sys_act/e_act_pol_db.dat:1014:0	17d545b6	All units:$#【Ability】----$(+100) Str, (+100) Def, (+100) Mag, (+100) Res,$(+100) Dex$$Every other faction becomes your sworn enemy.
+sys_act/e_act_pol_db.dat:1016:0	cbf34888	All units:$#【Ability】----$(+80) Str, (+80) Mag, (+80) Dex$$Each turn: (-5) Amity with all factions.
+sys_act/e_act_pol_db.dat:1018:0	880c0203	Once every 3 turns, all units of LV35 or lower$gain 2 levels.
+sys_act/e_act_pol_db.dat:1020:0	12727dfb	All units:$#【Ability】----$(+30) Str, (+20) Agil$#【Movetype changing】----$Sea (unit leaders)$$Trust is restored to 100 at the start of each turn.
+sys_act/e_act_pol_db.dat:1022:0	5da972e0	Unlocks the Headquarters, a powerful support unit.$Each costs 3 Card EXP and 20000 funds.$(You can own up to 3.)
+sys_act/e_act_pol_db.dat:1024:0	e3595bfe	Powerful subordinates can be assigned to Headquarters,$enabling long-range bombardment and air strikes.
+sys_act/e_act_pol_db.dat:1026:0	9620ac66	Each turn, income increases by (number of units x 20).$$Player only: every unit in your faction learns$"Self-Defense Pistol (Power : Dex * 400, 1 use)".
+sys_act/e_act_pol_db.dat:1028:0	5c3deb96	(+3) Tr effect LV.
+sys_act/e_act_pol_db.dat:1030:0	faaa1fd4	Each turn, all units of LV30 or lower gain 1 level.
+sys_act/e_act_pol_db.dat:1032:0	602014cc	All units:$#【Ability】----$(+100) Str, (+40) Mag$(-30) Def, (-30) Res
+sys_act/e_act_pol_db.dat:1034:0	14031197	All units:$#【Ability】----$(+100) Def, (+40) Res$(-30) Str, (-30) Mag
+sys_act/e_act_pol_db.dat:1036:0	bc7ba710	All units:$#【Ability】----$(+80) Mag, (+80) Res$(-30) Str, (-30) Def
+sys_act/e_act_pol_db.dat:1038:0	99880e18	All units:$#【Ability】----$(+500) HP, (+15) HP rec, (+10) MP rec$(-30) Dex, (-20) Move
+sys_act/e_act_pol_db.dat:1040:0	bd5b2534	All units:$#【Ability】----$(+70) Dex, (+70) Move$(-250) HP, (-30) Mag, (-30) Res
+sys_act/e_act_pol_db.dat:1042:0	69469af0	All units:$#【Ability】----$(+1500) HP$(-60) Def, (-60) Res
+sys_act/e_act_pol_db.dat:1044:0	bda5ce0b	All units:$#【Ability】----$(+10%) Str, (+10%) Def, (+10%) Mag, (+10%) Res,$(+10%) Agil$(-25%) HP rec
+sys_act/e_act_pol_db.dat:1046:0	26030711	All units:$#【Ability】----$(+150) Res$(-60) Mag
+sys_act/e_act_pol_db.dat:1048:0	4b332c75	All units:$#【Ability】----$(-10%) Agil$#【Tolerance】----$(+2) Shooting
+sys_act/e_act_pol_db.dat:1050:0	c17a75c4	All units:$#【Tolerance】----$(+3) Bombardment$(-2) Cavalry_charge
+sys_act/e_act_pol_db.dat:1052:0	944d000c	All units:$#【Ability】----$(-10%) Agil, (-10%) Move$#【Tolerance】----$(+2) Close_combat, (+4) Silence, (+4) Confusion,$(+4) Terror
+sys_act/e_act_pol_db.dat:1054:0	52aade60	All units:$#【Ability】----$(+30) HP rec$$Each turn, you pay (number of units x 10) in funds.
+sys_act/e_act_pol_db.dat:1056:0	6278ebdc	All units learn the special skills$"Build Trench Lines (Summon : [Trench] * 2)" and$"Emplace Trench MG (Summon : [MG-06 Machine Gun] * 1)".
+sys_act/e_act_pol_db.dat:1058:0	7b46bdf0	All units:$#【Ability】----$(+30) Agil
+sys_act/e_act_pol_db.dat:1060:0	ed3b2ca8	All units:$#【Tolerance】----$(+5) Poison, (+5) Paralyze, (+5) Blind,$(+5) Confusion, (+5) Death
+sys_act/e_act_pol_db.dat:1062:0	09f17dea	All units:$#【Ability】----$(+10%) Mag, (+10%) Res, (+25%) MP rec$#【Tolerance】----$(+2) All elements
+sys_act/e_act_pol_db.dat:1064:0	e65e4e60	Once every 2 turns, unit leaders only gain 2 levels.$(Up to LV35.)
+sys_act/e_act_pol_db.dat:1066:0	695ddf6b	Unit leaders:$#【Ability】----$(+100) HP rec$#【Tolerance】----$(immune) Confusion, (immune) Blind, (immune) Terror
+sys_act/e_act_pol_db.dat:1068:0	7dab175d	All units learn the healing skill$"Self-Regeneration (heal : (Str + Dex) * 50%, MP : 120)".$$Each turn, all units gain (+500) HP and (+20) MP (cumulative).
+sys_act/e_act_pol_db.dat:1070:0	e6b3074b	All units:$#【Ability】----$(+15%) HP, (+15%) Str, (+15%) Mag, (+10%) Agil,$(+10%) Move$$Each turn, you pay (number of units x 30) in funds.
+sys_act/e_act_pol_db.dat:1072:0	e6fcc991	All units:$#【Ability】----$(+25%) Agil, (+15%) Move$$Newly recruited troops start 5 levels higher.
+sys_act/e_act_pol_db.dat:1074:0	2d23abb1	All units:$#【Ability】----$(+30) MP rec, (+110) Move$$Each turn, you pay (number of territories x 3000) in funds.
+sys_act/e_act_pol_db.dat:1076:0	726fe9f8	Each turn, the Econ. of all your territories rises by 20.
+sys_act/e_act_pol_db.dat:1078:0	1df158cf	Each turn, income rises by 700 per territory$and the Econ. of all your territories rises by 5.
+sys_act/e_act_pol_db.dat:1080:0	f3120d88	Each turn, income rises by 12000.
+sys_act/e_act_pol_db.dat:1082:0	2bf7f364	Each turn: (+5) Amity with all factions.
+sys_act/e_act_pol_db.dat:1084:0	3edd62a0	Raises the garrison limit of all territories to 20.$(Not applied to certain territories, or once$the Diplomatic Victory has been triggered.)
+sys_act/e_act_pol_db.dat:1086:0	38faaca3	From now on, you gain 1 Card EXP on every even turn.
+sys_act/e_act_pol_db.dat:1088:0	be262efd	Each turn: (+55) Trust.
+sys_act/e_act_pol_db.dat:1090:0	800a3a18	Once every 3 turns, the Econ. of all your territories$rises by 200.$Income falls by 10000 every turn.
+sys_act/e_act_pol_db.dat:1092:0	c021ccec	Each turn, you receive a windfall of$(Revenue x 1.0 to 2.0, random).
+sys_act/e_act_pol_db.dat:1094:0	aa8f49d5	Once every 3 turns, the Econ. of all territories rises by$(total Loyalty of your faction's talents / 20). (Up to 150.)
+sys_act/e_act_pol_db.dat:1096:0	0bdd319b	Each turn, the Econ. of all territories not yours falls by 20.$You gain (affected territories x 300) in income,$and the Econ. of all your territories rises by 40.$Amity with other factions -20.
+sys_act/e_act_pol_db.dat:1098:0	0e338645	Plunder income is doubled.$Each turn, 3 regular units (not talents) of neighboring$factions defect to you at random.$(Always 3 units, however many neighbors - bosses excluded.)$$※ No effect if neighboring factions have few units.$※ Defecting leaders keep the doctrine skills$of their former faction.
+sys_act/e_act_pol_db.dat:1100:0	7520bc69	Pour vast funds and national resources into developing$a technology that will decide the war.$Victory is assured 7 turns after this plan is launched.$(Do not choose Wait on the turn you launch this doctrine.)
+sys_act/e_act_pol_db.dat:51:0	5c611a4c	New Weapons Development
+sys_act/e_act_pol_db.dat:65:0	c7a78d33	Tabletop Exercises
+sys_act/e_act_pol_db.dat:79:0	ae375259	Cult of the Offensive
+sys_act/e_act_pol_db.dat:86:0	675eacee	Defense First
+sys_act/e_act_pol_db.dat:100:0	09eb6d41	Attrition Control
+sys_act/e_act_pol_db.dat:121:0	c41df149	Small Elite Force
+sys_act/e_act_pol_db.dat:135:0	a383d389	Silk Body Armor
+sys_act/e_act_pol_db.dat:142:0	b01d9124	Open-Order Tactics
+sys_act/e_act_pol_db.dat:149:0	83ecfb5e	Pyramid Army Structure
+sys_act/e_act_pol_db.dat:156:0	ad4816d4	Disabled Veterans' Pensions
+sys_act/e_act_pol_db.dat:174:0	a648cb7d	Poll Tax Reform
+sys_act/e_act_pol_db.dat:195:0	a1686ad0	Railway Network
+sys_act/e_act_pol_db.dat:209:0	88c5d177	Freedom of Information
+sys_act/e_act_pol_db.dat:220:0	22026607	Trench Lines
+sys_act/e_act_pol_db.dat:248:0	8b1fc67c	Battlefield Commissions
+sys_act/e_act_pol_db.dat:255:0	f63eb69b	Choose a National Hero
+sys_act/e_act_pol_db.dat:262:0	13da3ab0	Practical Biotechnology
+sys_act/e_act_pol_db.dat:269:0	53d350e6	Universal Health and Pensions
+sys_act/e_act_pol_db.dat:276:0	019e818b	Standardized Armaments
+sys_act/e_act_pol_db.dat:283:0	7d4b1263	Wireless Network
+sys_act/e_act_pol_db.dat:293:0	6c2c05b1	Large-Scale Public Works
+sys_act/e_act_pol_db.dat:300:0	e50295c6	Securities Deregulation
+sys_act/e_act_pol_db.dat:346:0	598c83d0	Queen of the Endoor Sea
+sys_act/e_act_pol_db.dat:360:0	399d65e2	A Hundred Million Fireballs
+sys_act/e_act_pol_db.dat:381:0	13c340fd	Suginism
+sys_act/e_act_pol_db.dat:395:0	d78b4a47	Elite Dogma
+sys_act/e_act_pol_db.dat:402:0	c34243ae	Plunder Economy
+sys_act/e_act_pol_db.dat:420:0	fd08b242	Doctrine LS Base
+sys_act/e_act_pol_db.dat:423:0	6c62db61	$A doctrine leader skill granted at the start of each turn.
+sys_act/e_act_pol_db.dat:433:0	86d15499	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str$#【Tolerance】----$(+1) Shooting, (+1) Bombardment
+sys_act/e_act_pol_db.dat:447:0	8b585984	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str$#【Tolerance】----$(+2) Shooting, (+2) Bombardment
+sys_act/e_act_pol_db.dat:454:0	a16c869a	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+15%) Str, (+10%) Def$#【Tolerance】----$(+1) Shooting, (+1) Bombardment
+sys_act/e_act_pol_db.dat:463:0	4ed6b699	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) Move, (+25) Agil
+sys_act/e_act_pol_db.dat:471:0	a4dc1009	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) Move, (+25) Agil, (+10) HP rec, (+10) MP rec
+sys_act/e_act_pol_db.dat:478:0	1cff0b24	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) Str, (+30) Move, (+25) Agil
+sys_act/e_act_pol_db.dat:486:0	022ae6cc	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Movetype changing】----$Flying
+sys_act/e_act_pol_db.dat:495:0	bd7db292	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+10) Agil$#【Movetype changing】----$Flying
+sys_act/e_act_pol_db.dat:508:0	bd7db292	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+10) Agil$#【Movetype changing】----$Flying
+sys_act/e_act_pol_db.dat:520:0	8b8db1bb	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+25) Agil, (+15) Move$#【Movetype changing】----$Flying
+sys_act/e_act_pol_db.dat:527:0	58711e0b	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+15) Agil, (+20) HP rec$#【Movetype changing】----$Flying
+sys_act/e_act_pol_db.dat:535:0	399d65e2	A Hundred Million Fireballs
+sys_act/e_act_pol_db.dat:536:0	57295e34	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Str, (+80) Mag
+sys_act/e_act_pol_db.dat:544:0	b00c81f2	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Str, (+80) Mag, (+10) MP rec
+sys_act/e_act_pol_db.dat:552:0	59fd3c7c	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) MP$(+2) Summon Num
+sys_act/e_act_pol_db.dat:560:0	1abbb707	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) MP, (+10) MP rec$(+2) Summon Num
+sys_act/e_act_pol_db.dat:567:0	13c340fd	Suginism
+sys_act/e_act_pol_db.dat:568:0	9a1c86c1	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) Str, (+100) Def, (+100) Mag, (+100) Res, (+100) Dex
+sys_act/e_act_pol_db.dat:576:0	19d7f3d4	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+120) Str, (+120) Def, (+120) Mag, (+120) Res, (+120) Dex
+sys_act/e_act_pol_db.dat:583:0	322607c5	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Str, (+80) Mag, (+80) Dex
+sys_act/e_act_pol_db.dat:591:0	820fb1f9	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Str, (+80) Mag, (+80) Dex, (+15) Agil
+sys_act/e_act_pol_db.dat:598:0	c34243ae	Plunder Economy
+sys_act/e_act_pol_db.dat:599:0	48662916	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) Str, (+20) Agil$#【Movetype changing】----$Sea
+sys_act/e_act_pol_db.dat:607:0	ae375259	Cult of the Offensive
+sys_act/e_act_pol_db.dat:608:0	f97a4d35	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) Str, (+40) Mag$(-30) Def, (-30) Res
+sys_act/e_act_pol_db.dat:616:0	002f06f9	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) Str, (+40) Mag$(-15) Def, (-15) Res
+sys_act/e_act_pol_db.dat:622:0	32c40bc6	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+115) Str, (+55) Mag$(-30) Def, (-30) Res
+sys_act/e_act_pol_db.dat:628:0	675eacee	Defense First
+sys_act/e_act_pol_db.dat:629:0	683ffcb7	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) Def, (+40) Res$(-30) Str, (-30) Mag
+sys_act/e_act_pol_db.dat:637:0	315ca5a5	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+100) Def, (+40) Res$(-30) Str, (-30) Mag
+sys_act/e_act_pol_db.dat:644:0	8d34c8b2	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) Def, (+80) Res$(-30) Str, (-30) Mag
+sys_act/e_act_pol_db.dat:653:0	423088a2	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Mag, (+80) Res$(-30) Str, (-30) Def
+sys_act/e_act_pol_db.dat:661:0	014a4c1b	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+40) MP, (+80) Mag, (+80) Res$(-30) Str, (-30) Def
+sys_act/e_act_pol_db.dat:668:0	ee0a16f1	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+110) Mag, (+80) Res$(-30) Str, (-30) Def
+sys_act/e_act_pol_db.dat:674:0	09eb6d41	Attrition Control
+sys_act/e_act_pol_db.dat:675:0	7da1b92d	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+15) HP rec, (+10) MP rec$(-30) Dex, (-20) Move
+sys_act/e_act_pol_db.dat:683:0	6b0d5945	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+500) HP, (+15) HP rec, (+10) MP rec$(-30) Dex
+sys_act/e_act_pol_db.dat:691:0	b16f6a4c	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+70) Move, (+70) Dex$(-250) HP, (-30) Mag, (-30) Res
+sys_act/e_act_pol_db.dat:699:0	2f58cda6	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+80) Move, (+80) Dex$(-250) HP, (-30) Mag, (-30) Res
+sys_act/e_act_pol_db.dat:707:0	4af23f02	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+1500) HP$(-60) Def, (-60) Res
+sys_act/e_act_pol_db.dat:715:0	1754a092	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+1500) HP, (+30) Str, (+30) Mag$(-60) Def, (-60) Res
+sys_act/e_act_pol_db.dat:722:0	653e32a0	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+2500) HP$(-60) Def, (-60) Res
+sys_act/e_act_pol_db.dat:728:0	c41df149	Small Elite Force
+sys_act/e_act_pol_db.dat:729:0	dc54cdb5	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, (+10%) Def, (+10%) Mag, (+10%) Res, (+10%) Agil$(-25%) HP rec
+sys_act/e_act_pol_db.dat:744:0	58586e29	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Str, (+10%) Def, (+10%) Mag, (+10%) Res, (+10%) Agil, (+10%) Dex$(-25%) HP rec
+sys_act/e_act_pol_db.dat:753:0	a7a6260e	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+150) Res$(-60) Mag
+sys_act/e_act_pol_db.dat:760:0	a383d389	Silk Body Armor
+sys_act/e_act_pol_db.dat:761:0	fff625e0	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(-10%) Agil$#【Tolerance】----$(+2) Shooting
+sys_act/e_act_pol_db.dat:775:0	240f55fc	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Def$(-10%) Agil$#【Tolerance】----$(+2) Shooting
+sys_act/e_act_pol_db.dat:782:0	b01d9124	Open-Order Tactics
+sys_act/e_act_pol_db.dat:783:0	02f18bc6	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Tolerance】----$(+3) Bombardment$(-2) Cavalry_charge
+sys_act/e_act_pol_db.dat:798:0	2a0f4b05	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+5%) Dex$#【Tolerance】----$(+3) Bombardment$(-2) Cavalry_charge
+sys_act/e_act_pol_db.dat:805:0	6e5dd771	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+5%) Def, (+5%) Res$#【Tolerance】----$(+3) Bombardment$(-2) Cavalry_charge
+sys_act/e_act_pol_db.dat:813:0	83ecfb5e	Pyramid Army Structure
+sys_act/e_act_pol_db.dat:814:0	ec8ae911	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(-10%) Agil, (-10%) Move$#【Tolerance】----$(+2) Close_combat, (+4) Silence, (+4) Confusion, (+4) Terror
+sys_act/e_act_pol_db.dat:829:0	727705a4	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) HP$(-10%) Agil, (-10%) Move$#【Tolerance】----$(+2) Close_combat, (+4) Silence, (+4) Confusion, (+4) Terror
+sys_act/e_act_pol_db.dat:836:0	1802d52e	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Dex$(-10%) Agil, (-10%) Move$#【Tolerance】----$(+2) Close_combat, (+4) Silence, (+4) Confusion, (+4) Terror
+sys_act/e_act_pol_db.dat:844:0	ad4816d4	Disabled Veterans' Pensions
+sys_act/e_act_pol_db.dat:845:0	fd63d08c	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) HP rec$$Each turn, you pay (number of units x 10) in funds.
+sys_act/e_act_pol_db.dat:853:0	bcecb68a	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+40) HP rec$$Each turn, you pay (number of units x 10) in funds.
+sys_act/e_act_pol_db.dat:861:0	4239de91	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) Agil
+sys_act/e_act_pol_db.dat:869:0	39fcf2ea	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Tolerance】----$(+5) Poison, (+5) Paralyze, (+5) Blind, (+5) Confusion, (+5) Death
+sys_act/e_act_pol_db.dat:885:0	958a98a9	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10%) Mag, (+10%) Res, (+25%) MP rec$#【Tolerance】----$(+2) All elements
+sys_act/e_act_pol_db.dat:899:0	f63eb69b	Choose a National Hero
+sys_act/e_act_pol_db.dat:900:0	24ce5802	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+100) HP rec$#【Tolerance】----$(immune) Confusion, (immune) Blind, (immune) Terror
+sys_act/e_act_pol_db.dat:924:0	53d350e6	Universal Health and Pensions
+sys_act/e_act_pol_db.dat:925:0	9bded4f0	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+15%) HP, (+15%) Str, (+15%) Mag, (+10%) Agil, (+10%) Move$$Each turn, you pay (number of units x 30) in funds.
+sys_act/e_act_pol_db.dat:940:0	019e818b	Standardized Armaments
+sys_act/e_act_pol_db.dat:941:0	865fe54a	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+25%) Agil, (+15%) Move
+sys_act/e_act_pol_db.dat:956:0	7d4b1263	Wireless Network
+sys_act/e_act_pol_db.dat:957:0	d2713752	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+30) MP rec, (+110) Move$$Each turn, you pay (number of territories x 3000) in funds.
+sys_act/e_act_pol_db.dat:974:0	844863da	$A leader skill granted by a doctrine.$#―――――――――――――――――――――$#【Ability】----$(+10) Agil
