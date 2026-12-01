@@ -1,0 +1,42 @@
+# db_skill/e_skill_gun.dat - translated from the Japanese source (see docs/TRANSLATION.md).
+db_skill/e_skill_gun.dat:7:0	306c8101	$A low-smoke rifle developed for mountain warfare.$20% chance to paralyze the target.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 75%$・ Attribute : Shooting$・ Range : 100 - 650$・ Decay distance : 400$#【Additional effect】----$・ Cannot be used at close range$・ (20%) chance of Paralyze$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:52:0	c4366071	$A smokeless-powder rifle developed for mountain warfare.$20% chance to paralyze the target.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85%$・ Attribute : Shooting$・ Range : 100 - 650$・ Decay distance : 400$#【Additional effect】----$・ Cannot be used at close range$・ (20%) chance of Paralyze$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:66:0	963c8501	$A cutting-edge rifle using new smokeless powder$and 7.62mm Fly Agaric rounds.$20% chance to paralyze the target.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 95%$・ Attribute : Shooting$・ Range : 100 - 650$・ Decay distance : 400$#【Additional effect】----$・ Cannot be used at close range$・ (20%) chance of Paralyze$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:77:0	710569be	Barrage (Rock Climber)
+db_skill/e_skill_gun.dat:79:0	2d5d4497	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 700$・ Decay distance : 450$・ Combo : 24$#【Additional effect】----$・ (20%) chance of Paralyze, Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:82:0	29a6c4e5	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:83:0	a0b6dd8c	Don't spare the bullets!$Spare the time!
+db_skill/e_skill_gun.dat:84:0	a0b6dd8c	Don't spare the bullets!$Spare the time!
+db_skill/e_skill_gun.dat:85:0	a0b6dd8c	Don't spare the bullets!$Spare the time!
+db_skill/e_skill_gun.dat:86:0	a0b6dd8c	Don't spare the bullets!$Spare the time!
+db_skill/e_skill_gun.dat:87:0	a104eefe	All units, lock on target...$Volley fire!
+db_skill/e_skill_gun.dat:88:0	a104eefe	All units, lock on target...$Volley fire!
+db_skill/e_skill_gun.dat:89:0	a104eefe	All units, lock on target...$Volley fire!
+db_skill/e_skill_gun.dat:116:0	04c8fd1d	$The world's first breech-loading rifle. Outdated, but$powerful thanks to its 11mm Needrill rounds.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 85%$・ Attribute : Shooting$・ Range : 100 - 630$・ Decay distance : 380$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:160:0	581f22b3	$A rifle in the direct line of breech-loader evolution.$Powerful thanks to its 5.8mm Minidriell rounds.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 100%$・ Attribute : Shooting$・ Range : 100 - 630$・ Decay distance : 380$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:173:0	28a0f83d	$Official name: "Dewehr Model 98 Rifle."$A new weapon built on technology from captured$Parliament smokeless-powder rifles. Its 7.62mm spitzer$rounds give it tremendous power.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 115%$・ Attribute : Shooting$・ Range : 100 - 630$・ Decay distance : 380$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:184:0	3b34348c	Barrage (Dourills Grenadier)
+db_skill/e_skill_gun.dat:186:0	60ea1959	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 700$・ Decay distance : 450$・ Combo : 24$#【Additional effect】----$・ (50%) chance of Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:188:0	fbe96e50	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:189:0	97bdac87	You are permitted to waste ammunition.
+db_skill/e_skill_gun.dat:190:0	97bdac87	You are permitted to waste ammunition.
+db_skill/e_skill_gun.dat:191:0	97bdac87	You are permitted to waste ammunition.
+db_skill/e_skill_gun.dat:192:0	97bdac87	You are permitted to waste ammunition.
+db_skill/e_skill_gun.dat:194:0	6e9e8b1b	Shoot reality dead!
+db_skill/e_skill_gun.dat:195:0	6e9e8b1b	Shoot reality dead!
+db_skill/e_skill_gun.dat:196:0	6e9e8b1b	Shoot reality dead!
+db_skill/e_skill_gun.dat:197:0	d9453a48	Time to sweep up the small fry! Ora ora ora!
+db_skill/e_skill_gun.dat:198:0	d9453a48	Time to sweep up the small fry! Ora ora ora!
+db_skill/e_skill_gun.dat:199:0	d9453a48	Time to sweep up the small fry! Ora ora ora!
+db_skill/e_skill_gun.dat:200:0	007440ec	Annihilate the enemy!$...Open fire!
+db_skill/e_skill_gun.dat:201:0	007440ec	Annihilate the enemy!$...Open fire!
+db_skill/e_skill_gun.dat:229:0	b1c06484	$A rifle designed to be easy to handle at sea.$Its soft, light, low-drag Digestive rounds$make it very stable.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 70%$・ Attribute : Shooting$・ Range : 100 - 670$・ Decay distance : 430$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:274:0	1f5305bf	$A rifle designed to be easy to handle at sea.$It trials the new 7mm .303 Alforsh round$and groups its shots tightly.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 80%$・ Attribute : Shooting$・ Range : 100 - 690$・ Decay distance : 470$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:291:0	2a5ea9e9	$An automatic rifle developed by pouring in the Alliance's$vast funds and malice like water. Its 7mm .303 Alforsh$rounds make it top-class for stability in rapid fire.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 90%$・ Attribute : Shooting$・ Range : 100 - 720$・ Decay distance : 520$#【Additional effect】----$・ Cannot be used at close range$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:307:0	02788c7a	Barrage (Press-gang)
+db_skill/e_skill_gun.dat:309:0	c3b1e75c	$Fires a mass of bullets at once, throwing up a barrage$to annihilate the enemy.$#―――――――――――――――――――――$#【Ability】----$・ Power : (Str + Dex) * 60%$・ Attribute : Shooting$・ Range : 1 - 720$・ Decay distance : 520$・ Combo : 24$#【Additional effect】----$・ (50%) chance of Terror$・ Knock back (small)$・ (20%) slowdown of user
+db_skill/e_skill_gun.dat:311:0	29a6c4e5	Open the barrage!$Fiiire!!
+db_skill/e_skill_gun.dat:313:0	aee120f1	Now's the time to blow the ammo budget, hm?$No need to keep the receipts.
+db_skill/e_skill_gun.dat:314:0	aee120f1	Now's the time to blow the ammo budget, hm?$No need to keep the receipts.
+db_skill/e_skill_gun.dat:315:0	81ff4657	Take aim... nah, forget aiming!$Just spray 'em!
+db_skill/e_skill_gun.dat:316:0	81ff4657	Take aim... nah, forget aiming!$Just spray 'em!
