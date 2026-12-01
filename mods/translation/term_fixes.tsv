@@ -1,0 +1,22 @@
+# Terminology pass: wrong/variant form <TAB> pinned form. Applied to the English column of
+# strings/*.tsv by scripts/translation/terms_pass.py (whole-phrase, case-sensitive).
+# Forms follow mods/translation/glossary_extra.tsv and the game's own database names.
+Kyau Bashion	Kyoba Sion
+the City Alliance	the Alfort Alliance
+The City Alliance	The Alfort Alliance
+City Alliance	Alfort Alliance
+the City League	the Alfort Alliance
+The City League	The Alfort Alliance
+City League	Alfort Alliance
+Fuhrer	Fuehrer
+Shin Ku-jun	Sin Kujun
+Shin Kujun	Sin Kujun
+St. Geoge	St. George
+Duke Mehrimar	Duke Merimar
+Marquis Sours	Marquis Sowers
+Count Kiekedon	Count Kikedon
+Count Keekedon	Count Kikedon
+Baron Bambole	Baron Bombouret
+Baron Bombure	Baron Bombouret
+Giminus	Giminas
+Bule Ice	Blue Ice

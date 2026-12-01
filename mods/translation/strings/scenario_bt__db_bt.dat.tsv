@@ -19,7 +19,7 @@ scenario_bt/db_bt.dat:233:0	8f493c04	Rocket Army Commander
 scenario_bt/db_bt.dat:235:0	eeeed5b9	Northern Army Commander
 scenario_bt/db_bt.dat:237:0	d49f3b82	Dourill Front
 scenario_bt/db_bt.dat:243:0	e62ead78	After the creation of the Sugi-noukos' Territories, the Front's leadership, expecting a long war,$
-scenario_bt/db_bt.dat:244:0	8600a1d3	publicly condemned the Territories while secretly striking a pact with the Empire and its backer, the City Alliance, and planned a push south to secure the resources for a drawn-out war. The main army moved swiftly across the country by rail, tore up the non-aggression treaty without warning, and invaded the neutral Furstentum Rottergum.$
+scenario_bt/db_bt.dat:244:0	8600a1d3	publicly condemned the Territories while secretly striking a pact with the Empire and its backer, the Alfort Alliance, and planned a push south to secure the resources for a drawn-out war. The main army moved swiftly across the country by rail, tore up the non-aggression treaty without warning, and invaded the neutral Furstentum Rottergum.$
 scenario_bt/db_bt.dat:245:0	09b43f6f	Lulled by the neutrality treaty, the Margrave's main army had marched south to crush a rebellion in his domain, and the troops left behind were a candle in the wind before the Front's peerless Southern Army Group, armed with a new weapon: the "rocket".
 scenario_bt/db_bt.dat:253:0	7787e144	Where Salvation Lies
 scenario_bt/db_bt.dat:256:0	dacfa58d	Founder
@@ -32,7 +32,7 @@ scenario_bt/db_bt.dat:275:0	c885d288	Operation Mameluke
 scenario_bt/db_bt.dat:278:0	c8a69b8b	Leader of the Alliance
 scenario_bt/db_bt.dat:280:0	0ad00840	Boss
 scenario_bt/db_bt.dat:284:0	69c0ab93	The Alfort Alliance
-scenario_bt/db_bt.dat:286:0	557723e7	The war between the City Alliance and the pirates at first went overwhelmingly in the pirates' favor. But as the Alliance navy got itself in order, the pirates were gradually driven back to their stronghold, Timber Island. The Alliance launched a landing on the enemy base, led by its newly built battleships. Against this, the pirate boss Tacos was hatching a plan to turn the tables...
+scenario_bt/db_bt.dat:286:0	557723e7	The war between the Alfort Alliance and the pirates at first went overwhelmingly in the pirates' favor. But as the Alliance navy got itself in order, the pirates were gradually driven back to their stronghold, Timber Island. The Alliance launched a landing on the enemy base, led by its newly built battleships. Against this, the pirate boss Tacos was hatching a plan to turn the tables...
 scenario_bt/db_bt.dat:294:0	51eb3545	Breaking the Eleven Lines
 scenario_bt/db_bt.dat:297:0	f25e758b	Eastern Army Staff Officer
 scenario_bt/db_bt.dat:299:0	231afc80	Fortress Commander
@@ -51,7 +51,7 @@ scenario_bt/db_bt.dat:343:0	7f73cccd	The Crown Prince lives. After the King's de
 scenario_bt/db_bt.dat:351:0	907f77a5	The Meat Grinder
 scenario_bt/db_bt.dat:354:0	f975e10f	Representative
 scenario_bt/db_bt.dat:356:0	4d9880fa	Home Army Commander
-scenario_bt/db_bt.dat:358:0	0d458106	Fuhrer
+scenario_bt/db_bt.dat:358:0	0d458106	Fuehrer
 scenario_bt/db_bt.dat:362:0	db74a58e	Hawnmer Parliament
 scenario_bt/db_bt.dat:364:0	140f2e92	The conflict between the Hawnmers and the Dourills had fallen into a de facto truce after the Empire of Toheart's scheming turned the desert on their border into a demilitarized zone. Mountains towered along the rest of the border, and the one narrow pass through them could not take a large army. But once the Front's army had finished conquering the south and west of the continent, it massed a huge force at the capital. With the roar of the 800mm gun, the curtain was about to rise on the final battle between the two peoples.
 scenario_bt/db_bt.dat:372:0	05447a84	The Undying Blade
@@ -69,7 +69,7 @@ scenario_bt/db_bt.dat:416:0	c7ecb57e	President
 scenario_bt/db_bt.dat:418:0	2688c376	King
 scenario_bt/db_bt.dat:420:0	d1526724	La Pucelle
 scenario_bt/db_bt.dat:424:0	82e5c39a	Kingdom of Bourbon
-scenario_bt/db_bt.dat:425:0	eef6affc	Months after the battle of Shin Kujun, the royal army surrounded Geeokubo. The royalists' hair stood on end with rage at the revolutionary government that had killed the late King and insulted the kingdom again and again, and its members were ready to die. Bound tightly together by fear of approaching death and filled with the ideology of revolutionary spirit, the rank and file were no longer a rabble. Holed up in the natural fortress as defenders of the revolution, they prepared to fight to the death...
+scenario_bt/db_bt.dat:425:0	eef6affc	Months after the battle of Sin Kujun, the royal army surrounded Geeokubo. The royalists' hair stood on end with rage at the revolutionary government that had killed the late King and insulted the kingdom again and again, and its members were ready to die. Bound tightly together by fear of approaching death and filled with the ideology of revolutionary spirit, the rank and file were no longer a rabble. Holed up in the natural fortress as defenders of the revolution, they prepared to fight to the death...
 scenario_bt/db_bt.dat:434:0	9640dbfd	Breakthrough
 scenario_bt/db_bt.dat:437:0	a5cd389e	Imperial Instruction Unit Lieutenant
 scenario_bt/db_bt.dat:439:0	bc2d5560	Kanro-in Temple Keeper
@@ -348,12 +348,12 @@ scenario_bt/db_bt.dat:6582:0	27beb6ef	And now, as the youngest lieutenant genera
 scenario_bt/db_bt.dat:6590:0	e3239cac	――Army Ordnance Bureau: Founding Ceremony of the Strategic Rocket Forces
 scenario_bt/db_bt.dat:6593:0	046a251e	I am aware that many in the army scorn our mission$as contrary to the code of chivalry.
 scenario_bt/db_bt.dat:6596:0	d45398a5	It is a difference of roles.
-scenario_bt/db_bt.dat:6597:0	eeda11c8	We are the Fuhrer's iron broom. We exist to sweep the enemy away.
+scenario_bt/db_bt.dat:6597:0	eeda11c8	We are the Fuehrer's iron broom. We exist to sweep the enemy away.
 scenario_bt/db_bt.dat:6598:0	b4ef441d	The inferior races must be thoroughly beaten, utterly destroyed,$and enslaved forever.
 scenario_bt/db_bt.dat:6599:0	b9f4cea7	To be ruled and managed by the superior Dourills$is the way this world ought to be.
 scenario_bt/db_bt.dat:6602:0	f91875f1	With your talents, prove the superiority of the Dourills,$and prove that you yourselves are Dourill!!
 scenario_bt/db_bt.dat:6605:0	e792f7d3	Indeed! Victory to us! Slavery to the enemy!
-scenario_bt/db_bt.dat:6606:0	b423ce9b	Hail the Fuhrer!! Hail victory!!
+scenario_bt/db_bt.dat:6606:0	b423ce9b	Hail the Fuehrer!! Hail victory!!
 scenario_bt/db_bt.dat:6610:0	e0b29530	Yes. It must be proven through victory.
 scenario_bt/db_bt.dat:6611:0	36742bbc	That I am Dourill...
 scenario_bt/db_bt.dat:6612:0	9769ccd9	That is the only thing I have lived for.
@@ -900,7 +900,7 @@ scenario_bt/db_bt.dat:8245:0	e08e1846	A molecular restructuring furnace. A philo
 scenario_bt/db_bt.dat:8246:0	8663e86d	Diamonds, say, you could churn out of coal by the bucketload.
 scenario_bt/db_bt.dat:8249:0	a2684a91	............I don't understand.
 scenario_bt/db_bt.dat:8250:0	ef68869b	Why didn't the dignitaries of the old kingdom$make use of this legacy?
-scenario_bt/db_bt.dat:8253:0	61bbc876	All of this was excavated from Kyau Bashion.
+scenario_bt/db_bt.dat:8253:0	61bbc876	All of this was excavated from Kyoba Sion.
 scenario_bt/db_bt.dat:8254:0	67d945da	The ancestors of the Folk of Sin-Ei$once built a magical civilization there.
 scenario_bt/db_bt.dat:8255:0	dcea3765	Brilliant mages gathered to analyze the legacy of the ancient civilization,$hoping to bring prosperity back to the continent.
 scenario_bt/db_bt.dat:8258:0	e09516f2	I've heard the magical civilization systematized part of that legacy as magic,$and spread it among ordinary people.

@@ -60,11 +60,11 @@ db_skill/e_skill_sum.dat:813:0	17074fb5	$Summons a water-element beast.$Excels a
 db_skill/e_skill_sum.dat:820:0	fb0871d3	Summon Water Envoy Ⅲ
 db_skill/e_skill_sum.dat:822:0	eea9fc6d	$Summons a water-element beast.$Excels at mid-range magic.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Pie Anguilla]$・ Number of summonses : 3$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:830:0	1913966c	Summon Blue Ice White Dragon
-db_skill/e_skill_sum.dat:832:0	787e5516	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Bule Ice White Dragon]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:832:0	787e5516	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Blue Ice White Dragon]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:867:0	999020ca	Summon Blue Ice White Dragon Ⅱ
-db_skill/e_skill_sum.dat:869:0	65350187	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Bule Ice White Dragon]$・ Number of summonses : 2$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:869:0	65350187	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Blue Ice White Dragon]$・ Number of summonses : 2$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:876:0	6c2ed8f1	Summon Blue Ice White Dragon Ⅲ
-db_skill/e_skill_sum.dat:878:0	52fe816a	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Bule Ice White Dragon]$・ Number of summonses : 3$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
+db_skill/e_skill_sum.dat:878:0	52fe816a	$Summons a light-element beast.$Slow, but packs tremendous firepower.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Blue Ice White Dragon]$・ Number of summonses : 3$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:886:0	b9dd1c9b	Summon Quake Giant
 db_skill/e_skill_sum.dat:888:0	69c137b5	$Summons an earth-element beast. Excels at defense.$#―――――――――――――――――――――$#【Ability】----$・ Attribute : Summon$・ Summoned class : [Rock Giant]$・ Number of summonses : 1$#【Additional effect】----$・ 1 Second skill recharge$・ (100%) slowdown of user
 db_skill/e_skill_sum.dat:923:0	a2801aa9	Summon Quake Giant Ⅱ
